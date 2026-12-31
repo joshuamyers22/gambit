@@ -136,6 +136,13 @@ have not yet been released are collected below.
 
 ### Changed
 
+- Fuse point-in-time eligibility and revision selection into one lazy query and
+  omit the redundant final sort and repeated prior-read minimum query. Causal
+  exact/prior/window behavior and input fingerprints are preserved. Local
+  1k/10k-row prior reads improve 33.33%/36.22%; complete traded strategies improve
+  9.90%/12.76%, with full CPU/RSS and provenance evidence in the
+  [SP-06 report](documentation/performance/point_in_time_2026-12-31.md).
+
 - Type the Cython FIFO append index as `Py_ssize_t`, removing Python integer
   boxing from each append. Full-extension append-heavy calls improve 55.25%
   locally; complete accounting time remains essentially unchanged. Retained
@@ -222,6 +229,11 @@ have not yet been released are collected below.
   ``ESZ16`` is December 2016).
 
 ### Fixed
+
+- Declare and lock Cython/setuptools in the development extra so the standalone
+  FIFO allocation-check builder works after a clean frozen install. Retain its
+  CI build/fault logs on failure and select the existing NumPy evidence artifact
+  by name in the delivery-policy check. Runtime package versions are unchanged.
 
 - Check native FIFO allocations and release both raw buffers on every exception,
   including output-array allocation failure. Reject FIFO capacity beyond the

@@ -1,0 +1,33 @@
+dependency-audit	Audit locked core and optional runtime dependencies	﻿2026-12-31T04:54:51.7430620Z ##[group]Run make audit
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:51.7430913Z ^[[36;1mmake audit^[[0m
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:52.1161115Z shell: /usr/bin/bash -e {0}
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:52.1161355Z env:
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:52.1161586Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:52.1161878Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:52.1162101Z ##[endgroup]
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:52.1556345Z uv export --frozen --all-extras --no-extra dev --no-extra docs --no-dev --no-emit-project | \
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:52.1556958Z 	uv tool run pip-audit==2.10.1 --strict --disable-pip --no-deps -r /dev/stdin
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:52.5983710Z Downloading pip (1.9MiB)
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:52.5984104Z Downloading pygments (1.2MiB)
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:52.6890263Z  Downloaded pygments
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:52.7018239Z  Downloaded pip
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:52.7398244Z Installed 28 packages in 37ms
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:53.4366234Z WARNING:pip_audit._cli:--no-deps is supported, but users are encouraged to fully hash their pinned dependencies
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:53.4367361Z WARNING:pip_audit._cli:Consider using a tool like `pip-compile`: https://pip-tools.readthedocs.io/en/latest/#using-hashes
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7836451Z Found 12 known vulnerabilities in 3 packages
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7837558Z Name      Version ID                  Fix Versions
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7837897Z --------- ------- ------------------- ------------
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7838172Z bleach    6.4.0   GHSA-g75f-g53v-794x
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7838493Z soupsieve 2.9.2   CVE-2026-126192     2.10.0
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7838747Z soupsieve 2.9.2   CVE-2026-126190     4.0.0
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7838958Z soupsieve 2.9.2   CVE-2026-126193     3.0.2
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7839218Z soupsieve 2.9.2   CVE-2026-126191     3.0.2
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7839512Z tornado   6.5.8   GHSA-chx6-46f5-w4vp 6.5.9
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7839734Z tornado   6.5.8   GHSA-c2m8-h5v5-343r 6.5.9
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7839948Z tornado   6.5.8   GHSA-3hv7-mjh2-fv65 6.5.9
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7840165Z tornado   6.5.8   CVE-2026-116577     6.6
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7840381Z tornado   6.5.8   CVE-2026-115927     6.6
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7840585Z tornado   6.5.8   CVE-2026-116578     6.6
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.7840784Z tornado   6.5.8   CVE-2026-126347     6.6.1
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.8386175Z make: *** [Makefile:10: audit] Error 1
+dependency-audit	Audit locked core and optional runtime dependencies	2026-12-31T04:54:57.8399674Z ##[error]Process completed with exit code 2.

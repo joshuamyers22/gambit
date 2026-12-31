@@ -968,7 +968,7 @@ and duplicate levels; insufficient depth; exact partial-level consumption;
 units; prefix causality; chunk/reference parity; bounded memory and measured
 benefit. Insufficient depth cannot be reported as a fully executable price.
 
-## Python and native speed improvement backlog — 2026-12-30
+## Python and native speed improvement backlog — 2026-12-31
 
 Added at the repository owner's request after a survey of the existing local
 checkout, including its retained provenance/FIFO/input improvements. Profiles
@@ -976,7 +976,7 @@ covered accounting, example setup, and point-in-time reads. Separate Cython and
 C++ prototypes were built outside the checkout; production source and the active
 extensions were unchanged. Native microbenchmarks are not end-to-end speedups.
 
-SP-01–SP-05 are **implemented and locally verified** as of 2026-12-30; all other
+SP-01–SP-06 are **implemented and locally verified** as of 2026-12-31; all other
 implementation rows below remain **not started**. The survey/prototype stage is
 complete where stated; retained earlier optimizations are not new tasks. Proposed
 owners for remaining work must be assigned before implementation. P1 applies to the affected
@@ -991,14 +991,16 @@ scaling/capacity boundary; these rows do not create universal release blockers.
 | SP-03 / P2 | Resolve bundled example input explicitly | Ten fresh-process root pairs: setup 81.62 → 13.23 ms (83.79% reduction); nine-frame parity, foreign CWD, missing-input and notebook controls passed | Examples/core owner (review); implementing agent under owner task authority | Example and optimization setup cleanup | Implemented locally; supported-platform CI and existing release review remain separate |
 | SP-04 / P2 | Give the Cython FIFO append index a native type | Actual complete append-4,096 kernel 39.29 → 17.58 µs (55.25%); accounting 48.60 → 48.59 ms (0.03%); retained open-lot control −0.99% kernel / +0.02% accounting within 5% tolerance; allocation/cleanup prerequisite verified | Native/accounting owner (review); implementing agent under owner task authority | Representative FIFO workloads justify a full-extension experiment | Implemented locally; supported-platform CI and independent financial/release review remain separate |
 | SP-05 / P1 for factor throughput | Reuse the existing tick instrument-map iterator | Actual 8-ID extension: complete pipeline time −3.55% direct / −5.41% original ring; exact snapshots, ASan/UBSan and SPSC TSan pass; one-ID control investigated | Native/performance owner (review); implementing agent under owner task authority | Improve a measured direct/ring factor-processing budget | Implemented locally; supported-platform CI and independent review remain separate |
-| SP-06 / P1 for repeated causal reads | Fuse/index point-in-time lookups | 50 scalar reads triggered 250 eager collections and took about 27–28 ms in the small diagnostic; no optimized variant measured | Data/core owner | Point-in-time callbacks become a repeated-read bottleneck | Not started |
+| SP-06 / P1 for repeated causal reads | Fuse point-in-time lookups | 50 prior reads: 250 → 50 native collections; time −33.33% / −36.22% at 1k/10k rows; complete traded strategy −9.90% / −12.76%; exact/window/oracle/provenance and RSS controls pass | Data/core owner (review); implementing agent under owner task authority | Point-in-time callbacks become a repeated-read bottleneck | Implemented locally; supported-platform CI and independent financial/release review remain separate |
 | SP-07 / P2 | Merge portfolio timestamp grids without dense per-strategy union indexes | Source-level O(strategies × union timestamps) space; no timing experiment | Portfolio/core owner | Owned many-strategy/sparse-grid workload shows index cost | Not started |
 | SP-08 / P2 | Reuse CSV scratch and resolve parser dispatch once per schema | Source-level allocation/dispatch/copy hypothesis; no timing experiment | Native/data owner | Real CSV/ZIP profiling identifies material parse/prepare cost | Not started |
 | SP-09 / P2, conditional | Fuse option price/Greek batch calculations | Source-level repeated math/pass hypothesis; no timing experiment | Native/quant-pricing owner | P1.4 numerical qualification and an owned options workload | Not started |
 
-SP-01–SP-05 are implemented locally. Next measure SP-06 on representative causal
-reads. Select SP-07–09 only from an owned profile. Retain SP-04’s negative
-control and distinguish its native gain from negligible accounting improvement.
+SP-01–SP-06 are implemented locally. Next select SP-07–09 from an owned profile,
+starting with representative sparse multi-strategy scheduling for SP-07. Retain
+SP-04’s negative control and distinguish its native gain from negligible accounting
+improvement. SP-06 query fusion meets its rubric; defer an index/cache until a
+larger owned workload establishes a remaining bottleneck.
 
 ### SP-01 — One-pass timestamp grouping
 
@@ -1198,19 +1200,54 @@ qualification, establish per-tick tail latency, or qualify a general strategy.
 
 ### SP-06 — Fewer point-in-time query operations
 
-Evidence: `_eligible` filters the frame, sorts, resolves revisions with `unique`,
-and sorts again on each read. Fifty prior-value reads took 26.84/28.32 ms for
-1,000/10,000 rows; profiles recorded 250 eager collections. Expected selected
-values matched; no optimized query/index candidate was measured.
+Historical diagnostic: `_eligible` eagerly filtered, sorted, resolved revisions
+with `unique` and sorted again. Fifty prior reads triggered 250 collections and
+took 26.84/28.32 ms at 1,000/10,000 rows; no candidate was measured in that screen.
 
-- [ ] First fuse compatible operations into one query/collection and establish
-  whether the last sort is redundant. Then evaluate an immutable symbol/field
-  observation/availability index or bounded adapter cache if still necessary.
+- [x] Fuse filter/sort/ordered revision selection into one lazy query/collection.
+  The final sort is redundant because ordered unique preserves the already
+  sorted observation blocks. Prior reads omit an internal lower bound rather
+  than querying the dataset-wide minimum on every call.
+- [x] Verify exact/prior/window parity against an independent Python oracle,
+  delayed/later revisions, shuffled and backward/repeated queries, missing/stale
+  policies, input/result ownership and provenance; compare complete traded
+  strategies and separately record setup, CPU and process peak RSS.
+- [x] Evaluate whether an index or bounded adapter cache is necessary: fusion
+  meets the declared rubric, so defer additional storage/state until an owned
+  larger workload demonstrates a remaining cost.
+
+Completed locally 2026-12-31. Ten alternating fresh-process pairs per eight cases
+(160 workers) reduce 50-prior-read time **7.823 → 5.216 ms (33.33%)** at 1,000
+rows and **9.111 → 5.810 ms (36.22%)** at 10,000 rows. Complete 24-heartbeat
+traded strategies improve **9.90% / 12.76%**. Exact/window reads improve
+10.93–14.41%; every operation wall/CPU median improves. Native collection count
+is one/read, versus four exact/window or five prior. Maximum median RSS increase
+is 0.313 MiB (0.392%); construction/setup controls pass. This matched campaign
+uses different diagnostic fixtures from the earlier survey; absolute old/new
+screen timings are not comparable.
+
+Both original and candidate pass 33 causal tests. Full result tables, indicators,
+counters and input/configuration identities agree. Execution provenance correctly
+changes the class-source digest and resulting run fingerprint; all other
+provenance differences are rejected. The wheel matches source and passes the
+causal tests and full-strategy parity. The local full quality gate passes 2,438
+tests and 10/10 financial mutation controls. See
+[SP-06 evidence and complete measurements](documentation/performance/point_in_time_2026-12-31.md).
+
+A prior-push CI diagnostic failure was reproduced in a clean frozen Python 3.12
+environment: Cython/setuptools were absent from the developer environment.
+They are now declared/locked development tools, with all pre-existing package
+versions unchanged; the clean-environment sanitizer fault command passes ten
+cases and CI retains failure logs. Hosted retest remains separate. The prior
+runtime dependency audit also reports 12 advisories across bleach/soupsieve/
+tornado; dependency/release owners must resolve that existing release blocker.
+No audit suppression or unrelated runtime upgrade is part of SP-06.
 
 Acceptance: later revisions, delayed publication, stale/missing policy, arbitrary
 query order, exact/prior/window parity, input immutability and provenance. Never
 replace the causal contract with a global newest-value cache or future revision
-precomputation. Measure repeated-read and full strategy costs.
+precomputation. Local repeated-read/full-strategy criteria pass; supported-platform
+CI, independent financial review and existing release approval remain separate.
 
 ### SP-07 — Sparse portfolio time-grid merge
 
@@ -1615,8 +1652,10 @@ and existing approval gates remain separate.
   the retained one-ID control investigation: [SP-05 evidence](documentation/performance/tick_iterator_2026-12-30.md).
 - [x] Retain SP-04 after actual-extension/accounting measurement, its negative
   control and allocation/cleanup verification: [SP-04 evidence](documentation/performance/fifo_index_2026-12-30.md).
-- [ ] Measure SP-06 causal reads and select SP-07–09 only when an owned workload
-  identifies a material cost; preserve optional/experimental feature boundaries.
+- [x] Retain SP-06 query fusion after causal/oracle, full traded-strategy and
+  time/CPU/RSS verification: [SP-06 evidence](documentation/performance/point_in_time_2026-12-31.md).
+- [ ] Select SP-07–09 only when an owned workload identifies a material cost;
+  preserve optional/experimental feature boundaries.
 - [ ] If selected, compare DQ-01 inside the existing wait bounds; gate DQ-02/03
   on measured copy/fanout requirements. Retain the original ring and earlier
   LAT-06 rejection unless a new experiment passes its complete-workload gates.

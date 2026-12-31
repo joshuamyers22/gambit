@@ -320,6 +320,16 @@ jobs:
           PYTHONFAULTHANDLER: "1"
           UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
         run: LD_PRELOAD="$ASAN_LIBRARY:$CXX_LIBRARY" python tests/native_memory_probe.py --require-lsan
+      - name: Retain FIFO allocation-check evidence
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: pnl-allocation-check-evidence
+          path: |
+            ${{ runner.temp }}/gambit-pnl-allocator/*.log
+            ${{ runner.temp }}/gambit-pnl-allocator/results.json
+            ${{ runner.temp }}/gambit-pnl-allocator/probe/build.json
+          retention-days: 7
       - name: Inject NumPy allocation failures with Linux leak checking
         if: ${{ !cancelled() && steps.native-build.outcome == 'success' }}
         env:

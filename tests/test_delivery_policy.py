@@ -149,7 +149,8 @@ def test_numpy_allocator_probe_requires_instrumentation_and_leak_checking():
     assert "detect_leaks=1" in step["env"]["ASAN_OPTIONS"]
     assert not any(option.startswith("suppressions=")
                    for option in step["env"].get("LSAN_OPTIONS", "").split(":"))
-    evidence = next(item for item in job["steps"] if "upload-artifact@" in item.get("uses", ""))
+    evidence = next(item for item in job["steps"]
+                    if item.get("with", {}).get("name") == "numpy-leak-check-evidence")
     assert evidence["if"] == "always()"
     assert evidence["with"]["path"] == "${{ runner.temp }}/gambit-numpy-allocator/*.log"
     assert evidence["with"]["retention-days"] == "7"

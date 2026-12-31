@@ -42,6 +42,7 @@ all = ["anywidget>=0.9.13", "h5py>=3.10", "ipython>=8.18", "ipywidgets>=8.1", "p
 dev = [
   "anywidget>=0.9.13",
   "build>=1.2",
+  "Cython>=3.0",
   "cibuildwheel>=4.2; python_version >= '3.11'",
   "mypy>=1.11",
   "h5py>=3.10",
@@ -56,6 +57,7 @@ dev = [
   "pytest-cov>=5.0",
   "ruff>=0.6",
   "scipy>=1.11",
+  "setuptools>=75",
   "statsmodels>=0.14",
   "traitlets>=5.14",
   "twine>=5.1",

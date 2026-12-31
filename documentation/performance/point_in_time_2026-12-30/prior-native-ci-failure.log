@@ -1,0 +1,27 @@
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	﻿2026-12-31T04:57:35.6947215Z ##[group]Run LD_PRELOAD="$ASAN_LIBRARY:$CXX_LIBRARY" python tests/run_pnl_allocation_check.py --build-dir "$RUNNER_TEMP/gambit-pnl-allocator"
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6948249Z ^[[36;1mLD_PRELOAD="$ASAN_LIBRARY:$CXX_LIBRARY" python tests/run_pnl_allocation_check.py --build-dir "$RUNNER_TEMP/gambit-pnl-allocator"^[[0m
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6984725Z shell: /usr/bin/bash -e {0}
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6984992Z env:
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6985275Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6985737Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6986183Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6986578Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6986973Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6987364Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6987770Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6988190Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6988561Z   ASAN_LIBRARY: /usr/lib/gcc/x86_64-linux-gnu/15/libasan.so
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6989027Z   CXX_LIBRARY: /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libstdc++.so.6
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6989539Z   ASAN_OPTIONS: detect_leaks=0:halt_on_error=1:quarantine_size_mb=16
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6990226Z   UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6990556Z   GAMBIT_SANITIZER_RUN: 1
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.6990798Z ##[endgroup]
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.9278122Z Traceback (most recent call last):
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.9286850Z   File "/home/runner/work/gambit/gambit/tests/run_pnl_allocation_check.py", line 94, in <module>
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.9287800Z     main()
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.9288345Z   File "/home/runner/work/gambit/gambit/tests/run_pnl_allocation_check.py", line 60, in main
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.9289053Z     bounded(command, normal, output / "build.log", timeout=120, memory=1024)
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.9290054Z   File "/home/runner/work/gambit/gambit/tests/run_pnl_allocation_check.py", line 36, in bounded
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.9290971Z     raise RuntimeError(f"P&L allocation check failed: {log.name} (exit {process.returncode})")
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.9291653Z RuntimeError: P&L allocation check failed: build.log (exit 1)
+native-sanitizers	Inject FIFO raw and NumPy allocation failures	2026-12-31T04:57:35.9437892Z ##[error]Process completed with exit code 1.

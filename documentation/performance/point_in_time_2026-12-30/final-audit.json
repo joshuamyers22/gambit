@@ -1,0 +1,20 @@
+{
+  "source_patch_reconstructs_candidate": true,
+  "only_frozen_package_difference": [
+    "gambit/market_data.py"
+  ],
+  "all_native_binaries_identical_between_timed_variants": true,
+  "worker_count": 160,
+  "elapsed_seconds": 38.27644741698168,
+  "harness_digest_verified": true,
+  "all_output_hashes_verified": true,
+  "input_configuration_provenance_identical": true,
+  "execution_provenance_only_expected_class_digest_change": true,
+  "all_collection_counts_match": true,
+  "all_operation_thresholds_pass": true,
+  "maximum_worker_peak_rss_bytes": 90816512,
+  "clean_python312_sanitizer_cases": 10,
+  "final_gate_tests": 2438,
+  "final_wheel_tests": 33,
+  "dependency_audit": "prior release blocker retained; no suppressions"
+}
