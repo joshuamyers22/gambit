@@ -62,6 +62,17 @@ from gambit.covariance_risk import (
 )
 from gambit.currency import FxRateSnapshot, translate_exposures
 from gambit.evaluator import Evaluator, compute_return_metrics, display_return_metrics, plot_return_metrics
+from gambit.event_bar_factors import event_bar_vwap_factor_node
+from gambit.event_bar_reference import build_event_bars
+from gambit.event_bars import (
+    EventBar,
+    EventBarBatchError,
+    EventBarCapacityError,
+    EventBarConfig,
+    EventBarTrade,
+    StreamingEventBarBuilder,
+    bars_to_frame,
+)
 from gambit.execution_costs import (
     BidAskSpreadSlippage,
     ChargeModel,
@@ -289,6 +300,15 @@ from gambit.var_risk import (
 from gambit.walk_forward_io import WalkForwardResultError
 
 __all__ = [
+    "EventBar",
+    "EventBarBatchError",
+    "EventBarCapacityError",
+    "EventBarConfig",
+    "EventBarTrade",
+    "StreamingEventBarBuilder",
+    "bars_to_frame",
+    "build_event_bars",
+    "event_bar_vwap_factor_node",
     "RegressionDiagnosticConfig",
     "RegressionDiagnosticData",
     "RegressionDiagnosticResult",

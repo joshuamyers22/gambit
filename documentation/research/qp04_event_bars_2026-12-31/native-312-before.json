@@ -1,0 +1,9 @@
+{
+  "reason": "stale local _factor_cache lacks TickBatchLease; rebuilding unchanged current source for actual cache integration test",
+  "sha256": {
+    "compute_pnl.cpython-312-darwin.so": "44aa9f81417bb353ce5a51781181a366f1376a68de36bb000e8d93929970d33c",
+    "_io.cpython-312-darwin.so": "f47b02688630b29e515ce388a74f354ad8fb7fa1227eca5c326b0b526d5c6ef0",
+    "_factor_cache.cpython-312-darwin.so": "4d5372d1b68b0aa1e5bf084bb70377c94d933e70f3f1eb3dca30488395b83002",
+    "_options.cpython-312-darwin.so": "e9de94cd525acf16aa51a72f916569f42252aab355539e6cef714d2e79767989"
+  }
+}

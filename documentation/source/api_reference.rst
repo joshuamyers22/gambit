@@ -133,6 +133,19 @@ feature/label clocks, training boundary, covariance assumptions and evidence.
 
 .. autoclass:: gambit.RegressionDiagnosticResultError
 
+Experimental streaming event bars
+----------------------------------
+
+See :doc:`event_bars` for fixed-point input, threshold/tail/order policies,
+availability, bounded backpressure and factor-cache integration.
+
+.. automodule:: gambit.event_bars
+   :members: EventBarConfig, EventBarTrade, EventBar, StreamingEventBarBuilder, EventBarCapacityError, EventBarBatchError, bars_to_frame
+
+.. autofunction:: gambit.build_event_bars
+
+.. autofunction:: gambit.event_bar_vwap_factor_node
+
 Configuration and stages
 ------------------------
 

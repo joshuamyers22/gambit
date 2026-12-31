@@ -22,4 +22,5 @@ The user guide explains the model behind the API. Begin with
    strategy_randomization
    strategy_family_randomization
    regression_diagnostics
+   event_bars
    pitfalls

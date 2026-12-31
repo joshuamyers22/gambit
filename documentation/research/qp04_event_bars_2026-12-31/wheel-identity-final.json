@@ -1,0 +1,8 @@
+{
+  "import_path": "/Users/jkm0607/Projects/gambit-evidence/qp04-event-bars-2026-12-31/wheel-final/gambit/__init__.py",
+  "source_final_wheel_linux_receipts": "exactly equal",
+  "output_sha256": {
+    "tick_count": "59362a9fd5921a8f35c1289652aa10732957f81f852007ab4ee4c446a0620445",
+    "volume": "6e80f99220c78fc0c787429e41b547676785ae9892421868ae51b57b834efb3a"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "sha256": {
+    "src/gambit/event_bars.py": "bd947286bfc655fa22f57c0b85e2287f5e1238471f41dc9ecfbd92ef58bed262",
+    "src/gambit/event_bar_reference.py": "3507c888eaac34d694c7d2ab5ab0140acb8413881eab0b7d096c4e9985d741be",
+    "benchmarks/event_bars.py": "7b0a2acd33b7eeb8f0eea8c6ccabe9fe7b9f33c94daf9df89754d07a31a6fe60"
+  },
+  "scope": "timed source unchanged after qualifying aggregation runs; detached deferred factor-cache projection is tested outside this path"
+}

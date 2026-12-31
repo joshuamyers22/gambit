@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/jkm0607/Projects/gambit/benchmarks/event_bars.py", line 206, in <module>
+    main()
+  File "/Users/jkm0607/Projects/gambit/benchmarks/event_bars.py", line 202, in main
+    worker(args.directory, args.dataset, args.mode, args.path, args.chunk, args.output)
+  File "/Users/jkm0607/Projects/gambit/benchmarks/event_bars.py", line 112, in worker
+    batches.stop()
+AttributeError: '_CollectBatches' object has no attribute 'stop'

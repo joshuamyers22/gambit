@@ -7,6 +7,13 @@ have not yet been released are collected below.
 
 ### Added
 
+- Experimental QP-04 tick-count and whole-trade volume bars define fixed-point
+  units, overshoot/no-split, zero quantity, terminal tails and strict source order.
+  Streaming has bounded symbol/output state, explicit backpressure and publication
+  nanoseconds; an independent batch reference agrees across chunks. Existing
+  factor-cache keys bind source/configuration and the exact availability axis for
+  VWAP reuse. Owned pipeline evidence shows lower peak RSS with higher wall time;
+  no throughput, observed-latency or production promotion claim is made.
 - Experimental QP-03 regression/feature diagnostics use Statsmodels as the sole
   statistics package over an explicit Polars/NumPy boundary. Published training
   rows fit pooled OLS, scaling and feature bins; retained evidence includes

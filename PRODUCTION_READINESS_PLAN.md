@@ -769,8 +769,8 @@ Their current merge, approval, and experimental status remains authoritative.
 
 ### QuantPyLib backlog and delivery order
 
-QP-01–QP-03's declared research slices are **implemented and locally verified** as
-of 2026-12-31; QP-04–QP-09 remain **not started**. Proposed owners for remaining
+QP-01–QP-04's declared first slices are **implemented and locally verified** as
+of 2026-12-31; QP-05–QP-09 remain **not started**. Proposed owners for remaining
 work are roles to assign before implementation; triggers are not calendar commitments. P1 applies
 to the named capability, not automatically to the core package release.
 
@@ -779,7 +779,7 @@ to the named capability, not automatically to the core package release.
 | QP-01 / P1 | Reproducible strategy randomization tests: one declared null/statistic, deterministic trial seeds, bounded execution, complete result inventory | P1.5/P1.6 interfaces and existing optimizer/provenance contracts | Quant/research + core owner (review); implementing agent under owner task authority | Before offering strategy significance claims | Initial research slice implemented locally 2026-12-31; owned lagged-sign return rule/cost reruns, synchronized block permutations, exact/Monte Carlo inference, bounded workers and complete versioned evidence; real-strategy null/domain review and hosted/release gates remain separate |
 | QP-02 / P1 | Multiple-testing correction: declared strategy family, synchronized null trials, independently reviewed adjusted p-values | QP-01; P1.6 trial inventory | Quant/statistics owner (domain review); implementing agent under owner task authority | Before reporting significance after a multi-strategy search | Research implementation complete locally 2026-12-31; Holm correction independently verified against tiny closed-testing references, complete shared-path inventory and held-out/evidence boundaries; actual-family/null and production approval remain separate |
 | QP-03 / P1 | Regression/feature diagnostics: explicit feature/label table, pooled fit, conditioning and influence report | P1.5/P1.6; optional research dependency | Quant/research owner (domain review); implementing agent under owner task authority | Feature-validation and factor-attribution workflow | Research implementation complete locally 2026-12-31; Statsmodels-only pooled OLS, causal publication/purge boundary, training-only preprocessing/bins, explicit uncertainty and retained influence evidence; actual-corpus/statistical and production approvals remain separate |
-| QP-04 / P1 | Streaming event bars: tick-count and volume reference builders with causal availability and bounded state | Existing resampling/factor interfaces; P1.5 availability contract | Data/native owner | Event-based sampling workflow; LAT-07 input extension | Not started |
+| QP-04 / P1 | Streaming event bars: tick-count and volume reference builders with causal availability and bounded state | Existing resampling/factor interfaces; P1.5 availability contract | Data/native owner (domain review); implementing agent under owner task authority | Event-based sampling workflow; LAT-07 input extension | First slice implemented locally 2026-12-31; exact tick/whole-trade volume policies, bounded streaming, independent batch parity and source/config/availability-backed mapped VWAP reuse; measured lower RSS with higher wall time; advanced modes/observed feed latency/production approval remain separate |
 | QP-05 / P1 | Quote-bearing replay inputs and deterministic event clock: offline corpus manifest, explicit source ordering, observed exchange/receive times | P1.2/LAT-01–02 contracts; P0.3 input limits | Data + native/performance owner | Before representative native replay/queue qualification | Not started |
 | QP-06 / P2, conditional | Queue/impact sensitivity: independent reference comparison of two named cancellation/impact assumptions | QP-05 approved quote corpus; P2.4 sensitivity runner | Quant/execution owner | Named workload needs queue-model sensitivity | Not started |
 | QP-07 / P1 for financing-dependent strategies | Financing cash-flow ledger: one signed timestamped funding/borrow/holding-charge event type | P0.2/P0.8–P0.9; P1.5; accounting/schema contract | Quant/accounting + data owner | Before claiming financing-dependent strategy economics | Not started |
@@ -792,9 +792,10 @@ QP-07 first when the selected strategy depends materially on financing costs.
 QP-06/08/09 require a named workload before implementation. Preserve current
 defaults until evidence supports an explicit adoption decision.
 
-QP-01–QP-03's initial implementations are complete. QP-04's tick-count/volume
-event-bar reference slice is the next unstarted item on the data/native track;
-QP-05 supplies quote-bearing replay inputs. Prioritize QP-07 for a named
+QP-01–QP-04's initial implementations are complete. QP-05's quote/trade corpus
+manifest and deterministic replay clock are next on the data/native track;
+QP-04's sampling implementation does not supply missing quotes or observed
+receive latency. Prioritize QP-07 for a named
 financing-dependent strategy; QP-06/08/09 retain their workload triggers.
 QP-01 alone does not supply family/selection-adjusted p-values or
 close the deferred CI stabilization and production gates.
@@ -965,13 +966,46 @@ implements streaming OHLC/count/volume/VWAP state and time, tick, volume,
 notional, signed, adaptive, and distance triggers. Gambit's time resampling and
 tick summaries do not provide this event-bar family.
 
-- [ ] Start with independent tick-count/volume reference builders; streaming
+- [x] Start with independent tick-count/volume reference builders; streaming
   and batch inputs must agree. Define threshold/overshoot, split-trade,
   partial-tail, empty-interval, duplicate, and late-event policies before adding
   signed/adaptive modes. Bound output retention and active-symbol state.
-- [ ] Use integer nanosecond timestamps and explicit completed-bar availability.
+- [x] Use integer nanosecond timestamps and explicit completed-bar availability.
   A bar's opening time must not expose its eventual high/low/close early.
   Include source/configuration identities in existing factor-cache keys.
+
+Implemented 2026-12-31 under the owner's QP-04 request. The owned first slice
+uses positive integer price ticks, nonnegative quantity lots, declared scales,
+global increasing source sequence and nondecreasing event/publication nanoseconds.
+Equal times retain sequence order. Duplicate, late and backward-publication input
+is rejected. Tick bars include zero-quantity records with nullable zero-volume
+VWAP; volume bars ignore them for aggregation. Whole crossing trades retain
+overshoot, never split and never carry excess into the next bar. No empty/session
+bars are inferred. Exact quantity/notional sums define physical VWAP.
+
+Completed availability is the closing input's publication. Explicitly emitted
+incomplete tails are available only at terminal finish time; dropped tails retain
+accounting. Source/configuration are fixed for a builder. Its all-seen symbol
+registry and output queue are capped; a capacity/arithmetic/order rejection
+does not consume that trade, and chunks expose their accepted prefix. Finish
+preflights all tails atomically. Bounded frame adapters and an independent offline
+partition/reduce reference agree across chunks, interleaving and equal times.
+The existing FactorNodeIdentity/PolarsFactorDagExecutor path caches nonnull VWAP
+with source/configuration and exact availability-axis fingerprints; integer
+timestamps remain outside float-only mapped storage.
+
+Hand/Fraction cases, overflow/backpressure retries, tail lifecycle, late/duplicate
+input, churn/retention, prefix/future causality and actual cache reuse pass. Python
+3.10–3.12/Linux and wheel/sdist evidence is retained. Controlled 200,000-event
+synthetic and checksum-verified local BTC sample pipelines match exactly and show
+about 48–52% lower peak RSS with 1.72–1.97x higher wall time for streaming versus
+the offline reference. Timings cover fixed-point Parquet checksum/decode through
+bars and a causal-axis feature; raw archive conversion/cold I/O are separate.
+The trade-only sample uses an explicit zero-delay event-time publication convention,
+not observed receive latency or QP-05/FIFO qualification. No raw market corpus is
+committed. See [QP-04 implementation and evidence](documentation/research/qp04_event_bars_2026-12-31.md).
+Actual source/publication assumptions, advanced sampling modes, predictive value,
+native optimization and production promotion remain separate.
 
 Acceptance: hand-derived threshold and VWAP cases; zero volume/large trades;
 interleaved symbols/equal timestamps; chunk-size invariance; memory bounds;
@@ -1816,8 +1850,11 @@ release merely because another library offers them.
 - [x] Deliver QP-03's explicit feature/label diagnostic report using training-only
   preprocessing, Statsmodels-only statistics and an offline known-coefficient/
   influence example; actual-corpus/statistical approval remains separate.
-- [ ] Where native qualification is selected, deliver QP-04 reference bars and
-  QP-05 quote/receive-time corpus and replay-ordering evidence before extending
+- [x] Deliver QP-04's first tick-count/volume reference and bounded streaming
+  slice, causal availability, source/configuration-backed cache reuse and owned
+  whole-pipeline CPU/RSS/parity evidence; retain its experimental boundary.
+- [ ] Where native qualification is selected, deliver QP-05 quote/receive-time
+  corpus and replay-ordering evidence before extending
   the native engine or rerunning production qualification.
 - [ ] For financing-dependent research, prioritize QP-07's approved cash-flow
   contract, independent ledger, and result migration before claiming realistic

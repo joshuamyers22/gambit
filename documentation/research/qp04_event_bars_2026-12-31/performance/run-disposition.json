@@ -1,0 +1,7 @@
+{
+  "exploratory": "pipeline-run",
+  "disposition": "exclude from qualifying timing comparison",
+  "reason": "overlapped full regression and platform checks; shared-host contention was not controlled",
+  "qualification": "run two new paired repetitions only after tests/build/container checks finish",
+  "budget": "three exploratory plus two controlled paired repetitions per dataset/mode, total five; smoke used a separate 1000-row fixture"
+}

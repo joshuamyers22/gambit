@@ -128,6 +128,21 @@ contains bounded JSON/Arrow snapshots, never executable model pickles. See the
 Retrospective evaluation and coefficient exploration do not grant final-assessment,
 actual-corpus statistical, strategy-selection or production approval.
 
+## Experimental streaming event bars
+
+`EventBarConfig`, `EventBarTrade`, `EventBar`, `StreamingEventBarBuilder`,
+`EventBarCapacityError`, `EventBarBatchError`, `bars_to_frame`, `build_event_bars`
+and `event_bar_vwap_factor_node` are QP-04's first experimental slice. Tick-count
+and whole-trade volume thresholds use integer ticks/lots and explicit source
+publication nanoseconds. Crossing trades retain overshoot; no split or carry is
+implied. Duplicate/late input and capacity/arithmetic violations fail explicitly;
+chunks retain an accepted prefix. Tail emission needs explicit terminal time.
+Registry/pending/frame budgets are enforced without silent output eviction.
+Independent batch parity and actual mapped VWAP cache reuse bind source/config/
+availability-axis identities; timestamps are never stored as float cache values.
+See the [bar contract](documentation/source/event_bars.rst). Sampling does not
+approve independence, predictive value, observed feed latency or production use.
+
 ## Experimental forecast APIs
 
 `ForecastScaleCap`, `ForecastScalarEstimator`, `FittedForecastScalars`,
