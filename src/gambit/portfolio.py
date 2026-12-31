@@ -124,7 +124,7 @@ class Portfolio:
         # Match NumPy union's common datetime unit. Same-unit grids use views;
         # mixed-unit conversion is bounded by input size, never strategies × union.
         common_dtype = np.result_type(*(grid.dtype for grid in grids))
-        times = [grid.astype(common_dtype, copy=False).view(np.int64) for grid in grids]
+        times: list[np.ndarray] = [grid.astype(common_dtype, copy=False).view(np.int64) for grid in grids]
         heap: list[tuple[int, int, int, int]] = []
         for rank, grid in enumerate(grids):
             start, stop = bounds(grid)

@@ -163,6 +163,8 @@
   "scheduler-memory.json": "393150e0a39286e1df923259d6c1ef5efa3bf23d33991f76e622dbba65258b7b",
   "snapshot.py": "6bf7657fc79b246d2b218b0ac5e62dfec20480401fba7a9af8c0a8673512a5bd",
   "table.md": "cc132e1e06b10bfdb6f08ecac0963693c80be4aed7737cb24f0ae32013d84109",
+  "typing-followup.json": "cfcba5a30b2eec0774b9af5542300d1b4df1acec3e5a18f8a94d172bc15b4c74",
+  "typing-followup.patch": "f5a4d3114efc350a158444dd4c85bda9c949bd1febeaac7d4dd9c2bff96cff06",
   "verification.md": "10d3a202b1b93404268fc1adb648e204123173a9d942683c478ecd6306d0106b",
   "wheel-aligned32.log.gz": "8fd2ef04e79af0aa30f51a91ae6eb1ad290b17ff9ef4bc04dc338cd8619f31ce",
   "wheel-disjoint32.log.gz": "4bbc2d0b90c188004b4b61d2a70a033af37e2c3d0daf3d2d08c495d0e8e22921",

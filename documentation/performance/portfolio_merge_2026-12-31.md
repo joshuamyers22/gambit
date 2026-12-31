@@ -185,7 +185,8 @@ make check
   separately **pass all 26** with the same PyArrow 25.0.1, without adding a runtime extra.
 - The wheel independently passes the **57 focused tests** and full disjoint/aligned
   portfolio fixtures; their outputs/provenance match the campaign. Wheel and
-  sdist `portfolio.py` match the final source. No native algorithm changes in
+  sdist `portfolio.py` match the measured source; the later typing-only fix is
+  recorded below. No native algorithm changes in
   SP-07, so no new native sanitizer qualification is claimed.
 
 See [original-package tests](portfolio_merge_2026-12-31/baseline-tests.log),
@@ -245,3 +246,18 @@ approval remain separate from the local SP-07 adoption decision.
 The [final audit](portfolio_merge_2026-12-31/final-audit.json) verifies the patch,
 source inventories, all decoded output hashes, resource/rubric results and
 [stored artifact checksums](portfolio_merge_2026-12-31/manifest.json).
+
+## Hosted typing follow-up — 2026-12-31
+
+Hosted Python 3.11/3.12 checks found a missing type annotation for `times` that
+local Python 3.10 typing did not require. The list now explicitly uses
+`list[np.ndarray]`. Mypy passes all 59 source files under locked Python
+3.10/3.11/3.12 environments; all 57 focused portfolio tests and Ruff pass.
+Compiled runtime bytecode/constants/names/flags are identical before and after,
+so no new performance campaign is warranted for this annotation-only change.
+The original campaign, inventories, wheel and final-audit records remain evidence
+for the measured source. Apply the
+[typing follow-up patch](portfolio_merge_2026-12-31/typing-followup.patch) after
+the implementation patch for the current source; the
+[follow-up identity/check record](portfolio_merge_2026-12-31/typing-followup.json)
+binds both hashes and the hosted failure evidence. Hosted retest remains separate.

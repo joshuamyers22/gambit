@@ -1281,7 +1281,9 @@ separate dependency updates below, frozen full gate passes 2,448 with 26 optiona
 PyArrow replay tests skipped; those same 26 separately pass with PyArrow 25.0.1.
 All financial mutations and quality/artifact checks pass. All campaign tables,
 provenance and heartbeat hashes agree; wheel disjoint/aligned portfolios match.
-See [SP-07 evidence](documentation/performance/portfolio_merge_2026-12-31.md).
+Hosted follow-up adds an explicit `times` annotation required by modern NumPy
+typing; mypy passes under Python 3.10/3.11/3.12, 57 focused tests pass and runtime
+bytecode is unchanged. See [SP-07 evidence](documentation/performance/portfolio_merge_2026-12-31.md).
 
 Acceptance: equal-time selected-strategy order, disjoint/overlapping grids,
 date bounds, empty selections, final account calculation, output/provenance
