@@ -769,15 +769,15 @@ Their current merge, approval, and experimental status remains authoritative.
 
 ### QuantPyLib backlog and delivery order
 
-QP-01's declared first research slice is **implemented and locally verified** as
-of 2026-12-31; QP-02–QP-09 remain **not started**. Proposed owners for remaining
+QP-01 and QP-02's declared research slices are **implemented and locally verified** as
+of 2026-12-31; QP-03–QP-09 remain **not started**. Proposed owners for remaining
 work are roles to assign before implementation; triggers are not calendar commitments. P1 applies
 to the named capability, not automatically to the core package release.
 
 | ID / priority | Improvement and first slice | Depends on | Proposed owner | Due/trigger | Status |
 |---|---|---|---|---|---|
 | QP-01 / P1 | Reproducible strategy randomization tests: one declared null/statistic, deterministic trial seeds, bounded execution, complete result inventory | P1.5/P1.6 interfaces and existing optimizer/provenance contracts | Quant/research + core owner (review); implementing agent under owner task authority | Before offering strategy significance claims | Initial research slice implemented locally 2026-12-31; owned lagged-sign return rule/cost reruns, synchronized block permutations, exact/Monte Carlo inference, bounded workers and complete versioned evidence; real-strategy null/domain review and hosted/release gates remain separate |
-| QP-02 / P1 | Multiple-testing correction: declared strategy family, synchronized null trials, independently reviewed adjusted p-values | QP-01; P1.6 trial inventory | Quant/statistics owner | Before reporting significance after a multi-strategy search | Not started |
+| QP-02 / P1 | Multiple-testing correction: declared strategy family, synchronized null trials, independently reviewed adjusted p-values | QP-01; P1.6 trial inventory | Quant/statistics owner (domain review); implementing agent under owner task authority | Before reporting significance after a multi-strategy search | Research implementation complete locally 2026-12-31; Holm correction independently verified against tiny closed-testing references, complete shared-path inventory and held-out/evidence boundaries; actual-family/null and production approval remain separate |
 | QP-03 / P1 | Regression/feature diagnostics: explicit feature/label table, pooled fit, conditioning and influence report | P1.5/P1.6; optional research dependency | Quant/research owner | Feature-validation and factor-attribution workflow | Not started |
 | QP-04 / P1 | Streaming event bars: tick-count and volume reference builders with causal availability and bounded state | Existing resampling/factor interfaces; P1.5 availability contract | Data/native owner | Event-based sampling workflow; LAT-07 input extension | Not started |
 | QP-05 / P1 | Quote-bearing replay inputs and deterministic event clock: offline corpus manifest, explicit source ordering, observed exchange/receive times | P1.2/LAT-01–02 contracts; P0.3 input limits | Data + native/performance owner | Before representative native replay/queue qualification | Not started |
@@ -792,8 +792,8 @@ QP-07 first when the selected strategy depends materially on financing costs.
 QP-06/08/09 require a named workload before implementation. Preserve current
 defaults until evidence supports an explicit adoption decision.
 
-QP-01's initial implementation is complete; QP-02 is the next default research
-item. QP-01's completion does not supply family/selection-adjusted p-values or
+QP-01 and QP-02's initial implementations are complete; QP-03 is the next default research
+item. QP-01 alone does not supply family/selection-adjusted p-values or
 close the deferred CI stabilization and production gates.
 
 ### QP-01 — Reproducible strategy randomization tests
@@ -859,13 +859,41 @@ Source observation: `marginal_family_test` and `stepdown_algorithm` in
 compare randomized criterion vectors across a strategy family. A selected
 optimizer winner needs evidence distinct from a single predeclared test.
 
-- [ ] Persist the full declared candidate family, selection rule, failed
+- [x] Persist the full declared candidate family, selection rule, failed
   candidates, and shared resampling design alongside P1.6 experiment evidence.
   Use synchronized null realizations where required by the reviewed method;
   keep untouched held-out evaluation separate from selection and inference.
-- [ ] Implement a reviewed correction with explicit dependence/exchangeability
+- [x] Implement a reviewed correction with explicit dependence/exchangeability
   assumptions and expose adjusted results without claiming unsupported
   error-rate control.
+
+Implemented 2026-12-31 under the owner's explicit QP-02 request. The owned finite
+family varies lag, direction and turnover costs of equal-asset lagged-sign rules.
+Each shared null realization permutes synchronized within-block return rows once
+and recomputes every candidate's positions and costs. Stable trial seeds do not
+depend on candidate order, family membership, worker count or later trial-budget
+extension. Selection maximizes observed mean net return with lexical ID ties.
+All member/trial outcomes, including failures and unstarted work, remain in a
+complete rectangular inventory; any incomplete evaluation suppresses inference.
+
+Holm's sequential Bonferroni adjusted p-values are independently checked against
+closed testing over tiny-family intersection hypotheses and optional statsmodels.
+Holm allows arbitrary between-test dependence provided each true-null marginal
+p-value is valid. Marginal permutation validity still requires the declared
+block-exchangeability null. No subset-pivotality, FDR or undeclared-search claim
+is made. Monte Carlo tail bounds use simultaneous Hoeffding/union coverage.
+
+Explicit selection-evidence SHA-256 references can bind the separate family
+artifact alongside a P1.6 manifest without changing that experiment's trials or
+failures. References attest provenance, not automatic verification that an
+external family was complete. Inputs at/after an explicit untouched final held-out
+boundary are rejected. Version-1 atomic bundles retain all declared members,
+selection/held-out references, configuration/source/input identities and outcomes;
+loading strictly reconciles inventories and summaries. QP-01 is unchanged.
+See [QP-02 implementation and evidence](documentation/research/qp02_family_2026-12-31.md).
+Independent quant/statistics approval of an actual complete family and its null
+interpretation remains a domain gate; engineering/reference verification does
+not grant that approval or production qualification.
 
 Acceptance: independent tiny-family references; ties/constant statistics;
 single-member reduction; family/order invariance; appropriate monotonic adjusted
@@ -1749,8 +1777,9 @@ release merely because another library offers them.
 - [x] Deliver QP-01's single-null/statistic slice with deterministic bounded
   trial execution and a versioned complete evidence record:
   [QP-01 report](documentation/research/qp01_randomization_2026-12-31.md).
-- [ ] Deliver QP-02's reviewed family correction. Preserve an untouched
-  held-out evaluation; QP-01 does not approve selection-adjusted inference.
+- [x] Deliver QP-02's family correction, verified against independent numerical
+  references, with complete shared-path and selection evidence. Preserve an
+  untouched held-out evaluation; actual-family/null review remains separate.
 - [ ] Deliver QP-03's explicit feature/label diagnostic report using training-only
   preprocessing and an offline known-coefficient/influence example.
 - [ ] Where native qualification is selected, deliver QP-04 reference bars and

@@ -98,6 +98,16 @@ from gambit.factor_operations import (
     calibrate_factor_cache,
     inspect_factor_cache,
 )
+from gambit.family_randomization import (
+    FamilyCandidateOutcome,
+    FamilyRandomizationResult,
+    FamilyRandomizationTrial,
+    FamilyResearchContext,
+    StrategyFamilyCandidate,
+    StrategyFamilyRandomizationRunner,
+    holm_adjusted_pvalues,
+)
+from gambit.family_randomization_io import FamilyRandomizationResultError
 from gambit.forecast_io import ForecastCombinationResultError
 from gambit.forecasting import (
     FittedForecastCombination,
@@ -271,6 +281,14 @@ from gambit.var_risk import (
 from gambit.walk_forward_io import WalkForwardResultError
 
 __all__ = [
+    "FamilyCandidateOutcome",
+    "FamilyRandomizationResult",
+    "FamilyRandomizationResultError",
+    "FamilyRandomizationTrial",
+    "FamilyResearchContext",
+    "StrategyFamilyCandidate",
+    "StrategyFamilyRandomizationRunner",
+    "holm_adjusted_pvalues",
     "LaggedSignReturnStrategy",
     "RandomizationConfig",
     "RandomizationData",

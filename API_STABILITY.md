@@ -95,6 +95,22 @@ Sampled worker RSS/deadline supervision is also opt-in for finite non-adaptive
 [research contract](documentation/source/strategy_randomization.rst) for sampling,
 deadline and replay limits. These APIs remain experimental.
 
+## Experimental strategy-family correction
+
+`StrategyFamilyCandidate`, `FamilyResearchContext`, `StrategyFamilyRandomizationRunner`,
+`FamilyCandidateOutcome`, `FamilyRandomizationTrial`, `FamilyRandomizationResult`,
+`FamilyRandomizationResultError` and `holm_adjusted_pvalues` implement QP-02's
+declared finite family. Lag/direction/cost variants rerun on synchronized block
+permutations. Holm-adjusted marginal p-values require valid individual nulls;
+arbitrary between-member dependence is allowed. Any missing/failed evaluation
+suppresses all family inference. Candidate ordering, fixed observed selection,
+selection-evidence identity and an excluded final held-out boundary are retained
+with all outcomes in a separate versioned atomic evidence format. Caller-provided
+references cannot prove an external search was complete. See the
+[family contract](documentation/source/strategy_family_randomization.rst).
+These APIs remain experimental; actual-family/null review and production gates
+remain open. QP-01's existing formats and behavior are unchanged.
+
 ## Experimental forecast APIs
 
 `ForecastScaleCap`, `ForecastScalarEstimator`, `FittedForecastScalars`,

@@ -20,4 +20,5 @@ The user guide explains the model behind the API. Begin with
    native_io
    options_pricing
    strategy_randomization
+   strategy_family_randomization
    pitfalls

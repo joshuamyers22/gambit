@@ -7,6 +7,12 @@ have not yet been released are collected below.
 
 ### Added
 
+- Experimental QP-02 strategy-family randomization declares all lag/direction/cost
+  candidates, reruns them on shared seeded null paths, and applies Holm correction
+  to valid marginal permutation p-values. Complete rectangular evidence retains
+  selection, held-out references, failures and configuration; any incomplete
+  evaluation suppresses family inference. Atomic versioned bundles and an owned
+  offline example preserve replay. Real-family/null review remains separate.
 - Experimental QP-01 strategy randomization reruns one declared lagged-sign
   return strategy and turnover costs on synchronized within-block permutations.
   It includes deterministic trial seeds, exact/Monte Carlo inference, explicit

@@ -111,6 +111,17 @@ execution limits and evidence format.
 
 .. autoclass:: gambit.RandomizationResultError
 
+Experimental strategy-family correction
+----------------------------------------
+
+See :doc:`strategy_family_randomization` for family declaration, selection,
+exchangeability, Holm correction, held-out and evidence requirements.
+
+.. automodule:: gambit.family_randomization
+   :members: StrategyFamilyCandidate, FamilyResearchContext, FamilyCandidateOutcome, FamilyRandomizationTrial, FamilyRandomizationResult, StrategyFamilyRandomizationRunner, holm_adjusted_pvalues
+
+.. autoclass:: gambit.FamilyRandomizationResultError
+
 Configuration and stages
 ------------------------
 
