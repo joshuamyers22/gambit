@@ -136,6 +136,12 @@ have not yet been released are collected below.
 
 ### Changed
 
+- Type the Cython FIFO append index as `Py_ssize_t`, removing Python integer
+  boxing from each append. Full-extension append-heavy calls improve 55.25%
+  locally; complete accounting time remains essentially unchanged. Retained
+  sparse/open-lot controls and full time/CPU/RSS evidence are recorded in the
+  [SP-04 report](documentation/performance/fifo_index_2026-12-30.md).
+
 - Reuse the existing last-price map iterator in native tick-factor replay,
   inserting only on a miss. Direct-array and original-ring behavior retain
   sparse/zero IDs, zero-price transitions, arithmetic order and sequence state;
@@ -216,6 +222,12 @@ have not yet been released are collected below.
   ``ESZ16`` is December 2016).
 
 ### Fixed
+
+- Check native FIFO allocations and release both raw buffers on every exception,
+  including output-array allocation failure. Reject FIFO capacity beyond the
+  existing native index range and the minimum signed native quantity before
+  unsafe arithmetic; failures propagate through Account rollback and allow retry.
+  Disposable fault builds verify allocation balance without production test hooks.
 
 - Scope the dedicated NumPy leak probe before Python initialization so startup
   allocations do not contaminate native-call evidence. A mandatory deliberate

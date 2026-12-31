@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "sanitized": true,
+  "native_sha256": "f63fa0fc305b1e80e49652f80375a02b1a6b3d5e0736cdcbe5bafea042fcbc79",
+  "cases": [
+    {
+      "mode": "success",
+      "seconds": 0.27940579201094806,
+      "peak_sampled_rss_bytes": 135249920,
+      "returncode": 0,
+      "output": "{\"mode\": \"success\", \"raw_stats\": [2, 2, 2, 0], \"numpy_stats\": null, \"memory_error\": false}\n"
+    },
+    {
+      "mode": "raw0",
+      "seconds": 0.2449218329275027,
+      "peak_sampled_rss_bytes": 142540800,
+      "returncode": 0,
+      "output": "{\"mode\": \"raw0\", \"raw_stats\": [1, 0, 0, 0], \"numpy_stats\": null, \"memory_error\": true}\n"
+    },
+    {
+      "mode": "raw1",
+      "seconds": 0.24531712499447167,
+      "peak_sampled_rss_bytes": 142704640,
+      "returncode": 0,
+      "output": "{\"mode\": \"raw1\", \"raw_stats\": [2, 1, 1, 0], \"numpy_stats\": null, \"memory_error\": true}\n"
+    },
+    {
+      "mode": "numpy0",
+      "seconds": 0.3633487919578329,
+      "peak_sampled_rss_bytes": 142786560,
+      "returncode": 0,
+      "output": "{\"mode\": \"numpy0\", \"raw_stats\": [2, 2, 2, 0], \"numpy_stats\": [1, 0, 0, 1], \"memory_error\": true}\n"
+    },
+    {
+      "mode": "numpy1",
+      "seconds": 0.26746250002179295,
+      "peak_sampled_rss_bytes": 138084352,
+      "returncode": 0,
+      "output": "{\"mode\": \"numpy1\", \"raw_stats\": [2, 2, 2, 0], \"numpy_stats\": [2, 1, 1, 1], \"memory_error\": true}\n"
+    },
+    {
+      "mode": "limits",
+      "seconds": 0.24764670804142952,
+      "peak_sampled_rss_bytes": 142589952,
+      "returncode": 0,
+      "output": "{\"mode\": \"limits\", \"raw_stats\": [1, 0, 0, 0], \"oversized_rejected_before_allocation\": 3, \"maximum_index_reaches_allocator\": 2}\n"
+    },
+    {
+      "mode": "account0",
+      "seconds": 0.2502462500706315,
+      "peak_sampled_rss_bytes": 157777920,
+      "returncode": 0,
+      "output": "{\"mode\": \"account0\", \"raw_stats\": [2, 2, 2, 0], \"account_restored\": true, \"retry_passed\": true}\n"
+    },
+    {
+      "mode": "account1",
+      "seconds": 0.24505737493745983,
+      "peak_sampled_rss_bytes": 155811840,
+      "returncode": 0,
+      "output": "{\"mode\": \"account1\", \"raw_stats\": [2, 2, 2, 0], \"account_restored\": true, \"retry_passed\": true}\n"
+    },
+    {
+      "mode": "account-raw0",
+      "seconds": 0.24986699991859496,
+      "peak_sampled_rss_bytes": 158056448,
+      "returncode": 0,
+      "output": "{\"mode\": \"account-raw0\", \"raw_stats\": [1, 0, 0, 0], \"account_restored\": true, \"retry_passed\": true}\n"
+    },
+    {
+      "mode": "account-raw1",
+      "seconds": 0.24581137497443706,
+      "peak_sampled_rss_bytes": 157777920,
+      "returncode": 0,
+      "output": "{\"mode\": \"account-raw1\", \"raw_stats\": [2, 1, 1, 0], \"account_restored\": true, \"retry_passed\": true}\n"
+    }
+  ],
+  "scope": "test-only raw-buffer and NumPy allocation/free accounting; not a local LeakSanitizer claim"
+}

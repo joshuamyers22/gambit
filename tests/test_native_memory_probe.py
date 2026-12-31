@@ -19,16 +19,20 @@ PROBE = Path(__file__).with_name("native_memory_probe.py")
 def test_lifetime_workload_releases_final_arrays_before_returning():
     exercise = runpy.run_path(str(PROBE))["exercise"]
     references = []
+    fifo_references = []
 
     def observe(function, *args):
         result = function(*args)
-        arrays = result if isinstance(result, list) else [result]
+        arrays = result if isinstance(result, (list, tuple)) else [result]
         references.extend(weakref.ref(array) for array in arrays if isinstance(array, np.ndarray))
+        if getattr(function, "__name__", "") == "calc_trade_pnl":
+            fifo_references.extend(weakref.ref(array) for array in arrays if isinstance(array, np.ndarray))
         return result
 
     exercise(observe, iterations=2)
     assert len(references) >= 6, "the control must observe CSV and ZIP result buffers"
     assert all(reference() is None for reference in references)
+    assert len(fifo_references) == 4 and all(reference() is None for reference in fifo_references)
 
 
 def test_required_leak_runtime_cannot_silently_downgrade(monkeypatch, capsys):

@@ -976,7 +976,7 @@ covered accounting, example setup, and point-in-time reads. Separate Cython and
 C++ prototypes were built outside the checkout; production source and the active
 extensions were unchanged. Native microbenchmarks are not end-to-end speedups.
 
-SP-01–SP-03 and SP-05 are **implemented and locally verified** as of 2026-12-30; all other
+SP-01–SP-05 are **implemented and locally verified** as of 2026-12-30; all other
 implementation rows below remain **not started**. The survey/prototype stage is
 complete where stated; retained earlier optimizations are not new tasks. Proposed
 owners for remaining work must be assigned before implementation. P1 applies to the affected
@@ -989,16 +989,16 @@ scaling/capacity boundary; these rows do not create universal release blockers.
 | SP-01 / P1 | Group sorted trade batches once by timestamp | 1,024-fill complete admission 483.14 → 29.38 ms (93.92% reduction); frame parity and memory controls passed | Core/accounting owner (review); implementing agent under owner task authority | Before large historical fill batches meet a scaling budget | Implemented locally; platform CI and financial/release review remain separate |
 | SP-02 / P1 | Journal affected accounting state instead of copying full histories | 500 streamed fills: 235.81 → 25.16 ms; admission RSS 324.84 → 72.70 MiB; candidate completed 8,000 fills within the same 512 MiB ceiling | Core/accounting owner (review); implementing agent under owner task authority | Before dense streamed execution meets time/memory budgets | Implemented locally; platform CI and financial/release review remain separate |
 | SP-03 / P2 | Resolve bundled example input explicitly | Ten fresh-process root pairs: setup 81.62 → 13.23 ms (83.79% reduction); nine-frame parity, foreign CWD, missing-input and notebook controls passed | Examples/core owner (review); implementing agent under owner task authority | Example and optimization setup cleanup | Implemented locally; supported-platform CI and existing release review remain separate |
-| SP-04 / P2 | Give the Cython FIFO append index a native type | Isolated append-heavy kernel improved 52.98%; large-open/one-new-lot control regressed 6.13%; 250 oracle cases passed | Native/accounting owner | Representative FIFO workloads justify a full-extension experiment | Not started |
+| SP-04 / P2 | Give the Cython FIFO append index a native type | Actual complete append-4,096 kernel 39.29 → 17.58 µs (55.25%); accounting 48.60 → 48.59 ms (0.03%); retained open-lot control −0.99% kernel / +0.02% accounting within 5% tolerance; allocation/cleanup prerequisite verified | Native/accounting owner (review); implementing agent under owner task authority | Representative FIFO workloads justify a full-extension experiment | Implemented locally; supported-platform CI and independent financial/release review remain separate |
 | SP-05 / P1 for factor throughput | Reuse the existing tick instrument-map iterator | Actual 8-ID extension: complete pipeline time −3.55% direct / −5.41% original ring; exact snapshots, ASan/UBSan and SPSC TSan pass; one-ID control investigated | Native/performance owner (review); implementing agent under owner task authority | Improve a measured direct/ring factor-processing budget | Implemented locally; supported-platform CI and independent review remain separate |
 | SP-06 / P1 for repeated causal reads | Fuse/index point-in-time lookups | 50 scalar reads triggered 250 eager collections and took about 27–28 ms in the small diagnostic; no optimized variant measured | Data/core owner | Point-in-time callbacks become a repeated-read bottleneck | Not started |
 | SP-07 / P2 | Merge portfolio timestamp grids without dense per-strategy union indexes | Source-level O(strategies × union timestamps) space; no timing experiment | Portfolio/core owner | Owned many-strategy/sparse-grid workload shows index cost | Not started |
 | SP-08 / P2 | Reuse CSV scratch and resolve parser dispatch once per schema | Source-level allocation/dispatch/copy hypothesis; no timing experiment | Native/data owner | Real CSV/ZIP profiling identifies material parse/prepare cost | Not started |
 | SP-09 / P2, conditional | Fuse option price/Greek batch calculations | Source-level repeated math/pass hypothesis; no timing experiment | Native/quant-pricing owner | P1.4 numerical qualification and an owned options workload | Not started |
 
-SP-01–SP-03 and SP-05 are implemented locally. Next screen SP-04 separately with
-its retained negative control. Then measure SP-06
-on representative causal reads. Select SP-07–09 only from an owned profile.
+SP-01–SP-05 are implemented locally. Next measure SP-06 on representative causal
+reads. Select SP-07–09 only from an owned profile. Retain SP-04’s negative
+control and distinguish its native gain from negligible accounting improvement.
 
 ### SP-01 — One-pass timestamp grouping
 
@@ -1116,21 +1116,42 @@ criteria pass; supported-platform CI and existing release approval remain separa
 
 ### SP-04 — Typed Cython append indexing
 
-Evidence: `compute_pnl.pyx` declares `cdef idx` without a C type; generated C++
-boxes and reconverts an integer per append. Isolated same-build extensions with
-`Py_ssize_t idx` passed 250 seeded Python-oracle cases. Five alternating pairs
-showed 11.68% reduction for 32-lot appends and 52.98% for 4,096-lot appends, but
-the large-open/one-new-lot control regressed 6.13%. No unconditional retention
-decision follows from this screen.
+Historical screen: generated C++ boxed/reconverted the untyped append index.
+The isolated prototype gained 52.98% at 4,096 appends but its large-open/one-new-lot
+control regressed 6.13%; that screen alone did not justify adoption.
 
-- [ ] Make a minimal typed-index worktree candidate and inspect generated code;
-  measure the actual extension, complete accounting path, and representative
-  sparse/dense/open-lot cases before adoption.
+- [x] Change only the append index declaration to `Py_ssize_t` in the actual
+  extension; inspect generated C++; measure complete native calls, public
+  accounting, sparse/dense/open-lot controls and process peak RSS.
+- [x] Verify independent FIFO parity, numeric/index limits, both raw allocation
+  failures, both output allocation failures, cleanup, Account rollback and retry.
+  The tests exposed original null-allocation crashes and exception-path leaks;
+  checked allocation/capacity, `LONG_MIN` rejection and unconditional cleanup are
+  a separately recorded prerequisite shared by both measured variants.
+
+Completed locally 2026-12-30: ten alternating fresh-process pairs per eight cases
+(160 workers) give 39.29 → 17.58 µs for 4,096 appends (**55.25%**) but only
+48.60 → 48.59 ms for complete accounting (**0.03%**). The retained 2,048-open/
+one-new-lot control is **0.99% slower native / 0.02% faster accounting**, within
+the predeclared 5% tolerance. The offset control is 3.09% slower; sparse accounting
+is 2.22% slower. No median wall/CPU/RSS control exceeds 5%. All native/table
+hashes agree, so the candidate is retained without claiming an accounting speedup.
+
+Both full release variants pass 29 oracle/boundary tests. The actual ASan/UBSan
+candidate passes 69 financial/native/rollback tests and ten instrumented
+allocation/limit/rollback cases; release passes the same ten fault cases. Local
+raw allocation counters balance; hosted Linux LSan qualification remains separate.
+The full quality gate passes 2,427 tests, 10/10 financial mutation controls,
+native warning audit and artifact checks; the wheel independently passes 29
+oracle/boundary tests and its sdist source matches. See the
+[SP-04 report and complete raw results](documentation/performance/fifo_index_2026-12-30.md).
 
 Acceptance: independent FIFO/oracle parity, numeric/index boundaries, capacity
-and allocation failure, exception cleanup, and end-to-end time/RSS nonregression.
-Retain the negative control. Workspace reuse and GIL changes are separate tasks
-requiring separate evidence, not extensions of this one-line experiment.
+and allocation failure, exception cleanup, and complete-accounting time/RSS
+nonregression within the declared tolerance. Local criteria pass; supported-platform
+CI, independent native/accounting review (including explicit new limit errors)
+and existing release approval remain separate. Workspace reuse and GIL changes
+require separate evidence.
 
 ### SP-05 — Reuse the tick-factor lookup result
 
@@ -1592,7 +1613,8 @@ and existing approval gates remain separate.
 - [x] Compare and retain SP-05 in the actual extension with direct/original-ring
   complete pipelines, exact snapshot parity, CPU/RSS/age, sanitizer checks and
   the retained one-ID control investigation: [SP-05 evidence](documentation/performance/tick_iterator_2026-12-30.md).
-- [ ] Screen SP-04 with its retained negative control before adoption.
+- [x] Retain SP-04 after actual-extension/accounting measurement, its negative
+  control and allocation/cleanup verification: [SP-04 evidence](documentation/performance/fifo_index_2026-12-30.md).
 - [ ] Measure SP-06 causal reads and select SP-07–09 only when an owned workload
   identifies a material cost; preserve optional/experimental feature boundaries.
 - [ ] If selected, compare DQ-01 inside the existing wait bounds; gate DQ-02/03

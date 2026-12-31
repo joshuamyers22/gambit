@@ -1,0 +1,8 @@
+{
+  "seconds": 0.9648830420337617,
+  "peak_sampled_rss_bytes": 236257280,
+  "returncode": 0,
+  "native_sha256": "dbc6fb13e4e0ce10a3cb8cf4428be5d4d0e6437982889708a001c1233fe3aa26",
+  "asan_options": "detect_leaks=0:halt_on_error=1:quarantine_size_mb=16",
+  "ubsan_options": "halt_on_error=1:print_stacktrace=1"
+}

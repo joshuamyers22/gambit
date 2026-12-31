@@ -1,0 +1,64 @@
+static void __pyx_f_6gambit_11compute_pnl_push_back(struct __pyx_t_6gambit_11compute_pnl_TradeVec &__pyx_v_self, struct __pyx_t_6gambit_11compute_pnl_Trade const &__pyx_v_trade) {
+  PyObject *__pyx_v_idx = 0;
+  __Pyx_RefNannyDeclarations
+  PyObject *__pyx_t_1 = NULL;
+  struct __pyx_t_6gambit_11compute_pnl_Trade __pyx_t_2;
+  Py_ssize_t __pyx_t_3;
+  int __pyx_lineno = 0;
+  const char *__pyx_filename = NULL;
+  int __pyx_clineno = 0;
+  __Pyx_RefNannySetupContext("push_back", 0);
+
+  /* "gambit/compute_pnl.pyx":40
+ * 
+ * cdef void push_back(TradeVec& self, const Trade& trade) except *:
+ *     self.size += 1             # <<<<<<<<<<<<<<
+ *     cdef idx = self._start_idx + self.size - 1
+ *     # if idx < 0:
+*/
+  __pyx_v_self.size = (__pyx_v_self.size + 1);
+
+  /* "gambit/compute_pnl.pyx":41
+ * cdef void push_back(TradeVec& self, const Trade& trade) except *:
+ *     self.size += 1
+ *     cdef idx = self._start_idx + self.size - 1             # <<<<<<<<<<<<<<
+ *     # if idx < 0:
+ *     #    raise RuntimeError(f'invalid idx: {idx}')
+*/
+  __pyx_t_1 = PyLong_FromSsize_t(((__pyx_v_self._start_idx + __pyx_v_self.size) - 1)); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 41, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_v_idx = __pyx_t_1;
+  __pyx_t_1 = 0;
+
+  /* "gambit/compute_pnl.pyx":44
+ *     # if idx < 0:
+ *     #    raise RuntimeError(f'invalid idx: {idx}')
+ *     self._trades[idx] = Trade(trade.qty, trade.price)             # <<<<<<<<<<<<<<
+ * 
+ * cdef void pop_front(TradeVec& self) except *:
+*/
+  __pyx_t_2.qty = __pyx_v_trade.qty;
+  __pyx_t_2.price = __pyx_v_trade.price;
+  __pyx_t_3 = __Pyx_PyIndex_AsSsize_t(__pyx_v_idx); if (unlikely((__pyx_t_3 == (Py_ssize_t)-1) && PyErr_Occurred())) __PYX_ERR(0, 44, __pyx_L1_error)
+  (__pyx_v_self._trades[__pyx_t_3]) = __pyx_t_2;
+
+
+
+  /* "gambit/compute_pnl.pyx":39
+ * 
+ * 
+ * cdef void push_back(TradeVec& self, const Trade& trade) except *:             # <<<<<<<<<<<<<<
+ *     self.size += 1
+ *     cdef idx = self._start_idx + self.size - 1
+*/
+
+  /* function exit code */
+  goto __pyx_L0;
+  __pyx_L1_error:;
+  __Pyx_XDECREF(__pyx_t_1);
+  __Pyx_AddTraceback("gambit.compute_pnl.push_back", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __pyx_L0:;
+  __Pyx_XDECREF(__pyx_v_idx);
+
+  __Pyx_RefNannyFinishContext();
+}

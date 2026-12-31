@@ -302,7 +302,17 @@ jobs:
           tests/test_factor_cache.py
           tests/test_tick_ring.py
           tests/test_tick_factor_iterator.py
+          tests/test_fifo_index.py
           tests/test_public_api.py
+      - name: Inject FIFO raw and NumPy allocation failures
+        env:
+          ASAN_OPTIONS: detect_leaks=0:halt_on_error=1:quarantine_size_mb=16
+          UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+          GAMBIT_SANITIZER_RUN: "1"
+        run: >-
+          LD_PRELOAD="$ASAN_LIBRARY:$CXX_LIBRARY"
+          python tests/run_pnl_allocation_check.py
+          --build-dir "$RUNNER_TEMP/gambit-pnl-allocator"
       - name: Run native leak stress probe
         env:
           ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
