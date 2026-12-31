@@ -136,6 +136,9 @@ have not yet been released are collected below.
 
 ### Changed
 
+- Resolve the bundled AAPL example input relative to the strategy helper module,
+  making setup independent of the working directory and avoiding recursive file
+  discovery. Missing input reports the intended bundled path without fallback.
 - Group sorted accounting fills in one pass by timestamp, preserving stable
   FIFO order and mixed-unit timestamp normalization while avoiding a full-batch
   scan for every timestamp. Public admission validation and rollback remain intact.

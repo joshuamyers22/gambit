@@ -1,0 +1,153 @@
+FFF                                                                      [100%]
+=================================== FAILURES ===================================
+__________ test_factory_from_unrelated_directory_ignores_shadow_input __________
+
+example_module = <module 'example_input_regression' from '/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py'>
+tmp_path = PosixPath('/private/var/folders/_n/dw1zgh35409d5518vz6lbdxw0000gn/T/pytest-of-jkm0607/pytest-93/test_factory_from_unrelated_di0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x104823a90>
+
+    def test_factory_from_unrelated_directory_ignores_shadow_input(example_module, tmp_path, monkeypatch):
+        expected = example_module.build_example_strategy().run()
+        (tmp_path / "AAPL.csv.gz").write_bytes(b"misleading unrelated input")
+        monkeypatch.chdir(tmp_path)
+    
+        def reject_search(*_args):
+            raise AssertionError("recursive example discovery is forbidden")
+    
+        monkeypatch.setattr(gambit, "find_in_subdir", reject_search)
+>       actual = example_module.build_example_strategy().run()
+
+/Users/jkm0607/Projects/gambit/tests/test_example_strategy_input.py:34: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py:12: in build_example_strategy
+    filename = pq.find_in_subdir(".", "AAPL.csv.gz")
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+_args = ('.', 'AAPL.csv.gz')
+
+    def reject_search(*_args):
+>       raise AssertionError("recursive example discovery is forbidden")
+E       AssertionError: recursive example discovery is forbidden
+
+/Users/jkm0607/Projects/gambit/tests/test_example_strategy_input.py:31: AssertionError
+----------------------------- Captured stdout call -----------------------------
+[2026-12-30 22:41:36.057 _sim_market] TRADE: AAPL 2023-01-05 09:32:00 qty: 7901 prc: 126.505 order: AAPL 2023-01-05 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+[2026-12-30 22:41:36.058 _sim_market] TRADE: AAPL 2023-01-05 09:34:00 qty: -7901 prc: 125.67 order: AAPL 2023-01-05 09:33:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+[2026-12-30 22:41:36.064 _sim_market] TRADE: AAPL 2023-01-12 09:32:00 qty: 7443 prc: 132.945 order: AAPL 2023-01-12 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+[2026-12-30 22:41:36.065 _sim_market] TRADE: AAPL 2023-01-12 09:33:00 qty: -7443 prc: 132.81 order: AAPL 2023-01-12 09:32:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+[2026-12-30 22:41:36.067 _sim_market] TRADE: AAPL 2023-01-13 09:32:00 qty: 7515 prc: 131.77 order: AAPL 2023-01-13 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+[2026-12-30 22:41:36.067 _sim_market] TRADE: AAPL 2023-01-13 09:33:00 qty: -7515 prc: 132.031 order: AAPL 2023-01-13 09:32:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+[2026-12-30 22:41:36.068 _sim_market] TRADE: AAPL 2023-01-17 09:32:00 qty: 7371 prc: 134.99 order: AAPL 2023-01-17 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+[2026-12-30 22:41:36.069 _sim_market] TRADE: AAPL 2023-01-17 09:39:00 qty: -7371 prc: 134.62 order: AAPL 2023-01-17 09:38:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+[2026-12-30 22:41:36.072 _sim_market] TRADE: AAPL 2023-01-19 09:32:00 qty: 7374 prc: 134.77 order: AAPL 2023-01-19 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+[2026-12-30 22:41:36.072 _sim_market] TRADE: AAPL 2023-01-19 09:46:00 qty: -7374 prc: 134.31 order: AAPL 2023-01-19 09:45:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+[2026-12-30 22:41:36.074 _sim_market] TRADE: AAPL 2023-01-20 09:32:00 qty: 7323 prc: 134.575 order: AAPL 2023-01-20 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+[2026-12-30 22:41:36.074 _sim_market] TRADE: AAPL 2023-01-20 09:33:00 qty: -7323 prc: 134.46 order: AAPL 2023-01-20 09:32:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+[2026-12-30 22:41:36.076 _sim_market] TRADE: AAPL 2023-01-24 09:32:00 qty: 7019 prc: 141.151 order: AAPL 2023-01-24 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+[2026-12-30 22:41:36.077 _sim_market] TRADE: AAPL 2023-01-24 16:00:00 qty: -7019 prc: 142.66 order: AAPL 2023-01-24 15:59:00 qty: 0 EOD OrderStatus.FILLED
+[2026-12-30 22:41:36.078 _sim_market] TRADE: AAPL 2023-01-25 09:32:00 qty: 7143 prc: 139.56 order: AAPL 2023-01-25 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+[2026-12-30 22:41:36.078 _sim_market] TRADE: AAPL 2023-01-25 10:35:00 qty: -7143 prc: 139.285 order: AAPL 2023-01-25 10:34:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+[2026-12-30 22:41:36.081 _sim_market] TRADE: AAPL 2023-01-27 09:32:00 qty: 6921 prc: 144.24 order: AAPL 2023-01-27 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+[2026-12-30 22:41:36.083 _sim_market] TRADE: AAPL 2023-01-27 16:00:00 qty: -6921 prc: 145.93 order: AAPL 2023-01-27 15:59:00 qty: 0 EOD OrderStatus.FILLED
+[2026-12-30 22:41:36.083 _sim_market] TRADE: AAPL 2023-01-30 09:32:00 qty: 6934 prc: 145.345 order: AAPL 2023-01-30 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+[2026-12-30 22:41:36.083 _sim_market] TRADE: AAPL 2023-01-30 09:34:00 qty: -6934 prc: 144.64 order: AAPL 2023-01-30 09:33:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+------------------------------ Captured log call -------------------------------
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-05 09:32:00 qty: 7901 prc: 126.505 order: AAPL 2023-01-05 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-05 09:34:00 qty: -7901 prc: 125.67 order: AAPL 2023-01-05 09:33:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-12 09:32:00 qty: 7443 prc: 132.945 order: AAPL 2023-01-12 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-12 09:33:00 qty: -7443 prc: 132.81 order: AAPL 2023-01-12 09:32:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-13 09:32:00 qty: 7515 prc: 131.77 order: AAPL 2023-01-13 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-13 09:33:00 qty: -7515 prc: 132.031 order: AAPL 2023-01-13 09:32:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-17 09:32:00 qty: 7371 prc: 134.99 order: AAPL 2023-01-17 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-17 09:39:00 qty: -7371 prc: 134.62 order: AAPL 2023-01-17 09:38:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-19 09:32:00 qty: 7374 prc: 134.77 order: AAPL 2023-01-19 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-19 09:46:00 qty: -7374 prc: 134.31 order: AAPL 2023-01-19 09:45:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-20 09:32:00 qty: 7323 prc: 134.575 order: AAPL 2023-01-20 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-20 09:33:00 qty: -7323 prc: 134.46 order: AAPL 2023-01-20 09:32:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-24 09:32:00 qty: 7019 prc: 141.151 order: AAPL 2023-01-24 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-24 16:00:00 qty: -7019 prc: 142.66 order: AAPL 2023-01-24 15:59:00 qty: 0 EOD OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-25 09:32:00 qty: 7143 prc: 139.56 order: AAPL 2023-01-25 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-25 10:35:00 qty: -7143 prc: 139.285 order: AAPL 2023-01-25 10:34:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-27 09:32:00 qty: 6921 prc: 144.24 order: AAPL 2023-01-27 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-27 16:00:00 qty: -6921 prc: 145.93 order: AAPL 2023-01-27 15:59:00 qty: 0 EOD OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-30 09:32:00 qty: 6934 prc: 145.345 order: AAPL 2023-01-30 09:31:00 qty: 0 POS_OVERNIGHT_RETURN OrderStatus.FILLED
+INFO     pq.gambit.strategy:strategy.py:1139 TRADE: AAPL 2023-01-30 09:34:00 qty: -6934 prc: 144.64 order: AAPL 2023-01-30 09:33:00 qty: 0 STOPPED_OUT OrderStatus.FILLED
+______ test_missing_bundled_file_identifies_path_without_fallback[absent] ______
+
+example_module = <module 'example_input_regression' from '/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py'>
+tmp_path = PosixPath('/private/var/folders/_n/dw1zgh35409d5518vz6lbdxw0000gn/T/pytest-of-jkm0607/pytest-93/test_missing_bundled_file_iden0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10ad46ce0>
+path_kind = 'absent'
+
+    @pytest.mark.parametrize("path_kind", ["absent", "directory"])
+    def test_missing_bundled_file_identifies_path_without_fallback(example_module, tmp_path, monkeypatch, path_kind):
+        helper = tmp_path / "relocated/build_example_strategy.py"
+        intended = helper.parent / "data/AAPL.csv.gz"
+        if path_kind == "directory":
+            intended.mkdir(parents=True)
+        monkeypatch.setattr(example_module, "__file__", str(helper))
+        (tmp_path / "AAPL.csv.gz").write_bytes(b"must not be used as a fallback")
+        monkeypatch.chdir(tmp_path)
+    
+        def reject_search(*_args):
+            raise AssertionError("missing bundled input must not trigger discovery")
+    
+        monkeypatch.setattr(gambit, "find_in_subdir", reject_search)
+        with pytest.raises(FileNotFoundError) as caught:
+>           example_module.build_example_strategy()
+
+/Users/jkm0607/Projects/gambit/tests/test_example_strategy_input.py:55: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py:12: in build_example_strategy
+    filename = pq.find_in_subdir(".", "AAPL.csv.gz")
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+_args = ('.', 'AAPL.csv.gz')
+
+    def reject_search(*_args):
+>       raise AssertionError("missing bundled input must not trigger discovery")
+E       AssertionError: missing bundled input must not trigger discovery
+
+/Users/jkm0607/Projects/gambit/tests/test_example_strategy_input.py:51: AssertionError
+____ test_missing_bundled_file_identifies_path_without_fallback[directory] _____
+
+example_module = <module 'example_input_regression' from '/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py'>
+tmp_path = PosixPath('/private/var/folders/_n/dw1zgh35409d5518vz6lbdxw0000gn/T/pytest-of-jkm0607/pytest-93/test_missing_bundled_file_iden1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10ad71030>
+path_kind = 'directory'
+
+    @pytest.mark.parametrize("path_kind", ["absent", "directory"])
+    def test_missing_bundled_file_identifies_path_without_fallback(example_module, tmp_path, monkeypatch, path_kind):
+        helper = tmp_path / "relocated/build_example_strategy.py"
+        intended = helper.parent / "data/AAPL.csv.gz"
+        if path_kind == "directory":
+            intended.mkdir(parents=True)
+        monkeypatch.setattr(example_module, "__file__", str(helper))
+        (tmp_path / "AAPL.csv.gz").write_bytes(b"must not be used as a fallback")
+        monkeypatch.chdir(tmp_path)
+    
+        def reject_search(*_args):
+            raise AssertionError("missing bundled input must not trigger discovery")
+    
+        monkeypatch.setattr(gambit, "find_in_subdir", reject_search)
+        with pytest.raises(FileNotFoundError) as caught:
+>           example_module.build_example_strategy()
+
+/Users/jkm0607/Projects/gambit/tests/test_example_strategy_input.py:55: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py:12: in build_example_strategy
+    filename = pq.find_in_subdir(".", "AAPL.csv.gz")
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+_args = ('.', 'AAPL.csv.gz')
+
+    def reject_search(*_args):
+>       raise AssertionError("missing bundled input must not trigger discovery")
+E       AssertionError: missing bundled input must not trigger discovery
+
+/Users/jkm0607/Projects/gambit/tests/test_example_strategy_input.py:51: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_example_strategy_input.py::test_factory_from_unrelated_directory_ignores_shadow_input
+FAILED tests/test_example_strategy_input.py::test_missing_bundled_file_identifies_path_without_fallback[absent]
+FAILED tests/test_example_strategy_input.py::test_missing_bundled_file_identifies_path_without_fallback[directory]
+3 failed in 0.51s

@@ -1,0 +1,2241 @@
+{
+  "status": "completed",
+  "workers": 35,
+  "complete_frame_parity": true,
+  "source_input_harness_unchanged": true,
+  "elapsed_seconds": 8.877651916933246,
+  "summary": [
+    {
+      "case": "root",
+      "before": {
+        "workers": 10,
+        "factory_seconds": {
+          "median": 0.08162335405359045,
+          "minimum": 0.07907791598699987,
+          "maximum": 0.13608229102101177
+        },
+        "engine_seconds": {
+          "median": 0.046461895981337875,
+          "minimum": 0.045275332988239825,
+          "maximum": 0.049187166965566576
+        },
+        "total_seconds": {
+          "median": 0.12720950006041676,
+          "minimum": 0.12555866700131446,
+          "maximum": 0.18526945798657835
+        },
+        "factory_cpu_seconds": {
+          "median": 0.09809,
+          "minimum": 0.09471000000000002,
+          "maximum": 0.13223200000000002
+        },
+        "engine_cpu_seconds": {
+          "median": 0.048883500000000024,
+          "minimum": 0.047252000000000016,
+          "maximum": 0.05002999999999999
+        },
+        "total_cpu_seconds": {
+          "median": 0.14635149999999997,
+          "minimum": 0.144161,
+          "maximum": 0.18134700000000004
+        },
+        "factory_high_water_rss_bytes": {
+          "median": 96215040.0,
+          "minimum": 94912512,
+          "maximum": 96632832
+        },
+        "run_high_water_rss_bytes": {
+          "median": 99844096.0,
+          "minimum": 98631680,
+          "maximum": 100139008
+        },
+        "worker_peak_rss_bytes": {
+          "median": 107192320.0,
+          "minimum": 105971712,
+          "maximum": 107544576
+        }
+      },
+      "after": {
+        "workers": 10,
+        "factory_seconds": {
+          "median": 0.013233770965598524,
+          "minimum": 0.013003958039917052,
+          "maximum": 0.0134559579892084
+        },
+        "engine_seconds": {
+          "median": 0.04530835448531434,
+          "minimum": 0.04484870797023177,
+          "maximum": 0.04673995799385011
+        },
+        "total_seconds": {
+          "median": 0.05848987551871687,
+          "minimum": 0.057981249992735684,
+          "maximum": 0.06019591598305851
+        },
+        "factory_cpu_seconds": {
+          "median": 0.029827000000000006,
+          "minimum": 0.028454000000000007,
+          "maximum": 0.031521999999999994
+        },
+        "engine_cpu_seconds": {
+          "median": 0.04787100000000001,
+          "minimum": 0.047209,
+          "maximum": 0.04921300000000001
+        },
+        "total_cpu_seconds": {
+          "median": 0.07792799999999998,
+          "minimum": 0.07680400000000001,
+          "maximum": 0.08016999999999999
+        },
+        "factory_high_water_rss_bytes": {
+          "median": 96157696.0,
+          "minimum": 94715904,
+          "maximum": 96731136
+        },
+        "run_high_water_rss_bytes": {
+          "median": 100016128.0,
+          "minimum": 98631680,
+          "maximum": 100483072
+        },
+        "worker_peak_rss_bytes": {
+          "median": 107257856.0,
+          "minimum": 106070016,
+          "maximum": 107757568
+        }
+      },
+      "factory_reduction_percent": 83.78678367356751
+    },
+    {
+      "case": "notebooks",
+      "before": {
+        "workers": 5,
+        "factory_seconds": {
+          "median": 0.013359625008888543,
+          "minimum": 0.013058792101219296,
+          "maximum": 0.013531291973777115
+        },
+        "engine_seconds": {
+          "median": 0.046067166957072914,
+          "minimum": 0.04543212498538196,
+          "maximum": 0.04699504189193249
+        },
+        "total_seconds": {
+          "median": 0.059430417022667825,
+          "minimum": 0.05849091708660126,
+          "maximum": 0.0605263338657096
+        },
+        "factory_cpu_seconds": {
+          "median": 0.030221000000000026,
+          "minimum": 0.02879900000000002,
+          "maximum": 0.031754000000000004
+        },
+        "engine_cpu_seconds": {
+          "median": 0.048352000000000006,
+          "minimum": 0.04764600000000002,
+          "maximum": 0.049378000000000005
+        },
+        "total_cpu_seconds": {
+          "median": 0.07800399999999999,
+          "minimum": 0.07644500000000004,
+          "maximum": 0.08113200000000001
+        },
+        "factory_high_water_rss_bytes": {
+          "median": 96223232,
+          "minimum": 95780864,
+          "maximum": 96681984
+        },
+        "run_high_water_rss_bytes": {
+          "median": 99876864,
+          "minimum": 99385344,
+          "maximum": 100433920
+        },
+        "worker_peak_rss_bytes": {
+          "median": 107249664,
+          "minimum": 106807296,
+          "maximum": 107708416
+        }
+      },
+      "after": {
+        "workers": 5,
+        "factory_seconds": {
+          "median": 0.013247624970972538,
+          "minimum": 0.01302733295597136,
+          "maximum": 0.014754332951270044
+        },
+        "engine_seconds": {
+          "median": 0.046290417085401714,
+          "minimum": 0.04541162506211549,
+          "maximum": 0.04745083302259445
+        },
+        "total_seconds": {
+          "median": 0.05944116704631597,
+          "minimum": 0.05865925003308803,
+          "maximum": 0.062205165973864496
+        },
+        "factory_cpu_seconds": {
+          "median": 0.030386999999999997,
+          "minimum": 0.029246000000000022,
+          "maximum": 0.030754000000000004
+        },
+        "engine_cpu_seconds": {
+          "median": 0.04866900000000002,
+          "minimum": 0.048044,
+          "maximum": 0.049772999999999984
+        },
+        "total_cpu_seconds": {
+          "median": 0.07855799999999999,
+          "minimum": 0.07791500000000004,
+          "maximum": 0.08015999999999998
+        },
+        "factory_high_water_rss_bytes": {
+          "median": 96256000,
+          "minimum": 94863360,
+          "maximum": 96600064
+        },
+        "run_high_water_rss_bytes": {
+          "median": 100253696,
+          "minimum": 98992128,
+          "maximum": 101318656
+        },
+        "worker_peak_rss_bytes": {
+          "median": 107397120,
+          "minimum": 106348544,
+          "maximum": 108822528
+        }
+      },
+      "factory_reduction_percent": 0.838347167989284
+    }
+  ],
+  "records": [
+    {
+      "variant": "before",
+      "case": "root",
+      "pair": 0,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.13608229102101177,
+      "factory_cpu_seconds": 0.13223200000000002,
+      "engine_seconds": 0.049187166965566576,
+      "engine_cpu_seconds": 0.04911500000000002,
+      "total_seconds": 0.18526945798657835,
+      "total_cpu_seconds": 0.18134700000000004,
+      "factory_high_water_rss_bytes": 95469568,
+      "run_high_water_rss_bytes": 99729408,
+      "worker_peak_rss_bytes": 107085824,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "root",
+      "pair": 0,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013275166973471642,
+      "factory_cpu_seconds": 0.031521999999999994,
+      "engine_seconds": 0.04484870797023177,
+      "engine_cpu_seconds": 0.04722000000000001,
+      "total_seconds": 0.05812387494370341,
+      "total_cpu_seconds": 0.078742,
+      "factory_high_water_rss_bytes": 95109120,
+      "run_high_water_rss_bytes": 98992128,
+      "worker_peak_rss_bytes": 106430464,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "root",
+      "pair": 1,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013397583039477468,
+      "factory_cpu_seconds": 0.029754000000000003,
+      "engine_seconds": 0.045916708069853485,
+      "engine_cpu_seconds": 0.04838799999999999,
+      "total_seconds": 0.05931429110933095,
+      "total_cpu_seconds": 0.07814199999999999,
+      "factory_high_water_rss_bytes": 96256000,
+      "run_high_water_rss_bytes": 99958784,
+      "worker_peak_rss_bytes": 107249664,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "root",
+      "pair": 1,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.08478670800104737,
+      "factory_cpu_seconds": 0.10353799999999999,
+      "engine_seconds": 0.04753491701558232,
+      "engine_cpu_seconds": 0.049887000000000015,
+      "total_seconds": 0.1323216250166297,
+      "total_cpu_seconds": 0.153425,
+      "factory_high_water_rss_bytes": 96632832,
+      "run_high_water_rss_bytes": 99958784,
+      "worker_peak_rss_bytes": 107315200,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "root",
+      "pair": 2,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.08117987494915724,
+      "factory_cpu_seconds": 0.097307,
+      "engine_seconds": 0.0453354159835726,
+      "engine_cpu_seconds": 0.04791099999999998,
+      "total_seconds": 0.12651529093272984,
+      "total_cpu_seconds": 0.14521799999999999,
+      "factory_high_water_rss_bytes": 96403456,
+      "run_high_water_rss_bytes": 100057088,
+      "worker_peak_rss_bytes": 107298816,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "root",
+      "pair": 2,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.01336216600611806,
+      "factory_cpu_seconds": 0.02990000000000001,
+      "engine_seconds": 0.04620466602500528,
+      "engine_cpu_seconds": 0.048745999999999984,
+      "total_seconds": 0.05956683203112334,
+      "total_cpu_seconds": 0.078646,
+      "factory_high_water_rss_bytes": 96075776,
+      "run_high_water_rss_bytes": 100155392,
+      "worker_peak_rss_bytes": 107479040,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "root",
+      "pair": 3,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013003958039917052,
+      "factory_cpu_seconds": 0.02959500000000001,
+      "engine_seconds": 0.04497729195281863,
+      "engine_cpu_seconds": 0.047209,
+      "total_seconds": 0.057981249992735684,
+      "total_cpu_seconds": 0.07680400000000001,
+      "factory_high_water_rss_bytes": 96239616,
+      "run_high_water_rss_bytes": 100007936,
+      "worker_peak_rss_bytes": 107151360,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "root",
+      "pair": 3,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.08389274997171015,
+      "factory_cpu_seconds": 0.100883,
+      "engine_seconds": 0.04651408293284476,
+      "engine_cpu_seconds": 0.049171999999999993,
+      "total_seconds": 0.1304068329045549,
+      "total_cpu_seconds": 0.150055,
+      "factory_high_water_rss_bytes": 96305152,
+      "run_high_water_rss_bytes": 100139008,
+      "worker_peak_rss_bytes": 107544576,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "root",
+      "pair": 4,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.07914895797148347,
+      "factory_cpu_seconds": 0.095606,
+      "engine_seconds": 0.04640970902983099,
+      "engine_cpu_seconds": 0.04865200000000003,
+      "total_seconds": 0.12555866700131446,
+      "total_cpu_seconds": 0.14425800000000003,
+      "factory_high_water_rss_bytes": 95993856,
+      "run_high_water_rss_bytes": 99631104,
+      "worker_peak_rss_bytes": 106807296,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "root",
+      "pair": 4,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013170667109079659,
+      "factory_cpu_seconds": 0.02951099999999998,
+      "engine_seconds": 0.045273917028680444,
+      "engine_cpu_seconds": 0.047758999999999996,
+      "total_seconds": 0.0584445841377601,
+      "total_cpu_seconds": 0.07726999999999998,
+      "factory_high_water_rss_bytes": 96731136,
+      "run_high_water_rss_bytes": 100204544,
+      "worker_peak_rss_bytes": 107429888,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "root",
+      "pair": 5,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013376333052292466,
+      "factory_cpu_seconds": 0.028932999999999987,
+      "engine_seconds": 0.04500441695563495,
+      "engine_cpu_seconds": 0.04790900000000001,
+      "total_seconds": 0.05838075000792742,
+      "total_cpu_seconds": 0.076842,
+      "factory_high_water_rss_bytes": 95993856,
+      "run_high_water_rss_bytes": 100155392,
+      "worker_peak_rss_bytes": 107593728,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "root",
+      "pair": 5,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.08180145802907646,
+      "factory_cpu_seconds": 0.09887299999999999,
+      "engine_seconds": 0.047126582940109074,
+      "engine_cpu_seconds": 0.049344,
+      "total_seconds": 0.12892804096918553,
+      "total_cpu_seconds": 0.148217,
+      "factory_high_water_rss_bytes": 94912512,
+      "run_high_water_rss_bytes": 98631680,
+      "worker_peak_rss_bytes": 105971712,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "root",
+      "pair": 6,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.07907791598699987,
+      "factory_cpu_seconds": 0.09471000000000002,
+      "engine_seconds": 0.04754737496841699,
+      "engine_cpu_seconds": 0.05002999999999999,
+      "total_seconds": 0.12662529095541686,
+      "total_cpu_seconds": 0.14474,
+      "factory_high_water_rss_bytes": 96436224,
+      "run_high_water_rss_bytes": 100089856,
+      "worker_peak_rss_bytes": 107446272,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "root",
+      "pair": 6,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.0134559579892084,
+      "factory_cpu_seconds": 0.031032000000000004,
+      "engine_seconds": 0.04673995799385011,
+      "engine_cpu_seconds": 0.04913799999999999,
+      "total_seconds": 0.06019591598305851,
+      "total_cpu_seconds": 0.08016999999999999,
+      "factory_high_water_rss_bytes": 96305152,
+      "run_high_water_rss_bytes": 100024320,
+      "worker_peak_rss_bytes": 107266048,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "root",
+      "pair": 7,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013171334052458405,
+      "factory_cpu_seconds": 0.030048999999999992,
+      "engine_seconds": 0.045256667071953416,
+      "engine_cpu_seconds": 0.047664999999999985,
+      "total_seconds": 0.05842800112441182,
+      "total_cpu_seconds": 0.07771399999999998,
+      "factory_high_water_rss_bytes": 96550912,
+      "run_high_water_rss_bytes": 100483072,
+      "worker_peak_rss_bytes": 107757568,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "root",
+      "pair": 7,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.08033937506843358,
+      "factory_cpu_seconds": 0.09606,
+      "engine_seconds": 0.046193999936804175,
+      "engine_cpu_seconds": 0.048542,
+      "total_seconds": 0.12653337500523776,
+      "total_cpu_seconds": 0.144602,
+      "factory_high_water_rss_bytes": 95174656,
+      "run_high_water_rss_bytes": 98795520,
+      "worker_peak_rss_bytes": 106004480,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "root",
+      "pair": 8,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.08144525007810444,
+      "factory_cpu_seconds": 0.096909,
+      "engine_seconds": 0.045275332988239825,
+      "engine_cpu_seconds": 0.047252000000000016,
+      "total_seconds": 0.12672058306634426,
+      "total_cpu_seconds": 0.144161,
+      "factory_high_water_rss_bytes": 96370688,
+      "run_high_water_rss_bytes": 100106240,
+      "worker_peak_rss_bytes": 107364352,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "root",
+      "pair": 8,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013192374957725406,
+      "factory_cpu_seconds": 0.030486000000000013,
+      "engine_seconds": 0.045342791941948235,
+      "engine_cpu_seconds": 0.047833000000000014,
+      "total_seconds": 0.05853516689967364,
+      "total_cpu_seconds": 0.07831900000000003,
+      "factory_high_water_rss_bytes": 94945280,
+      "run_high_water_rss_bytes": 98779136,
+      "worker_peak_rss_bytes": 106184704,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "root",
+      "pair": 9,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013010291964747012,
+      "factory_cpu_seconds": 0.028454000000000007,
+      "engine_seconds": 0.04642000002786517,
+      "engine_cpu_seconds": 0.04921300000000001,
+      "total_seconds": 0.05943029199261218,
+      "total_cpu_seconds": 0.07766700000000001,
+      "factory_high_water_rss_bytes": 94715904,
+      "run_high_water_rss_bytes": 98631680,
+      "worker_peak_rss_bytes": 106070016,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "root",
+      "pair": 9,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.08240195806138217,
+      "factory_cpu_seconds": 0.099829,
+      "engine_seconds": 0.04529645899310708,
+      "engine_cpu_seconds": 0.047655999999999976,
+      "total_seconds": 0.12769841705448925,
+      "total_cpu_seconds": 0.14748499999999998,
+      "factory_high_water_rss_bytes": 96124928,
+      "run_high_water_rss_bytes": 99713024,
+      "worker_peak_rss_bytes": 107003904,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "notebooks",
+      "pair": 0,
+      "cwd": "/Users/jkm0607/Projects/gambit/examples/notebooks",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013363250065594912,
+      "factory_cpu_seconds": 0.030221000000000026,
+      "engine_seconds": 0.046067166957072914,
+      "engine_cpu_seconds": 0.048352000000000006,
+      "total_seconds": 0.059430417022667825,
+      "total_cpu_seconds": 0.07857300000000003,
+      "factory_high_water_rss_bytes": 96468992,
+      "run_high_water_rss_bytes": 100139008,
+      "worker_peak_rss_bytes": 107397120,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "notebooks",
+      "pair": 0,
+      "cwd": "/Users/jkm0607/Projects/gambit/examples/notebooks",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013401125092059374,
+      "factory_cpu_seconds": 0.030754000000000004,
+      "engine_seconds": 0.045961166033521295,
+      "engine_cpu_seconds": 0.048044,
+      "total_seconds": 0.05936229112558067,
+      "total_cpu_seconds": 0.078798,
+      "factory_high_water_rss_bytes": 96206848,
+      "run_high_water_rss_bytes": 100270080,
+      "worker_peak_rss_bytes": 107397120,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "notebooks",
+      "pair": 1,
+      "cwd": "/Users/jkm0607/Projects/gambit/examples/notebooks",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.014754332951270044,
+      "factory_cpu_seconds": 0.030386999999999997,
+      "engine_seconds": 0.04745083302259445,
+      "engine_cpu_seconds": 0.049772999999999984,
+      "total_seconds": 0.062205165973864496,
+      "total_cpu_seconds": 0.08015999999999998,
+      "factory_high_water_rss_bytes": 96600064,
+      "run_high_water_rss_bytes": 100253696,
+      "worker_peak_rss_bytes": 107659264,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "notebooks",
+      "pair": 1,
+      "cwd": "/Users/jkm0607/Projects/gambit/examples/notebooks",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.01312929205596447,
+      "factory_cpu_seconds": 0.02914899999999998,
+      "engine_seconds": 0.046424166997894645,
+      "engine_cpu_seconds": 0.04863300000000001,
+      "total_seconds": 0.059553459053859115,
+      "total_cpu_seconds": 0.07778199999999999,
+      "factory_high_water_rss_bytes": 96223232,
+      "run_high_water_rss_bytes": 99811328,
+      "worker_peak_rss_bytes": 107200512,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "notebooks",
+      "pair": 2,
+      "cwd": "/Users/jkm0607/Projects/gambit/examples/notebooks",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013359625008888543,
+      "factory_cpu_seconds": 0.030242999999999992,
+      "engine_seconds": 0.045531417010352015,
+      "engine_cpu_seconds": 0.047761,
+      "total_seconds": 0.05889104201924056,
+      "total_cpu_seconds": 0.07800399999999999,
+      "factory_high_water_rss_bytes": 96141312,
+      "run_high_water_rss_bytes": 99876864,
+      "worker_peak_rss_bytes": 107249664,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "notebooks",
+      "pair": 2,
+      "cwd": "/Users/jkm0607/Projects/gambit/examples/notebooks",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.01302733295597136,
+      "factory_cpu_seconds": 0.029246000000000022,
+      "engine_seconds": 0.04651116696186364,
+      "engine_cpu_seconds": 0.04866900000000002,
+      "total_seconds": 0.059538499917835,
+      "total_cpu_seconds": 0.07791500000000004,
+      "factory_high_water_rss_bytes": 96272384,
+      "run_high_water_rss_bytes": 99811328,
+      "worker_peak_rss_bytes": 107216896,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "notebooks",
+      "pair": 3,
+      "cwd": "/Users/jkm0607/Projects/gambit/examples/notebooks",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013247624970972538,
+      "factory_cpu_seconds": 0.030487999999999987,
+      "engine_seconds": 0.04541162506211549,
+      "engine_cpu_seconds": 0.04807,
+      "total_seconds": 0.05865925003308803,
+      "total_cpu_seconds": 0.07855799999999999,
+      "factory_high_water_rss_bytes": 94863360,
+      "run_high_water_rss_bytes": 98992128,
+      "worker_peak_rss_bytes": 106348544,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "notebooks",
+      "pair": 3,
+      "cwd": "/Users/jkm0607/Projects/gambit/examples/notebooks",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013058792101219296,
+      "factory_cpu_seconds": 0.02879900000000002,
+      "engine_seconds": 0.04543212498538196,
+      "engine_cpu_seconds": 0.04764600000000002,
+      "total_seconds": 0.05849091708660126,
+      "total_cpu_seconds": 0.07644500000000004,
+      "factory_high_water_rss_bytes": 95780864,
+      "run_high_water_rss_bytes": 99385344,
+      "worker_peak_rss_bytes": 106807296,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "notebooks",
+      "pair": 4,
+      "cwd": "/Users/jkm0607/Projects/gambit/examples/notebooks",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013531291973777115,
+      "factory_cpu_seconds": 0.031754000000000004,
+      "engine_seconds": 0.04699504189193249,
+      "engine_cpu_seconds": 0.049378000000000005,
+      "total_seconds": 0.0605263338657096,
+      "total_cpu_seconds": 0.08113200000000001,
+      "factory_high_water_rss_bytes": 96681984,
+      "run_high_water_rss_bytes": 100433920,
+      "worker_peak_rss_bytes": 107708416,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "notebooks",
+      "pair": 4,
+      "cwd": "/Users/jkm0607/Projects/gambit/examples/notebooks",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013150749960914254,
+      "factory_cpu_seconds": 0.029605999999999993,
+      "engine_seconds": 0.046290417085401714,
+      "engine_cpu_seconds": 0.04879799999999998,
+      "total_seconds": 0.05944116704631597,
+      "total_cpu_seconds": 0.07840399999999997,
+      "factory_high_water_rss_bytes": 96256000,
+      "run_high_water_rss_bytes": 101318656,
+      "worker_peak_rss_bytes": 108822528,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "parameters",
+      "pair": 0,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.003,
+      "ret_threshold": 0.001,
+      "factory_seconds": 0.08147954090964049,
+      "factory_cpu_seconds": 0.098082,
+      "engine_seconds": 0.0436844170326367,
+      "engine_cpu_seconds": 0.04575600000000002,
+      "total_seconds": 0.1251639579422772,
+      "total_cpu_seconds": 0.14383800000000002,
+      "factory_high_water_rss_bytes": 94978048,
+      "run_high_water_rss_bytes": 98533376,
+      "worker_peak_rss_bytes": 106004480,
+      "trades": 16,
+      "frames": {
+        "trades": {
+          "rows": 16,
+          "sha256": "a7d0185fcbd73995e0d9f942747ea8dcdb54f4c3aa4642054dbb44ffb69687b1"
+        },
+        "orders": {
+          "rows": 16,
+          "sha256": "0ae6866228cbe1ccc3caccbf4f5f6cdd4fecddbc988174f4eccd88ae7b36e21c"
+        },
+        "decisions": {
+          "rows": 16,
+          "sha256": "3254c9a77e206e9704b1a043d8bac340f867e312739d999dbbd9e950cbed5150"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "c447709dddad235eca233a31c967221a202e5c4365a36da2e15508287f55fed1"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "parameters",
+      "pair": 0,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.003,
+      "ret_threshold": 0.001,
+      "factory_seconds": 0.013193625025451183,
+      "factory_cpu_seconds": 0.03062200000000001,
+      "engine_seconds": 0.044603665941394866,
+      "engine_cpu_seconds": 0.046830999999999984,
+      "total_seconds": 0.05779729096684605,
+      "total_cpu_seconds": 0.077453,
+      "factory_high_water_rss_bytes": 96665600,
+      "run_high_water_rss_bytes": 99991552,
+      "worker_peak_rss_bytes": 107413504,
+      "trades": 16,
+      "frames": {
+        "trades": {
+          "rows": 16,
+          "sha256": "a7d0185fcbd73995e0d9f942747ea8dcdb54f4c3aa4642054dbb44ffb69687b1"
+        },
+        "orders": {
+          "rows": 16,
+          "sha256": "0ae6866228cbe1ccc3caccbf4f5f6cdd4fecddbc988174f4eccd88ae7b36e21c"
+        },
+        "decisions": {
+          "rows": 16,
+          "sha256": "3254c9a77e206e9704b1a043d8bac340f867e312739d999dbbd9e950cbed5150"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "c447709dddad235eca233a31c967221a202e5c4365a36da2e15508287f55fed1"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "before",
+      "case": "parameters",
+      "pair": 1,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "653721427fed74c7648616ccdf360a8dc4f04232dedf3a0db8f03e411b302cf0",
+      "stop_pct": -0.001,
+      "ret_threshold": 0.004,
+      "factory_seconds": 0.08253379096277058,
+      "factory_cpu_seconds": 0.098914,
+      "engine_seconds": 0.04722054197918624,
+      "engine_cpu_seconds": 0.04971099999999998,
+      "total_seconds": 0.12975433294195682,
+      "total_cpu_seconds": 0.14862499999999998,
+      "factory_high_water_rss_bytes": 96190464,
+      "run_high_water_rss_bytes": 99762176,
+      "worker_peak_rss_bytes": 107380736,
+      "trades": 26,
+      "frames": {
+        "trades": {
+          "rows": 26,
+          "sha256": "d5fa57afd5d4d35007293718b831b3a6471dc1af1ab93a54f4e1e9e4c89a65c6"
+        },
+        "orders": {
+          "rows": 26,
+          "sha256": "7c00b8294791dc0925433a94429f56494abef4dcebc40f3a1dd7d12c421a25cd"
+        },
+        "decisions": {
+          "rows": 26,
+          "sha256": "c6d95579d547ab7e2d5433146d3a0d0aa6decf3d3a28c36893d7195022a4c5fe"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "a676dbfb8a60356d9a5a7b71df44a628c25aebfdf05928e28931da81c66e7a01"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "parameters",
+      "pair": 1,
+      "cwd": "/Users/jkm0607/Projects/gambit",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.001,
+      "ret_threshold": 0.004,
+      "factory_seconds": 0.013479749904945493,
+      "factory_cpu_seconds": 0.03121299999999999,
+      "engine_seconds": 0.04674495896324515,
+      "engine_cpu_seconds": 0.048850000000000005,
+      "total_seconds": 0.060224708868190646,
+      "total_cpu_seconds": 0.080063,
+      "factory_high_water_rss_bytes": 96174080,
+      "run_high_water_rss_bytes": 100024320,
+      "worker_peak_rss_bytes": 107560960,
+      "trades": 26,
+      "frames": {
+        "trades": {
+          "rows": 26,
+          "sha256": "d5fa57afd5d4d35007293718b831b3a6471dc1af1ab93a54f4e1e9e4c89a65c6"
+        },
+        "orders": {
+          "rows": 26,
+          "sha256": "7c00b8294791dc0925433a94429f56494abef4dcebc40f3a1dd7d12c421a25cd"
+        },
+        "decisions": {
+          "rows": 26,
+          "sha256": "c6d95579d547ab7e2d5433146d3a0d0aa6decf3d3a28c36893d7195022a4c5fe"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "a676dbfb8a60356d9a5a7b71df44a628c25aebfdf05928e28931da81c66e7a01"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    },
+    {
+      "variant": "after",
+      "case": "foreign",
+      "pair": 0,
+      "cwd": "/private/var/folders/_n/dw1zgh35409d5518vz6lbdxw0000gn/T/gambit-sp03-foreign-x22q7np9",
+      "helper_file": "/Users/jkm0607/Projects/gambit/examples/notebooks/build_example_strategy.py",
+      "frozen_source_sha256": "3c559616311bd41b1c5a2a6e6483b506a15c67753fb1cc74fd67c07ea6de91dc",
+      "stop_pct": -0.002,
+      "ret_threshold": 0.002,
+      "factory_seconds": 0.013009458081796765,
+      "factory_cpu_seconds": 0.02942700000000001,
+      "engine_seconds": 0.04576333297882229,
+      "engine_cpu_seconds": 0.047956,
+      "total_seconds": 0.058772791060619056,
+      "total_cpu_seconds": 0.07738300000000001,
+      "factory_high_water_rss_bytes": 96010240,
+      "run_high_water_rss_bytes": 99729408,
+      "worker_peak_rss_bytes": 106987520,
+      "trades": 20,
+      "frames": {
+        "trades": {
+          "rows": 20,
+          "sha256": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a"
+        },
+        "orders": {
+          "rows": 20,
+          "sha256": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae"
+        },
+        "decisions": {
+          "rows": 20,
+          "sha256": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef"
+        },
+        "pnl": {
+          "rows": 20,
+          "sha256": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781"
+        },
+        "risk_measures": {
+          "rows": 0,
+          "sha256": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240"
+        },
+        "risk_exposures": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "risk_attribution": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "stress_results": {
+          "rows": 0,
+          "sha256": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d"
+        },
+        "validation_findings": {
+          "rows": 0,
+          "sha256": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+        }
+      }
+    }
+  ]
+}

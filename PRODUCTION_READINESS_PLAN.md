@@ -976,7 +976,7 @@ covered accounting, example setup, and point-in-time reads. Separate Cython and
 C++ prototypes were built outside the checkout; production source and the active
 extensions were unchanged. Native microbenchmarks are not end-to-end speedups.
 
-SP-01 and SP-02 are **implemented and locally verified** as of 2026-12-30; all other
+SP-01–SP-03 are **implemented and locally verified** as of 2026-12-30; all other
 implementation rows below remain **not started**. The survey/prototype stage is
 complete where stated; retained earlier optimizations are not new tasks. Proposed
 owners for remaining work must be assigned before implementation. P1 applies to the affected
@@ -988,7 +988,7 @@ scaling/capacity boundary; these rows do not create universal release blockers.
 |---|---|---|---|---|---|
 | SP-01 / P1 | Group sorted trade batches once by timestamp | 1,024-fill complete admission 483.14 → 29.38 ms (93.92% reduction); frame parity and memory controls passed | Core/accounting owner (review); implementing agent under owner task authority | Before large historical fill batches meet a scaling budget | Implemented locally; platform CI and financial/release review remain separate |
 | SP-02 / P1 | Journal affected accounting state instead of copying full histories | 500 streamed fills: 235.81 → 25.16 ms; admission RSS 324.84 → 72.70 MiB; candidate completed 8,000 fills within the same 512 MiB ceiling | Core/accounting owner (review); implementing agent under owner task authority | Before dense streamed execution meets time/memory budgets | Implemented locally; platform CI and financial/release review remain separate |
-| SP-03 / P2 | Resolve bundled example input explicitly | Three fresh-process pairs: factory median 78.62 → 13.28 ms; all result frames matched | Examples/core owner | Example and optimization setup cleanup | Not started |
+| SP-03 / P2 | Resolve bundled example input explicitly | Ten fresh-process root pairs: setup 81.62 → 13.23 ms (83.79% reduction); nine-frame parity, foreign CWD, missing-input and notebook controls passed | Examples/core owner (review); implementing agent under owner task authority | Example and optimization setup cleanup | Implemented locally; supported-platform CI and existing release review remain separate |
 | SP-04 / P2 | Give the Cython FIFO append index a native type | Isolated append-heavy kernel improved 52.98%; large-open/one-new-lot control regressed 6.13%; 250 oracle cases passed | Native/accounting owner | Representative FIFO workloads justify a full-extension experiment | Not started |
 | SP-05 / P1 for factor throughput | Reuse the existing tick instrument-map iterator | Extracted C++ loop improved 15.56–27.58% across three instrument counts; aggregate/map parity passed | Native/performance owner | Improve a measured direct/ring factor-processing budget | Not started |
 | SP-06 / P1 for repeated causal reads | Fuse/index point-in-time lookups | 50 scalar reads triggered 250 eager collections and took about 27–28 ms in the small diagnostic; no optimized variant measured | Data/core owner | Point-in-time callbacks become a repeated-read bottleneck | Not started |
@@ -996,8 +996,7 @@ scaling/capacity boundary; these rows do not create universal release blockers.
 | SP-08 / P2 | Reuse CSV scratch and resolve parser dispatch once per schema | Source-level allocation/dispatch/copy hypothesis; no timing experiment | Native/data owner | Real CSV/ZIP profiling identifies material parse/prepare cost | Not started |
 | SP-09 / P2, conditional | Fuse option price/Greek batch calculations | Source-level repeated math/pass hypothesis; no timing experiment | Native/quant-pricing owner | P1.4 numerical qualification and an owned options workload | Not started |
 
-SP-01 and the separate SP-02 transaction change are implemented locally.
-SP-03 is the next small independent cleanup. Validate SP-05 in the actual extension;
+SP-01–SP-03 are implemented locally. Next validate SP-05 in the actual extension;
 screen SP-04 separately with its retained negative control. Then measure SP-06
 on representative causal reads. Select SP-07–09 only from an owned profile.
 
@@ -1089,13 +1088,31 @@ factory median 78.62 → 13.28 ms; complete factory-plus-run median was 125.17 �
 59.96 ms, calculated per worker. All nine frame hashes matched across eight
 ordinary/profile workers. Engine run medians remained about 46.6 ms.
 
-- [ ] Resolve from the example module's location, optionally accept an explicit
+- [x] Resolve from the example module's location, optionally accept an explicit
   input override, and update any canonical notebook/generated source together.
+
+Implemented 2026-12-30 with a canonical module-relative `data/AAPL.csv.gz` path
+and an explicit `FileNotFoundError` containing the intended filename. No new
+override parameter was needed. The helper is the sole factory definition;
+reporting/optimization notebooks import it. Generated-cell markers and bundled
+input bytes remain unchanged. Three loader regressions fail on the original
+helper and pass on the candidate, including a misleading CWD input and missing/
+directory paths. Full gate: 2,404 tests passed, 10/10 financial mutants killed;
+lint/types/coverage/native/docs/notebook/package gates passed.
+
+The 35-worker bounded campaign retained all nine output frames at default and
+two non-default parameter pairs (20/16/26 trades), plus foreign-CWD parity.
+Repository-root setup median fell 81.62 → 13.23 ms (83.79%); per-worker complete
+factory-plus-run median fell 127.21 → 58.49 ms. Notebook-directory setup remained
+13.36 → 13.25 ms; engine and RSS controls passed. These are local discovery/setup
+savings, not an execution-engine speedup or a universal startup guarantee.
+See the [complete report, raw timings and verification record](documentation/performance/example_input_2026-12-30.md).
 
 Acceptance: same input, parameters and result frames; correct behavior from
 another working directory and on missing input; notebook/source cleanliness;
 fresh-process setup measurements. Describe this as setup savings, not an engine
-optimization, because directory contents affect recursive-search cost.
+optimization, because directory contents affect recursive-search cost. Local
+criteria pass; supported-platform CI and existing release approval remain separate.
 
 ### SP-04 — Typed Cython append indexing
 
@@ -1544,8 +1561,11 @@ and existing approval gates remain separate.
   rollback and memory validation, complete admission/CPU/RSS measurements through
   8,000 candidate fills, retained negative controls and allocation-fault evidence:
   [SP-02 report](documentation/performance/rollback_journal_2026-12-30.md).
-- [ ] Deliver SP-03 example setup independently; compare SP-05 in the actual
-  extension and SP-04 with its retained negative control before adoption.
+- [x] Deliver SP-03 example setup independently, retaining default/non-default
+  output parity, missing/foreign-CWD behavior, notebook checks and fresh-process
+  setup/engine/RSS evidence in the [SP-03 report](documentation/performance/example_input_2026-12-30.md).
+- [ ] Compare SP-05 in the actual extension and SP-04 with its retained negative
+  control before adoption.
 - [ ] Measure SP-06 causal reads and select SP-07–09 only when an owned workload
   identifies a material cost; preserve optional/experimental feature boundaries.
 - [ ] If selected, compare DQ-01 inside the existing wait bounds; gate DQ-02/03

@@ -1,0 +1,9 @@
+{
+  "baseline-regressions.log": "35fad5676a3a92ef38f7a9a5e76b3956dba9ac9f2dea4f38898be2567d5cb380",
+  "benchmark.py": "574b528efdf7a9063eea3ac8d63c3bf61e100925afe0e3b247f5403b8cf1f1e2",
+  "implementation.patch": "a4db000a2d503de9c3678119ec1d6bb353b5c86494c53e0ba9166f9c7245cf2e",
+  "make-check.log": "83a30e28ba1dbc555574fc21c3dfb219bef1f5bb2a048e9fef7be7a6e9478434",
+  "plan.json": "8b1b9e54da3e02629ec563e914170104d5320b286629d602017e5a206f33d0c6",
+  "results.json": "3e583bc39b5fc4870259375e5dfa0a89615f3fcacbdd77c22c20e82845a099eb",
+  "verification.md": "4bbdfc151f99b3e22f2daaf25125643d618b74488d8496032eb5573d6d4657a0"
+}
