@@ -1,0 +1,158 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "row_group": 0,
+    "field": "price",
+    "rows": 65536,
+    "unique": 6689,
+    "runs": 11775,
+    "methods": {
+      "plain": 0.0009533791802823543,
+      "dictionary": 0.000543883303180337,
+      "runs": 0.0005409458884969353
+    }
+  },
+  {
+    "symbol": "BTCUSDT",
+    "row_group": 0,
+    "field": "quantity",
+    "rows": 65536,
+    "unique": 3761,
+    "runs": 28583,
+    "methods": {
+      "plain": 0.00019703749567270278,
+      "dictionary": 0.0004000625107437372,
+      "runs": 0.0006690791808068753
+    }
+  },
+  {
+    "symbol": "BTCUSDT",
+    "row_group": 148,
+    "field": "price",
+    "rows": 65536,
+    "unique": 6032,
+    "runs": 11827,
+    "methods": {
+      "plain": 0.000944791710935533,
+      "dictionary": 0.0005264041014015674,
+      "runs": 0.0005753458011895418
+    }
+  },
+  {
+    "symbol": "BTCUSDT",
+    "row_group": 148,
+    "field": "quantity",
+    "rows": 65536,
+    "unique": 3660,
+    "runs": 25818,
+    "methods": {
+      "plain": 0.0002087750006467104,
+      "dictionary": 0.0004075792152434587,
+      "runs": 0.0006034750025719404
+    }
+  },
+  {
+    "symbol": "BTCUSDT",
+    "row_group": 296,
+    "field": "price",
+    "rows": 65536,
+    "unique": 6357,
+    "runs": 10277,
+    "methods": {
+      "plain": 0.0009657624876126647,
+      "dictionary": 0.0005140249850228429,
+      "runs": 0.000499529205262661
+    }
+  },
+  {
+    "symbol": "BTCUSDT",
+    "row_group": 296,
+    "field": "quantity",
+    "rows": 65536,
+    "unique": 2586,
+    "runs": 18144,
+    "methods": {
+      "plain": 0.00017473751213401557,
+      "dictionary": 0.0003562541911378503,
+      "runs": 0.00045659998431801796
+    }
+  },
+  {
+    "symbol": "ETHUSDT",
+    "row_group": 0,
+    "field": "price",
+    "rows": 65536,
+    "unique": 2253,
+    "runs": 17062,
+    "methods": {
+      "plain": 0.0009595167124643922,
+      "dictionary": 0.00038322079926729203,
+      "runs": 0.0007577582960948348
+    }
+  },
+  {
+    "symbol": "ETHUSDT",
+    "row_group": 0,
+    "field": "quantity",
+    "rows": 65536,
+    "unique": 3662,
+    "runs": 31726,
+    "methods": {
+      "plain": 0.0003227833891287446,
+      "dictionary": 0.0004106249893084168,
+      "runs": 0.0008684041909873486
+    }
+  },
+  {
+    "symbol": "ETHUSDT",
+    "row_group": 223,
+    "field": "price",
+    "rows": 65536,
+    "unique": 3254,
+    "runs": 10361,
+    "methods": {
+      "plain": 0.0009677499998360872,
+      "dictionary": 0.00043940830510109664,
+      "runs": 0.0005344167118892073
+    }
+  },
+  {
+    "symbol": "ETHUSDT",
+    "row_group": 223,
+    "field": "quantity",
+    "rows": 65536,
+    "unique": 3979,
+    "runs": 25249,
+    "methods": {
+      "plain": 0.0002747457940131426,
+      "dictionary": 0.00043827500194311143,
+      "runs": 0.0007920416072010994
+    }
+  },
+  {
+    "symbol": "ETHUSDT",
+    "row_group": 445,
+    "field": "price",
+    "rows": 42970,
+    "unique": 1127,
+    "runs": 7315,
+    "methods": {
+      "plain": 0.0006623249966651202,
+      "dictionary": 0.0002633624942973256,
+      "runs": 0.0003942333860322833
+    }
+  },
+  {
+    "symbol": "ETHUSDT",
+    "row_group": 445,
+    "field": "quantity",
+    "rows": 42970,
+    "unique": 2704,
+    "runs": 22836,
+    "methods": {
+      "plain": 0.0001922791125252843,
+      "dictionary": 0.00029729160014539956,
+      "runs": 0.0006196792004629969
+    }
+  }
+]

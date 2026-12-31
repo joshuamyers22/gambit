@@ -1,0 +1,13 @@
+{
+  "local_links_checked": 146,
+  "whitespace": "passed",
+  "git_diff_check": "passed",
+  "documents": {
+    "LATENCY_INFRASTRUCTURE_PROJECT_PLAN.md": "ecab4876add533aacbd162671915a84bdb2d0c1d75d678ea4bc4c32d41077d62",
+    "LATENCY_BUDGET.md": "14445609696b1fd56b935898aeb17bdc1163e66083d56ca631671f7b29532ab6",
+    "PRODUCTION_READINESS_PLAN.md": "9d719a6598c8b22148e765262ab413f0fd1031e450f791208c0d950111b0e355",
+    "documentation/operations/controlled_replay.md": "d1c241d531ae4631dcfb0724082bbfd2fc5c997227108ce04f3d3edf4267bb6a",
+    "documentation/operations/replay_qualification.md": "e5c401121f7f580e8483c7d15ff00a28e92b9b3a8f114a81eadfb83b5a189184",
+    "documentation/performance/probe_overhead_2026-09-23.md": "29e89ccb3c93bf3d4b5a273c612304edfba6117ddfbce80a204b0974d4c3a2d5"
+  }
+}

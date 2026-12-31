@@ -1,0 +1,13 @@
+{
+  "complete": 588,
+  "failed": 4,
+  "parquet_bytes": 52155633399,
+  "pid": 82651,
+  "rows": 6450734947,
+  "scheduled_archives": 600,
+  "source_missing": 8,
+  "started_at": "2026-09-21T14:01:29.454852+00:00",
+  "status": "failed",
+  "total_archives": 600,
+  "updated_at": "2026-09-21T14:41:45.730512+00:00"
+}

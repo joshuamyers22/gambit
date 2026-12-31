@@ -1,0 +1,124 @@
+{
+  "volume": "/Volumes/HBK_ARCHIVE",
+  "volume_device": "disk8s1",
+  "physical_store": "disk6s2",
+  "whole_device": "disk6",
+  "counter_entry_id": 4294969792,
+  "device": {
+    "DeviceIdentifier": "disk6",
+    "MediaName": "Avolusion",
+    "BusProtocol": "USB",
+    "SolidState": null,
+    "TotalSize": 10000831348736,
+    "DeviceBlockSize": 512
+  },
+  "ancestry": [
+    {
+      "name": "Root",
+      "entry_id": 4294967552,
+      "kind": "IORegistryEntry"
+    },
+    {
+      "name": "J773gAP",
+      "entry_id": 4294967871,
+      "kind": "IOPlatformExpertDevice"
+    },
+    {
+      "name": "AppleARMPE",
+      "entry_id": 4294967877,
+      "kind": "AppleARMPE"
+    },
+    {
+      "name": "arm-io",
+      "entry_id": 4294967901,
+      "kind": "IOPlatformDevice"
+    },
+    {
+      "name": "AppleH16GFamilyIO",
+      "entry_id": 4294967949,
+      "kind": "AppleH16GFamilyIO"
+    },
+    {
+      "name": "usb-drd0",
+      "entry_id": 4294968061,
+      "kind": "AppleARMIODevice"
+    },
+    {
+      "name": "AppleT8132USBXHCI",
+      "entry_id": 4294968175,
+      "kind": "AppleT8132USBXHCI"
+    },
+    {
+      "name": "usb-drd0-port-ss",
+      "entry_id": 4294969280,
+      "kind": "AppleUSB40XHCITypeCPort"
+    },
+    {
+      "name": "USB3.2 Hub",
+      "entry_id": 4294969723,
+      "kind": "IOUSBHostDevice"
+    },
+    {
+      "name": "AppleUSB30Hub",
+      "entry_id": 4294969725,
+      "kind": "AppleUSB30Hub"
+    },
+    {
+      "name": "AppleUSB30HubPort",
+      "entry_id": 4294969728,
+      "kind": "AppleUSB30HubPort"
+    },
+    {
+      "name": "Avolusion PRO-G1",
+      "entry_id": 4294969757,
+      "kind": "IOUSBHostDevice"
+    },
+    {
+      "name": "IOUSBHostInterface",
+      "entry_id": 4294969762,
+      "kind": "IOUSBHostInterface"
+    },
+    {
+      "name": "com_apple_driver_AppleUSBMassStorageInterfaceNub",
+      "entry_id": 4294969763,
+      "kind": "com_apple_driver_AppleUSBMassStorageInterfaceNub"
+    },
+    {
+      "name": "IOUSBMassStorageDriverNub",
+      "entry_id": 4294969767,
+      "kind": "IOUSBMassStorageDriverNub"
+    },
+    {
+      "name": "IOUSBMassStorageDriver",
+      "entry_id": 4294969769,
+      "kind": "IOUSBMassStorageDriver"
+    },
+    {
+      "name": "IOSCSILogicalUnitNub",
+      "entry_id": 4294969771,
+      "kind": "IOSCSILogicalUnitNub"
+    },
+    {
+      "name": "IOSCSIPeripheralDeviceType00",
+      "entry_id": 4294969788,
+      "kind": "IOSCSIPeripheralDeviceType00"
+    },
+    {
+      "name": "IOBlockStorageServices",
+      "entry_id": 4294969791,
+      "kind": "IOBlockStorageServices"
+    },
+    {
+      "name": "IOBlockStorageDriver",
+      "entry_id": 4294969792,
+      "kind": "IOBlockStorageDriver"
+    },
+    {
+      "name": "PRO-G1 Avolusion Media",
+      "entry_id": 4294969822,
+      "kind": "IOMedia"
+    }
+  ],
+  "hardware_cache": "uncontrolled",
+  "medium": "user-identified HDD; USB bridge does not expose SolidState/rotation metadata"
+}

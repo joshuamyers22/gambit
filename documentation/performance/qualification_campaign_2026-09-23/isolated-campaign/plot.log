@@ -1,0 +1,30 @@
+  × No solution found when resolving `--with` dependencies:
+  ╰─▶ Because the current Python version (3.10.20) does not satisfy
+      Python>=3.11 and matplotlib>=3.11.0rc1 depends on Python>=3.11, we can
+      conclude that matplotlib>=3.11.0rc1 cannot be used.
+      And because all of:
+          matplotlib<=3.9.0
+          matplotlib==3.10.0rc1
+       need to be downloaded from a registry and matplotlib==3.9.1 was yanked
+      (reason: The Windows wheels, under some conditions, caused segfaults
+      in unrelated user code.  Due to this we deleted the Windows wheels
+      to prevent these segfaults, however this caused greater disruption
+      as pip then began to try (and fail) to build 3.9.1 from the sdist on
+      Windows which impacted far more users.  Yanking the whole release is
+      the only tool available to eliminate these failures without changes to
+      on the user side.  The sdist, OSX wheel, and manylinux wheels are all
+      functional and there are no critical bugs in the release.   Downstream
+      packagers should not yank their builds of Matplotlib 3.9.1.  See
+      https://github.com/matplotlib/matplotlib/issues/28551 for details), we
+      can conclude that all of:
+          matplotlib<=3.9.1
+          matplotlib==3.10.0rc1
+          matplotlib>=3.11.0rc1
+       cannot be used.
+      And because all of:
+          matplotlib>=3.9.1.post1,<=3.9.4
+          matplotlib>=3.10.0,<=3.10.9
+       need to be downloaded from a registry and you require matplotlib, we
+      can conclude that your requirements are unsatisfiable.
+
+hint: Packages were unavailable because the network was disabled. When the network is disabled, registry packages may only be read from the cache.

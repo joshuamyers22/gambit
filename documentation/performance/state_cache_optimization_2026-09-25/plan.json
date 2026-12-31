@@ -1,0 +1,20 @@
+{
+  "hypothesis": "Keep processed count and previous receive time in locals across FIFO batch; retain exact validation and first-error semantics",
+  "maximum_source_variants": 3,
+  "first_checks": [
+    "optimized assembly",
+    "focused semantic tests",
+    "30 paired 2m dense control",
+    "30 paired 1m dense control",
+    "3 paired sparse-prefix pilot"
+  ],
+  "retention_checks": [
+    "30 paired full sparse",
+    "chunk controls",
+    "independent full-volume trace parity",
+    "sanitizers and make check"
+  ],
+  "retention": ">=10% affected execution improvement, paired 95% interval excludes zero; no unexplained >5% control p95 or peak RSS regression",
+  "qualification": false,
+  "baseline_native_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39"
+}

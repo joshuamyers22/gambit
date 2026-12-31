@@ -1,0 +1,28 @@
+diff --git a/src/gambit/contract_pnl.py b/src/gambit/contract_pnl.py
+index 8b7c531..c56f77c 100644
+--- a/src/gambit/contract_pnl.py
++++ b/src/gambit/contract_pnl.py
+@@ -5,6 +5,8 @@ from __future__ import annotations
+ import math
+ from collections.abc import Sequence
+ from dataclasses import dataclass
++from itertools import groupby
++from operator import attrgetter
+ from types import SimpleNamespace
+ from typing import Any, Callable, cast
+ 
+@@ -174,8 +176,12 @@ class ContractPNL:
+ 
+         self.new_trades_added = True
+ 
+-        for i, timestamp in enumerate(timestamps):
+-            t_trades = [trade for trade in trades if trade.timestamp == timestamp]
++        # Account supplies stable timestamp order. Compare adjacent timestamps
++        # once, retaining np.unique's common-unit keys: equal datetime64 scalars
++        # with different units can have different hashes.
++        timestamp_groups = groupby(trades, key=attrgetter("timestamp"))
++        for timestamp, (_, grouped_trades) in zip(timestamps, timestamp_groups, strict=True):
++            t_trades = list(grouped_trades)
+             open_qtys, open_prices, realized_chg = calculate_trade_pnl(
+                 self.open_qtys,
+                 self.open_prices,

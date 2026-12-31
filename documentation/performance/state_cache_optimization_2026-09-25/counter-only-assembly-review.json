@@ -1,0 +1,6 @@
+{
+  "counter_register": "x27; loaded before loop at 0x37ae8; member commits at 0x37ffc and 0x382dc",
+  "receive_time": "original member store/load per event",
+  "aggressor": "original predicate",
+  "source_review": "Counter local commits successfully completed prefix before poisoning on exception. Market passes member reference. Other state behavior unchanged."
+}

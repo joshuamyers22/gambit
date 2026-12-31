@@ -1,0 +1,59 @@
+--- baseline/binance_trade_replay.py
++++ candidate/binance_trade_replay.py
+@@ -122,14 +122,15 @@
+ 
+ 
+ def run(root, receipt_path, *, path="direct", decode_batch=65536, batch=4096,
+-        capacity=65536, timeout=600, pre_buffer=False, preparation="optimized"):
++        capacity=65536, timeout=600, pre_buffer=False, preparation="optimized",
++        decode_parallel=True):
+     import pyarrow as pa
+     import pyarrow.parquet as pq
+ 
+     if (path not in ("direct", "in_place") or not 0 < batch <= capacity <= 1048576 or
+             capacity < 2 or capacity & (capacity - 1) or not 0 < decode_batch <= 1048576 or
+             not 0 < timeout <= 3600 or type(pre_buffer) is not bool or
+-            preparation not in PREPARATIONS):
++            preparation not in PREPARATIONS or type(decode_parallel) is not bool):
+         raise ValueError("invalid replay bounds")
+     receipt_bytes = Path(receipt_path).read_bytes()
+     receipt = json.loads(receipt_bytes)
+@@ -187,7 +188,10 @@
+                 metadata.get(b"archive_sha256", b"").decode() != receipt["archive_sha256"] or
+                 parquet.metadata.num_rows != receipt["rows"]):
+             raise ValueError("Parquet metadata differs from source receipt")
+-        batches = iter(parquet.iter_batches(batch_size=decode_batch, columns=COLUMNS, use_threads=False))
++        # The CLI configures the Arrow pool once in its isolated worker. Library
++        # callers retain control of their process-wide Arrow pool configuration.
++        batches = iter(parquet.iter_batches(batch_size=decode_batch, columns=COLUMNS,
++                                           use_threads=decode_parallel))
+         stages["read_decode_seconds"] += time.perf_counter() - before
+         while True:
+             check()
+@@ -256,6 +260,7 @@
+                 source_sha256=digest, receipt_sha256=hashlib.sha256(receipt_bytes).hexdigest(),
+                 source_bytes=stat.st_size, controls=controls, path=path, decode_batch=decode_batch,
+                 batch=batch, capacity=capacity, pre_buffer=pre_buffer, preparation=preparation,
++                decode_parallel=decode_parallel, arrow_cpu_threads=pa.cpu_count(),
+                 wall_seconds=elapsed, cpu_seconds=cpu_seconds,
+                 records_per_second=count / elapsed, stages=stages, admission_waits=waits,
+                 peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss *
+@@ -276,10 +281,17 @@
+                         help="comparison only: restore Arrow compressed-column read-ahead")
+     parser.add_argument("--preparation", choices=PREPARATIONS, default="optimized",
+                         help="baseline, individual optimizations, or both (default)")
++    parser.add_argument("--decode-threads", type=int, choices=(1, 2, 4, 6), default=4,
++                        help="Arrow worker CPU pool limit; 1 restores serial column decode")
+     parser.add_argument("--output", type=Path, required=True)
+     args = parser.parse_args()
++    import pyarrow as pa
++
++    # This entry point owns a fresh benchmark process. Do not resize a caller's
++    # global Arrow pool inside run(). Serial mode also disables column threading.
++    pa.set_cpu_count(args.decode_threads)
+     result = run(args.root, args.receipt, path=args.path, pre_buffer=args.pre_buffer,
+-                 preparation=args.preparation)
++                 preparation=args.preparation, decode_parallel=args.decode_threads > 1)
+     args.output.write_text(json.dumps(result, indent=2) + "\n")
+     print(json.dumps(dict(status=result["status"], symbol=result["symbol"], path=result["path"],
+                           seconds=result["wall_seconds"], ticks_per_second=result["records_per_second"])))

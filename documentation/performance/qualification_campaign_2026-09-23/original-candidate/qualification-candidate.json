@@ -1,0 +1,13 @@
+{
+  "candidate": "/Users/jkm0607/Projects/gambit-lat09-acceptance-probes",
+  "candidate_commit": "bb069b8c93bccd7e83d867bae9e2a65a827dfc89",
+  "candidate_tree": "31a0c70bddeaa15bd79c91ee7335ab8fc2d8872c",
+  "artifacts": {
+    "src/gambit/_io.cpython-310-darwin.so": "10dbdbabd744bfe97aa4ae2570cef37872be82a920e8f12dd45777f23fd52676",
+    "src/gambit/_factor_cache.cpython-310-darwin.so": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39",
+    "src/gambit/_options.cpython-310-darwin.so": "1bba08d80852719ac330448311bc557789cef4a842efbb858ce63ebf96a85b0f",
+    "src/gambit/compute_pnl.cpython-310-darwin.so": "7d6f22a06cff3f633744bc21db55837bd8450ec8c35ce4a71db236d94722b51b"
+  },
+  "reviewer": "Joshua Myers",
+  "independent_review": "pending"
+}

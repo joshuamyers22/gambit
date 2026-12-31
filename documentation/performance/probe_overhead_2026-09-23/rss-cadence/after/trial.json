@@ -1,0 +1,175 @@
+{
+  "build_attested": false,
+  "build_manifest": null,
+  "conditions_after": {
+    "load_average": [
+      2.7265625,
+      2.802734375,
+      2.86279296875
+    ],
+    "observed_at": "2026-09-23T02:45:21.217128+00:00",
+    "power": "Now drawing from 'AC Power'",
+    "power_settings": "AC Power:\n Sleep On Power Button 1\n lowpowermode         0\n standby              0\n powernap             1\n ttyskeepawake        1\n womp                 1\n displaysleep         10\n networkoversleep     0\n sleep                1\n autorestart          0\n tcpkeepalive         1\n disksleep            10",
+    "thermal": "Error:Failed to get thermal warning level with error code 0xe00002bc\nError: Failed to get performance warning level with error code 0xe00002bc\nError: No CPU power status with error code 0xe00002bc"
+  },
+  "conditions_before": {
+    "load_average": [
+      2.1171875,
+      2.69384765625,
+      2.82568359375
+    ],
+    "observed_at": "2026-09-23T02:45:15.041755+00:00",
+    "power": "Now drawing from 'AC Power'",
+    "power_settings": "AC Power:\n Sleep On Power Button 1\n lowpowermode         0\n standby              0\n powernap             1\n ttyskeepawake        1\n womp                 1\n displaysleep         10\n networkoversleep     0\n sleep                1\n autorestart          0\n tcpkeepalive         1\n disksleep            10",
+    "thermal": "Error:Failed to get thermal warning level with error code 0xe00002bc\nError: Failed to get performance warning level with error code 0xe00002bc\nError: No CPU power status with error code 0xe00002bc"
+  },
+  "contract": "gambit-fifo-latency-v1",
+  "diagnostic": {
+    "instrumentation": "full",
+    "prefix_ticks": 100000000
+  },
+  "failure_reason": null,
+  "identity": {
+    "batch_metrics_sha256": "0877452b103b53fd0aa903060140641241f0e6724cd796823b9e0b12087dda84",
+    "contract_code_sha256": "008648954b623b1fea7e35d4d305b9947c229969f51a0f10ec2e577926492e40",
+    "dirty_state": "M benchmarks/controlled_replay.py\n M tests/test_controlled_replay.py",
+    "files": {
+      "setup.py": "7b6f0f9bc0af939b1f33ea315e2062513895f508976717671fe7804fd7c2fd58",
+      "src/gambit/cpp/factor_cache/top_of_book_backtest.cpp": "f105edf624b52419ce35d1951f3554842b9f0168eb83cbb0c857812f1eeaca37",
+      "src/gambit/tick_backtest.py": "016afcd6d041f15854422f239e2cf0325e6e48b1248ae3cb70dde1110a2a2d5d",
+      "uv.lock": "36d271e9ede8d8974079901a3748e09e3f4ae12e51ce935cba984834f8a40138"
+    },
+    "generator_sha256": "e572922f98383d72a5dc7cb7c11938cf17cf0e0f9ee496c308aa1387f7a528ba",
+    "host": {
+      "cpu": null,
+      "logical_cpus": 10,
+      "machine": "arm64",
+      "macos": "15.5",
+      "memory_bytes": 25769803776,
+      "numpy": "2.2.6",
+      "os_build": "24F74",
+      "python": "3.10.20",
+      "release": "24.5.0",
+      "system": "Darwin"
+    },
+    "input_reader_sha256": "81244a23a6d946cc6d7c64aae8580aa2418e0e133c758b3200cde0855e0a94af",
+    "native_extension_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39",
+    "revision": "8db690605fa35092be50083642f102caf93ccd40",
+    "runner_sha256": "b82a93d96bebc2a61d12b4f3f1864c8a74f150bc4feeabb275bfb852488e9374"
+  },
+  "input_mode": "legacy",
+  "limits": {
+    "batch": 5.0,
+    "cleanup": 2.0,
+    "harness": 120.0,
+    "progress": 30.0,
+    "rss": 536870912,
+    "setup": 10.0,
+    "stop_grace": 1.0,
+    "storage_total": 600.0
+  },
+  "measurement": {
+    "controls": {
+      "fill_count": 63031,
+      "input_sha256": "88c59bcd3cd1451b6b842cb86883698bdb164bca656ebd7b248e312e1217e9b2",
+      "order_count": 9376,
+      "result_sha256": "b4404800c3eac1ed1687eed062c360de95962d4c7eed210d1b1c6e65eb42307e"
+    },
+    "cpu_seconds": 5.828617,
+    "execution_seconds": 0.423265689,
+    "harness_seconds": 5.854865625,
+    "peak_rss_bytes": 121765888,
+    "persistence_seconds": 0.000341167
+  },
+  "reference_host_matches": false,
+  "schema": "gambit-controlled-replay-v1",
+  "session_evidence": null,
+  "session_id": "parent-profile",
+  "source": {
+    "cache_evidence": null,
+    "cache_state": "generated-chunks",
+    "kind": "synthetic",
+    "manifest_sha256": null
+  },
+  "status": "ok",
+  "supervisor": {
+    "build_attested": false,
+    "cleanup": null,
+    "complete": {
+      "at_ns": 1156923819710916,
+      "harness_before_exit_seconds": 5.832457291,
+      "peak_rss_bytes": 121683968,
+      "persistence_seconds": 0.000341167,
+      "phase": "complete",
+      "start_ns": 1156917987251875
+    },
+    "failure_reason": null,
+    "failure_summary": null,
+    "harness_seconds": 5.854865625,
+    "identity": {
+      "batch_metrics_sha256": "0877452b103b53fd0aa903060140641241f0e6724cd796823b9e0b12087dda84",
+      "contract_code_sha256": "008648954b623b1fea7e35d4d305b9947c229969f51a0f10ec2e577926492e40",
+      "dirty_state": "M benchmarks/controlled_replay.py\n M tests/test_controlled_replay.py",
+      "files": {
+        "setup.py": "7b6f0f9bc0af939b1f33ea315e2062513895f508976717671fe7804fd7c2fd58",
+        "src/gambit/cpp/factor_cache/top_of_book_backtest.cpp": "f105edf624b52419ce35d1951f3554842b9f0168eb83cbb0c857812f1eeaca37",
+        "src/gambit/tick_backtest.py": "016afcd6d041f15854422f239e2cf0325e6e48b1248ae3cb70dde1110a2a2d5d",
+        "uv.lock": "36d271e9ede8d8974079901a3748e09e3f4ae12e51ce935cba984834f8a40138"
+      },
+      "generator_sha256": "e572922f98383d72a5dc7cb7c11938cf17cf0e0f9ee496c308aa1387f7a528ba",
+      "host": {
+        "cpu": null,
+        "logical_cpus": 10,
+        "machine": "arm64",
+        "macos": "15.5",
+        "memory_bytes": 25769803776,
+        "numpy": "2.2.6",
+        "os_build": "24F74",
+        "python": "3.10.20",
+        "release": "24.5.0",
+        "system": "Darwin"
+      },
+      "input_reader_sha256": "81244a23a6d946cc6d7c64aae8580aa2418e0e133c758b3200cde0855e0a94af",
+      "native_extension_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39",
+      "revision": "8db690605fa35092be50083642f102caf93ccd40",
+      "runner_sha256": "b82a93d96bebc2a61d12b4f3f1864c8a74f150bc4feeabb275bfb852488e9374"
+    },
+    "peak_rss_bytes": 121765888,
+    "process_seconds": 6.138767334,
+    "python_startup_seconds": 0.184063667,
+    "returncode": 0,
+    "rss_poll_count": 301,
+    "rss_poll_interval_seconds": 0.02,
+    "setup_warmup_seconds": 0.283901709,
+    "shutdown": {
+      "cleanup_limit_seconds": 3.0,
+      "cleanup_seconds": 0.0,
+      "forced_kill": false,
+      "process_group_kill_sent": false,
+      "returncode": 0,
+      "status": "exited"
+    },
+    "status": "ok"
+  },
+  "trial_id": "/Users/jkm0607/Projects/gambit-evidence/lat09-probe-cadence-2026-09-22/after",
+  "variant": "candidate",
+  "workload": {
+    "aggregate_records_per_second": 10,
+    "chunk_size": 65521,
+    "configuration": {
+      "audit_capacity": 1000000,
+      "cash": 10000000000000,
+      "execution_model": "fifo",
+      "fee_ppm": 100,
+      "instruments": 8,
+      "latency_ns": 1000000,
+      "maximum_feed_age_ns": 1000000000,
+      "rebalance_events": 10000,
+      "target_lots": 100
+    },
+    "record_bytes": 88,
+    "scenario": "fifo-3y-sparse-v1",
+    "seed": 20260904,
+    "ticks": 946944000
+  }
+}

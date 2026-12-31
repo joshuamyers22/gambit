@@ -1,0 +1,350 @@
+START BTCUSDT-in_place-1-baseline
+{"status": "ok", "symbol": "BTCUSDT", "path": "in_place", "seconds": 6.267248167190701, "ticks_per_second": 10316788.529052768}
+
+START BTCUSDT-in_place-1-bounded
+{"status": "ok", "symbol": "BTCUSDT", "path": "in_place", "seconds": 6.408522665966302, "ticks_per_second": 10089357.15299536}
+
+START ETHUSDT-in_place-1-baseline
+{"status": "ok", "symbol": "ETHUSDT", "path": "in_place", "seconds": 10.410101916873828, "ticks_per_second": 9559917.644868355}
+
+START ETHUSDT-in_place-1-bounded
+{"status": "ok", "symbol": "ETHUSDT", "path": "in_place", "seconds": 9.908577250083908, "ticks_per_second": 10043794.834334793}
+
+START BTCUSDT-direct-1-baseline
+{"status": "ok", "symbol": "BTCUSDT", "path": "direct", "seconds": 5.010055084014311, "ticks_per_second": 12905621.378556345}
+
+START BTCUSDT-direct-1-bounded
+{"status": "ok", "symbol": "BTCUSDT", "path": "direct", "seconds": 5.155069625005126, "ticks_per_second": 12542580.159610493}
+
+START ETHUSDT-direct-1-baseline
+{"status": "ok", "symbol": "ETHUSDT", "path": "direct", "seconds": 8.197902916930616, "ticks_per_second": 12139655.471458213}
+
+START ETHUSDT-direct-1-bounded
+{"status": "ok", "symbol": "ETHUSDT", "path": "direct", "seconds": 7.887717708013952, "ticks_per_second": 12617048.515679965}
+
+START BTCUSDT-in_place-2-bounded
+{"status": "ok", "symbol": "BTCUSDT", "path": "in_place", "seconds": 6.360706999897957, "ticks_per_second": 10165202.390400516}
+
+START BTCUSDT-in_place-2-baseline
+{"status": "ok", "symbol": "BTCUSDT", "path": "in_place", "seconds": 6.533585625002161, "ticks_per_second": 9896231.213772241}
+
+START ETHUSDT-in_place-2-bounded
+{"status": "ok", "symbol": "ETHUSDT", "path": "in_place", "seconds": 10.404352250043303, "ticks_per_second": 9565200.659136258}
+
+START ETHUSDT-in_place-2-baseline
+{"status": "ok", "symbol": "ETHUSDT", "path": "in_place", "seconds": 10.339859541039914, "ticks_per_second": 9624861.595556159}
+
+START ETHUSDT-direct-2-bounded
+{"status": "ok", "symbol": "ETHUSDT", "path": "direct", "seconds": 8.020572875160724, "ticks_per_second": 12408055.951739697}
+
+START ETHUSDT-direct-2-baseline
+{"status": "ok", "symbol": "ETHUSDT", "path": "direct", "seconds": 8.117812416050583, "ticks_per_second": 12259425.556967672}
+
+START BTCUSDT-direct-2-bounded
+{"status": "ok", "symbol": "BTCUSDT", "path": "direct", "seconds": 5.106839332962409, "ticks_per_second": 12661035.48287916}
+
+START BTCUSDT-direct-2-baseline
+{"status": "ok", "symbol": "BTCUSDT", "path": "direct", "seconds": 5.234936791937798, "ticks_per_second": 12351223.437803118}
+
+START ETHUSDT-in_place-3-baseline
+{"status": "ok", "symbol": "ETHUSDT", "path": "in_place", "seconds": 10.136605083942413, "ticks_per_second": 9817854.811928213}
+
+START ETHUSDT-in_place-3-bounded
+{"status": "ok", "symbol": "ETHUSDT", "path": "in_place", "seconds": 10.438199084019288, "ticks_per_second": 9534184.603967082}
+
+START BTCUSDT-in_place-3-baseline
+{"status": "ok", "symbol": "BTCUSDT", "path": "in_place", "seconds": 6.37694904115051, "ticks_per_second": 10139311.696355443}
+
+START BTCUSDT-in_place-3-bounded
+{"status": "ok", "symbol": "BTCUSDT", "path": "in_place", "seconds": 6.5473963329568505, "ticks_per_second": 9875356.662699545}
+
+START ETHUSDT-direct-3-baseline
+{"status": "ok", "symbol": "ETHUSDT", "path": "direct", "seconds": 8.094146582996473, "ticks_per_second": 12295269.918766107}
+
+START ETHUSDT-direct-3-bounded
+{"status": "ok", "symbol": "ETHUSDT", "path": "direct", "seconds": 8.233180416980758, "ticks_per_second": 12087639.521993557}
+
+START BTCUSDT-direct-3-baseline
+{"status": "ok", "symbol": "BTCUSDT", "path": "direct", "seconds": 5.115656042005867, "ticks_per_second": 12639214.495477969}
+
+START BTCUSDT-direct-3-bounded
+{"status": "ok", "symbol": "BTCUSDT", "path": "direct", "seconds": 5.243176624877378, "ticks_per_second": 12331813.064091112}
+
+START BTCUSDT-in_place-4-bounded
+{"status": "ok", "symbol": "BTCUSDT", "path": "in_place", "seconds": 6.365147333126515, "ticks_per_second": 10158111.134913905}
+
+START BTCUSDT-in_place-4-baseline
+{"status": "ok", "symbol": "BTCUSDT", "path": "in_place", "seconds": 6.565385875059292, "ticks_per_second": 9848297.606637795}
+
+START BTCUSDT-direct-4-bounded
+{"status": "ok", "symbol": "BTCUSDT", "path": "direct", "seconds": 5.306525208055973, "ticks_per_second": 12184597.54074874}
+
+START BTCUSDT-direct-4-baseline
+{"status": "ok", "symbol": "BTCUSDT", "path": "direct", "seconds": 5.175854792119935, "ticks_per_second": 12492211.740259685}
+
+START ETHUSDT-direct-4-bounded
+{"status": "ok", "symbol": "ETHUSDT", "path": "direct", "seconds": 8.082290250109509, "ticks_per_second": 12313306.491146069}
+
+START ETHUSDT-direct-4-baseline
+{"status": "ok", "symbol": "ETHUSDT", "path": "direct", "seconds": 8.105918040964752, "ticks_per_second": 12277414.661369476}
+
+START ETHUSDT-in_place-4-bounded
+{"status": "ok", "symbol": "ETHUSDT", "path": "in_place", "seconds": 10.835676999995485, "ticks_per_second": 9184448.465937244}
+
+START ETHUSDT-in_place-4-baseline
+{"status": "ok", "symbol": "ETHUSDT", "path": "in_place", "seconds": 10.197852708864957, "ticks_per_second": 9758889.429094015}
+
+START ETHUSDT-in_place-5-baseline
+{"status": "ok", "symbol": "ETHUSDT", "path": "in_place", "seconds": 10.209440874867141, "ticks_per_second": 9747812.658868557}
+
+START ETHUSDT-in_place-5-bounded
+{"status": "ok", "symbol": "ETHUSDT", "path": "in_place", "seconds": 10.62890633288771, "ticks_per_second": 9363119.20371981}
+
+START ETHUSDT-direct-5-baseline
+{"status": "ok", "symbol": "ETHUSDT", "path": "direct", "seconds": 8.169996000127867, "ticks_per_second": 12181121.87551162}
+
+START ETHUSDT-direct-5-bounded
+{"status": "ok", "symbol": "ETHUSDT", "path": "direct", "seconds": 7.992083790944889, "ticks_per_second": 12452286.487881524}
+
+START BTCUSDT-direct-5-baseline
+{"status": "ok", "symbol": "BTCUSDT", "path": "direct", "seconds": 5.208341958001256, "ticks_per_second": 12414291.25072521}
+
+START BTCUSDT-direct-5-bounded
+{"status": "ok", "symbol": "BTCUSDT", "path": "direct", "seconds": 5.393439458915964, "ticks_per_second": 11988245.069315322}
+
+START BTCUSDT-in_place-5-baseline
+{"status": "ok", "symbol": "BTCUSDT", "path": "in_place", "seconds": 6.606400666059926, "ticks_per_second": 9787156.012528395}
+
+START BTCUSDT-in_place-5-bounded
+{"status": "ok", "symbol": "BTCUSDT", "path": "in_place", "seconds": 6.59199916687794, "ticks_per_second": 9808537.950805422}
+
+START ETHUSDT-direct-6-bounded
+{"status": "ok", "symbol": "ETHUSDT", "path": "direct", "seconds": 8.167172416113317, "ticks_per_second": 12185333.176468011}
+
+START ETHUSDT-direct-6-baseline
+{"status": "ok", "symbol": "ETHUSDT", "path": "direct", "seconds": 8.283504541032016, "ticks_per_second": 12014204.435699042}
+
+START BTCUSDT-direct-6-bounded
+{"status": "ok", "symbol": "BTCUSDT", "path": "direct", "seconds": 5.1751196251716465, "ticks_per_second": 12493986.358403347}
+
+START BTCUSDT-direct-6-baseline
+{"status": "ok", "symbol": "BTCUSDT", "path": "direct", "seconds": 5.290469250176102, "ticks_per_second": 12221576.374883525}
+
+START ETHUSDT-in_place-6-bounded
+{"status": "ok", "symbol": "ETHUSDT", "path": "in_place", "seconds": 10.214275500038639, "ticks_per_second": 9743198.820085041}
+
+START ETHUSDT-in_place-6-baseline
+{"status": "ok", "symbol": "ETHUSDT", "path": "in_place", "seconds": 10.581502708839253, "ticks_per_second": 9405064.643310657}
+
+START BTCUSDT-in_place-6-bounded
+{"status": "ok", "symbol": "BTCUSDT", "path": "in_place", "seconds": 6.4378204580862075, "ticks_per_second": 10043441.630744245}
+
+START BTCUSDT-in_place-6-baseline
+{"status": "ok", "symbol": "BTCUSDT", "path": "in_place", "seconds": 6.63406024989672, "ticks_per_second": 9746350.133164166}
+
+[
+  {
+    "symbol": "BTCUSDT",
+    "path": "direct",
+    "median_paired_wall_effect_percent": 2.508683245262755,
+    "median_paired_rss_reduction_percent": 55.053331053870394,
+    "wall_effect_percent": [
+      2.894469992026938,
+      -2.4469724099184798,
+      2.4927513074454177,
+      2.5246151830800923,
+      3.5538661325866583,
+      -2.1803288054384917
+    ],
+    "rss_reduction_percent": [
+      54.47885756676558,
+      55.69995369655811,
+      55.4202719406675,
+      54.49014884812551,
+      55.51331973545955,
+      54.686390167073284
+    ],
+    "modes": {
+      "baseline": {
+        "wall_median": 5.192098375060596,
+        "wall_min": 5.010055084014311,
+        "wall_max": 5.290469250176102,
+        "rss_median_mib": 505.7890625,
+        "rss_max_mib": 506.171875,
+        "stages_median": {
+          "read_decode_seconds": 2.8203259699512273,
+          "normalize_validate_seconds": 2.0479792511323467,
+          "submit_or_native_seconds": 0.3233050242997706,
+          "drain_seconds": 1.535448245704174e-05
+        }
+      },
+      "bounded": {
+        "wall_median": 5.209148125024512,
+        "wall_min": 5.106839332962409,
+        "wall_max": 5.393439458915964,
+        "rss_median_mib": 227.3359375,
+        "rss_max_mib": 230.265625,
+        "stages_median": {
+          "read_decode_seconds": 2.821502172271721,
+          "normalize_validate_seconds": 2.065445694839582,
+          "submit_or_native_seconds": 0.32962140010204166,
+          "drain_seconds": 1.5854020603001118e-05
+        }
+      }
+    },
+    "screen_pass": true
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "in_place",
+    "median_paired_wall_effect_percent": -1.4319961751747712,
+    "median_paired_rss_reduction_percent": 52.45549220472729,
+    "wall_effect_percent": [
+      2.2541711291277577,
+      -2.6459992265601695,
+      2.672865828258031,
+      -3.0499127658809244,
+      -0.21799312378937286,
+      -2.958064660530746
+    ],
+    "rss_reduction_percent": [
+      52.17455708953014,
+      52.73746605542091,
+      52.79144448045252,
+      52.41393600331528,
+      51.82321099280234,
+      52.497048406139314
+    ],
+    "modes": {
+      "baseline": {
+        "wall_median": 6.549485750030726,
+        "wall_min": 6.267248167190701,
+        "wall_max": 6.63406024989672,
+        "rss_median_mib": 528.6171875,
+        "rss_max_mib": 535.109375,
+        "stages_median": {
+          "read_decode_seconds": 2.780625793035142,
+          "normalize_validate_seconds": 2.087955418624915,
+          "submit_or_native_seconds": 1.6394464496988803,
+          "drain_seconds": 4.256295505911112e-05
+        }
+      },
+      "bounded": {
+        "wall_median": 6.423171562026255,
+        "wall_min": 6.360706999897957,
+        "wall_max": 6.59199916687794,
+        "rss_median_mib": 251.8515625,
+        "rss_max_mib": 253.09375,
+        "stages_median": {
+          "read_decode_seconds": 2.7534365692408755,
+          "normalize_validate_seconds": 2.0670268568210304,
+          "submit_or_native_seconds": 1.6151832730975002,
+          "drain_seconds": 4.6625034883618355e-05
+        }
+      }
+    },
+    "screen_pass": true
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "direct",
+    "median_paired_wall_effect_percent": -1.3011184728074887,
+    "median_paired_rss_reduction_percent": 62.50611242771923,
+    "wall_effect_percent": [
+      -3.783714104201674,
+      -1.1978540018687367,
+      1.7177083780068436,
+      -0.2914881539122005,
+      -2.177629085500077,
+      -1.4043829437462407
+    ],
+    "rss_reduction_percent": [
+      63.04549908298369,
+      63.220025955875016,
+      62.01148267526189,
+      62.01913393756294,
+      62.06175173282924,
+      62.95047312260922
+    ],
+    "modes": {
+      "baseline": {
+        "wall_median": 8.143904208089225,
+        "wall_min": 8.094146582996473,
+        "wall_max": 8.283504541032016,
+        "rss_median_mib": 620.75,
+        "rss_max_mib": 626.0625,
+        "stages_median": {
+          "read_decode_seconds": 4.354491657926701,
+          "normalize_validate_seconds": 3.271979107405059,
+          "submit_or_native_seconds": 0.5080182472011074,
+          "drain_seconds": 1.741643063724041e-05
+        }
+      },
+      "bounded": {
+        "wall_median": 8.051431562635116,
+        "wall_min": 7.887717708013952,
+        "wall_max": 8.233180416980758,
+        "rss_median_mib": 232.7265625,
+        "rss_max_mib": 235.71875,
+        "stages_median": {
+          "read_decode_seconds": 4.307066959678195,
+          "normalize_validate_seconds": 3.2411522035254166,
+          "submit_or_native_seconds": 0.5024336738279089,
+          "drain_seconds": 1.847941894084215e-05
+        }
+      }
+    },
+    "screen_pass": true
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "in_place",
+    "median_paired_wall_effect_percent": 1.7995125041319837,
+    "median_paired_rss_reduction_percent": 59.00694232591217,
+    "wall_effect_percent": [
+      -4.8176729756794545,
+      0.6237290627344683,
+      2.975295945529499,
+      6.254496013421229,
+      4.108603626405993,
+      -3.4704636846508707
+    ],
+    "rss_reduction_percent": [
+      61.62957392305704,
+      58.755402321177094,
+      58.34301481266338,
+      59.215177090095935,
+      58.798707561728406,
+      60.680217631957035
+    ],
+    "modes": {
+      "baseline": {
+        "wall_median": 10.274650207953528,
+        "wall_min": 10.136605083942413,
+        "wall_max": 10.581502708839253,
+        "rss_median_mib": 648.9140625,
+        "rss_max_mib": 664.859375,
+        "stages_median": {
+          "read_decode_seconds": 4.306580982287414,
+          "normalize_validate_seconds": 3.334395615151152,
+          "submit_or_native_seconds": 2.6376956989988685,
+          "drain_seconds": 4.44585457444191e-05
+        }
+      },
+      "bounded": {
+        "wall_median": 10.421275667031296,
+        "wall_min": 9.908577250083908,
+        "wall_max": 10.835676999995485,
+        "rss_median_mib": 265.2265625,
+        "rss_max_mib": 268.921875,
+        "stages_median": {
+          "read_decode_seconds": 4.337974816677161,
+          "normalize_validate_seconds": 3.3765983949415386,
+          "submit_or_native_seconds": 2.7277131135342643,
+          "drain_seconds": 4.0583545342087746e-05
+        }
+      }
+    },
+    "screen_pass": true
+  }
+]

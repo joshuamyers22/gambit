@@ -1,0 +1,149 @@
+{
+  "started": 1790048436.318263,
+  "source_root": "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08",
+  "trials": [
+    {
+      "name": "BTCUSDT-direct-1",
+      "exit_code": 0,
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "/Users/jkm0607/Projects/gambit/benchmarks/binance_trade_replay.py",
+        "--root",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08",
+        "--receipt",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08/receipts/BTCUSDT-2025-09.json",
+        "--path",
+        "direct",
+        "--output",
+        "/Users/jkm0607/Projects/gambit-evidence/binance-speed-2026-09-21/BTCUSDT-direct-1.json"
+      ],
+      "worker_wall_seconds": 6.452996250009164
+    },
+    {
+      "name": "BTCUSDT-in_place-1",
+      "exit_code": 0,
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "/Users/jkm0607/Projects/gambit/benchmarks/binance_trade_replay.py",
+        "--root",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08",
+        "--receipt",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08/receipts/BTCUSDT-2025-09.json",
+        "--path",
+        "in_place",
+        "--output",
+        "/Users/jkm0607/Projects/gambit-evidence/binance-speed-2026-09-21/BTCUSDT-in_place-1.json"
+      ],
+      "worker_wall_seconds": 7.347209834028035
+    },
+    {
+      "name": "ETHUSDT-direct-1",
+      "exit_code": 0,
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "/Users/jkm0607/Projects/gambit/benchmarks/binance_trade_replay.py",
+        "--root",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08",
+        "--receipt",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08/receipts/ETHUSDT-2025-09.json",
+        "--path",
+        "direct",
+        "--output",
+        "/Users/jkm0607/Projects/gambit-evidence/binance-speed-2026-09-21/ETHUSDT-direct-1.json"
+      ],
+      "worker_wall_seconds": 10.090251332847401
+    },
+    {
+      "name": "ETHUSDT-in_place-1",
+      "exit_code": 0,
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "/Users/jkm0607/Projects/gambit/benchmarks/binance_trade_replay.py",
+        "--root",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08",
+        "--receipt",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08/receipts/ETHUSDT-2025-09.json",
+        "--path",
+        "in_place",
+        "--output",
+        "/Users/jkm0607/Projects/gambit-evidence/binance-speed-2026-09-21/ETHUSDT-in_place-1.json"
+      ],
+      "worker_wall_seconds": 10.433142625028268
+    },
+    {
+      "name": "BTCUSDT-in_place-2",
+      "exit_code": 0,
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "/Users/jkm0607/Projects/gambit/benchmarks/binance_trade_replay.py",
+        "--root",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08",
+        "--receipt",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08/receipts/BTCUSDT-2025-09.json",
+        "--path",
+        "in_place",
+        "--output",
+        "/Users/jkm0607/Projects/gambit-evidence/binance-speed-2026-09-21/BTCUSDT-in_place-2.json"
+      ],
+      "worker_wall_seconds": 7.189556458964944
+    },
+    {
+      "name": "BTCUSDT-direct-2",
+      "exit_code": 0,
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "/Users/jkm0607/Projects/gambit/benchmarks/binance_trade_replay.py",
+        "--root",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08",
+        "--receipt",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08/receipts/BTCUSDT-2025-09.json",
+        "--path",
+        "direct",
+        "--output",
+        "/Users/jkm0607/Projects/gambit-evidence/binance-speed-2026-09-21/BTCUSDT-direct-2.json"
+      ],
+      "worker_wall_seconds": 5.598692541010678
+    },
+    {
+      "name": "ETHUSDT-in_place-2",
+      "exit_code": 0,
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "/Users/jkm0607/Projects/gambit/benchmarks/binance_trade_replay.py",
+        "--root",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08",
+        "--receipt",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08/receipts/ETHUSDT-2025-09.json",
+        "--path",
+        "in_place",
+        "--output",
+        "/Users/jkm0607/Projects/gambit-evidence/binance-speed-2026-09-21/ETHUSDT-in_place-2.json"
+      ],
+      "worker_wall_seconds": 10.525277917040512
+    },
+    {
+      "name": "ETHUSDT-direct-2",
+      "exit_code": 0,
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "/Users/jkm0607/Projects/gambit/benchmarks/binance_trade_replay.py",
+        "--root",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08",
+        "--receipt",
+        "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08/receipts/ETHUSDT-2025-09.json",
+        "--path",
+        "direct",
+        "--output",
+        "/Users/jkm0607/Projects/gambit-evidence/binance-speed-2026-09-21/ETHUSDT-direct-2.json"
+      ],
+      "worker_wall_seconds": 8.506287165917456
+    }
+  ],
+  "runner_sha256": "0c2d7bcca6f81177c5c32999ed74cb883507c9908017ca29d565e95da098cd57",
+  "scope": "Exploratory real-trade factor throughput; not FIFO promotion",
+  "outer_timeout_seconds": 900,
+  "order": "direct/ring then ring/direct per symbol",
+  "cache": "Every worker verifies SHA256 before timing; no cold-cache claim",
+  "full_volume_native_direct_ring_parity": "exact for both symbols across all four trials",
+  "finished": 1790048502.46683
+}

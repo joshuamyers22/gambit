@@ -1,0 +1,344 @@
+{
+  "disposition": "reject both variants; original native retained",
+  "limitations": "Unreserved development screens; empirical tails and RSS are not causal or qualified estimates.",
+  "native_extension_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39",
+  "native_source_sha256": "f105edf624b52419ce35d1951f3554842b9f0168eb83cbb0c857812f1eeaca37",
+  "not_run": [
+    "sparse screens",
+    "chunk controls",
+    "full-volume independent trace oracle",
+    "full-extension ASan/UBSan",
+    "candidate release CI",
+    "full repository suite"
+  ],
+  "performance_qualification": false,
+  "reason": "Neither candidate shows the required 10% affected dense execution improvement; both primary intervals include zero.",
+  "results": {
+    "builtin/1m": {
+      "comparison": {
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260920,
+        "comparisons": {
+          "execution_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.0023245030000000003,
+              "maximum": 0.011159043,
+              "p50": 0.00883454,
+              "p95": 0.010820207,
+              "p99": 0.011159043,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.0016947939999999995,
+              "maximum": 0.010553124,
+              "p50": 0.008858330000000001,
+              "p95": 0.010225499999999998,
+              "p99": 0.010553124,
+              "p99_9": null
+            },
+            "p95_ratio": 0.9450373731297376
+          },
+          "harness_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.026292707999999998,
+              "maximum": 0.334595208,
+              "p50": 0.3083025,
+              "p95": 0.332897042,
+              "p99": 0.334595208,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.03287774999999998,
+              "maximum": 0.340139292,
+              "p50": 0.307261542,
+              "p95": 0.339772792,
+              "p99": 0.340139292,
+              "p99_9": null
+            },
+            "p95_ratio": 1.0206542838551267
+          },
+          "peak_rss_bytes": {
+            "baseline": {
+              "count": 30,
+              "jitter": 24920064,
+              "maximum": 123469824,
+              "p50": 98549760,
+              "p95": 113623040,
+              "p99": 123469824,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 38551552,
+              "maximum": 137052160,
+              "p50": 98500608,
+              "p95": 126402560,
+              "p99": 137052160,
+              "p99_9": null
+            },
+            "p95_ratio": 1.1124729632299928
+          }
+        },
+        "interpretation": "screening only; requires session, instrumentation and correctness review",
+        "median_execution_reduction": -0.00788707377354847,
+        "paired_bootstrap_95_interval": [
+          -0.025512865394933804,
+          0.01249123235938887
+        ],
+        "status": "no_retention_signal"
+      },
+      "maximum_rss_ratio": 1.1100053078556262,
+      "paired_controls_and_identities_matched": true,
+      "trials": 60
+    },
+    "builtin/2m": {
+      "comparison": {
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260920,
+        "comparisons": {
+          "execution_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.004691875999999998,
+              "maximum": 0.02252104,
+              "p50": 0.017829164,
+              "p95": 0.021555581999999997,
+              "p99": 0.02252104,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.005322088999999995,
+              "maximum": 0.023085586999999998,
+              "p50": 0.017763498000000003,
+              "p95": 0.022522751,
+              "p99": 0.023085586999999998,
+              "p99_9": null
+            },
+            "p95_ratio": 1.044868609903458
+          },
+          "harness_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.05726324999999999,
+              "maximum": 0.641297,
+              "p50": 0.58403375,
+              "p95": 0.63975,
+              "p99": 0.641297,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.07913333299999992,
+              "maximum": 0.65204725,
+              "p50": 0.572913917,
+              "p95": 0.64362825,
+              "p99": 0.65204725,
+              "p99_9": null
+            },
+            "p95_ratio": 1.0060621336459554
+          },
+          "peak_rss_bytes": {
+            "baseline": {
+              "count": 30,
+              "jitter": 35061760,
+              "maximum": 154451968,
+              "p50": 119390208,
+              "p95": 142786560,
+              "p99": 154451968,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 29212672,
+              "maximum": 148865024,
+              "p50": 119652352,
+              "p95": 141819904,
+              "p99": 148865024,
+              "p99_9": null
+            },
+            "p95_ratio": 0.9932300631095812
+          }
+        },
+        "interpretation": "screening only; requires session, instrumentation and correctness review",
+        "median_execution_reduction": -0.011862563769502787,
+        "paired_bootstrap_95_interval": [
+          -0.029100414281900133,
+          0.013040666103680543
+        ],
+        "status": "no_retention_signal"
+      },
+      "maximum_rss_ratio": 0.9638273045507585,
+      "paired_controls_and_identities_matched": true,
+      "trials": 60
+    },
+    "small-operands/1m": {
+      "comparison": {
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260920,
+        "comparisons": {
+          "execution_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.0023633330000000004,
+              "maximum": 0.011046083,
+              "p50": 0.00868275,
+              "p95": 0.010202250999999999,
+              "p99": 0.011046083,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.0022798750000000007,
+              "maximum": 0.010933541,
+              "p50": 0.008653665999999999,
+              "p95": 0.010799542,
+              "p99": 0.010933541,
+              "p99_9": null
+            },
+            "p95_ratio": 1.0585450210938745
+          },
+          "harness_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.047162625000000014,
+              "maximum": 0.3509815,
+              "p50": 0.303818875,
+              "p95": 0.342738458,
+              "p99": 0.3509815,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.04810866600000002,
+              "maximum": 0.354955625,
+              "p50": 0.306846959,
+              "p95": 0.348665333,
+              "p99": 0.354955625,
+              "p99_9": null
+            },
+            "p95_ratio": 1.0172927048647689
+          },
+          "peak_rss_bytes": {
+            "baseline": {
+              "count": 30,
+              "jitter": 14778368,
+              "maximum": 113197056,
+              "p50": 98418688,
+              "p95": 110280704,
+              "p99": 113197056,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 26722304,
+              "maximum": 125419520,
+              "p50": 98697216,
+              "p95": 114163712,
+              "p99": 125419520,
+              "p99_9": null
+            },
+            "p95_ratio": 1.035210221363839
+          }
+        },
+        "interpretation": "screening only; requires session, instrumentation and correctness review",
+        "median_execution_reduction": 0.0024259805244228883,
+        "paired_bootstrap_95_interval": [
+          -0.015499435445943677,
+          0.015604928265775642
+        ],
+        "status": "no_retention_signal"
+      },
+      "maximum_rss_ratio": 1.1079751049355913,
+      "paired_controls_and_identities_matched": true,
+      "trials": 60
+    },
+    "small-operands/2m": {
+      "comparison": {
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260920,
+        "comparisons": {
+          "execution_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.004453417000000001,
+              "maximum": 0.022284668,
+              "p50": 0.017831251,
+              "p95": 0.021192,
+              "p99": 0.022284668,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.004723454999999998,
+              "maximum": 0.022478330999999997,
+              "p50": 0.017754876,
+              "p95": 0.021142877,
+              "p99": 0.022478330999999997,
+              "p99_9": null
+            },
+            "p95_ratio": 0.9976820026425067
+          },
+          "harness_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.052494583000000095,
+              "maximum": 0.628728083,
+              "p50": 0.5762335,
+              "p95": 0.618255167,
+              "p99": 0.628728083,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.05850454199999999,
+              "maximum": 0.643942042,
+              "p50": 0.5854375,
+              "p95": 0.641594334,
+              "p99": 0.643942042,
+              "p99_9": null
+            },
+            "p95_ratio": 1.0377500557144554
+          },
+          "peak_rss_bytes": {
+            "baseline": {
+              "count": 30,
+              "jitter": 26820608,
+              "maximum": 147259392,
+              "p50": 120438784,
+              "p95": 146079744,
+              "p99": 147259392,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 25559040,
+              "maximum": 144965632,
+              "p50": 119406592,
+              "p95": 141066240,
+              "p99": 144965632,
+              "p99_9": null
+            },
+            "p95_ratio": 0.9656796769851952
+          }
+        },
+        "interpretation": "screening only; requires session, instrumentation and correctness review",
+        "median_execution_reduction": 0.00574619292989309,
+        "paired_bootstrap_95_interval": [
+          -0.0164101738583442,
+          0.01913943616612518
+        ],
+        "status": "no_retention_signal"
+      },
+      "maximum_rss_ratio": 0.9844236760124611,
+      "paired_controls_and_identities_matched": true,
+      "trials": 60
+    }
+  },
+  "source_variants": 2,
+  "total_trials": 240
+}

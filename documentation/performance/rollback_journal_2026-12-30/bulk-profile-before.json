@@ -1,0 +1,229 @@
+{
+  "variant": "before",
+  "mode": "bulk-profile",
+  "n": 1024,
+  "pair": 0,
+  "sources": {
+    "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+    "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+    "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+  },
+  "runs": [
+    {
+      "seconds": 0.04922858311329037,
+      "cpu_seconds": 0.049231,
+      "admission_high_water_rss_bytes": 75284480,
+      "frames": {
+        "trades": "21d7a8e68a1c43c24c9597a73aee5b4a2053e75ea8b83d501f1ce9a79f42fb4f",
+        "contract_pnl": "0d617770517608864023b35bb336aae52302505d0f901bbe813fe491587fd2bf",
+        "detailed_pnl": "f8da12991bcf11a967f88b2731230b00e58531c5440500ecc1a2e881cf4fe463",
+        "account_pnl": "e6a480b214e10e99353617a075c8cf8cce961ca6b8aa4c82fbbd57f48c7427eb"
+      },
+      "total_trades": 1152,
+      "equity": 1000000.0
+    }
+  ],
+  "profile": [
+    {
+      "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/account_before.py",
+      "line": 211,
+      "function": "add_trades",
+      "calls": 1,
+      "self_seconds": 0.0019020870000000002,
+      "cumulative_seconds": 0.049221583000000006
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_before.py",
+      "line": 155,
+      "function": "_add_trades",
+      "calls": 1,
+      "self_seconds": 0.004863361,
+      "cumulative_seconds": 0.028030708
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_before.py",
+      "line": 249,
+      "function": "calc_net_pnl",
+      "calls": 1024,
+      "self_seconds": 0.002567307,
+      "cumulative_seconds": 0.014589476
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.sorted>",
+      "calls": 4,
+      "self_seconds": 0.000602767,
+      "cumulative_seconds": 0.011936708
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/account_before.py",
+      "line": 227,
+      "function": "<genexpr>",
+      "calls": 1025,
+      "self_seconds": 0.000105239,
+      "cumulative_seconds": 0.011308606
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/src/gambit/execution_snapshots.py",
+      "line": 17,
+      "function": "snapshot_trade",
+      "calls": 1024,
+      "self_seconds": 0.000370962,
+      "cumulative_seconds": 0.011203367
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_before.py",
+      "line": 53,
+      "function": "find_index_before",
+      "calls": 2048,
+      "self_seconds": 0.0012107700000000001,
+      "cumulative_seconds": 0.00782999
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+      "line": 128,
+      "function": "deepcopy",
+      "calls": 4096,
+      "self_seconds": 0.0029154470000000003,
+      "cumulative_seconds": 0.006783568
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sortedlist.py",
+      "line": 1166,
+      "function": "bisect_left",
+      "calls": 2048,
+      "self_seconds": 0.000591161,
+      "cumulative_seconds": 0.005795256
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/src/gambit/execution_snapshots.py",
+      "line": 10,
+      "function": "snapshot_order",
+      "calls": 1024,
+      "self_seconds": 0.000270022,
+      "cumulative_seconds": 0.005448416
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+      "line": 259,
+      "function": "_reconstruct",
+      "calls": 4096,
+      "self_seconds": 0.0018642250000000002,
+      "cumulative_seconds": 0.005167769
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _bisect.bisect_left>",
+      "calls": 3072,
+      "self_seconds": 0.005097047,
+      "cumulative_seconds": 0.005097047
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/src/gambit/boundaries.py",
+      "line": 87,
+      "function": "timestamp_index",
+      "calls": 2048,
+      "self_seconds": 0.00201766,
+      "cumulative_seconds": 0.004013266000000001
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+      "line": 66,
+      "function": "copy",
+      "calls": 2048,
+      "self_seconds": 0.0014373130000000002,
+      "cumulative_seconds": 0.003778815
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sorteddict.py",
+      "line": 280,
+      "function": "__setitem__",
+      "calls": 2048,
+      "self_seconds": 0.0007717980000000001,
+      "cumulative_seconds": 0.0034121240000000003
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/src/gambit/boundaries.py",
+      "line": 27,
+      "function": "checked_fsum",
+      "calls": 6656,
+      "self_seconds": 0.001117993,
+      "cumulative_seconds": 0.0030782450000000003
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+      "line": 703,
+      "function": "_validated_trade_numbers",
+      "calls": 1024,
+      "self_seconds": 0.00032595400000000004,
+      "cumulative_seconds": 0.0030435740000000003
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sortedlist.py",
+      "line": 253,
+      "function": "add",
+      "calls": 2048,
+      "self_seconds": 0.0009011920000000001,
+      "cumulative_seconds": 0.002640326
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py",
+      "line": 1447,
+      "function": "searchsorted",
+      "calls": 2048,
+      "self_seconds": 0.00036062,
+      "cumulative_seconds": 0.0018227240000000002
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+      "line": 416,
+      "function": "_finite_real",
+      "calls": 3072,
+      "self_seconds": 0.001325949,
+      "cumulative_seconds": 0.001482947
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py",
+      "line": 51,
+      "function": "_wrapfunc",
+      "calls": 2048,
+      "self_seconds": 0.000447382,
+      "cumulative_seconds": 0.001462104
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+      "line": 759,
+      "function": "_validate_trade_references",
+      "calls": 1024,
+      "self_seconds": 0.001375411,
+      "cumulative_seconds": 0.001455343
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+      "line": 392,
+      "function": "_whole_quantity",
+      "calls": 1024,
+      "self_seconds": 0.000648676,
+      "cumulative_seconds": 0.0012346730000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _bisect.bisect_right>",
+      "calls": 2048,
+      "self_seconds": 0.00120017,
+      "cumulative_seconds": 0.00120017
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/src/gambit/boundaries.py",
+      "line": 16,
+      "function": "checked_finite_float",
+      "calls": 8704,
+      "self_seconds": 0.0009797410000000001,
+      "cumulative_seconds": 0.001183673
+    }
+  ],
+  "worker_peak_rss_bytes": 99876864
+}

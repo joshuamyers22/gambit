@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "batch_metrics_sha256": "0877452b103b53fd0aa903060140641241f0e6724cd796823b9e0b12087dda84",
+    "contract_code_sha256": "e1eda31ce7d5f81a417e759ea638c33ee831588d2f9a3d510fe5ac458d99be7f",
+    "dirty_state": "",
+    "files": {
+      "setup.py": "7b6f0f9bc0af939b1f33ea315e2062513895f508976717671fe7804fd7c2fd58",
+      "src/gambit/cpp/factor_cache/top_of_book_backtest.cpp": "f105edf624b52419ce35d1951f3554842b9f0168eb83cbb0c857812f1eeaca37",
+      "src/gambit/tick_backtest.py": "016afcd6d041f15854422f239e2cf0325e6e48b1248ae3cb70dde1110a2a2d5d",
+      "uv.lock": "36d271e9ede8d8974079901a3748e09e3f4ae12e51ce935cba984834f8a40138"
+    },
+    "generator_sha256": "e572922f98383d72a5dc7cb7c11938cf17cf0e0f9ee496c308aa1387f7a528ba",
+    "host": {
+      "cpu": "Apple M4",
+      "logical_cpus": 10,
+      "machine": "arm64",
+      "macos": "15.5",
+      "memory_bytes": 25769803776,
+      "numpy": "2.2.6",
+      "os_build": "24F74",
+      "python": "3.10.20",
+      "release": "24.5.0",
+      "system": "Darwin"
+    },
+    "input_reader_sha256": "81244a23a6d946cc6d7c64aae8580aa2418e0e133c758b3200cde0855e0a94af",
+    "native_extension_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39",
+    "revision": "bb069b8c93bccd7e83d867bae9e2a65a827dfc89",
+    "runner_sha256": "1ed741d4c0dca20ae1768653b6af17a9ee6bf627d0bd99972ef032d2fb0d5536"
+  },
+  "purpose": "acceptance-profile correctness and safety validation; not the 200-trial qualification campaign",
+  "scenarios": [
+    "fifo-3y-sparse-v1",
+    "fifo-1m-dense-v1",
+    "fifo-2m-dense-v1"
+  ],
+  "thresholds_unchanged": true
+}

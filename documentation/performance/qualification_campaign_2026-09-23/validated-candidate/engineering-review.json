@@ -1,0 +1,30 @@
+{
+  "candidate": "4e3282a2d34a878bed83a4b5c38e448f017ec971",
+  "reviewed_candidate": "bb069b8c93bccd7e83d867bae9e2a65a827dfc89",
+  "campaign_ready": true,
+  "engineering_review": "Codex source review; local and release CI success enforced independently at campaign launch",
+  "independent_review": "pending Joshua Myers",
+  "findings": [
+    {
+      "severity": "blocking on bb069b8",
+      "detail": "Linux 3.11/3.12 coverage parent RSS inherited by directly spawned watchdog test; test fails before injected hang.",
+      "resolution": "4e3282a adds small standalone supervisor controller without changing worker RSS limits or runtime code."
+    },
+    {
+      "severity": "promotion follow-up",
+      "detail": "Candidate runbook predates explicit acceptance-v1 profile; supplemental instrumentation decision retained. Integrate updated docs before promotion."
+    },
+    {
+      "severity": "out of campaign scope",
+      "detail": "Legacy compare_pairs screening helper does not enforce measurement-profile equality; 200-trial summarize does. This campaign never uses compare_pairs."
+    }
+  ],
+  "reviewed_properties": [
+    "Integer-only flushed protocol preserves batch entry and completion",
+    "Independent 20ms RSS deadline; worker high-water checkpoints preserved",
+    "Ordinary acceptance uses full watchdog and RSS supervision; diagnostic timers_only never eligible",
+    "Execution and full-harness boundaries and thresholds unchanged",
+    "Canonical full-volume controls and input hashing retained",
+    "No native, factor ring, loader or production maturity changes"
+  ]
+}

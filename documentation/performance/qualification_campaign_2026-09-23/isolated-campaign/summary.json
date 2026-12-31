@@ -1,0 +1,51 @@
+{
+  "contract": "gambit-fifo-latency-v1",
+  "execution_seconds": {
+    "count": 200,
+    "jitter": 0.04671344800000021,
+    "maximum": 4.006699098,
+    "p50": 3.95998565,
+    "p95": 3.996866595,
+    "p99": 4.004624932,
+    "p99_9": null
+  },
+  "failed_trials": 0,
+  "harness_seconds": {
+    "count": 200,
+    "jitter": 0.47337000000000273,
+    "maximum": 54.669773708,
+    "p50": 54.196403708,
+    "p95": 54.484634916,
+    "p99": 54.521962209,
+    "p99_9": null
+  },
+  "ineligibility_reasons": [],
+  "p99_9_qualified": false,
+  "p99_descriptive_only": true,
+  "peak_rss_bytes": {
+    "count": 200,
+    "jitter": 16302080,
+    "maximum": 208175104,
+    "p50": 191873024,
+    "p95": 197214208,
+    "p99": 203194368,
+    "p99_9": null
+  },
+  "qualification": "pending_independent_evidence",
+  "remaining_evidence": [
+    "independent full-volume trace parity",
+    "same-commit platform/sanitizer gates",
+    "acceptance-profile and session independence review",
+    "owner disposition"
+  ],
+  "schema": "gambit-controlled-replay-v1",
+  "sessions": {
+    "qualification-1": 50,
+    "qualification-2": 50,
+    "qualification-3": 50,
+    "qualification-4": 50
+  },
+  "successful_trials": 200,
+  "timing_gate": "pass",
+  "trials": 200
+}

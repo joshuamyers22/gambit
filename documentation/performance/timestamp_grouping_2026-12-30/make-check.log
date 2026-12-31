@@ -1,0 +1,317 @@
+uv lock --check
+Resolved 174 packages in 10ms
+uv run --frozen --all-extras ruff check src tests tools benchmarks/controlled_replay.py benchmarks/replay_contract.py benchmarks/profile_replay.py benchmarks/fifo_parity.py benchmarks/controlled_handoff.py benchmarks/build_handoff_variant.py benchmarks/replay_input.py benchmarks/input_comparison.py benchmarks/batch_metrics.py benchmarks/batch_observability.py benchmarks/binance_trade_replay.py benchmarks/cold_file_cache.py
+All checks passed!
+uv run --frozen --all-extras mypy
+Success: no issues found in 58 source files
+uv run --frozen --all-extras pytest --cov=gambit --cov-report=term-missing
+============================= test session starts ==============================
+platform darwin -- Python 3.10.20, pytest-9.1.1, pluggy-1.6.0
+rootdir: /Users/jkm0607/Projects/gambit
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collected 2361 items
+
+tests/test_accounting_oracle.py ............                             [  0%]
+tests/test_architecture.py .........                                     [  0%]
+tests/test_backtest_result.py .....................                      [  1%]
+tests/test_batch_metrics.py ........                                     [  2%]
+tests/test_batch_observability.py .........                              [  2%]
+tests/test_binance_trade_replay.py ..........................            [  3%]
+tests/test_boundaries.py ............................................... [  5%]
+...........................................                              [  7%]
+tests/test_boundary_fuzz.py .                                            [  7%]
+tests/test_bundle_limits.py ............................................ [  9%]
+...............                                                          [  9%]
+tests/test_calculation.py .....                                          [ 10%]
+tests/test_cold_file_cache.py .........                                  [ 10%]
+tests/test_configuration.py ............................................ [ 12%]
+..............                                                           [ 13%]
+tests/test_control_plane.py .........                                    [ 13%]
+tests/test_controlled_handoff.py .......................                 [ 14%]
+tests/test_controlled_replay.py ..............................           [ 15%]
+tests/test_cost_diagnostics.py .......                                   [ 15%]
+tests/test_cost_sensitivity.py ...........                               [ 16%]
+tests/test_covariance_risk.py .......                                    [ 16%]
+tests/test_crypto_tick_parity_benchmark.py ...........                   [ 17%]
+tests/test_currency.py ...                                               [ 17%]
+tests/test_data_lifecycle.py .....                                       [ 17%]
+tests/test_delivery_policy.py ...............                            [ 18%]
+tests/test_entry_rules.py ......................................         [ 19%]
+tests/test_evaluator_contracts.py ........                               [ 20%]
+tests/test_execution_costs.py ......                                     [ 20%]
+tests/test_execution_identity.py .........                               [ 20%]
+tests/test_execution_lag.py .................                            [ 21%]
+tests/test_factor_admission.py ...                                       [ 21%]
+tests/test_factor_cache.py .........                                     [ 21%]
+tests/test_factor_cache_benchmark.py .                                   [ 21%]
+tests/test_factor_cli.py .........                                       [ 22%]
+tests/test_factor_dag.py ...........                                     [ 22%]
+tests/test_factor_device.py ..                                           [ 22%]
+tests/test_factor_identity.py ....................                       [ 23%]
+tests/test_factor_metrics.py ......                                      [ 24%]
+tests/test_factor_metrics_benchmark.py .                                 [ 24%]
+tests/test_factor_migration_benchmark.py .                               [ 24%]
+tests/test_factor_operations.py ....                                     [ 24%]
+tests/test_factor_store.py ....................................          [ 25%]
+tests/test_fifo_backtest.py ............................................ [ 27%]
+.......................                                                  [ 28%]
+tests/test_fifo_parity.py .............................................. [ 30%]
+..............                                                           [ 31%]
+tests/test_fill_reconciliation_scaling.py ...........                    [ 31%]
+tests/test_financial_acceptance.py ..........................            [ 32%]
+tests/test_financial_mutation_runner.py .....                            [ 32%]
+tests/test_forecasting.py ...................                            [ 33%]
+tests/test_hdf5_hardening.py ........................................... [ 35%]
+..........................................                               [ 37%]
+tests/test_historical_output_disposition.py .......                      [ 37%]
+tests/test_input_comparison.py ...........                               [ 38%]
+tests/test_instruments.py .............................                  [ 39%]
+tests/test_interactive_plot_contracts.py ............................... [ 40%]
+......                                                                   [ 40%]
+tests/test_ipc_fuzz_target.py ...................                        [ 41%]
+tests/test_ipc_validation.py ........................................... [ 43%]
+..........                                                               [ 43%]
+tests/test_latency_budget_contract.py ...                                [ 44%]
+tests/test_limit_execution_validation.py ............................... [ 45%]
+.....................                                                    [ 46%]
+tests/test_market_data.py .......                                        [ 46%]
+tests/test_markets.py .....................                              [ 47%]
+tests/test_moving_average_crossover.py .                                 [ 47%]
+tests/test_native_fuzz_runner.py .......                                 [ 47%]
+tests/test_native_io_hardening.py ...................................... [ 49%]
+......................................                                   [ 51%]
+tests/test_native_memory_probe.py .....                                  [ 51%]
+tests/test_native_reference.py ........                                  [ 51%]
+tests/test_numpy_leak_runner.py .................                        [ 52%]
+tests/test_optional_dependencies.py ........                             [ 52%]
+tests/test_order_callback_state.py ..................................... [ 54%]
+........                                                                 [ 54%]
+tests/test_order_decision_snapshot.py ............                       [ 55%]
+tests/test_order_lifecycle.py .......................................... [ 56%]
+.............                                                            [ 57%]
+tests/test_order_numeric_admission.py .................................. [ 58%]
+...............................                                          [ 60%]
+tests/test_order_reference_admission.py ................................ [ 61%]
+............................................                             [ 63%]
+tests/test_order_submission_identity.py ................................ [ 64%]
+..                                                                       [ 64%]
+tests/test_point_in_time_data.py ......................                  [ 65%]
+tests/test_polars_integration.py .....                                   [ 65%]
+tests/test_portfolio.py ........                                         [ 66%]
+tests/test_position_fill_sequences.py ...........................        [ 67%]
+tests/test_position_sizing.py ......                                     [ 67%]
+tests/test_public_api.py ....                                            [ 67%]
+tests/test_regressions.py .............................................. [ 69%]
+........................................................................ [ 72%]
+..................                                                       [ 73%]
+tests/test_replay_input.py ............................                  [ 74%]
+tests/test_replay_profiling.py ........................                  [ 75%]
+tests/test_risk.py ...........                                           [ 76%]
+tests/test_risk_examples.py .............                                [ 76%]
+tests/test_risk_measures.py ....                                         [ 77%]
+tests/test_risk_quantity_boundary.py ................................... [ 78%]
+..................................                                       [ 79%]
+tests/test_risk_reporting.py ....                                        [ 80%]
+tests/test_roll_expansion_boundary.py .................................. [ 81%]
+................                                                         [ 82%]
+tests/test_roll_identity.py .........                                    [ 82%]
+tests/test_simple_market_simulator.py ........                           [ 82%]
+tests/test_simulator_fill_quantities.py ................................ [ 84%]
+...............                                                          [ 84%]
+tests/test_sparse_iterations.py ........                                 [ 85%]
+tests/test_sparse_strategy.py .............                              [ 85%]
+tests/test_stages.py .......                                             [ 86%]
+tests/test_stateful_reconciliation.py ....                               [ 86%]
+tests/test_strategy.py ..                                                [ 86%]
+tests/test_strategy_golden.py .                                          [ 86%]
+tests/test_strategy_reporting.py ...                                     [ 86%]
+tests/test_target_positions.py .........................                 [ 87%]
+tests/test_tick_ring.py ................                                 [ 88%]
+tests/test_tick_ring_benchmark.py ....                                   [ 88%]
+tests/test_top_of_book_backtest.py .............................         [ 89%]
+tests/test_top_of_book_benchmark.py ....                                 [ 89%]
+tests/test_trade_numeric_boundary.py ................................    [ 91%]
+tests/test_trade_reference_boundary.py ............                      [ 91%]
+tests/test_universe.py .....                                             [ 91%]
+tests/test_var_position_sizing.py ....                                   [ 92%]
+tests/test_var_risk.py .......                                           [ 92%]
+tests/test_vwap_causality.py ............................                [ 93%]
+tests/test_vwap_stop_validation.py ..................................... [ 95%]
+...........................                                              [ 96%]
+tests/test_vwap_window_validation.py ................................... [ 97%]
+..........................                                               [ 98%]
+tests/test_walk_forward.py ...........................                   [100%]
+
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.10.20-final-0 _______________
+
+Name                                 Stmts   Miss  Cover   Missing
+------------------------------------------------------------------
+src/gambit/__init__.py                  57     10    82%   504-508, 516-520
+src/gambit/account.py                  306     47    85%   127, 169, 214, 225, 334, 370, 372, 395, 398-402, 591, 595-669, 677-680
+src/gambit/backtest_result.py          294     18    94%   124-125, 128-129, 145, 147, 176, 179, 187, 192-193, 353, 375, 391, 401, 403, 407, 437
+src/gambit/boundaries.py                68      7    90%   20-21, 46-47, 62, 69, 114
+src/gambit/bundle_limits.py             19      0   100%
+src/gambit/calculation.py               62      5    92%   55, 62, 69, 71, 77
+src/gambit/callback_contracts.py        89      7    92%   30, 32, 52, 79, 88, 109, 121
+src/gambit/configuration.py            154     11    93%   58, 60, 115, 117, 135-136, 142, 148, 151, 154, 190
+src/gambit/contract_pnl.py             181      6    97%   48-49, 145, 161, 260, 273
+src/gambit/control_plane.py            216     29    87%   45, 48, 50, 72, 81, 83, 88, 91, 164, 166, 168, 171, 173, 211, 213, 241-243, 251, 253, 299, 305, 307-308, 310-311, 313, 339, 341
+src/gambit/cost_diagnostics.py         117     18    85%   31, 34, 37, 39, 46, 50, 56, 61, 86, 94, 98, 100, 102, 109, 130, 177, 204, 317
+src/gambit/cost_sensitivity.py         228     38    83%   26-27, 29, 43, 55, 59-60, 109, 111, 117, 156, 158, 160, 163, 165, 167, 169, 178, 180, 182, 184, 189, 193, 197, 200, 204, 208-209, 211, 214, 234, 292, 297, 306, 318, 324, 331-332
+src/gambit/covariance_risk.py          241     34    86%   40, 42, 44, 46, 48, 50, 52, 55, 83, 95, 111, 128, 153, 155, 157, 159, 170, 173, 175, 180, 183, 195, 200, 217, 268, 322, 335, 337, 340, 343, 362, 365, 368, 370
+src/gambit/currency.py                  64      5    92%   19, 36, 44, 76, 78
+src/gambit/evaluator.py                348    107    69%   38, 46-47, 65, 82, 100, 118, 135, 156, 223, 232, 243, 256, 275, 285, 294, 334, 354, 415, 424, 472-473, 514, 516, 518, 522, 524, 614-680, 696-755, 759-776, 780-783
+src/gambit/execution_costs.py           65      7    89%   26, 40, 58, 60, 74, 87, 100
+src/gambit/execution_identity.py        65      3    95%   49-50, 83
+src/gambit/execution_snapshots.py       13      0   100%
+src/gambit/factor_admission.py          61      5    92%   35, 37, 87, 89, 118
+src/gambit/factor_cache.py              53      4    92%   80, 83, 85, 88
+src/gambit/factor_cli.py               120      3    98%   48, 144, 154
+src/gambit/factor_dag.py               185     13    93%   59, 61, 63, 110, 155, 158, 192, 205, 225-227, 296, 298
+src/gambit/factor_device.py             52     10    81%   49, 71-79
+src/gambit/factor_identity.py          126     19    85%   31, 53, 55, 77, 79, 84, 88, 92, 97, 149, 157, 159, 161, 163, 165, 169, 175, 178, 180
+src/gambit/factor_metrics.py           109      6    94%   75, 78, 93, 108, 156-157
+src/gambit/factor_operations.py        273     47    83%   144-146, 148, 156, 164, 169, 175-177, 184-185, 196, 198-200, 216-218, 221-224, 290, 294, 296, 301, 308, 310, 316-322, 324, 359-366, 377, 389, 401, 421, 426
+src/gambit/factor_store.py             711     95    87%   91, 158, 164, 172, 175, 217, 284, 294, 301, 310, 321-323, 327, 351, 359, 371-372, 391, 394, 396, 399, 404, 413-414, 464, 553, 556, 563-564, 566, 573, 587, 609-610, 629-630, 636, 647, 650-651, 658, 692, 701-702, 716, 747, 750-751, 758, 761, 767-768, 772, 775, 780, 793, 817-818, 831, 845-846, 848, 856, 860-864, 866, 871, 889, 899-901, 926, 940-941, 951, 988, 994, 1003-1004, 1006, 1010, 1016, 1018, 1023, 1026-1027, 1029, 1036, 1154, 1156, 1158
+src/gambit/forecast_io.py              172     37    78%   55, 61, 66, 74, 86, 88, 90, 92, 94, 96, 98, 117, 119, 132, 136, 138, 140, 147, 156, 163, 188, 190, 193, 195, 204, 209, 277-282, 289, 295, 312, 321, 343
+src/gambit/forecasting.py              360     70    81%   27, 31, 33, 44, 47, 49, 52, 54, 62, 66, 84, 110, 135, 137, 140, 165, 167, 180, 182, 184, 187, 190, 193, 195, 204, 207, 210, 216, 226, 278, 286, 299, 302, 311, 323, 334, 336, 338, 343, 351, 354, 356, 413, 439, 443, 445, 447, 449, 451, 453, 456, 467, 469, 473, 479, 496, 520, 528, 541, 543, 545, 550, 554, 557, 559, 568, 571, 574, 578, 599
+src/gambit/holiday_calendars.py        155      5    97%   50, 146, 259, 391-393
+src/gambit/instruments.py               40      3    92%   43, 46, 50
+src/gambit/interactive_plot.py         345     52    85%   79, 82, 97, 106, 116-120, 133, 143-145, 157, 197, 239-244, 336, 344, 439, 454-460, 571, 583, 589, 597-620, 623-624, 628-630
+src/gambit/ipc_validation.py           242      1    99%   75
+src/gambit/market_data.py              313     39    88%   89-97, 107, 152, 169, 253, 255, 263, 265, 268, 277, 323, 325, 327, 335, 339, 345, 356, 359, 421, 423, 425, 481, 483, 485, 492, 494, 497, 518, 520, 522, 526, 528, 578, 580, 582, 584, 588, 590
+src/gambit/markets.py                  119     25    79%   44-47, 66, 76, 82, 90, 92, 120-128, 184-187, 212, 219, 224-226
+src/gambit/optimize.py                 739    123    83%   72, 87, 89, 109, 114, 120, 129, 132, 236, 238, 240, 242, 244, 246, 258, 272, 283, 299, 315, 331, 359, 363, 365, 375, 379, 383, 387, 390, 398, 401, 424, 441, 445, 451, 453, 455, 463, 494, 496, 517, 519, 535, 537, 539, 550, 570, 572, 574, 578, 614, 616, 664, 666, 668, 671, 673, 690, 693, 695, 700, 719, 759, 761, 914, 916, 920, 964, 967, 983-984, 990, 992, 1023, 1068-1071, 1123-1124, 1129, 1131-1132, 1141, 1157-1163, 1198-1201, 1230, 1254-1255, 1271-1274, 1294, 1300-1301, 1305-1308, 1312-1314, 1318-1321, 1325-1335, 1339-1342
+src/gambit/order_callback_state.py      40      0   100%
+src/gambit/pnl_calculation.py            9      0   100%
+src/gambit/portfolio.py                115     29    75%   40, 44, 53, 55, 57, 60, 114, 191-199, 218-225, 234-237, 240, 244-246
+src/gambit/position_sizing.py          150     20    87%   49, 51, 67, 70, 74, 105, 164, 166, 182, 185, 187, 189, 191, 193-197, 205, 227
+src/gambit/pq_io.py                    313     91    71%   37, 45, 52, 59, 61, 68, 81, 96, 130, 141, 143-145, 158-159, 167, 169, 181, 202, 266-267, 269, 275, 287, 295, 308, 311, 354-357, 364-368, 377-385, 416-433, 437-468, 472-475
+src/gambit/pq_types.py                 480     53    89%   124, 170, 174, 176, 182, 184, 238, 243, 245, 253-261, 263-266, 269, 330, 335, 347-349, 352-354, 357-359, 362-371, 430, 433, 537-539, 614-616, 650-652, 738, 753, 878-880
+src/gambit/pq_utils.py                 447    173    61%   30, 46, 48, 55, 61, 65, 72-73, 78-81, 100-106, 111-115, 121-123, 143-153, 192-197, 208, 210, 213-215, 231, 260-272, 288-295, 312-316, 330-334, 352-354, 369, 403-406, 442, 447, 458, 467, 488, 500-502, 507-509, 522, 569-570, 576, 588-589, 593, 620, 659-661, 682-684, 694-705, 709-712, 734-736, 769, 817-821, 826, 843-845, 855-868, 871-878, 882-884, 894-909, 924-926
+src/gambit/return_reporting.py          13      2    85%   30, 33
+src/gambit/risk.py                     203     13    94%   167, 193, 248, 253, 261, 276, 302, 304, 310-313, 315
+src/gambit/risk_measures.py             72      3    96%   76, 82, 103
+src/gambit/risk_reporting.py           121      7    94%   55, 68, 130, 134, 170, 173, 175
+src/gambit/sparse_iterations.py         73      1    99%   119
+src/gambit/stages.py                    53      1    98%   94
+src/gambit/strategy.py                 631     50    92%   225, 281, 287, 294, 306, 318, 320, 333, 335, 376, 420, 422, 455, 459, 461, 476, 484, 554, 574, 578, 622, 637, 641-643, 646, 650-651, 738, 817-820, 860, 900, 1033, 1035, 1188, 1196, 1204, 1208, 1258, 1389, 1397, 1400, 1417, 1421-1427
+src/gambit/strategy_builder.py         133     22    83%   110-111, 115, 121, 127, 133, 136-144, 178, 188, 191, 194, 230, 260, 265-266
+src/gambit/strategy_components.py      422     82    81%   62, 64, 68, 71, 147, 152, 162-172, 231, 279, 292-301, 350, 352, 380-381, 388, 397, 435-436, 449-467, 569, 673, 700-714, 727, 734, 736-740, 748-749, 769, 821-834, 863-885, 889-891
+src/gambit/strategy_contracts.py        10      0   100%
+src/gambit/strategy_inputs.py          135     21    84%   31, 33, 35, 38, 45-46, 105, 112, 129, 133, 169-170, 215-216, 251, 255, 257, 261, 263, 272-273
+src/gambit/strategy_validation.py       42      5    88%   20, 23, 25, 42, 44
+src/gambit/target_positions.py         339     48    86%   50, 53, 55, 67, 83, 87, 89, 92, 180, 198, 221, 230, 235, 239, 288, 389, 391, 396, 399, 401, 403, 410, 414, 423, 427, 429, 431, 446, 449, 452, 454, 456, 464, 466, 486, 488, 497, 501, 504, 506, 536, 538, 541, 543, 545, 569, 572, 574
+src/gambit/tick_backtest.py              5      0   100%
+src/gambit/trade_reconciliation.py      53      0   100%
+src/gambit/universe.py                  93     13    86%   64, 70, 80, 82, 87, 89, 96, 98, 101, 103, 105, 107, 110
+src/gambit/var_risk.py                 175     25    86%   39, 41, 43, 45, 47, 50, 53, 74, 76, 78, 80, 82, 85, 88, 132, 140, 156, 163, 165, 179, 182, 184, 188, 191, 213
+src/gambit/walk_forward_io.py          145     24    83%   45, 51, 56, 62, 70, 77, 123, 168-173, 215, 222, 224, 226, 228, 237, 240, 243, 253, 272, 277
+------------------------------------------------------------------
+TOTAL                                11034   1592    86%
+============================ 2361 passed in 39.93s =============================
+uv run --frozen --all-extras python tools/check_coverage_policy.py
+src/gambit/strategy_components.py: 80.57% (minimum 75.00%)
+src/gambit/markets.py: 78.99% (minimum 75.00%)
+src/gambit/holiday_calendars.py: 96.77% (minimum 50.00%)
+src/gambit/optimize.py: 83.36% (minimum 70.00%)
+src/gambit/pq_utils.py: 61.30% (minimum 50.00%)
+src/gambit/interactive_plot.py: 84.93% (minimum 80.00%)
+uv run --frozen --all-extras python tools/run_financial_mutations.py
+KILLED   max-order-exact-boundary-rejected: 2 failed, 131 passed in 0.52s
+KILLED   positive-position-exact-boundary-rejected: 9 failed, 124 passed in 0.49s
+KILLED   negative-position-exact-boundary-rejected: 2 failed, 131 passed in 0.62s
+KILLED   pending-position-exposure-ignored: 15 failed, 118 passed in 0.57s
+KILLED   accepted-policy-result-treated-as-rejection: 45 failed, 88 passed in 0.58s
+KILLED   realized-pnl-contract-multiplier-removed: 13 failed, 29 passed in 0.53s
+KILLED   unrealized-pnl-contract-multiplier-removed: 16 failed, 26 passed in 0.54s
+KILLED   commission-added-instead-of-deducted: 15 failed, 27 passed in 0.53s
+KILLED   fee-added-instead-of-deducted: 13 failed, 29 passed in 0.53s
+KILLED   missing-mark-resets-unrealized-pnl: 1 failed, 41 passed in 0.51s
+financial mutation score: 10/10 killed
+uv run --frozen --all-extras python tools/check_native_warnings.py
+uv run --frozen --all-extras python -m sphinx -W --keep-going -b html documentation/source documentation/generated
+Running Sphinx v8.1.3
+loading translations [en]... done
+Converting `source_suffix = '.rst'` to `source_suffix = {'.rst': 'restructuredtext'}`.
+loading pickled environment... The configuration has changed (3 options: 'html_permalinks_icon', 'html_theme_options', 'templates_path')
+done
+[autosummary] generating autosummary for: accounting_assumptions.rst, api_reference.rst, architecture.rst, contract_universes.rst, core_concepts.rst, data_lifecycle.rst, examples.rst, factor_research.rst, getting_started.rst, index.rst, installation.rst, market_data_guide.rst, native_io.rst, pitfalls.rst, platform_support.rst, risk_examples.rst, risk_guide.rst, strategy_guide.rst, testing.rst, user_guide.rst
+building [mo]: targets for 0 po files that are out of date
+writing output... 
+building [html]: targets for 0 source files that are out of date
+updating environment: 0 added, 1 changed, 0 removed
+reading sources... [100%] api_reference
+
+looking for now-outdated files... none found
+pickling environment... done
+checking consistency... done
+preparing documents... done
+copying assets... 
+copying downloadable files... [100%] ../../../examples/point_in_time_strategy.py
+
+copying static files... 
+Writing evaluated template result to /Users/jkm0607/Projects/gambit/documentation/generated/_static/basic.css
+Writing evaluated template result to /Users/jkm0607/Projects/gambit/documentation/generated/_static/language_data.js
+Writing evaluated template result to /Users/jkm0607/Projects/gambit/documentation/generated/_static/documentation_options.js
+copying static files: done
+copying extra files... 
+copying extra files: done
+copying assets: done
+writing output... [ 50%] api_reference
+writing output... [100%] index
+
+generating indices... genindex py-modindex done
+highlighting module code... [  3%] gambit.account
+highlighting module code... [  7%] gambit.backtest_result
+highlighting module code... [ 10%] gambit.configuration
+highlighting module code... [ 14%] gambit.control_plane
+highlighting module code... [ 17%] gambit.cost_diagnostics
+highlighting module code... [ 21%] gambit.cost_sensitivity
+highlighting module code... [ 24%] gambit.covariance_risk
+highlighting module code... [ 28%] gambit.currency
+highlighting module code... [ 31%] gambit.evaluator
+highlighting module code... [ 34%] gambit.execution_costs
+highlighting module code... [ 38%] gambit.factor_cache
+highlighting module code... [ 41%] gambit.factor_dag
+highlighting module code... [ 45%] gambit.factor_identity
+highlighting module code... [ 48%] gambit.factor_operations
+highlighting module code... [ 52%] gambit.holiday_calendars
+highlighting module code... [ 55%] gambit.instruments
+highlighting module code... [ 59%] gambit.market_data
+highlighting module code... [ 62%] gambit.optimize
+highlighting module code... [ 66%] gambit.position_sizing
+highlighting module code... [ 69%] gambit.pq_types
+highlighting module code... [ 72%] gambit.risk
+highlighting module code... [ 76%] gambit.risk_measures
+highlighting module code... [ 79%] gambit.risk_reporting
+highlighting module code... [ 83%] gambit.stages
+highlighting module code... [ 86%] gambit.strategy_builder
+highlighting module code... [ 90%] gambit.strategy_components
+highlighting module code... [ 93%] gambit.target_positions
+highlighting module code... [ 97%] gambit.universe
+highlighting module code... [100%] gambit.var_risk
+
+writing additional pages... search done
+dumping search index in English (code: en)... done
+dumping object inventory... done
+build succeeded.
+
+The HTML pages are in documentation/generated.
+uv run --frozen --all-extras python tools/check_clean_paths.py documentation/source
+uv run --frozen --all-extras python tools/check_notebook_cleanliness.py
+uv build
+Building source distribution...
+error: Failed to build `/Users/jkm0607/Projects/gambit`
+  Caused by: Failed to resolve requirements from `build-system.requires`
+  Caused by: No solution found when resolving: `setuptools>=75`, `wheel`, `cython>=3.0`, `numpy>=1.26`, `pybind11>=2.13`
+  Caused by: Request failed after 3 retries in 7.3s
+  Caused by: Failed to fetch: `https://pypi.org/simple/pybind11/`
+  Caused by: error sending request for url (https://pypi.org/simple/pybind11/)
+  Caused by: client error (Connect)
+  Caused by: dns error
+  Caused by: failed to lookup address information: nodename nor servname provided, or not known
+make: *** [build] Error 2

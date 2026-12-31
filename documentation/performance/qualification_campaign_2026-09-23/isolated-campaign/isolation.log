@@ -1,0 +1,2 @@
+{"paused": ["gambit-zip-fuzz-20260911", "airflow-platform-scheduler-1", "airflow-platform-dag-processor-1", "airflow-platform-api-server-1", "airflow-platform-triggerer-1", "airflow-platform-metadata-db-1", "heartbreakkid-postgres", "faithdb-postgres"], "retained_preexisting_pauses": []}
+{"campaign_exitcode": 0, "original_container_states_restored": true}

@@ -98,6 +98,39 @@ def test_execution_identity_changes_with_policy_order_and_parameters():
     assert second != strategy.capture_execution_provenance().run_fingerprint
 
 
+def test_provenance_source_cache_is_shared_across_roles_but_not_captures(monkeypatch):
+    from gambit import execution_identity
+    from gambit.risk import MaxOrderQuantity
+
+    strategy = _strategy()
+    strategy.add_risk_policy(MaxOrderQuantity(1))
+    strategy.add_risk_policy(MaxOrderQuantity(2))
+    # The same function is registered in two roles; both descriptions must remain.
+    strategy.market_sims.append(strategy.account._price_function)
+    calls = []
+    revision = ["first"]
+
+    def source(target):
+        calls.append(id(target))
+        return revision[0]
+
+    monkeypatch.setattr(execution_identity.inspect, "getsource", source)
+    first = strategy.capture_execution_provenance()
+    assert len(calls) == len(set(calls))
+    first_calls = calls.copy()
+    manifest = first.snapshot()["execution_manifest"]
+    policies = [c for c in manifest["components"] if c["role"] == "risk"]
+    assert [p["description"]["parameters"]["maximum"] for p in policies] == [1, 2]
+
+    calls.clear()
+    assert strategy.capture_execution_provenance() == first
+    assert calls == first_calls
+    revision[0] = "changed source"
+    changed = strategy.capture_execution_provenance()
+    assert changed.run_fingerprint != first.run_fingerprint
+    assert first.snapshot()["execution_manifest"] == manifest
+
+
 def test_invalid_runtime_settings_fail_before_any_orders():
     strategy = _strategy()
     strategy.trade_lag = float("nan")

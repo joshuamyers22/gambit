@@ -1,0 +1,32 @@
+{
+  "disposition": "resolved_by_diagnostic_separation_fallback",
+  "numerical_probe_target": "inconclusive; not a pass",
+  "candidate": "bb069b8c93bccd7e83d867bae9e2a65a827dfc89",
+  "measurement_profile": "acceptance-v1",
+  "optional_batch_stage_clocks": false,
+  "mandatory_safety_supervision": "retained in full; its cost is included and not claimed below 1%",
+  "timing_thresholds": "unchanged; no overhead subtraction",
+  "diagnostic_or_unmarked_trials": "ineligible",
+  "new_probe_campaigns": {
+    "pairs_each": 30,
+    "workers_each": 60,
+    "records_each": 56816640000,
+    "pooled": false
+  },
+  "acceptance_validation": {
+    "primary_records": 946944000,
+    "dense_controls": [
+      1000000,
+      2000000
+    ],
+    "canonical_parity": true,
+    "qualification": false
+  },
+  "focused_tests": 96,
+  "lint": "passed",
+  "qualification_campaign": "not started",
+  "same_candidate_platform_checks": "pending",
+  "reviewer": "Joshua Myers",
+  "review": "pending",
+  "promotion": "remain experimental"
+}

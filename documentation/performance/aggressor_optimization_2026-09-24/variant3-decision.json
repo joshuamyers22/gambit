@@ -1,0 +1,82 @@
+{
+  "scenario": "fifo-2m-dense-v1",
+  "comparison": {
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260920,
+    "comparisons": {
+      "execution_seconds": {
+        "baseline": {
+          "count": 30,
+          "jitter": 0.004569210999999997,
+          "maximum": 0.022246959999999996,
+          "p50": 0.017677749,
+          "p95": 0.020768128999999996,
+          "p99": 0.022246959999999996,
+          "p99_9": null
+        },
+        "candidate": {
+          "count": 30,
+          "jitter": 0.005885665000000002,
+          "maximum": 0.024169707999999998,
+          "p50": 0.018284042999999996,
+          "p95": 0.024146873,
+          "p99": 0.024169707999999998,
+          "p99_9": null
+        },
+        "p95_ratio": 1.1626888970113776
+      },
+      "harness_seconds": {
+        "baseline": {
+          "count": 30,
+          "jitter": 0.10305245900000004,
+          "maximum": 0.680290292,
+          "p50": 0.577237833,
+          "p95": 0.646122209,
+          "p99": 0.680290292,
+          "p99_9": null
+        },
+        "candidate": {
+          "count": 30,
+          "jitter": 0.08776020799999995,
+          "maximum": 0.656563083,
+          "p50": 0.568802875,
+          "p95": 0.63592575,
+          "p99": 0.656563083,
+          "p99_9": null
+        },
+        "p95_ratio": 0.9842189931595433
+      },
+      "peak_rss_bytes": {
+        "baseline": {
+          "count": 30,
+          "jitter": 46579712,
+          "maximum": 166346752,
+          "p50": 119767040,
+          "p95": 156516352,
+          "p99": 166346752,
+          "p99_9": null
+        },
+        "candidate": {
+          "count": 30,
+          "jitter": 36388864,
+          "maximum": 156123136,
+          "p50": 119734272,
+          "p95": 154484736,
+          "p99": 156123136,
+          "p99_9": null
+        },
+        "p95_ratio": 0.9870197843609337
+      }
+    },
+    "interpretation": "screening only; requires session, instrumentation and correctness review",
+    "median_execution_reduction": -0.03812366322653149,
+    "paired_bootstrap_95_interval": [
+      -0.06265108911728479,
+      -0.023584265313041364
+    ],
+    "status": "no_retention_signal"
+  },
+  "maximum_rss_ratio": 0.93854033290653,
+  "guard_failed": true,
+  "performance_qualification": false
+}

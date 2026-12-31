@@ -1,0 +1,226 @@
+diff --git a/src/gambit/execution_identity.py b/src/gambit/execution_identity.py
+index 32735b9..bc0b8e4 100644
+--- a/src/gambit/execution_identity.py
++++ b/src/gambit/execution_identity.py
+@@ -14,7 +14,31 @@ from dataclasses import fields, is_dataclass
+ from typing import Any, cast
+ 
+ 
+-def describe_component(value: object) -> dict[str, Any]:
++class _SourceInspectionCache:
++    """Implementation digests shared only within one provenance capture.
++
++    Keep targets alive and key by identity: user-defined classes can be unhashable
++    or have equality/hash hooks. Never cache component state or unresolved paths.
++    """
++
++    def __init__(self) -> None:
++        self._entries: dict[int, tuple[object, str | None]] = {}
++
++    def digest(self, target: Any) -> str | None:
++        key = id(target)
++        if key not in self._entries:
++            try:
++                source = inspect.getsource(target)
++            except (OSError, TypeError):
++                digest = None
++            else:
++                digest = hashlib.sha256(source.encode()).hexdigest()
++            self._entries[key] = (target, digest)
++        return self._entries[key][1]
++
++
++def describe_component(value: object, *, _source_cache: _SourceInspectionCache | None = None) -> dict[str, Any]:
++    source_cache = _source_cache if _source_cache is not None else _SourceInspectionCache()
+     unresolved: list[str] = []
+     seen: set[int] = set()
+     budget = [1000]
+@@ -42,12 +66,11 @@ def describe_component(value: object) -> dict[str, Any]:
+             target = item if inspect.isfunction(item) or inspect.ismethod(item) or inspect.isclass(item) else type(item)
+             identity = f"{target.__module__}.{target.__qualname__}"
+             description: dict[str, Any] = {"implementation": identity}
+-            try:
+-                source = inspect.getsource(target)
+-            except (OSError, TypeError):
++            source_digest = source_cache.digest(target)
++            if source_digest is None:
+                 unresolved.append(f"{path}.source")
+             else:
+-                description["source_sha256"] = hashlib.sha256(source.encode()).hexdigest()
++                description["source_sha256"] = source_digest
+             if is_dataclass(item) and not isinstance(item, type):
+                 # vars avoids invoking custom field properties; slots remain unresolved.
+                 state = vars(item) if hasattr(item, "__dict__") else {}
+diff --git a/src/gambit/strategy.py b/src/gambit/strategy.py
+index fad142f..8fbfd6a 100644
+--- a/src/gambit/strategy.py
++++ b/src/gambit/strategy.py
+@@ -27,7 +27,7 @@ from gambit.boundaries import (
+ from gambit.calculation import CalculationContext
+ from gambit.callback_contracts import validate_market_trades, validate_rule_orders, validate_stage_values
+ from gambit.configuration import RunConfiguration, RunProvenance
+-from gambit.execution_identity import describe_component
++from gambit.execution_identity import _SourceInspectionCache, describe_component
+ from gambit.execution_snapshots import snapshot_order
+ from gambit.market_data import (
+     MarketDataValidationReport,
+@@ -225,9 +225,11 @@ class Strategy:
+             raise RuntimeError("cannot recapture execution provenance during a run")
+         configuration = self._runtime_configuration()
+         components: list[dict[str, Any]] = []
++        source_cache = _SourceInspectionCache()
+ 
+         def add(role: str, name: str, component: object) -> None:
+-            components.append({"role": role, "name": name, **describe_component(component)})
++            components.append({"role": role, "name": name,
++                               **describe_component(component, _source_cache=source_cache)})
+ 
+         add("price", "account", self.account._price_function)
+         for name in self.indicators:
+@@ -246,7 +248,8 @@ class Strategy:
+             "version": 1, "components": components,
+             "stage_graph": [asdict(node) for node in self.stage_graph().nodes],
+             "contract_groups": [group.name for group in self.contract_groups],
+-            "rule_configuration": describe_component({"signals": self.rule_signals, "filters": self.position_filters}),
++            "rule_configuration": describe_component(
++                {"signals": self.rule_signals, "filters": self.position_filters}, _source_cache=source_cache),
+             "unresolved_scope": ["callback globals/closures and external state", "unregistered input data and instrument metadata",
+                                  "transitive dependencies and native build identity", "requested analytics"],
+         }
+diff --git a/tests/test_backtest_result.py b/tests/test_backtest_result.py
+index ed85d37..b236aba 100644
+--- a/tests/test_backtest_result.py
++++ b/tests/test_backtest_result.py
+@@ -98,6 +98,39 @@ def test_execution_identity_changes_with_policy_order_and_parameters():
+     assert second != strategy.capture_execution_provenance().run_fingerprint
+ 
+ 
++def test_provenance_source_cache_is_shared_across_roles_but_not_captures(monkeypatch):
++    from gambit import execution_identity
++    from gambit.risk import MaxOrderQuantity
++
++    strategy = _strategy()
++    strategy.add_risk_policy(MaxOrderQuantity(1))
++    strategy.add_risk_policy(MaxOrderQuantity(2))
++    # The same function is registered in two roles; both descriptions must remain.
++    strategy.market_sims.append(strategy.account._price_function)
++    calls = []
++    revision = ["first"]
++
++    def source(target):
++        calls.append(id(target))
++        return revision[0]
++
++    monkeypatch.setattr(execution_identity.inspect, "getsource", source)
++    first = strategy.capture_execution_provenance()
++    assert len(calls) == len(set(calls))
++    first_calls = calls.copy()
++    manifest = first.snapshot()["execution_manifest"]
++    policies = [c for c in manifest["components"] if c["role"] == "risk"]
++    assert [p["description"]["parameters"]["maximum"] for p in policies] == [1, 2]
++
++    calls.clear()
++    assert strategy.capture_execution_provenance() == first
++    assert calls == first_calls
++    revision[0] = "changed source"
++    changed = strategy.capture_execution_provenance()
++    assert changed.run_fingerprint != first.run_fingerprint
++    assert first.snapshot()["execution_manifest"] == manifest
++
++
+ def test_invalid_runtime_settings_fail_before_any_orders():
+     strategy = _strategy()
+     strategy.trade_lag = float("nan")
+diff --git a/tests/test_execution_identity.py b/tests/test_execution_identity.py
+index 7ed195b..039e7bd 100644
+--- a/tests/test_execution_identity.py
++++ b/tests/test_execution_identity.py
+@@ -1,6 +1,10 @@
++import hashlib
+ import json
+ from dataclasses import dataclass
+ 
++import pytest
++
++from gambit import execution_identity
+ from gambit.execution_identity import describe_component
+ from gambit.risk import MaxOrderQuantity
+ 
+@@ -47,3 +51,77 @@ def test_mutable_dataclass_snapshot_is_detached():
+     policy.limits.append(2)
+     assert first["description"]["parameters"] == {"limits": [1]}
+     assert first != describe_component(policy)
++
++
++def test_repeated_implementation_keeps_distinct_parameters(monkeypatch):
++    calls = []
++
++    def getsource(target):
++        calls.append(target)
++        return "policy source"
++
++    monkeypatch.setattr(execution_identity.inspect, "getsource", getsource)
++    manifest = describe_component([MaxOrderQuantity(1), MaxOrderQuantity(2)])
++    assert calls == [MaxOrderQuantity]
++    descriptions = manifest["description"]
++    assert [item["parameters"]["maximum"] for item in descriptions] == [1, 2]
++    assert all(item["source_sha256"] == hashlib.sha256(b"policy source").hexdigest() for item in descriptions)
++    assert manifest["unresolved"] == ["component[0].external_dependencies", "component[1].external_dependencies"]
++
++
++@pytest.mark.parametrize("error", [OSError, TypeError])
++def test_unavailable_source_keeps_each_unresolved_path_and_retries_next_call(monkeypatch, error):
++    calls = []
++
++    def unavailable(target):
++        calls.append(target)
++        raise error("unavailable")
++
++    monkeypatch.setattr(execution_identity.inspect, "getsource", unavailable)
++    for attempt in (1, 2):
++        manifest = describe_component([MaxOrderQuantity(1), MaxOrderQuantity(2)])
++        assert len(calls) == attempt
++        assert manifest["unresolved"] == [
++            "component[0].external_dependencies", "component[0].source",
++            "component[1].external_dependencies", "component[1].source",
++        ]
++    monkeypatch.setattr(execution_identity.inspect, "getsource", lambda target: "now available")
++    assert "source_sha256" in describe_component(MaxOrderQuantity(1))["description"]
++
++
++def test_unexpected_source_errors_propagate(monkeypatch):
++    def broken(target):
++        raise RuntimeError("inspection failure")
++
++    monkeypatch.setattr(execution_identity.inspect, "getsource", broken)
++    with pytest.raises(RuntimeError, match="inspection failure"):
++        describe_component(MaxOrderQuantity(1))
++
++
++def test_source_cache_uses_identity_without_user_hash_or_equality(monkeypatch):
++    class Meta(type):
++        def __hash__(cls):
++            raise AssertionError("hash hook")
++
++        def __eq__(cls, other):
++            raise AssertionError("equality hook")
++
++    class First(metaclass=Meta):
++        pass
++
++    class Second(metaclass=Meta):
++        pass
++
++    # Equal display identities must not alias distinct implementations.
++    Second.__qualname__ = First.__qualname__
++    calls = []
++
++    def getsource(target):
++        calls.append(id(target))
++        return "first" if target is First else "second"
++
++    monkeypatch.setattr(execution_identity.inspect, "getsource", getsource)
++    descriptions = describe_component([First, Second, First])["description"]
++    assert calls == [id(First), id(Second)]
++    assert descriptions[0] == descriptions[2]
++    assert descriptions[0]["source_sha256"] != descriptions[1]["source_sha256"]

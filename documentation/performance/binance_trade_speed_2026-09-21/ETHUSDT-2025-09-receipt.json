@@ -1,0 +1,19 @@
+{
+  "archive_sha256": "263922ef5120e66b3afc2de5acc65bb5094603b13dce4cf7235aa351fa18b4f1",
+  "coin_id": "ethereum",
+  "finished_at": "2026-09-21T14:02:31.208121+00:00",
+  "first_timestamp_us": 1756684800316508,
+  "first_trade_id": 2803461704,
+  "key": "data/spot/monthly/trades/ETHUSDT/ETHUSDT-trades-2025-09.zip",
+  "last_timestamp_us": 1759276799321346,
+  "last_trade_id": 2902981420,
+  "missing_trade_ids_within_archive": 0,
+  "month": "2025-09",
+  "parquet_bytes": 735355465,
+  "parquet_path": "parquet/symbol=ETHUSDT/month=2025-09/trades.parquet",
+  "parquet_sha256": "9440ec1f41b400026480250f25230d66b781e7b3a6ff53df72519c517aeca374",
+  "rows": 99519717,
+  "started_at": "2026-09-21T14:01:29.466887+00:00",
+  "status": "complete",
+  "symbol": "ETHUSDT"
+}

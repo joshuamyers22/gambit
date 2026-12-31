@@ -1,0 +1,6 @@
+src/gambit/strategy_components.py: 80.57% (minimum 75.00%)
+src/gambit/markets.py: 78.99% (minimum 75.00%)
+src/gambit/holiday_calendars.py: 96.77% (minimum 50.00%)
+src/gambit/optimize.py: 83.36% (minimum 70.00%)
+src/gambit/pq_utils.py: 61.30% (minimum 50.00%)
+src/gambit/interactive_plot.py: 84.93% (minimum 80.00%)

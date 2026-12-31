@@ -1,0 +1,3312 @@
+{
+  "status": "completed",
+  "workers": 84,
+  "complete_frame_parity": true,
+  "sources_unchanged": true,
+  "elapsed_seconds": 46.295383666991256,
+  "summary": [
+    {
+      "mode": "bulk",
+      "n": 128,
+      "before": {
+        "workers": 5,
+        "median_seconds": 0.010750083019956946,
+        "min_seconds": 0.01070208300370723,
+        "max_seconds": 0.011093958048149943,
+        "median_cpu_seconds": 0.010748000000000008,
+        "median_worker_peak_rss_bytes": 91897856,
+        "max_worker_peak_rss_bytes": 92717056,
+        "median_admission_high_water_rss_bytes": 71630848
+      },
+      "after": {
+        "workers": 5,
+        "median_seconds": 0.0036183750489726663,
+        "min_seconds": 0.003551958012394607,
+        "max_seconds": 0.0036523749586194754,
+        "median_cpu_seconds": 0.003620000000000012,
+        "median_worker_peak_rss_bytes": 91766784,
+        "max_worker_peak_rss_bytes": 91996160,
+        "median_admission_high_water_rss_bytes": 71630848
+      },
+      "wall_reduction_percent": 66.34095716046704
+    },
+    {
+      "mode": "bulk",
+      "n": 256,
+      "before": {
+        "workers": 5,
+        "median_seconds": 0.0357114999787882,
+        "min_seconds": 0.035518249962478876,
+        "max_seconds": 0.03607158409431577,
+        "median_cpu_seconds": 0.035715,
+        "median_worker_peak_rss_bytes": 93749248,
+        "max_worker_peak_rss_bytes": 93929472,
+        "median_admission_high_water_rss_bytes": 72335360
+      },
+      "after": {
+        "workers": 5,
+        "median_seconds": 0.007295790943317115,
+        "min_seconds": 0.0072520829271525145,
+        "max_seconds": 0.007503540953621268,
+        "median_cpu_seconds": 0.007300000000000001,
+        "median_worker_peak_rss_bytes": 93716480,
+        "max_worker_peak_rss_bytes": 93978624,
+        "median_admission_high_water_rss_bytes": 72318976
+      },
+      "wall_reduction_percent": 79.57019182154028
+    },
+    {
+      "mode": "bulk",
+      "n": 512,
+      "before": {
+        "workers": 5,
+        "median_seconds": 0.12872116605285555,
+        "min_seconds": 0.1280996670247987,
+        "max_seconds": 0.129796874942258,
+        "median_cpu_seconds": 0.12871299999999997,
+        "median_worker_peak_rss_bytes": 96337920,
+        "max_worker_peak_rss_bytes": 96714752,
+        "median_admission_high_water_rss_bytes": 74039296
+      },
+      "after": {
+        "workers": 5,
+        "median_seconds": 0.01467941701412201,
+        "min_seconds": 0.014357041916809976,
+        "max_seconds": 0.014982874970883131,
+        "median_cpu_seconds": 0.014680000000000026,
+        "median_worker_peak_rss_bytes": 96468992,
+        "max_worker_peak_rss_bytes": 97091584,
+        "median_admission_high_water_rss_bytes": 74006528
+      },
+      "wall_reduction_percent": 88.59595708751245
+    },
+    {
+      "mode": "bulk",
+      "n": 1024,
+      "before": {
+        "workers": 10,
+        "median_seconds": 0.4831432920182124,
+        "min_seconds": 0.4768613330088556,
+        "max_seconds": 0.4966615830780938,
+        "median_cpu_seconds": 0.48312450000000007,
+        "median_worker_peak_rss_bytes": 101203968.0,
+        "max_worker_peak_rss_bytes": 101318656,
+        "median_admission_high_water_rss_bytes": 77201408.0
+      },
+      "after": {
+        "workers": 10,
+        "median_seconds": 0.029379416489973664,
+        "min_seconds": 0.02896945900283754,
+        "max_seconds": 0.02964770805556327,
+        "median_cpu_seconds": 0.029380000000000003,
+        "median_worker_peak_rss_bytes": 101056512.0,
+        "max_worker_peak_rss_bytes": 101695488,
+        "median_admission_high_water_rss_bytes": 77258752.0
+      },
+      "wall_reduction_percent": 93.91910909758296
+    },
+    {
+      "mode": "stream",
+      "n": 125,
+      "before": {
+        "workers": 5,
+        "median_seconds": 0.020650458987802267,
+        "min_seconds": 0.020385000039823353,
+        "max_seconds": 0.021023707929998636,
+        "median_cpu_seconds": 0.020652000000000004,
+        "median_worker_peak_rss_bytes": 108396544,
+        "max_worker_peak_rss_bytes": 108494848,
+        "median_admission_high_water_rss_bytes": 88276992
+      },
+      "after": {
+        "workers": 5,
+        "median_seconds": 0.020955707994289696,
+        "min_seconds": 0.02059333398938179,
+        "max_seconds": 0.02100725006312132,
+        "median_cpu_seconds": 0.020959000000000005,
+        "median_worker_peak_rss_bytes": 108331008,
+        "max_worker_peak_rss_bytes": 108527616,
+        "median_admission_high_water_rss_bytes": 88195072
+      },
+      "wall_reduction_percent": -1.4781705659314026
+    },
+    {
+      "mode": "stream",
+      "n": 250,
+      "before": {
+        "workers": 5,
+        "median_seconds": 0.0679263339843601,
+        "min_seconds": 0.06689424999058247,
+        "max_seconds": 0.07043733401224017,
+        "median_cpu_seconds": 0.06792899999999999,
+        "median_worker_peak_rss_bytes": 159580160,
+        "max_worker_peak_rss_bytes": 159711232,
+        "median_admission_high_water_rss_bytes": 138821632
+      },
+      "after": {
+        "workers": 5,
+        "median_seconds": 0.06737499998416752,
+        "min_seconds": 0.06731541606131941,
+        "max_seconds": 0.06915833393577486,
+        "median_cpu_seconds": 0.067378,
+        "median_worker_peak_rss_bytes": 159367168,
+        "max_worker_peak_rss_bytes": 160088064,
+        "median_admission_high_water_rss_bytes": 138838016
+      },
+      "wall_reduction_percent": 0.811664589935801
+    },
+    {
+      "mode": "stream",
+      "n": 500,
+      "before": {
+        "workers": 5,
+        "median_seconds": 0.2372782080201432,
+        "min_seconds": 0.2368111660471186,
+        "max_seconds": 0.2393360830610618,
+        "median_cpu_seconds": 0.23727199999999998,
+        "median_worker_peak_rss_bytes": 361758720,
+        "max_worker_peak_rss_bytes": 363659264,
+        "median_admission_high_water_rss_bytes": 340099072
+      },
+      "after": {
+        "workers": 5,
+        "median_seconds": 0.24011558294296265,
+        "min_seconds": 0.2379456670023501,
+        "max_seconds": 0.25070566590875387,
+        "median_cpu_seconds": 0.240107,
+        "median_worker_peak_rss_bytes": 362135552,
+        "max_worker_peak_rss_bytes": 362643456,
+        "median_admission_high_water_rss_bytes": 340328448
+      },
+      "wall_reduction_percent": -1.1958008898055095
+    }
+  ],
+  "records": [
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 0,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.010924750007689,
+          "cpu_seconds": 0.010927999999999993,
+          "admission_high_water_rss_bytes": 72384512,
+          "frames": {}
+        },
+        {
+          "seconds": 0.010606041993014514,
+          "cpu_seconds": 0.010607000000000005,
+          "admission_high_water_rss_bytes": 72564736,
+          "frames": {}
+        },
+        {
+          "seconds": 0.010750083019956946,
+          "cpu_seconds": 0.010748000000000008,
+          "admission_high_water_rss_bytes": 72744960,
+          "frames": {
+            "trades": "e6a908abc6a6149d2d8eca19045a3b003345ec2af2e9d04ef495ff474d4e61f1",
+            "contract_pnl": "a16843441d42fa1aec84f5ae373e6d838f4801a72bbe8b3c26bee95258e53ea5",
+            "detailed_pnl": "f8399657920bf121d5a80592f3c1b211d8fefba10a24bb1362ee76b6e89cc607",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 92717056
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 0,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.003551958012394607,
+          "cpu_seconds": 0.0035550000000000026,
+          "admission_high_water_rss_bytes": 71237632,
+          "frames": {}
+        },
+        {
+          "seconds": 0.003607999999076128,
+          "cpu_seconds": 0.003608,
+          "admission_high_water_rss_bytes": 71434240,
+          "frames": {}
+        },
+        {
+          "seconds": 0.003551292000338435,
+          "cpu_seconds": 0.0035509999999999986,
+          "admission_high_water_rss_bytes": 71630848,
+          "frames": {
+            "trades": "e6a908abc6a6149d2d8eca19045a3b003345ec2af2e9d04ef495ff474d4e61f1",
+            "contract_pnl": "a16843441d42fa1aec84f5ae373e6d838f4801a72bbe8b3c26bee95258e53ea5",
+            "detailed_pnl": "f8399657920bf121d5a80592f3c1b211d8fefba10a24bb1362ee76b6e89cc607",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 91766784
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 1,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.003733583027496934,
+          "cpu_seconds": 0.0037369999999999903,
+          "admission_high_water_rss_bytes": 71303168,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0036183750489726663,
+          "cpu_seconds": 0.003620000000000012,
+          "admission_high_water_rss_bytes": 71499776,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0035505000269040465,
+          "cpu_seconds": 0.0035540000000000016,
+          "admission_high_water_rss_bytes": 71712768,
+          "frames": {
+            "trades": "e6a908abc6a6149d2d8eca19045a3b003345ec2af2e9d04ef495ff474d4e61f1",
+            "contract_pnl": "a16843441d42fa1aec84f5ae373e6d838f4801a72bbe8b3c26bee95258e53ea5",
+            "detailed_pnl": "f8399657920bf121d5a80592f3c1b211d8fefba10a24bb1362ee76b6e89cc607",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 91996160
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 1,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.010808250051923096,
+          "cpu_seconds": 0.010812000000000016,
+          "admission_high_water_rss_bytes": 71139328,
+          "frames": {}
+        },
+        {
+          "seconds": 0.010728541063144803,
+          "cpu_seconds": 0.010728999999999989,
+          "admission_high_water_rss_bytes": 71319552,
+          "frames": {}
+        },
+        {
+          "seconds": 0.01064804196357727,
+          "cpu_seconds": 0.010648000000000019,
+          "admission_high_water_rss_bytes": 71516160,
+          "frames": {
+            "trades": "e6a908abc6a6149d2d8eca19045a3b003345ec2af2e9d04ef495ff474d4e61f1",
+            "contract_pnl": "a16843441d42fa1aec84f5ae373e6d838f4801a72bbe8b3c26bee95258e53ea5",
+            "detailed_pnl": "f8399657920bf121d5a80592f3c1b211d8fefba10a24bb1362ee76b6e89cc607",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 91750400
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 2,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.011239249957725406,
+          "cpu_seconds": 0.011244000000000004,
+          "admission_high_water_rss_bytes": 71237632,
+          "frames": {}
+        },
+        {
+          "seconds": 0.011093958048149943,
+          "cpu_seconds": 0.011097999999999997,
+          "admission_high_water_rss_bytes": 71417856,
+          "frames": {}
+        },
+        {
+          "seconds": 0.01102662505581975,
+          "cpu_seconds": 0.01102800000000001,
+          "admission_high_water_rss_bytes": 71598080,
+          "frames": {
+            "trades": "e6a908abc6a6149d2d8eca19045a3b003345ec2af2e9d04ef495ff474d4e61f1",
+            "contract_pnl": "a16843441d42fa1aec84f5ae373e6d838f4801a72bbe8b3c26bee95258e53ea5",
+            "detailed_pnl": "f8399657920bf121d5a80592f3c1b211d8fefba10a24bb1362ee76b6e89cc607",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 91897856
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 2,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.003750958014279604,
+          "cpu_seconds": 0.0037540000000000073,
+          "admission_high_water_rss_bytes": 70713344,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0036523749586194754,
+          "cpu_seconds": 0.0036530000000000173,
+          "admission_high_water_rss_bytes": 70909952,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0035210830392315984,
+          "cpu_seconds": 0.0035229999999999984,
+          "admission_high_water_rss_bytes": 71106560,
+          "frames": {
+            "trades": "e6a908abc6a6149d2d8eca19045a3b003345ec2af2e9d04ef495ff474d4e61f1",
+            "contract_pnl": "a16843441d42fa1aec84f5ae373e6d838f4801a72bbe8b3c26bee95258e53ea5",
+            "detailed_pnl": "f8399657920bf121d5a80592f3c1b211d8fefba10a24bb1362ee76b6e89cc607",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 91537408
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 3,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.003686040989123285,
+          "cpu_seconds": 0.003691,
+          "admission_high_water_rss_bytes": 71139328,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0036157920258119702,
+          "cpu_seconds": 0.003617000000000009,
+          "admission_high_water_rss_bytes": 71352320,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0035335420398041606,
+          "cpu_seconds": 0.0035339999999999816,
+          "admission_high_water_rss_bytes": 71548928,
+          "frames": {
+            "trades": "e6a908abc6a6149d2d8eca19045a3b003345ec2af2e9d04ef495ff474d4e61f1",
+            "contract_pnl": "a16843441d42fa1aec84f5ae373e6d838f4801a72bbe8b3c26bee95258e53ea5",
+            "detailed_pnl": "f8399657920bf121d5a80592f3c1b211d8fefba10a24bb1362ee76b6e89cc607",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 91930624
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 3,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.010818624985404313,
+          "cpu_seconds": 0.010823,
+          "admission_high_water_rss_bytes": 71385088,
+          "frames": {}
+        },
+        {
+          "seconds": 0.01070208300370723,
+          "cpu_seconds": 0.010704999999999992,
+          "admission_high_water_rss_bytes": 71565312,
+          "frames": {}
+        },
+        {
+          "seconds": 0.010628124931827188,
+          "cpu_seconds": 0.010629,
+          "admission_high_water_rss_bytes": 71745536,
+          "frames": {
+            "trades": "e6a908abc6a6149d2d8eca19045a3b003345ec2af2e9d04ef495ff474d4e61f1",
+            "contract_pnl": "a16843441d42fa1aec84f5ae373e6d838f4801a72bbe8b3c26bee95258e53ea5",
+            "detailed_pnl": "f8399657920bf121d5a80592f3c1b211d8fefba10a24bb1362ee76b6e89cc607",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 91914240
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 4,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.01077816600445658,
+          "cpu_seconds": 0.010780000000000012,
+          "admission_high_water_rss_bytes": 71254016,
+          "frames": {}
+        },
+        {
+          "seconds": 0.010769332991912961,
+          "cpu_seconds": 0.010771000000000003,
+          "admission_high_water_rss_bytes": 71434240,
+          "frames": {}
+        },
+        {
+          "seconds": 0.010626834002323449,
+          "cpu_seconds": 0.010627999999999999,
+          "admission_high_water_rss_bytes": 71630848,
+          "frames": {
+            "trades": "e6a908abc6a6149d2d8eca19045a3b003345ec2af2e9d04ef495ff474d4e61f1",
+            "contract_pnl": "a16843441d42fa1aec84f5ae373e6d838f4801a72bbe8b3c26bee95258e53ea5",
+            "detailed_pnl": "f8399657920bf121d5a80592f3c1b211d8fefba10a24bb1362ee76b6e89cc607",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 91668480
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 4,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.00375970802269876,
+          "cpu_seconds": 0.0037629999999999886,
+          "admission_high_water_rss_bytes": 71254016,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0036481249844655395,
+          "cpu_seconds": 0.0036480000000000123,
+          "admission_high_water_rss_bytes": 71450624,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0035950419260188937,
+          "cpu_seconds": 0.003598000000000018,
+          "admission_high_water_rss_bytes": 71630848,
+          "frames": {
+            "trades": "e6a908abc6a6149d2d8eca19045a3b003345ec2af2e9d04ef495ff474d4e61f1",
+            "contract_pnl": "a16843441d42fa1aec84f5ae373e6d838f4801a72bbe8b3c26bee95258e53ea5",
+            "detailed_pnl": "f8399657920bf121d5a80592f3c1b211d8fefba10a24bb1362ee76b6e89cc607",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 91766784
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 256,
+      "pair": 0,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.035690666059963405,
+          "cpu_seconds": 0.035692,
+          "admission_high_water_rss_bytes": 71450624,
+          "frames": {}
+        },
+        {
+          "seconds": 0.035786916967481375,
+          "cpu_seconds": 0.035787999999999986,
+          "admission_high_water_rss_bytes": 71827456,
+          "frames": {}
+        },
+        {
+          "seconds": 0.035781458020210266,
+          "cpu_seconds": 0.035782000000000036,
+          "admission_high_water_rss_bytes": 72187904,
+          "frames": {
+            "trades": "ecd593df8a135e01593742532e2e562fe9ba7e37509932e2d4df735ef5bfaf2e",
+            "contract_pnl": "26f9374578c01236b87e5000ee5dae90b0a3f17d79f675f4d89d9f8565658187",
+            "detailed_pnl": "4e52e33c7af78692db5049d810120c930d066c126658548facf7b5e817caad2b",
+            "account_pnl": "423aef2cb1daab0590bf9bb0956d6aa24b4db3a294d461684a79d6a474245a0b"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 93470720
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 256,
+      "pair": 0,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.007427959004417062,
+          "cpu_seconds": 0.007431000000000021,
+          "admission_high_water_rss_bytes": 71647232,
+          "frames": {}
+        },
+        {
+          "seconds": 0.007284791907295585,
+          "cpu_seconds": 0.007284999999999986,
+          "admission_high_water_rss_bytes": 72024064,
+          "frames": {}
+        },
+        {
+          "seconds": 0.007157125044614077,
+          "cpu_seconds": 0.007161000000000001,
+          "admission_high_water_rss_bytes": 72384512,
+          "frames": {
+            "trades": "ecd593df8a135e01593742532e2e562fe9ba7e37509932e2d4df735ef5bfaf2e",
+            "contract_pnl": "26f9374578c01236b87e5000ee5dae90b0a3f17d79f675f4d89d9f8565658187",
+            "detailed_pnl": "4e52e33c7af78692db5049d810120c930d066c126658548facf7b5e817caad2b",
+            "account_pnl": "423aef2cb1daab0590bf9bb0956d6aa24b4db3a294d461684a79d6a474245a0b"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 93814784
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 256,
+      "pair": 1,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.00733008305542171,
+          "cpu_seconds": 0.007333999999999979,
+          "admission_high_water_rss_bytes": 71630848,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0072520829271525145,
+          "cpu_seconds": 0.0072560000000000124,
+          "admission_high_water_rss_bytes": 72007680,
+          "frames": {}
+        },
+        {
+          "seconds": 0.007068666047416627,
+          "cpu_seconds": 0.00706900000000002,
+          "admission_high_water_rss_bytes": 72368128,
+          "frames": {
+            "trades": "ecd593df8a135e01593742532e2e562fe9ba7e37509932e2d4df735ef5bfaf2e",
+            "contract_pnl": "26f9374578c01236b87e5000ee5dae90b0a3f17d79f675f4d89d9f8565658187",
+            "detailed_pnl": "4e52e33c7af78692db5049d810120c930d066c126658548facf7b5e817caad2b",
+            "account_pnl": "423aef2cb1daab0590bf9bb0956d6aa24b4db3a294d461684a79d6a474245a0b"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 93716480
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 256,
+      "pair": 1,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.035792708047665656,
+          "cpu_seconds": 0.035794999999999993,
+          "admission_high_water_rss_bytes": 71974912,
+          "frames": {}
+        },
+        {
+          "seconds": 0.035518249962478876,
+          "cpu_seconds": 0.035518999999999995,
+          "admission_high_water_rss_bytes": 72335360,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0354595830431208,
+          "cpu_seconds": 0.03545999999999999,
+          "admission_high_water_rss_bytes": 72712192,
+          "frames": {
+            "trades": "ecd593df8a135e01593742532e2e562fe9ba7e37509932e2d4df735ef5bfaf2e",
+            "contract_pnl": "26f9374578c01236b87e5000ee5dae90b0a3f17d79f675f4d89d9f8565658187",
+            "detailed_pnl": "4e52e33c7af78692db5049d810120c930d066c126658548facf7b5e817caad2b",
+            "account_pnl": "423aef2cb1daab0590bf9bb0956d6aa24b4db3a294d461684a79d6a474245a0b"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 93929472
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 256,
+      "pair": 2,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.03622250002808869,
+          "cpu_seconds": 0.03622600000000001,
+          "admission_high_water_rss_bytes": 71663616,
+          "frames": {}
+        },
+        {
+          "seconds": 0.035616458975709975,
+          "cpu_seconds": 0.03561700000000001,
+          "admission_high_water_rss_bytes": 72024064,
+          "frames": {}
+        },
+        {
+          "seconds": 0.03607158409431577,
+          "cpu_seconds": 0.036074999999999996,
+          "admission_high_water_rss_bytes": 72384512,
+          "frames": {
+            "trades": "ecd593df8a135e01593742532e2e562fe9ba7e37509932e2d4df735ef5bfaf2e",
+            "contract_pnl": "26f9374578c01236b87e5000ee5dae90b0a3f17d79f675f4d89d9f8565658187",
+            "detailed_pnl": "4e52e33c7af78692db5049d810120c930d066c126658548facf7b5e817caad2b",
+            "account_pnl": "423aef2cb1daab0590bf9bb0956d6aa24b4db3a294d461684a79d6a474245a0b"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 93749248
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 256,
+      "pair": 2,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.007441041991114616,
+          "cpu_seconds": 0.007446000000000008,
+          "admission_high_water_rss_bytes": 71516160,
+          "frames": {}
+        },
+        {
+          "seconds": 0.007295790943317115,
+          "cpu_seconds": 0.007300000000000001,
+          "admission_high_water_rss_bytes": 71892992,
+          "frames": {}
+        },
+        {
+          "seconds": 0.007108750054612756,
+          "cpu_seconds": 0.007110000000000005,
+          "admission_high_water_rss_bytes": 72269824,
+          "frames": {
+            "trades": "ecd593df8a135e01593742532e2e562fe9ba7e37509932e2d4df735ef5bfaf2e",
+            "contract_pnl": "26f9374578c01236b87e5000ee5dae90b0a3f17d79f675f4d89d9f8565658187",
+            "detailed_pnl": "4e52e33c7af78692db5049d810120c930d066c126658548facf7b5e817caad2b",
+            "account_pnl": "423aef2cb1daab0590bf9bb0956d6aa24b4db3a294d461684a79d6a474245a0b"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 93978624
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 256,
+      "pair": 3,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.00734104192815721,
+          "cpu_seconds": 0.007342999999999988,
+          "admission_high_water_rss_bytes": 71565312,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0073035410605371,
+          "cpu_seconds": 0.007306000000000007,
+          "admission_high_water_rss_bytes": 71958528,
+          "frames": {}
+        },
+        {
+          "seconds": 0.007042084005661309,
+          "cpu_seconds": 0.0070460000000000245,
+          "admission_high_water_rss_bytes": 72318976,
+          "frames": {
+            "trades": "ecd593df8a135e01593742532e2e562fe9ba7e37509932e2d4df735ef5bfaf2e",
+            "contract_pnl": "26f9374578c01236b87e5000ee5dae90b0a3f17d79f675f4d89d9f8565658187",
+            "detailed_pnl": "4e52e33c7af78692db5049d810120c930d066c126658548facf7b5e817caad2b",
+            "account_pnl": "423aef2cb1daab0590bf9bb0956d6aa24b4db3a294d461684a79d6a474245a0b"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 93716480
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 256,
+      "pair": 3,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.0360939169768244,
+          "cpu_seconds": 0.03609599999999999,
+          "admission_high_water_rss_bytes": 71598080,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0357114999787882,
+          "cpu_seconds": 0.035715,
+          "admission_high_water_rss_bytes": 71958528,
+          "frames": {}
+        },
+        {
+          "seconds": 0.035599792026914656,
+          "cpu_seconds": 0.03559999999999999,
+          "admission_high_water_rss_bytes": 72318976,
+          "frames": {
+            "trades": "ecd593df8a135e01593742532e2e562fe9ba7e37509932e2d4df735ef5bfaf2e",
+            "contract_pnl": "26f9374578c01236b87e5000ee5dae90b0a3f17d79f675f4d89d9f8565658187",
+            "detailed_pnl": "4e52e33c7af78692db5049d810120c930d066c126658548facf7b5e817caad2b",
+            "account_pnl": "423aef2cb1daab0590bf9bb0956d6aa24b4db3a294d461684a79d6a474245a0b"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 93913088
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 256,
+      "pair": 4,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.03580395795870572,
+          "cpu_seconds": 0.035807000000000005,
+          "admission_high_water_rss_bytes": 71565312,
+          "frames": {}
+        },
+        {
+          "seconds": 0.03555233299266547,
+          "cpu_seconds": 0.035553,
+          "admission_high_water_rss_bytes": 71925760,
+          "frames": {}
+        },
+        {
+          "seconds": 0.035555999958887696,
+          "cpu_seconds": 0.035550000000000026,
+          "admission_high_water_rss_bytes": 72335360,
+          "frames": {
+            "trades": "ecd593df8a135e01593742532e2e562fe9ba7e37509932e2d4df735ef5bfaf2e",
+            "contract_pnl": "26f9374578c01236b87e5000ee5dae90b0a3f17d79f675f4d89d9f8565658187",
+            "detailed_pnl": "4e52e33c7af78692db5049d810120c930d066c126658548facf7b5e817caad2b",
+            "account_pnl": "423aef2cb1daab0590bf9bb0956d6aa24b4db3a294d461684a79d6a474245a0b"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 93700096
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 256,
+      "pair": 4,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.007587917032651603,
+          "cpu_seconds": 0.007589999999999986,
+          "admission_high_water_rss_bytes": 71122944,
+          "frames": {}
+        },
+        {
+          "seconds": 0.007503540953621268,
+          "cpu_seconds": 0.007508000000000015,
+          "admission_high_water_rss_bytes": 71499776,
+          "frames": {}
+        },
+        {
+          "seconds": 0.007294875103980303,
+          "cpu_seconds": 0.007297999999999999,
+          "admission_high_water_rss_bytes": 71860224,
+          "frames": {
+            "trades": "ecd593df8a135e01593742532e2e562fe9ba7e37509932e2d4df735ef5bfaf2e",
+            "contract_pnl": "26f9374578c01236b87e5000ee5dae90b0a3f17d79f675f4d89d9f8565658187",
+            "detailed_pnl": "4e52e33c7af78692db5049d810120c930d066c126658548facf7b5e817caad2b",
+            "account_pnl": "423aef2cb1daab0590bf9bb0956d6aa24b4db3a294d461684a79d6a474245a0b"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 93274112
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 512,
+      "pair": 0,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.1308162920176983,
+          "cpu_seconds": 0.13080599999999998,
+          "admission_high_water_rss_bytes": 72531968,
+          "frames": {}
+        },
+        {
+          "seconds": 0.12826900009531528,
+          "cpu_seconds": 0.12827300000000003,
+          "admission_high_water_rss_bytes": 73302016,
+          "frames": {}
+        },
+        {
+          "seconds": 0.1283706669928506,
+          "cpu_seconds": 0.12836599999999998,
+          "admission_high_water_rss_bytes": 74039296,
+          "frames": {
+            "trades": "d72519792033735a2d42e82f9b505cf2c2431b9d917c3d3a52d1b3bfe2bc1523",
+            "contract_pnl": "46f2602a974dcdac5b85fe1da055c3b401ba15a175708ad8a2a2c7c73dbc74be",
+            "detailed_pnl": "7cff4c523abcf8d3060cad096ef064ada7bb401e8ddf9a96b2372d254d172c9c",
+            "account_pnl": "b3ccc9a1c25df6ce33375b74c02b4a22a40a3af5313c82bd5e93f46afd8ca4c2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 96337920
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 512,
+      "pair": 0,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.015631457907147706,
+          "cpu_seconds": 0.015574999999999978,
+          "admission_high_water_rss_bytes": 72859648,
+          "frames": {}
+        },
+        {
+          "seconds": 0.014982874970883131,
+          "cpu_seconds": 0.014986,
+          "admission_high_water_rss_bytes": 73662464,
+          "frames": {}
+        },
+        {
+          "seconds": 0.014571833075024188,
+          "cpu_seconds": 0.014575000000000005,
+          "admission_high_water_rss_bytes": 74383360,
+          "frames": {
+            "trades": "d72519792033735a2d42e82f9b505cf2c2431b9d917c3d3a52d1b3bfe2bc1523",
+            "contract_pnl": "46f2602a974dcdac5b85fe1da055c3b401ba15a175708ad8a2a2c7c73dbc74be",
+            "detailed_pnl": "7cff4c523abcf8d3060cad096ef064ada7bb401e8ddf9a96b2372d254d172c9c",
+            "account_pnl": "b3ccc9a1c25df6ce33375b74c02b4a22a40a3af5313c82bd5e93f46afd8ca4c2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 97091584
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 512,
+      "pair": 1,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.014837542083114386,
+          "cpu_seconds": 0.014841999999999994,
+          "admission_high_water_rss_bytes": 72417280,
+          "frames": {}
+        },
+        {
+          "seconds": 0.014357041916809976,
+          "cpu_seconds": 0.01435900000000001,
+          "admission_high_water_rss_bytes": 73170944,
+          "frames": {}
+        },
+        {
+          "seconds": 0.01420779200270772,
+          "cpu_seconds": 0.014211000000000001,
+          "admission_high_water_rss_bytes": 73908224,
+          "frames": {
+            "trades": "d72519792033735a2d42e82f9b505cf2c2431b9d917c3d3a52d1b3bfe2bc1523",
+            "contract_pnl": "46f2602a974dcdac5b85fe1da055c3b401ba15a175708ad8a2a2c7c73dbc74be",
+            "detailed_pnl": "7cff4c523abcf8d3060cad096ef064ada7bb401e8ddf9a96b2372d254d172c9c",
+            "account_pnl": "b3ccc9a1c25df6ce33375b74c02b4a22a40a3af5313c82bd5e93f46afd8ca4c2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 96043008
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 512,
+      "pair": 1,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.1290329999756068,
+          "cpu_seconds": 0.12903499999999998,
+          "admission_high_water_rss_bytes": 72466432,
+          "frames": {}
+        },
+        {
+          "seconds": 0.12833854195196182,
+          "cpu_seconds": 0.12833900000000004,
+          "admission_high_water_rss_bytes": 73203712,
+          "frames": {}
+        },
+        {
+          "seconds": 0.12872116605285555,
+          "cpu_seconds": 0.12871299999999997,
+          "admission_high_water_rss_bytes": 73940992,
+          "frames": {
+            "trades": "d72519792033735a2d42e82f9b505cf2c2431b9d917c3d3a52d1b3bfe2bc1523",
+            "contract_pnl": "46f2602a974dcdac5b85fe1da055c3b401ba15a175708ad8a2a2c7c73dbc74be",
+            "detailed_pnl": "7cff4c523abcf8d3060cad096ef064ada7bb401e8ddf9a96b2372d254d172c9c",
+            "account_pnl": "b3ccc9a1c25df6ce33375b74c02b4a22a40a3af5313c82bd5e93f46afd8ca4c2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 95944704
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 512,
+      "pair": 2,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.13447112508583814,
+          "cpu_seconds": 0.13320200000000001,
+          "admission_high_water_rss_bytes": 72843264,
+          "frames": {}
+        },
+        {
+          "seconds": 0.129796874942258,
+          "cpu_seconds": 0.12979799999999997,
+          "admission_high_water_rss_bytes": 73646080,
+          "frames": {}
+        },
+        {
+          "seconds": 0.12783345801290125,
+          "cpu_seconds": 0.12783399999999995,
+          "admission_high_water_rss_bytes": 74383360,
+          "frames": {
+            "trades": "d72519792033735a2d42e82f9b505cf2c2431b9d917c3d3a52d1b3bfe2bc1523",
+            "contract_pnl": "46f2602a974dcdac5b85fe1da055c3b401ba15a175708ad8a2a2c7c73dbc74be",
+            "detailed_pnl": "7cff4c523abcf8d3060cad096ef064ada7bb401e8ddf9a96b2372d254d172c9c",
+            "account_pnl": "b3ccc9a1c25df6ce33375b74c02b4a22a40a3af5313c82bd5e93f46afd8ca4c2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 96714752
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 512,
+      "pair": 2,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.015169583028182387,
+          "cpu_seconds": 0.015171999999999991,
+          "admission_high_water_rss_bytes": 72499200,
+          "frames": {}
+        },
+        {
+          "seconds": 0.014709291979670525,
+          "cpu_seconds": 0.014713000000000004,
+          "admission_high_water_rss_bytes": 73285632,
+          "frames": {}
+        },
+        {
+          "seconds": 0.014431999996304512,
+          "cpu_seconds": 0.014435000000000003,
+          "admission_high_water_rss_bytes": 74006528,
+          "frames": {
+            "trades": "d72519792033735a2d42e82f9b505cf2c2431b9d917c3d3a52d1b3bfe2bc1523",
+            "contract_pnl": "46f2602a974dcdac5b85fe1da055c3b401ba15a175708ad8a2a2c7c73dbc74be",
+            "detailed_pnl": "7cff4c523abcf8d3060cad096ef064ada7bb401e8ddf9a96b2372d254d172c9c",
+            "account_pnl": "b3ccc9a1c25df6ce33375b74c02b4a22a40a3af5313c82bd5e93f46afd8ca4c2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 96616448
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 512,
+      "pair": 3,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.015276457997970283,
+          "cpu_seconds": 0.015267000000000003,
+          "admission_high_water_rss_bytes": 72450048,
+          "frames": {}
+        },
+        {
+          "seconds": 0.014635125058703125,
+          "cpu_seconds": 0.014639000000000013,
+          "admission_high_water_rss_bytes": 73203712,
+          "frames": {}
+        },
+        {
+          "seconds": 0.014484875020571053,
+          "cpu_seconds": 0.014484999999999998,
+          "admission_high_water_rss_bytes": 73940992,
+          "frames": {
+            "trades": "d72519792033735a2d42e82f9b505cf2c2431b9d917c3d3a52d1b3bfe2bc1523",
+            "contract_pnl": "46f2602a974dcdac5b85fe1da055c3b401ba15a175708ad8a2a2c7c73dbc74be",
+            "detailed_pnl": "7cff4c523abcf8d3060cad096ef064ada7bb401e8ddf9a96b2372d254d172c9c",
+            "account_pnl": "b3ccc9a1c25df6ce33375b74c02b4a22a40a3af5313c82bd5e93f46afd8ca4c2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 96092160
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 512,
+      "pair": 3,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.1310400419170037,
+          "cpu_seconds": 0.13104299999999997,
+          "admission_high_water_rss_bytes": 73039872,
+          "frames": {}
+        },
+        {
+          "seconds": 0.1280996670247987,
+          "cpu_seconds": 0.12809900000000002,
+          "admission_high_water_rss_bytes": 73760768,
+          "frames": {}
+        },
+        {
+          "seconds": 0.1274176660226658,
+          "cpu_seconds": 0.12740999999999997,
+          "admission_high_water_rss_bytes": 74498048,
+          "frames": {
+            "trades": "d72519792033735a2d42e82f9b505cf2c2431b9d917c3d3a52d1b3bfe2bc1523",
+            "contract_pnl": "46f2602a974dcdac5b85fe1da055c3b401ba15a175708ad8a2a2c7c73dbc74be",
+            "detailed_pnl": "7cff4c523abcf8d3060cad096ef064ada7bb401e8ddf9a96b2372d254d172c9c",
+            "account_pnl": "b3ccc9a1c25df6ce33375b74c02b4a22a40a3af5313c82bd5e93f46afd8ca4c2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 96714752
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 512,
+      "pair": 4,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.12879783404059708,
+          "cpu_seconds": 0.128778,
+          "admission_high_water_rss_bytes": 72384512,
+          "frames": {}
+        },
+        {
+          "seconds": 0.13092012505512685,
+          "cpu_seconds": 0.13091799999999998,
+          "admission_high_water_rss_bytes": 73121792,
+          "frames": {}
+        },
+        {
+          "seconds": 0.12923258391674608,
+          "cpu_seconds": 0.12922599999999995,
+          "admission_high_water_rss_bytes": 73842688,
+          "frames": {
+            "trades": "d72519792033735a2d42e82f9b505cf2c2431b9d917c3d3a52d1b3bfe2bc1523",
+            "contract_pnl": "46f2602a974dcdac5b85fe1da055c3b401ba15a175708ad8a2a2c7c73dbc74be",
+            "detailed_pnl": "7cff4c523abcf8d3060cad096ef064ada7bb401e8ddf9a96b2372d254d172c9c",
+            "account_pnl": "b3ccc9a1c25df6ce33375b74c02b4a22a40a3af5313c82bd5e93f46afd8ca4c2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 96272384
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 512,
+      "pair": 4,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.015100999968126416,
+          "cpu_seconds": 0.01510800000000001,
+          "admission_high_water_rss_bytes": 72810496,
+          "frames": {}
+        },
+        {
+          "seconds": 0.01467941701412201,
+          "cpu_seconds": 0.014680000000000026,
+          "admission_high_water_rss_bytes": 73580544,
+          "frames": {}
+        },
+        {
+          "seconds": 0.014340833062306046,
+          "cpu_seconds": 0.014341999999999994,
+          "admission_high_water_rss_bytes": 74317824,
+          "frames": {
+            "trades": "d72519792033735a2d42e82f9b505cf2c2431b9d917c3d3a52d1b3bfe2bc1523",
+            "contract_pnl": "46f2602a974dcdac5b85fe1da055c3b401ba15a175708ad8a2a2c7c73dbc74be",
+            "detailed_pnl": "7cff4c523abcf8d3060cad096ef064ada7bb401e8ddf9a96b2372d254d172c9c",
+            "account_pnl": "b3ccc9a1c25df6ce33375b74c02b4a22a40a3af5313c82bd5e93f46afd8ca4c2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 96468992
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 0,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.5080439170124009,
+          "cpu_seconds": 0.507545,
+          "admission_high_water_rss_bytes": 74104832,
+          "frames": {}
+        },
+        {
+          "seconds": 0.4966615830780938,
+          "cpu_seconds": 0.49622199999999994,
+          "admission_high_water_rss_bytes": 75890688,
+          "frames": {}
+        },
+        {
+          "seconds": 0.4891831249697134,
+          "cpu_seconds": 0.48876699999999995,
+          "admission_high_water_rss_bytes": 77463552,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101318656
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 0,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.02971812488976866,
+          "cpu_seconds": 0.029715999999999992,
+          "admission_high_water_rss_bytes": 74219520,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02896945900283754,
+          "cpu_seconds": 0.028970999999999997,
+          "admission_high_water_rss_bytes": 75792384,
+          "frames": {}
+        },
+        {
+          "seconds": 0.028863957966677845,
+          "cpu_seconds": 0.028864,
+          "admission_high_water_rss_bytes": 77250560,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101056512
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 1,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.03037404199130833,
+          "cpu_seconds": 0.030377000000000015,
+          "admission_high_water_rss_bytes": 73908224,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02959870803169906,
+          "cpu_seconds": 0.02960199999999999,
+          "admission_high_water_rss_bytes": 75399168,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02947216702159494,
+          "cpu_seconds": 0.029475,
+          "admission_high_water_rss_bytes": 76873728,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 100974592
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 1,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.48743220802862197,
+          "cpu_seconds": 0.487428,
+          "admission_high_water_rss_bytes": 73859072,
+          "frames": {}
+        },
+        {
+          "seconds": 0.48283179197460413,
+          "cpu_seconds": 0.482793,
+          "admission_high_water_rss_bytes": 75448320,
+          "frames": {}
+        },
+        {
+          "seconds": 0.4812949999468401,
+          "cpu_seconds": 0.48129599999999995,
+          "admission_high_water_rss_bytes": 77037568,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 100859904
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 2,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.4848057080525905,
+          "cpu_seconds": 0.48479000000000005,
+          "admission_high_water_rss_bytes": 73744384,
+          "frames": {}
+        },
+        {
+          "seconds": 0.4768613330088556,
+          "cpu_seconds": 0.4768549999999999,
+          "admission_high_water_rss_bytes": 75268096,
+          "frames": {}
+        },
+        {
+          "seconds": 0.475029541994445,
+          "cpu_seconds": 0.4750240000000001,
+          "admission_high_water_rss_bytes": 76972032,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101269504
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 2,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.03044945898000151,
+          "cpu_seconds": 0.03045199999999998,
+          "admission_high_water_rss_bytes": 74366976,
+          "frames": {}
+        },
+        {
+          "seconds": 0.029513208894059062,
+          "cpu_seconds": 0.029513999999999985,
+          "admission_high_water_rss_bytes": 75857920,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02964770805556327,
+          "cpu_seconds": 0.02964900000000001,
+          "admission_high_water_rss_bytes": 77332480,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101236736
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 3,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.03033683297690004,
+          "cpu_seconds": 0.030339000000000005,
+          "admission_high_water_rss_bytes": 73891840,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02941266691777855,
+          "cpu_seconds": 0.029412999999999995,
+          "admission_high_water_rss_bytes": 75399168,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02949891600292176,
+          "cpu_seconds": 0.029501,
+          "admission_high_water_rss_bytes": 76873728,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101040128
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 3,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.4882179159903899,
+          "cpu_seconds": 0.488207,
+          "admission_high_water_rss_bytes": 73908224,
+          "frames": {}
+        },
+        {
+          "seconds": 0.4761626669205725,
+          "cpu_seconds": 0.47614899999999993,
+          "admission_high_water_rss_bytes": 75546624,
+          "frames": {}
+        },
+        {
+          "seconds": 0.48691616696305573,
+          "cpu_seconds": 0.484734,
+          "admission_high_water_rss_bytes": 77070336,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101253120
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 4,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.49016733397729695,
+          "cpu_seconds": 0.490158,
+          "admission_high_water_rss_bytes": 74252288,
+          "frames": {}
+        },
+        {
+          "seconds": 0.49247479205951095,
+          "cpu_seconds": 0.4924609999999999,
+          "admission_high_water_rss_bytes": 75743232,
+          "frames": {}
+        },
+        {
+          "seconds": 0.48734770889859647,
+          "cpu_seconds": 0.4873160000000001,
+          "admission_high_water_rss_bytes": 77250560,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101138432
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 4,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.029963665991090238,
+          "cpu_seconds": 0.029968999999999996,
+          "admission_high_water_rss_bytes": 74547200,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02918525005225092,
+          "cpu_seconds": 0.029186000000000017,
+          "admission_high_water_rss_bytes": 76038144,
+          "frames": {}
+        },
+        {
+          "seconds": 0.029251290950924158,
+          "cpu_seconds": 0.029252,
+          "admission_high_water_rss_bytes": 77496320,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101351424
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 5,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.030401083058677614,
+          "cpu_seconds": 0.030403999999999987,
+          "admission_high_water_rss_bytes": 74039296,
+          "frames": {}
+        },
+        {
+          "seconds": 0.029475833056494594,
+          "cpu_seconds": 0.029479000000000005,
+          "admission_high_water_rss_bytes": 75530240,
+          "frames": {}
+        },
+        {
+          "seconds": 0.029523707926273346,
+          "cpu_seconds": 0.029526999999999998,
+          "admission_high_water_rss_bytes": 76988416,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101482496
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 5,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.48711225006263703,
+          "cpu_seconds": 0.48708900000000005,
+          "admission_high_water_rss_bytes": 73515008,
+          "frames": {}
+        },
+        {
+          "seconds": 0.47232608310878277,
+          "cpu_seconds": 0.4723209999999999,
+          "admission_high_water_rss_bytes": 75251712,
+          "frames": {}
+        },
+        {
+          "seconds": 0.4832599170040339,
+          "cpu_seconds": 0.48324500000000015,
+          "admission_high_water_rss_bytes": 76840960,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 100941824
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 6,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.4885897079948336,
+          "cpu_seconds": 0.48853800000000003,
+          "admission_high_water_rss_bytes": 74022912,
+          "frames": {}
+        },
+        {
+          "seconds": 0.479762666975148,
+          "cpu_seconds": 0.479711,
+          "admission_high_water_rss_bytes": 75546624,
+          "frames": {}
+        },
+        {
+          "seconds": 0.48270937497727573,
+          "cpu_seconds": 0.4826940000000002,
+          "admission_high_water_rss_bytes": 77266944,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101154816
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 6,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.029712041025049984,
+          "cpu_seconds": 0.02971500000000002,
+          "admission_high_water_rss_bytes": 73908224,
+          "frames": {}
+        },
+        {
+          "seconds": 0.029257083078846335,
+          "cpu_seconds": 0.029254000000000002,
+          "admission_high_water_rss_bytes": 75399168,
+          "frames": {}
+        },
+        {
+          "seconds": 0.029120084014721215,
+          "cpu_seconds": 0.029121000000000008,
+          "admission_high_water_rss_bytes": 76857344,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 100859904
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 7,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.03029391693416983,
+          "cpu_seconds": 0.03029599999999999,
+          "admission_high_water_rss_bytes": 74301440,
+          "frames": {}
+        },
+        {
+          "seconds": 0.029409749899059534,
+          "cpu_seconds": 0.029410999999999993,
+          "admission_high_water_rss_bytes": 75825152,
+          "frames": {}
+        },
+        {
+          "seconds": 0.029426665976643562,
+          "cpu_seconds": 0.02942700000000001,
+          "admission_high_water_rss_bytes": 77283328,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101056512
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 7,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.4885521250544116,
+          "cpu_seconds": 0.488522,
+          "admission_high_water_rss_bytes": 74137600,
+          "frames": {}
+        },
+        {
+          "seconds": 0.47153208404779434,
+          "cpu_seconds": 0.471506,
+          "admission_high_water_rss_bytes": 75710464,
+          "frames": {}
+        },
+        {
+          "seconds": 0.48302666703239083,
+          "cpu_seconds": 0.483004,
+          "admission_high_water_rss_bytes": 77152256,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 100909056
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 8,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.4799087909050286,
+          "cpu_seconds": 0.479901,
+          "admission_high_water_rss_bytes": 74285056,
+          "frames": {}
+        },
+        {
+          "seconds": 0.48120737506542355,
+          "cpu_seconds": 0.4811460000000001,
+          "admission_high_water_rss_bytes": 75808768,
+          "frames": {}
+        },
+        {
+          "seconds": 0.47581466601695865,
+          "cpu_seconds": 0.47580100000000014,
+          "admission_high_water_rss_bytes": 77365248,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101269504
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 8,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.030064000049605966,
+          "cpu_seconds": 0.03006599999999998,
+          "admission_high_water_rss_bytes": 74317824,
+          "frames": {}
+        },
+        {
+          "seconds": 0.029160124948248267,
+          "cpu_seconds": 0.029161999999999993,
+          "admission_high_water_rss_bytes": 75808768,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02931408293079585,
+          "cpu_seconds": 0.02931600000000001,
+          "admission_high_water_rss_bytes": 77266944,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 100958208
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 9,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.030004457919858396,
+          "cpu_seconds": 0.030007000000000006,
+          "admission_high_water_rss_bytes": 74727424,
+          "frames": {}
+        },
+        {
+          "seconds": 0.029233125038444996,
+          "cpu_seconds": 0.02923300000000001,
+          "admission_high_water_rss_bytes": 76218368,
+          "frames": {}
+        },
+        {
+          "seconds": 0.029332167003303766,
+          "cpu_seconds": 0.029332999999999998,
+          "admission_high_water_rss_bytes": 77676544,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101695488
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 9,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.4907908329041675,
+          "cpu_seconds": 0.4907830000000001,
+          "admission_high_water_rss_bytes": 74022912,
+          "frames": {}
+        },
+        {
+          "seconds": 0.48109304101672024,
+          "cpu_seconds": 0.4810619999999999,
+          "admission_high_water_rss_bytes": 75776000,
+          "frames": {}
+        },
+        {
+          "seconds": 0.48552020895294845,
+          "cpu_seconds": 0.485498,
+          "admission_high_water_rss_bytes": 77299712,
+          "frames": {
+            "trades": "2de0c9737125fde262cd02544d8342503ea99943ca81856f3b521af510dc32af",
+            "contract_pnl": "37af69009a72d2869e0f7bba8524f75548b182f534053d8cbde40caa87c3048e",
+            "detailed_pnl": "91a9431aaefdbe3b9fd8f24f9171645a40eeac517f24701f1cd391f352f96b8e",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 101318656
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 0,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.021023707929998636,
+          "cpu_seconds": 0.021028999999999992,
+          "admission_high_water_rss_bytes": 76791808,
+          "frames": {}
+        },
+        {
+          "seconds": 0.021064292057417333,
+          "cpu_seconds": 0.021065,
+          "admission_high_water_rss_bytes": 82526208,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02100616693496704,
+          "cpu_seconds": 0.021006999999999998,
+          "admission_high_water_rss_bytes": 88276992,
+          "frames": {
+            "trades": "0f50e0dbbdc483e48bdde6132f273018caca389c3e448899b7baf0f950a8f497",
+            "contract_pnl": "8b279295c2f90c7394d0ce8c54d6a3521443232e39214375c159c89aaa60db45",
+            "detailed_pnl": "fa86316d1cdcc3fbc26a5cea98118e32b5e32bd6280e917b3e0d53e42f23d4b4",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 108396544
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 0,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.020940584014169872,
+          "cpu_seconds": 0.02094299999999999,
+          "admission_high_water_rss_bytes": 76808192,
+          "frames": {}
+        },
+        {
+          "seconds": 0.020972416969016194,
+          "cpu_seconds": 0.020970000000000016,
+          "admission_high_water_rss_bytes": 82575360,
+          "frames": {}
+        },
+        {
+          "seconds": 0.020850041997618973,
+          "cpu_seconds": 0.020852999999999983,
+          "admission_high_water_rss_bytes": 88309760,
+          "frames": {
+            "trades": "0f50e0dbbdc483e48bdde6132f273018caca389c3e448899b7baf0f950a8f497",
+            "contract_pnl": "8b279295c2f90c7394d0ce8c54d6a3521443232e39214375c159c89aaa60db45",
+            "detailed_pnl": "fa86316d1cdcc3fbc26a5cea98118e32b5e32bd6280e917b3e0d53e42f23d4b4",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 108265472
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 1,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.02059333398938179,
+          "cpu_seconds": 0.020595000000000002,
+          "admission_high_water_rss_bytes": 76693504,
+          "frames": {}
+        },
+        {
+          "seconds": 0.020432082936167717,
+          "cpu_seconds": 0.02043299999999998,
+          "admission_high_water_rss_bytes": 82444288,
+          "frames": {}
+        },
+        {
+          "seconds": 0.020604624995030463,
+          "cpu_seconds": 0.020605000000000012,
+          "admission_high_water_rss_bytes": 88195072,
+          "frames": {
+            "trades": "0f50e0dbbdc483e48bdde6132f273018caca389c3e448899b7baf0f950a8f497",
+            "contract_pnl": "8b279295c2f90c7394d0ce8c54d6a3521443232e39214375c159c89aaa60db45",
+            "detailed_pnl": "fa86316d1cdcc3fbc26a5cea98118e32b5e32bd6280e917b3e0d53e42f23d4b4",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 108527616
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 1,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.020497665973380208,
+          "cpu_seconds": 0.02049999999999999,
+          "admission_high_water_rss_bytes": 76709888,
+          "frames": {}
+        },
+        {
+          "seconds": 0.020385000039823353,
+          "cpu_seconds": 0.02038899999999999,
+          "admission_high_water_rss_bytes": 82444288,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02036229195073247,
+          "cpu_seconds": 0.020362999999999992,
+          "admission_high_water_rss_bytes": 88195072,
+          "frames": {
+            "trades": "0f50e0dbbdc483e48bdde6132f273018caca389c3e448899b7baf0f950a8f497",
+            "contract_pnl": "8b279295c2f90c7394d0ce8c54d6a3521443232e39214375c159c89aaa60db45",
+            "detailed_pnl": "fa86316d1cdcc3fbc26a5cea98118e32b5e32bd6280e917b3e0d53e42f23d4b4",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 108445696
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 2,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.020595458918251097,
+          "cpu_seconds": 0.020597000000000004,
+          "admission_high_water_rss_bytes": 76759040,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02062395797111094,
+          "cpu_seconds": 0.020628000000000007,
+          "admission_high_water_rss_bytes": 82493440,
+          "frames": {}
+        },
+        {
+          "seconds": 0.020636957953684032,
+          "cpu_seconds": 0.02063699999999999,
+          "admission_high_water_rss_bytes": 88244224,
+          "frames": {
+            "trades": "0f50e0dbbdc483e48bdde6132f273018caca389c3e448899b7baf0f950a8f497",
+            "contract_pnl": "8b279295c2f90c7394d0ce8c54d6a3521443232e39214375c159c89aaa60db45",
+            "detailed_pnl": "fa86316d1cdcc3fbc26a5cea98118e32b5e32bd6280e917b3e0d53e42f23d4b4",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 108494848
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 2,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.020955707994289696,
+          "cpu_seconds": 0.020959000000000005,
+          "admission_high_water_rss_bytes": 76759040,
+          "frames": {}
+        },
+        {
+          "seconds": 0.020964917028322816,
+          "cpu_seconds": 0.020967999999999987,
+          "admission_high_water_rss_bytes": 82509824,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02081799996085465,
+          "cpu_seconds": 0.020819000000000004,
+          "admission_high_water_rss_bytes": 88260608,
+          "frames": {
+            "trades": "0f50e0dbbdc483e48bdde6132f273018caca389c3e448899b7baf0f950a8f497",
+            "contract_pnl": "8b279295c2f90c7394d0ce8c54d6a3521443232e39214375c159c89aaa60db45",
+            "detailed_pnl": "fa86316d1cdcc3fbc26a5cea98118e32b5e32bd6280e917b3e0d53e42f23d4b4",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 108331008
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 3,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.02110549993813038,
+          "cpu_seconds": 0.02111099999999999,
+          "admission_high_water_rss_bytes": 76677120,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02100725006312132,
+          "cpu_seconds": 0.021008,
+          "admission_high_water_rss_bytes": 82427904,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02078341704327613,
+          "cpu_seconds": 0.020787,
+          "admission_high_water_rss_bytes": 88178688,
+          "frames": {
+            "trades": "0f50e0dbbdc483e48bdde6132f273018caca389c3e448899b7baf0f950a8f497",
+            "contract_pnl": "8b279295c2f90c7394d0ce8c54d6a3521443232e39214375c159c89aaa60db45",
+            "detailed_pnl": "fa86316d1cdcc3fbc26a5cea98118e32b5e32bd6280e917b3e0d53e42f23d4b4",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 108331008
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 3,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.020650458987802267,
+          "cpu_seconds": 0.020652000000000004,
+          "admission_high_water_rss_bytes": 76693504,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02057141694240272,
+          "cpu_seconds": 0.020566,
+          "admission_high_water_rss_bytes": 82575360,
+          "frames": {}
+        },
+        {
+          "seconds": 0.020704666036181152,
+          "cpu_seconds": 0.020706000000000002,
+          "admission_high_water_rss_bytes": 88326144,
+          "frames": {
+            "trades": "0f50e0dbbdc483e48bdde6132f273018caca389c3e448899b7baf0f950a8f497",
+            "contract_pnl": "8b279295c2f90c7394d0ce8c54d6a3521443232e39214375c159c89aaa60db45",
+            "detailed_pnl": "fa86316d1cdcc3fbc26a5cea98118e32b5e32bd6280e917b3e0d53e42f23d4b4",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 108314624
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 4,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.020994083024561405,
+          "cpu_seconds": 0.020998000000000017,
+          "admission_high_water_rss_bytes": 76775424,
+          "frames": {}
+        },
+        {
+          "seconds": 0.020520583959296346,
+          "cpu_seconds": 0.02052100000000001,
+          "admission_high_water_rss_bytes": 82526208,
+          "frames": {}
+        },
+        {
+          "seconds": 0.020658208057284355,
+          "cpu_seconds": 0.02065900000000001,
+          "admission_high_water_rss_bytes": 88276992,
+          "frames": {
+            "trades": "0f50e0dbbdc483e48bdde6132f273018caca389c3e448899b7baf0f950a8f497",
+            "contract_pnl": "8b279295c2f90c7394d0ce8c54d6a3521443232e39214375c159c89aaa60db45",
+            "detailed_pnl": "fa86316d1cdcc3fbc26a5cea98118e32b5e32bd6280e917b3e0d53e42f23d4b4",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 108380160
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 4,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.021046374924480915,
+          "cpu_seconds": 0.02104800000000001,
+          "admission_high_water_rss_bytes": 76283904,
+          "frames": {}
+        },
+        {
+          "seconds": 0.02099525008816272,
+          "cpu_seconds": 0.020995999999999987,
+          "admission_high_water_rss_bytes": 82034688,
+          "frames": {}
+        },
+        {
+          "seconds": 0.020852791029028594,
+          "cpu_seconds": 0.020855999999999986,
+          "admission_high_water_rss_bytes": 87785472,
+          "frames": {
+            "trades": "0f50e0dbbdc483e48bdde6132f273018caca389c3e448899b7baf0f950a8f497",
+            "contract_pnl": "8b279295c2f90c7394d0ce8c54d6a3521443232e39214375c159c89aaa60db45",
+            "detailed_pnl": "fa86316d1cdcc3fbc26a5cea98118e32b5e32bd6280e917b3e0d53e42f23d4b4",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 108118016
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 0,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.0679263339843601,
+          "cpu_seconds": 0.06792899999999999,
+          "admission_high_water_rss_bytes": 93716480,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06810437503736466,
+          "cpu_seconds": 0.068105,
+          "admission_high_water_rss_bytes": 116277248,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06678287498652935,
+          "cpu_seconds": 0.06678400000000001,
+          "admission_high_water_rss_bytes": 138821632,
+          "frames": {
+            "trades": "44bcc5f68e3f2f9cdee3e5ccfba0892588b92569f49eab17255b5f6293f2b025",
+            "contract_pnl": "f9dd53d41b305718583da9ea6ee9dd632780acf7b1e7916481261555efbe7cb0",
+            "detailed_pnl": "cfad66679d85093b6cc3a0fed36dfd4f4a7813e8142dd0be89e277fb1854ea8c",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 159531008
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 0,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.06732962501700968,
+          "cpu_seconds": 0.067333,
+          "admission_high_water_rss_bytes": 93274112,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0679663330083713,
+          "cpu_seconds": 0.06795299999999999,
+          "admission_high_water_rss_bytes": 115867648,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06658520794007927,
+          "cpu_seconds": 0.06658599999999998,
+          "admission_high_water_rss_bytes": 138395648,
+          "frames": {
+            "trades": "44bcc5f68e3f2f9cdee3e5ccfba0892588b92569f49eab17255b5f6293f2b025",
+            "contract_pnl": "f9dd53d41b305718583da9ea6ee9dd632780acf7b1e7916481261555efbe7cb0",
+            "detailed_pnl": "cfad66679d85093b6cc3a0fed36dfd4f4a7813e8142dd0be89e277fb1854ea8c",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 159236096
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 1,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.0676318749319762,
+          "cpu_seconds": 0.067635,
+          "admission_high_water_rss_bytes": 94158848,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06731541606131941,
+          "cpu_seconds": 0.06731699999999999,
+          "admission_high_water_rss_bytes": 116736000,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06658108299598098,
+          "cpu_seconds": 0.06657799999999997,
+          "admission_high_water_rss_bytes": 139296768,
+          "frames": {
+            "trades": "44bcc5f68e3f2f9cdee3e5ccfba0892588b92569f49eab17255b5f6293f2b025",
+            "contract_pnl": "f9dd53d41b305718583da9ea6ee9dd632780acf7b1e7916481261555efbe7cb0",
+            "detailed_pnl": "cfad66679d85093b6cc3a0fed36dfd4f4a7813e8142dd0be89e277fb1854ea8c",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 159629312
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 1,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.0683052089298144,
+          "cpu_seconds": 0.068306,
+          "admission_high_water_rss_bytes": 93995008,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0678612079937011,
+          "cpu_seconds": 0.06785300000000002,
+          "admission_high_water_rss_bytes": 116555776,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06681474996730685,
+          "cpu_seconds": 0.06680799999999998,
+          "admission_high_water_rss_bytes": 139149312,
+          "frames": {
+            "trades": "44bcc5f68e3f2f9cdee3e5ccfba0892588b92569f49eab17255b5f6293f2b025",
+            "contract_pnl": "f9dd53d41b305718583da9ea6ee9dd632780acf7b1e7916481261555efbe7cb0",
+            "detailed_pnl": "cfad66679d85093b6cc3a0fed36dfd4f4a7813e8142dd0be89e277fb1854ea8c",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 159711232
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 2,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.06689424999058247,
+          "cpu_seconds": 0.066888,
+          "admission_high_water_rss_bytes": 94142464,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06734691595192999,
+          "cpu_seconds": 0.067351,
+          "admission_high_water_rss_bytes": 116703232,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06628879101481289,
+          "cpu_seconds": 0.06628,
+          "admission_high_water_rss_bytes": 139264000,
+          "frames": {
+            "trades": "44bcc5f68e3f2f9cdee3e5ccfba0892588b92569f49eab17255b5f6293f2b025",
+            "contract_pnl": "f9dd53d41b305718583da9ea6ee9dd632780acf7b1e7916481261555efbe7cb0",
+            "detailed_pnl": "cfad66679d85093b6cc3a0fed36dfd4f4a7813e8142dd0be89e277fb1854ea8c",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 159596544
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 2,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.06737499998416752,
+          "cpu_seconds": 0.067378,
+          "admission_high_water_rss_bytes": 93716480,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0674232499441132,
+          "cpu_seconds": 0.06742400000000001,
+          "admission_high_water_rss_bytes": 116293632,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06660512497182935,
+          "cpu_seconds": 0.06661,
+          "admission_high_water_rss_bytes": 138838016,
+          "frames": {
+            "trades": "44bcc5f68e3f2f9cdee3e5ccfba0892588b92569f49eab17255b5f6293f2b025",
+            "contract_pnl": "f9dd53d41b305718583da9ea6ee9dd632780acf7b1e7916481261555efbe7cb0",
+            "detailed_pnl": "cfad66679d85093b6cc3a0fed36dfd4f4a7813e8142dd0be89e277fb1854ea8c",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 159367168
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 3,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.06952466594520956,
+          "cpu_seconds": 0.06953200000000001,
+          "admission_high_water_rss_bytes": 94617600,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06915833393577486,
+          "cpu_seconds": 0.069159,
+          "admission_high_water_rss_bytes": 117178368,
+          "frames": {}
+        },
+        {
+          "seconds": 0.0684077909681946,
+          "cpu_seconds": 0.06839699999999999,
+          "admission_high_water_rss_bytes": 139722752,
+          "frames": {
+            "trades": "44bcc5f68e3f2f9cdee3e5ccfba0892588b92569f49eab17255b5f6293f2b025",
+            "contract_pnl": "f9dd53d41b305718583da9ea6ee9dd632780acf7b1e7916481261555efbe7cb0",
+            "detailed_pnl": "cfad66679d85093b6cc3a0fed36dfd4f4a7813e8142dd0be89e277fb1854ea8c",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 160088064
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 3,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.06860312493517995,
+          "cpu_seconds": 0.068606,
+          "admission_high_water_rss_bytes": 93683712,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06833924993406981,
+          "cpu_seconds": 0.06834000000000001,
+          "admission_high_water_rss_bytes": 116244480,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06762099999468774,
+          "cpu_seconds": 0.06761600000000001,
+          "admission_high_water_rss_bytes": 138788864,
+          "frames": {
+            "trades": "44bcc5f68e3f2f9cdee3e5ccfba0892588b92569f49eab17255b5f6293f2b025",
+            "contract_pnl": "f9dd53d41b305718583da9ea6ee9dd632780acf7b1e7916481261555efbe7cb0",
+            "detailed_pnl": "cfad66679d85093b6cc3a0fed36dfd4f4a7813e8142dd0be89e277fb1854ea8c",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 159399936
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 4,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.07043733401224017,
+          "cpu_seconds": 0.07044,
+          "admission_high_water_rss_bytes": 93519872,
+          "frames": {}
+        },
+        {
+          "seconds": 0.070510333054699,
+          "cpu_seconds": 0.07051199999999999,
+          "admission_high_water_rss_bytes": 116113408,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06958979205228388,
+          "cpu_seconds": 0.06958500000000001,
+          "admission_high_water_rss_bytes": 138772480,
+          "frames": {
+            "trades": "44bcc5f68e3f2f9cdee3e5ccfba0892588b92569f49eab17255b5f6293f2b025",
+            "contract_pnl": "f9dd53d41b305718583da9ea6ee9dd632780acf7b1e7916481261555efbe7cb0",
+            "detailed_pnl": "cfad66679d85093b6cc3a0fed36dfd4f4a7813e8142dd0be89e277fb1854ea8c",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 159580160
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 4,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.06782141700387001,
+          "cpu_seconds": 0.067827,
+          "admission_high_water_rss_bytes": 93323264,
+          "frames": {}
+        },
+        {
+          "seconds": 0.067405000096187,
+          "cpu_seconds": 0.067409,
+          "admission_high_water_rss_bytes": 115900416,
+          "frames": {}
+        },
+        {
+          "seconds": 0.06669004098512232,
+          "cpu_seconds": 0.06669400000000003,
+          "admission_high_water_rss_bytes": 138444800,
+          "frames": {
+            "trades": "44bcc5f68e3f2f9cdee3e5ccfba0892588b92569f49eab17255b5f6293f2b025",
+            "contract_pnl": "f9dd53d41b305718583da9ea6ee9dd632780acf7b1e7916481261555efbe7cb0",
+            "detailed_pnl": "cfad66679d85093b6cc3a0fed36dfd4f4a7813e8142dd0be89e277fb1854ea8c",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 159318016
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 0,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.24137062497902662,
+          "cpu_seconds": 0.241374,
+          "admission_high_water_rss_bytes": 160563200,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2376470840536058,
+          "cpu_seconds": 0.23762300000000003,
+          "admission_high_water_rss_bytes": 250314752,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23829104204196483,
+          "cpu_seconds": 0.23819899999999994,
+          "admission_high_water_rss_bytes": 339804160,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361725952
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 0,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.2379456670023501,
+          "cpu_seconds": 0.237939,
+          "admission_high_water_rss_bytes": 160759808,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23786979098804295,
+          "cpu_seconds": 0.236315,
+          "admission_high_water_rss_bytes": 250462208,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23846316698472947,
+          "cpu_seconds": 0.23845400000000005,
+          "admission_high_water_rss_bytes": 339984384,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361988096
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 1,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.24537150003015995,
+          "cpu_seconds": 0.24536999999999998,
+          "admission_high_water_rss_bytes": 161529856,
+          "frames": {}
+        },
+        {
+          "seconds": 0.24143804202321917,
+          "cpu_seconds": 0.24143200000000004,
+          "admission_high_water_rss_bytes": 250953728,
+          "frames": {}
+        },
+        {
+          "seconds": 0.24323445896152407,
+          "cpu_seconds": 0.243228,
+          "admission_high_water_rss_bytes": 340361216,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 362135552
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 1,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.23980916698928922,
+          "cpu_seconds": 0.23980200000000002,
+          "admission_high_water_rss_bytes": 161202176,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2372782080201432,
+          "cpu_seconds": 0.23727199999999998,
+          "admission_high_water_rss_bytes": 250691584,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2369534580502659,
+          "cpu_seconds": 0.236935,
+          "admission_high_water_rss_bytes": 340213760,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361758720
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 2,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.2409337080316618,
+          "cpu_seconds": 0.24093599999999998,
+          "admission_high_water_rss_bytes": 160956416,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23688266694080085,
+          "cpu_seconds": 0.23687199999999997,
+          "admission_high_water_rss_bytes": 250593280,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23720808292273432,
+          "cpu_seconds": 0.23719800000000002,
+          "admission_high_water_rss_bytes": 340033536,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361742336
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 2,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.24011558294296265,
+          "cpu_seconds": 0.240107,
+          "admission_high_water_rss_bytes": 161218560,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23640541592612863,
+          "cpu_seconds": 0.236408,
+          "admission_high_water_rss_bytes": 250691584,
+          "frames": {}
+        },
+        {
+          "seconds": 0.24455879197921604,
+          "cpu_seconds": 0.243985,
+          "admission_high_water_rss_bytes": 340279296,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 362315776
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 3,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.25070566590875387,
+          "cpu_seconds": 0.24977600000000003,
+          "admission_high_water_rss_bytes": 161726464,
+          "frames": {}
+        },
+        {
+          "seconds": 0.24727458402048796,
+          "cpu_seconds": 0.24700499999999997,
+          "admission_high_water_rss_bytes": 251215872,
+          "frames": {}
+        },
+        {
+          "seconds": 0.252132875029929,
+          "cpu_seconds": 0.251792,
+          "admission_high_water_rss_bytes": 340590592,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 362643456
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 3,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.241843291092664,
+          "cpu_seconds": 0.241846,
+          "admission_high_water_rss_bytes": 163004416,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23579249996691942,
+          "cpu_seconds": 0.23577500000000007,
+          "admission_high_water_rss_bytes": 252444672,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2368111660471186,
+          "cpu_seconds": 0.23681300000000005,
+          "admission_high_water_rss_bytes": 341852160,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 363659264
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 4,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.23858895804733038,
+          "cpu_seconds": 0.23859100000000003,
+          "admission_high_water_rss_bytes": 161038336,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23993020807392895,
+          "cpu_seconds": 0.23992599999999997,
+          "admission_high_water_rss_bytes": 250511360,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2393360830610618,
+          "cpu_seconds": 0.23931100000000005,
+          "admission_high_water_rss_bytes": 340099072,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361873408
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 4,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.24153020791709423,
+          "cpu_seconds": 0.241509,
+          "admission_high_water_rss_bytes": 161234944,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2362777499947697,
+          "cpu_seconds": 0.23626099999999994,
+          "admission_high_water_rss_bytes": 250888192,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23817862500436604,
+          "cpu_seconds": 0.238178,
+          "admission_high_water_rss_bytes": 340328448,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 362053632
+    },
+    {
+      "variant": "before",
+      "mode": "profile",
+      "n": 1024,
+      "pair": 0,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.5147380420239642,
+          "cpu_seconds": 0.514718,
+          "admission_high_water_rss_bytes": 73744384,
+          "frames": {
+            "trades": "b14848575de1103736c85e322d34abd5a0ee6aa500d64f6e36078b980c64c53c",
+            "contract_pnl": "f0912024759dbb7eec53a09637c6b58b1270f44a0e17fb7dd734075e8f4497e6",
+            "detailed_pnl": "c5d5ae18cecb9676206673eedf7b21bc2527336fdda4fea57d30710adbf1f222",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "profile": [
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/account.py",
+          "line": 211,
+          "function": "add_trades",
+          "calls": 1,
+          "self_seconds": 0.001997544,
+          "cumulative_seconds": 0.5147325
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp01-timestamp-grouping-2026-12-30/contract_pnl_before.py",
+          "line": 153,
+          "function": "_add_trades",
+          "calls": 1,
+          "self_seconds": 0.00444321,
+          "cumulative_seconds": 0.492725375
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp01-timestamp-grouping-2026-12-30/contract_pnl_before.py",
+          "line": 178,
+          "function": "<listcomp>",
+          "calls": 1024,
+          "self_seconds": 0.46289274100000005,
+          "cumulative_seconds": 0.46289274100000005
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp01-timestamp-grouping-2026-12-30/contract_pnl_before.py",
+          "line": 243,
+          "function": "calc_net_pnl",
+          "calls": 1024,
+          "self_seconds": 0.002887361,
+          "cumulative_seconds": 0.015667826
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sorted>",
+          "calls": 4,
+          "self_seconds": 0.0005220390000000001,
+          "cumulative_seconds": 0.012423208000000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/account.py",
+          "line": 227,
+          "function": "<genexpr>",
+          "calls": 1025,
+          "self_seconds": 0.000118493,
+          "cumulative_seconds": 0.011874966
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/execution_snapshots.py",
+          "line": 17,
+          "function": "snapshot_trade",
+          "calls": 1024,
+          "self_seconds": 0.000376395,
+          "cumulative_seconds": 0.011756473
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp01-timestamp-grouping-2026-12-30/contract_pnl_before.py",
+          "line": 51,
+          "function": "find_index_before",
+          "calls": 2048,
+          "self_seconds": 0.001319529,
+          "cumulative_seconds": 0.00820743
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+          "line": 128,
+          "function": "deepcopy",
+          "calls": 4096,
+          "self_seconds": 0.0030476500000000003,
+          "cumulative_seconds": 0.0071073690000000005
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sortedlist.py",
+          "line": 1166,
+          "function": "bisect_left",
+          "calls": 2047,
+          "self_seconds": 0.000662294,
+          "cumulative_seconds": 0.0059826110000000005
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/execution_snapshots.py",
+          "line": 10,
+          "function": "snapshot_order",
+          "calls": 1024,
+          "self_seconds": 0.000293329,
+          "cumulative_seconds": 0.005937529
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+          "line": 259,
+          "function": "_reconstruct",
+          "calls": 4096,
+          "self_seconds": 0.002015869,
+          "cumulative_seconds": 0.00544394
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _bisect.bisect_left>",
+          "calls": 3071,
+          "self_seconds": 0.005203582,
+          "cumulative_seconds": 0.005203582
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/boundaries.py",
+          "line": 87,
+          "function": "timestamp_index",
+          "calls": 2048,
+          "self_seconds": 0.0021899790000000003,
+          "cumulative_seconds": 0.004388586
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+          "line": 66,
+          "function": "copy",
+          "calls": 2048,
+          "self_seconds": 0.0014793990000000002,
+          "cumulative_seconds": 0.00397938
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sorteddict.py",
+          "line": 280,
+          "function": "__setitem__",
+          "calls": 2048,
+          "self_seconds": 0.00089094,
+          "cumulative_seconds": 0.0038815890000000004
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/boundaries.py",
+          "line": 27,
+          "function": "checked_fsum",
+          "calls": 6653,
+          "self_seconds": 0.00123575,
+          "cumulative_seconds": 0.0033502510000000003
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+          "line": 703,
+          "function": "_validated_trade_numbers",
+          "calls": 1024,
+          "self_seconds": 0.000346662,
+          "cumulative_seconds": 0.0031967890000000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sortedlist.py",
+          "line": 253,
+          "function": "add",
+          "calls": 2048,
+          "self_seconds": 0.0010109140000000001,
+          "cumulative_seconds": 0.002990649
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py",
+          "line": 1447,
+          "function": "searchsorted",
+          "calls": 2048,
+          "self_seconds": 0.000423729,
+          "cumulative_seconds": 0.002006369
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py",
+          "line": 51,
+          "function": "_wrapfunc",
+          "calls": 2048,
+          "self_seconds": 0.00048050400000000003,
+          "cumulative_seconds": 0.0015826400000000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+          "line": 759,
+          "function": "_validate_trade_references",
+          "calls": 1024,
+          "self_seconds": 0.00149222,
+          "cumulative_seconds": 0.0015760610000000001
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+          "line": 416,
+          "function": "_finite_real",
+          "calls": 3072,
+          "self_seconds": 0.001376035,
+          "cumulative_seconds": 0.001546939
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _bisect.bisect_right>",
+          "calls": 2046,
+          "self_seconds": 0.0013738390000000002,
+          "cumulative_seconds": 0.0013738390000000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+          "line": 392,
+          "function": "_whole_quantity",
+          "calls": 1024,
+          "self_seconds": 0.000675665,
+          "cumulative_seconds": 0.001303188
+        }
+      ],
+      "worker_peak_rss_bytes": 98304000
+    },
+    {
+      "variant": "after",
+      "mode": "profile",
+      "n": 1024,
+      "pair": 0,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.05199825007002801,
+          "cpu_seconds": 0.05200200000000002,
+          "admission_high_water_rss_bytes": 73498624,
+          "frames": {
+            "trades": "b14848575de1103736c85e322d34abd5a0ee6aa500d64f6e36078b980c64c53c",
+            "contract_pnl": "f0912024759dbb7eec53a09637c6b58b1270f44a0e17fb7dd734075e8f4497e6",
+            "detailed_pnl": "c5d5ae18cecb9676206673eedf7b21bc2527336fdda4fea57d30710adbf1f222",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          }
+        }
+      ],
+      "profile": [
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/account.py",
+          "line": 211,
+          "function": "add_trades",
+          "calls": 1,
+          "self_seconds": 0.002032407,
+          "cumulative_seconds": 0.051993000000000004
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp01-timestamp-grouping-2026-12-30/contract_pnl_after.py",
+          "line": 155,
+          "function": "_add_trades",
+          "calls": 1,
+          "self_seconds": 0.005151285,
+          "cumulative_seconds": 0.029705916000000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp01-timestamp-grouping-2026-12-30/contract_pnl_after.py",
+          "line": 249,
+          "function": "calc_net_pnl",
+          "calls": 1024,
+          "self_seconds": 0.0027146820000000004,
+          "cumulative_seconds": 0.015416657
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sorted>",
+          "calls": 4,
+          "self_seconds": 0.00053737,
+          "cumulative_seconds": 0.012656084000000001
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/account.py",
+          "line": 227,
+          "function": "<genexpr>",
+          "calls": 1025,
+          "self_seconds": 0.000113036,
+          "cumulative_seconds": 0.012090761
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/execution_snapshots.py",
+          "line": 17,
+          "function": "snapshot_trade",
+          "calls": 1024,
+          "self_seconds": 0.00039116700000000004,
+          "cumulative_seconds": 0.011977725000000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp01-timestamp-grouping-2026-12-30/contract_pnl_after.py",
+          "line": 53,
+          "function": "find_index_before",
+          "calls": 2048,
+          "self_seconds": 0.001264719,
+          "cumulative_seconds": 0.008217458
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+          "line": 128,
+          "function": "deepcopy",
+          "calls": 4096,
+          "self_seconds": 0.003114309,
+          "cumulative_seconds": 0.007209038
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sortedlist.py",
+          "line": 1166,
+          "function": "bisect_left",
+          "calls": 2047,
+          "self_seconds": 0.000627266,
+          "cumulative_seconds": 0.00608121
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/execution_snapshots.py",
+          "line": 10,
+          "function": "snapshot_order",
+          "calls": 1024,
+          "self_seconds": 0.000305775,
+          "cumulative_seconds": 0.0060643070000000006
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+          "line": 259,
+          "function": "_reconstruct",
+          "calls": 4096,
+          "self_seconds": 0.0020535180000000003,
+          "cumulative_seconds": 0.005515773000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _bisect.bisect_left>",
+          "calls": 3071,
+          "self_seconds": 0.005341912000000001,
+          "cumulative_seconds": 0.005341912000000001
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/boundaries.py",
+          "line": 87,
+          "function": "timestamp_index",
+          "calls": 2048,
+          "self_seconds": 0.002189962,
+          "cumulative_seconds": 0.004295457
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+          "line": 66,
+          "function": "copy",
+          "calls": 2048,
+          "self_seconds": 0.001533211,
+          "cumulative_seconds": 0.004071745
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sorteddict.py",
+          "line": 280,
+          "function": "__setitem__",
+          "calls": 2048,
+          "self_seconds": 0.0008114070000000001,
+          "cumulative_seconds": 0.003646977
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/boundaries.py",
+          "line": 27,
+          "function": "checked_fsum",
+          "calls": 6653,
+          "self_seconds": 0.001219653,
+          "cumulative_seconds": 0.0032795710000000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+          "line": 703,
+          "function": "_validated_trade_numbers",
+          "calls": 1024,
+          "self_seconds": 0.00034125700000000003,
+          "cumulative_seconds": 0.003180987
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sortedlist.py",
+          "line": 253,
+          "function": "add",
+          "calls": 2048,
+          "self_seconds": 0.000968077,
+          "cumulative_seconds": 0.0028355700000000004
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py",
+          "line": 1447,
+          "function": "searchsorted",
+          "calls": 2048,
+          "self_seconds": 0.000396394,
+          "cumulative_seconds": 0.0019117490000000001
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+          "line": 759,
+          "function": "_validate_trade_references",
+          "calls": 1024,
+          "self_seconds": 0.001515892,
+          "cumulative_seconds": 0.001598269
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+          "line": 416,
+          "function": "_finite_real",
+          "calls": 3072,
+          "self_seconds": 0.0013913500000000002,
+          "cumulative_seconds": 0.0015599400000000001
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py",
+          "line": 51,
+          "function": "_wrapfunc",
+          "calls": 2048,
+          "self_seconds": 0.00045982000000000005,
+          "cumulative_seconds": 0.0015153550000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _bisect.bisect_right>",
+          "calls": 2046,
+          "self_seconds": 0.0012970870000000002,
+          "cumulative_seconds": 0.0012970870000000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+          "line": 392,
+          "function": "_whole_quantity",
+          "calls": 1024,
+          "self_seconds": 0.0006618780000000001,
+          "cumulative_seconds": 0.00127979
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/boundaries.py",
+          "line": 16,
+          "function": "checked_finite_float",
+          "calls": 8701,
+          "self_seconds": 0.0010246950000000002,
+          "cumulative_seconds": 0.0012258540000000002
+        }
+      ],
+      "worker_peak_rss_bytes": 97763328
+    },
+    {
+      "variant": "before",
+      "mode": "example",
+      "n": 0,
+      "pair": 0,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "frames": {
+        "trades": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a",
+        "orders": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae",
+        "decisions": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef",
+        "pnl": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781",
+        "risk_measures": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240",
+        "risk_exposures": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d",
+        "risk_attribution": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d",
+        "stress_results": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d",
+        "validation_findings": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+      },
+      "trades": 20,
+      "worker_peak_rss_bytes": 109150208
+    },
+    {
+      "variant": "after",
+      "mode": "example",
+      "n": 0,
+      "pair": 0,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "frames": {
+        "trades": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a",
+        "orders": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae",
+        "decisions": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef",
+        "pnl": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781",
+        "risk_measures": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240",
+        "risk_exposures": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d",
+        "risk_attribution": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d",
+        "stress_results": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d",
+        "validation_findings": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+      },
+      "trades": 20,
+      "worker_peak_rss_bytes": 108740608
+    }
+  ]
+}

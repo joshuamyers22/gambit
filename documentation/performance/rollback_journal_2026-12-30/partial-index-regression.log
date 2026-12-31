@@ -1,0 +1,307 @@
+FFFF                                                                     [100%]
+=================================== FAILURES ===================================
+_ test_partial_sorted_index_allocation_failure_restores_valid_ledgers[after-index-add-_trade_pnl] _
+
+ledger_name = '_trade_pnl', phase = 'after-index-add'
+
+    @pytest.mark.parametrize("ledger_name", ["_trade_pnl", "_net_pnl"])
+    @pytest.mark.parametrize("phase", ["after-index-add", "during-index-expand"])
+    def test_partial_sorted_index_allocation_failure_restores_valid_ledgers(ledger_name, phase):
+        account, _timestamps, first, _second, _new, trades = scenario()
+        mapping = getattr(account.symbol_pnls[first.symbol], ledger_name)
+        before = account_state(account)
+        armed = True
+        if phase == "after-index-add":
+            original = mapping._list_add
+    
+            def fail_add(key):
+                nonlocal armed
+                original(key)
+                if armed:
+                    armed = False
+                    raise MemoryError("between sorted index and dict insertion")
+            mapping._list_add = fail_add
+        else:
+            original = mapping._list._expand
+    
+            def fail_expand(index):
+                nonlocal armed
+                if armed:
+                    armed = False
+                    raise MemoryError("after block insertion, before index size update")
+                return original(index)
+            mapping._list._expand = fail_expand
+    
+        with pytest.raises(MemoryError):
+            account.add_trades(trades)
+>       assert account_state(account) == before
+
+tests/test_account_rollback_journal.py:270: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_account_rollback_journal.py:51: in account_state
+    "ledgers": {symbol: (list(ledger._trade_pnl.items()), list(ledger._net_pnl.items()),
+tests/test_account_rollback_journal.py:51: in <dictcomp>
+    "ledgers": {symbol: (list(ledger._trade_pnl.items()), list(ledger._net_pnl.items()),
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[KeyError(np.datetime64('2026-01-05T15:59:00.000000000')) raised in repr()] SortedItemsView object at 0x104d6c040>
+
+    def __iter__(self):
+        for key in self._mapping:
+>           yield (key, self._mapping[key])
+E           KeyError: np.datetime64('2026-01-05T15:59:00.000000000')
+
+../../.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/_collections_abc.py:911: KeyError
+_ test_partial_sorted_index_allocation_failure_restores_valid_ledgers[after-index-add-_net_pnl] _
+
+key = np.datetime64('2026-01-05T15:59:00.000000000')
+
+    def fail_add(key):
+        nonlocal armed
+        original(key)
+        if armed:
+            armed = False
+>           raise MemoryError("between sorted index and dict insertion")
+E           MemoryError: between sorted index and dict insertion
+
+tests/test_account_rollback_journal.py:255: MemoryError
+
+During handling of the above exception, another exception occurred:
+
+ledger_name = '_net_pnl', phase = 'after-index-add'
+
+    @pytest.mark.parametrize("ledger_name", ["_trade_pnl", "_net_pnl"])
+    @pytest.mark.parametrize("phase", ["after-index-add", "during-index-expand"])
+    def test_partial_sorted_index_allocation_failure_restores_valid_ledgers(ledger_name, phase):
+        account, _timestamps, first, _second, _new, trades = scenario()
+        mapping = getattr(account.symbol_pnls[first.symbol], ledger_name)
+        before = account_state(account)
+        armed = True
+        if phase == "after-index-add":
+            original = mapping._list_add
+    
+            def fail_add(key):
+                nonlocal armed
+                original(key)
+                if armed:
+                    armed = False
+                    raise MemoryError("between sorted index and dict insertion")
+            mapping._list_add = fail_add
+        else:
+            original = mapping._list._expand
+    
+            def fail_expand(index):
+                nonlocal armed
+                if armed:
+                    armed = False
+                    raise MemoryError("after block insertion, before index size update")
+                return original(index)
+            mapping._list._expand = fail_expand
+    
+        with pytest.raises(MemoryError):
+>           account.add_trades(trades)
+
+tests/test_account_rollback_journal.py:269: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/gambit/account.py:281: in add_trades
+    self._rollback_trades(journal)
+src/gambit/account.py:312: in _rollback_trades
+    ledger._rollback_trades(state)
+src/gambit/contract_pnl.py:151: in _rollback_trades
+    journal.net_pnl.rollback()
+src/gambit/account_rollback.py:52: in rollback
+    index = self._key_index(key)
+src/gambit/account_rollback.py:38: in _key_index
+    stored_key, _ = self.mapping.peekitem(index)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[KeyError(np.datetime64('2026-01-05T15:59:00.000000000')) raised in repr()] SortedDict object at 0x104d41030>
+index = 1
+
+    def peekitem(self, index=-1):
+        """Return ``(key, value)`` pair at `index` in sorted dict.
+    
+        Optional argument `index` defaults to -1, the last item in the sorted
+        dict. Specify ``index=0`` for the first item in the sorted dict.
+    
+        Unlike :func:`SortedDict.popitem`, the sorted dict is not modified.
+    
+        If the `index` is out of range, raises :exc:`IndexError`.
+    
+        Runtime complexity: `O(log(n))`
+    
+        >>> sd = SortedDict({'a': 1, 'b': 2, 'c': 3})
+        >>> sd.peekitem()
+        ('c', 3)
+        >>> sd.peekitem(0)
+        ('a', 1)
+        >>> sd.peekitem(100)
+        Traceback (most recent call last):
+          ...
+        IndexError: list index out of range
+    
+        :param int index: index of item (default -1)
+        :return: key and value pair
+        :raises IndexError: if `index` out of range
+    
+        """
+        key = self._list[index]
+>       return key, self[key]
+E       KeyError: np.datetime64('2026-01-05T15:59:00.000000000')
+
+.venv/lib/python3.10/site-packages/sortedcontainers/sorteddict.py:511: KeyError
+_ test_partial_sorted_index_allocation_failure_restores_valid_ledgers[during-index-expand-_trade_pnl] _
+
+ledger_name = '_trade_pnl', phase = 'during-index-expand'
+
+    @pytest.mark.parametrize("ledger_name", ["_trade_pnl", "_net_pnl"])
+    @pytest.mark.parametrize("phase", ["after-index-add", "during-index-expand"])
+    def test_partial_sorted_index_allocation_failure_restores_valid_ledgers(ledger_name, phase):
+        account, _timestamps, first, _second, _new, trades = scenario()
+        mapping = getattr(account.symbol_pnls[first.symbol], ledger_name)
+        before = account_state(account)
+        armed = True
+        if phase == "after-index-add":
+            original = mapping._list_add
+    
+            def fail_add(key):
+                nonlocal armed
+                original(key)
+                if armed:
+                    armed = False
+                    raise MemoryError("between sorted index and dict insertion")
+            mapping._list_add = fail_add
+        else:
+            original = mapping._list._expand
+    
+            def fail_expand(index):
+                nonlocal armed
+                if armed:
+                    armed = False
+                    raise MemoryError("after block insertion, before index size update")
+                return original(index)
+            mapping._list._expand = fail_expand
+    
+        with pytest.raises(MemoryError):
+            account.add_trades(trades)
+>       assert account_state(account) == before
+
+tests/test_account_rollback_journal.py:270: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_account_rollback_journal.py:51: in account_state
+    "ledgers": {symbol: (list(ledger._trade_pnl.items()), list(ledger._net_pnl.items()),
+tests/test_account_rollback_journal.py:51: in <dictcomp>
+    "ledgers": {symbol: (list(ledger._trade_pnl.items()), list(ledger._net_pnl.items()),
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[KeyError(np.datetime64('2026-01-05T15:59:00.000000000')) raised in repr()] SortedItemsView object at 0x104d6fd90>
+
+    def __iter__(self):
+        for key in self._mapping:
+>           yield (key, self._mapping[key])
+E           KeyError: np.datetime64('2026-01-05T15:59:00.000000000')
+
+../../.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/_collections_abc.py:911: KeyError
+_ test_partial_sorted_index_allocation_failure_restores_valid_ledgers[during-index-expand-_net_pnl] _
+
+index = 0
+
+    def fail_expand(index):
+        nonlocal armed
+        if armed:
+            armed = False
+>           raise MemoryError("after block insertion, before index size update")
+E           MemoryError: after block insertion, before index size update
+
+tests/test_account_rollback_journal.py:264: MemoryError
+
+During handling of the above exception, another exception occurred:
+
+ledger_name = '_net_pnl', phase = 'during-index-expand'
+
+    @pytest.mark.parametrize("ledger_name", ["_trade_pnl", "_net_pnl"])
+    @pytest.mark.parametrize("phase", ["after-index-add", "during-index-expand"])
+    def test_partial_sorted_index_allocation_failure_restores_valid_ledgers(ledger_name, phase):
+        account, _timestamps, first, _second, _new, trades = scenario()
+        mapping = getattr(account.symbol_pnls[first.symbol], ledger_name)
+        before = account_state(account)
+        armed = True
+        if phase == "after-index-add":
+            original = mapping._list_add
+    
+            def fail_add(key):
+                nonlocal armed
+                original(key)
+                if armed:
+                    armed = False
+                    raise MemoryError("between sorted index and dict insertion")
+            mapping._list_add = fail_add
+        else:
+            original = mapping._list._expand
+    
+            def fail_expand(index):
+                nonlocal armed
+                if armed:
+                    armed = False
+                    raise MemoryError("after block insertion, before index size update")
+                return original(index)
+            mapping._list._expand = fail_expand
+    
+        with pytest.raises(MemoryError):
+>           account.add_trades(trades)
+
+tests/test_account_rollback_journal.py:269: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/gambit/account.py:281: in add_trades
+    self._rollback_trades(journal)
+src/gambit/account.py:312: in _rollback_trades
+    ledger._rollback_trades(state)
+src/gambit/contract_pnl.py:151: in _rollback_trades
+    journal.net_pnl.rollback()
+src/gambit/account_rollback.py:52: in rollback
+    index = self._key_index(key)
+src/gambit/account_rollback.py:38: in _key_index
+    stored_key, _ = self.mapping.peekitem(index)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[KeyError(np.datetime64('2026-01-05T15:59:00.000000000')) raised in repr()] SortedDict object at 0x104d18590>
+index = 1
+
+    def peekitem(self, index=-1):
+        """Return ``(key, value)`` pair at `index` in sorted dict.
+    
+        Optional argument `index` defaults to -1, the last item in the sorted
+        dict. Specify ``index=0`` for the first item in the sorted dict.
+    
+        Unlike :func:`SortedDict.popitem`, the sorted dict is not modified.
+    
+        If the `index` is out of range, raises :exc:`IndexError`.
+    
+        Runtime complexity: `O(log(n))`
+    
+        >>> sd = SortedDict({'a': 1, 'b': 2, 'c': 3})
+        >>> sd.peekitem()
+        ('c', 3)
+        >>> sd.peekitem(0)
+        ('a', 1)
+        >>> sd.peekitem(100)
+        Traceback (most recent call last):
+          ...
+        IndexError: list index out of range
+    
+        :param int index: index of item (default -1)
+        :return: key and value pair
+        :raises IndexError: if `index` out of range
+    
+        """
+        key = self._list[index]
+>       return key, self[key]
+E       KeyError: np.datetime64('2026-01-05T15:59:00.000000000')
+
+.venv/lib/python3.10/site-packages/sortedcontainers/sorteddict.py:511: KeyError
+=========================== short test summary info ============================
+FAILED tests/test_account_rollback_journal.py::test_partial_sorted_index_allocation_failure_restores_valid_ledgers[after-index-add-_trade_pnl]
+FAILED tests/test_account_rollback_journal.py::test_partial_sorted_index_allocation_failure_restores_valid_ledgers[after-index-add-_net_pnl]
+FAILED tests/test_account_rollback_journal.py::test_partial_sorted_index_allocation_failure_restores_valid_ledgers[during-index-expand-_trade_pnl]
+FAILED tests/test_account_rollback_journal.py::test_partial_sorted_index_allocation_failure_restores_valid_ledgers[during-index-expand-_net_pnl]
+4 failed, 34 deselected in 0.11s

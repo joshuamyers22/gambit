@@ -15,6 +15,7 @@ import polars as pl
 from numpy.typing import NDArray
 from sortedcontainers import SortedDict
 
+from gambit.account_rollback import SortedDictJournal, discard_from
 from gambit.boundaries import (
     checked_finite_float,
     checked_fsum,
@@ -22,7 +23,7 @@ from gambit.boundaries import (
     validate_date_range,
     validate_timestamp_grid,
 )
-from gambit.contract_pnl import ContractPNL, ContractPNLState, find_index_before
+from gambit.contract_pnl import ContractPNL, ContractPNLState, _ContractPNLTradeJournal, find_index_before
 from gambit.execution_snapshots import snapshot_trade
 from gambit.pq_types import (
     Contract,
@@ -88,6 +89,16 @@ class _AccountTradeState:
     pnl: SortedDict
 
 
+@dataclass(frozen=True)
+class _AccountTradeJournal:
+    contract_states: dict[str, tuple[ContractPNL, _ContractPNLTradeJournal]]
+    new_symbols: tuple[str, ...]
+    group_lengths: dict[str, int | None]
+    trade_count: int
+    date_lengths: dict[tuple[str, np.datetime64], int | None]
+    pnl: SortedDictJournal
+
+
 def _validate_contract_groups(contract_groups: object) -> tuple[ContractGroup, ...]:
     if not isinstance(contract_groups, Sequence) or isinstance(contract_groups, (str, bytes)):
         raise TypeError("account contract_groups must be a sequence of ContractGroup objects")
@@ -151,6 +162,7 @@ class Account:
         self.symbol_pnls_by_contract_group: dict[str, list[ContractPNL]] = defaultdict(list)
 
         self.symbol_pnls: dict[str, ContractPNL] = {}
+        self._trade_journal: _AccountTradeJournal | None = None
 
     def symbols(self) -> list[str]:
         return list(self.contracts.keys())
@@ -209,6 +221,19 @@ class Account:
         self._pnl = state.pnl
 
     def add_trades(self, trades: Sequence[Trade]) -> None:
+        """Admit a fill batch atomically, retaining earlier successful batches.
+
+        Errors and interruptions restore owned histories, registrations, FIFO
+        lots, costs, valuation caches and expiry state. Valuation reads through
+        this account participate in rollback. Nested admission on the same
+        account raises RuntimeError; an uncaught error rolls back the outer
+        batch. Callback-owned external effects and direct mutation of accounting
+        internals are outside this guarantee.
+        """
+        if self._trade_journal is not None:
+            raise RuntimeError("account trade admission is already active")
+        if not len(trades):
+            return
         for trade in trades:
             if not isinstance(trade, Trade):
                 raise TypeError(f"account trades must be Trade objects: {trade!r}")
@@ -234,9 +259,12 @@ class Account:
             if symbol in self.symbol_pnls:
                 self.symbol_pnls[symbol]._validate_trade_chronology(contract_trades)
 
-        state = self._snapshot_trade_state(list(trades_by_contract))
+        journal = self._prepare_trade_journal(trades_by_contract)
 
         try:
+            self._trade_journal = journal
+            for ledger, state in journal.contract_states.values():
+                ledger._trade_journal = state
             for trade in trades:
                 if trade.contract.symbol not in self.contracts:
                     self._add_contract(trade.contract, trade.timestamp)
@@ -245,17 +273,54 @@ class Account:
                 self.symbol_pnls[symbol]._add_trades(contract_trades)
 
             for trade in trades:
-                self._trades_for_date[(trade.contract.symbol, trade.timestamp.astype("M8[D]"))].append(trade)
+                key: tuple[str, np.datetime64] = trade.contract.symbol, trade.timestamp.astype("M8[D]")
+                if key not in journal.date_lengths:
+                    bucket = self._trades_for_date.get(key)
+                    journal.date_lengths[key] = None if bucket is None else len(bucket)
+                self._trades_for_date[key].append(trade)
 
             self._trades += trades
-            if trades:
-                first_timestamp = trades[0].timestamp
-                for timestamp in list(self._pnl.keys()):
-                    if timestamp >= first_timestamp:
-                        del self._pnl[timestamp]
+            discard_from(self._pnl, trades[0].timestamp, journal.pnl)
         except BaseException:  # account state must roll back on callback failure or interruption before reraising
-            self._restore_trade_state(state)
+            self._rollback_trades(journal)
             raise
+        finally:
+            for ledger, _state in journal.contract_states.values():
+                ledger._trade_journal = None
+            self._trade_journal = None
+
+    def _prepare_trade_journal(self, trades_by_contract: dict[str, list[Trade]]) -> _AccountTradeJournal:
+        contract_states = {
+            symbol: (self.symbol_pnls[symbol], self.symbol_pnls[symbol]._prepare_trade_journal())
+            for symbol in trades_by_contract if symbol in self.symbol_pnls
+        }
+        new_symbols = tuple(symbol for symbol in trades_by_contract if symbol not in self.symbol_pnls)
+        group_lengths: dict[str, int | None] = {}
+        for symbol in new_symbols:
+            name = trades_by_contract[symbol][0].contract.contract_group.name
+            group = self.symbol_pnls_by_contract_group.get(name)
+            group_lengths[name] = None if group is None else len(group)
+        return _AccountTradeJournal(contract_states, new_symbols, group_lengths,
+                                    len(self._trades), {}, SortedDictJournal(self._pnl))
+
+    def _rollback_trades(self, journal: _AccountTradeJournal) -> None:
+        for ledger, state in journal.contract_states.values():
+            ledger._rollback_trades(state)
+        for symbol in journal.new_symbols:
+            self.contracts.pop(symbol, None)
+            self.symbol_pnls.pop(symbol, None)
+        for name, length in journal.group_lengths.items():
+            if length is None:
+                self.symbol_pnls_by_contract_group.pop(name, None)
+            elif name in self.symbol_pnls_by_contract_group:
+                del self.symbol_pnls_by_contract_group[name][length:]
+        del self._trades[journal.trade_count:]
+        for key, length in journal.date_lengths.items():
+            if length is None:
+                self._trades_for_date.pop(key, None)
+            elif key in self._trades_for_date:
+                del self._trades_for_date[key][length:]
+        journal.pnl.rollback()
 
     def calc(self, timestamp: np.datetime64) -> None:
         """
@@ -286,12 +351,23 @@ class Account:
         for ts in intermediate_calc_timestamps:
             symbol_net_pnls = []
             for symbol_pnl in self.symbol_pnls.values():
+                # A valuation callback may request account equity. Enlist any
+                # previously untouched existing ledger before that read caches
+                # values or freezes expiry state during the active transaction.
+                journal = self._trade_journal
+                symbol = symbol_pnl.contract.symbol
+                if journal is not None and symbol not in journal.contract_states and symbol not in journal.new_symbols:
+                    state = symbol_pnl._prepare_trade_journal()
+                    journal.contract_states[symbol] = (symbol_pnl, state)
+                    symbol_pnl._trade_journal = state
                 symbol_pnl.calc_net_pnl(ts)
                 symbol_net_pnls.append(symbol_pnl.net_pnl(ts))
             net_pnl = checked_fsum(
                 symbol_net_pnls,
                 label=f"aggregate net P&L at {ts}",
             )
+            if self._trade_journal is not None:
+                self._trade_journal.pnl.record(ts)
             self._pnl[ts] = net_pnl
 
     def position(self, contract_group: ContractGroup, timestamp: np.datetime64) -> float:

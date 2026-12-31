@@ -1,0 +1,341 @@
+--- a/src/gambit/account.py
++++ b/src/gambit/account.py
+@@ -15,6 +15,7 @@
+ from numpy.typing import NDArray
+ from sortedcontainers import SortedDict
+ 
++from gambit.account_rollback import SortedDictJournal, discard_from
+ from gambit.boundaries import (
+     checked_finite_float,
+     checked_fsum,
+@@ -22,7 +23,7 @@
+     validate_date_range,
+     validate_timestamp_grid,
+ )
+-from gambit.contract_pnl import ContractPNL, ContractPNLState, find_index_before
++from gambit.contract_pnl import ContractPNL, ContractPNLState, _ContractPNLTradeJournal, find_index_before
+ from gambit.execution_snapshots import snapshot_trade
+ from gambit.pq_types import (
+     Contract,
+@@ -86,6 +87,16 @@
+     trades: list[Trade]
+     trades_for_date: dict[tuple[str, np.datetime64], list[Trade]]
+     pnl: SortedDict
++
++
++@dataclass(frozen=True)
++class _AccountTradeJournal:
++    contract_states: dict[str, tuple[ContractPNL, _ContractPNLTradeJournal]]
++    new_symbols: tuple[str, ...]
++    group_lengths: dict[str, int | None]
++    trade_count: int
++    date_lengths: dict[tuple[str, np.datetime64], int | None]
++    pnl: SortedDictJournal
+ 
+ 
+ def _validate_contract_groups(contract_groups: object) -> tuple[ContractGroup, ...]:
+@@ -151,6 +162,7 @@
+         self.symbol_pnls_by_contract_group: dict[str, list[ContractPNL]] = defaultdict(list)
+ 
+         self.symbol_pnls: dict[str, ContractPNL] = {}
++        self._trade_journal: _AccountTradeJournal | None = None
+ 
+     def symbols(self) -> list[str]:
+         return list(self.contracts.keys())
+@@ -209,6 +221,19 @@
+         self._pnl = state.pnl
+ 
+     def add_trades(self, trades: Sequence[Trade]) -> None:
++        """Admit a fill batch atomically, retaining earlier successful batches.
++
++        Errors and interruptions restore owned histories, registrations, FIFO
++        lots, costs, valuation caches and expiry state. Valuation reads through
++        this account participate in rollback. Nested admission on the same
++        account raises RuntimeError; an uncaught error rolls back the outer
++        batch. Callback-owned external effects and direct mutation of accounting
++        internals are outside this guarantee.
++        """
++        if self._trade_journal is not None:
++            raise RuntimeError("account trade admission is already active")
++        if not len(trades):
++            return
+         for trade in trades:
+             if not isinstance(trade, Trade):
+                 raise TypeError(f"account trades must be Trade objects: {trade!r}")
+@@ -234,9 +259,12 @@
+             if symbol in self.symbol_pnls:
+                 self.symbol_pnls[symbol]._validate_trade_chronology(contract_trades)
+ 
+-        state = self._snapshot_trade_state(list(trades_by_contract))
++        journal = self._prepare_trade_journal(trades_by_contract, trades)
+ 
+         try:
++            self._trade_journal = journal
++            for ledger, state in journal.contract_states.values():
++                ledger._trade_journal = state
+             for trade in trades:
+                 if trade.contract.symbol not in self.contracts:
+                     self._add_contract(trade.contract, trade.timestamp)
+@@ -248,14 +276,55 @@
+                 self._trades_for_date[(trade.contract.symbol, trade.timestamp.astype("M8[D]"))].append(trade)
+ 
+             self._trades += trades
+-            if trades:
+-                first_timestamp = trades[0].timestamp
+-                for timestamp in list(self._pnl.keys()):
+-                    if timestamp >= first_timestamp:
+-                        del self._pnl[timestamp]
++            discard_from(self._pnl, trades[0].timestamp, journal.pnl)
+         except BaseException:  # account state must roll back on callback failure or interruption before reraising
+-            self._restore_trade_state(state)
++            self._rollback_trades(journal)
+             raise
++        finally:
++            for ledger, _state in journal.contract_states.values():
++                ledger._trade_journal = None
++            self._trade_journal = None
++
++    def _prepare_trade_journal(
++        self, trades_by_contract: dict[str, list[Trade]], trades: Sequence[Trade]
++    ) -> _AccountTradeJournal:
++        contract_states = {
++            symbol: (self.symbol_pnls[symbol], self.symbol_pnls[symbol]._prepare_trade_journal())
++            for symbol in trades_by_contract if symbol in self.symbol_pnls
++        }
++        new_symbols = tuple(symbol for symbol in trades_by_contract if symbol not in self.symbol_pnls)
++        group_lengths: dict[str, int | None] = {}
++        for symbol in new_symbols:
++            name = trades_by_contract[symbol][0].contract.contract_group.name
++            group = self.symbol_pnls_by_contract_group.get(name)
++            group_lengths[name] = None if group is None else len(group)
++        date_lengths: dict[tuple[str, np.datetime64], int | None] = {}
++        for trade in trades:
++            key: tuple[str, np.datetime64] = trade.contract.symbol, trade.timestamp.astype("M8[D]")
++            if key not in date_lengths:
++                bucket = self._trades_for_date.get(key)
++                date_lengths[key] = None if bucket is None else len(bucket)
++        return _AccountTradeJournal(contract_states, new_symbols, group_lengths,
++                                    len(self._trades), date_lengths, SortedDictJournal(self._pnl))
++
++    def _rollback_trades(self, journal: _AccountTradeJournal) -> None:
++        for ledger, state in journal.contract_states.values():
++            ledger._rollback_trades(state)
++        for symbol in journal.new_symbols:
++            self.contracts.pop(symbol, None)
++            self.symbol_pnls.pop(symbol, None)
++        for name, length in journal.group_lengths.items():
++            if length is None:
++                self.symbol_pnls_by_contract_group.pop(name, None)
++            elif name in self.symbol_pnls_by_contract_group:
++                del self.symbol_pnls_by_contract_group[name][length:]
++        del self._trades[journal.trade_count:]
++        for key, length in journal.date_lengths.items():
++            if length is None:
++                self._trades_for_date.pop(key, None)
++            elif key in self._trades_for_date:
++                del self._trades_for_date[key][length:]
++        journal.pnl.rollback()
+ 
+     def calc(self, timestamp: np.datetime64) -> None:
+         """
+@@ -286,12 +355,23 @@
+         for ts in intermediate_calc_timestamps:
+             symbol_net_pnls = []
+             for symbol_pnl in self.symbol_pnls.values():
++                # A valuation callback may request account equity. Enlist any
++                # previously untouched existing ledger before that read caches
++                # values or freezes expiry state during the active transaction.
++                journal = self._trade_journal
++                symbol = symbol_pnl.contract.symbol
++                if journal is not None and symbol not in journal.contract_states and symbol not in journal.new_symbols:
++                    state = symbol_pnl._prepare_trade_journal()
++                    journal.contract_states[symbol] = (symbol_pnl, state)
++                    symbol_pnl._trade_journal = state
+                 symbol_pnl.calc_net_pnl(ts)
+                 symbol_net_pnls.append(symbol_pnl.net_pnl(ts))
+             net_pnl = checked_fsum(
+                 symbol_net_pnls,
+                 label=f"aggregate net P&L at {ts}",
+             )
++            if self._trade_journal is not None:
++                self._trade_journal.pnl.record(ts)
+             self._pnl[ts] = net_pnl
+ 
+     def position(self, contract_group: ContractGroup, timestamp: np.datetime64) -> float:
+--- a/src/gambit/contract_pnl.py
++++ b/src/gambit/contract_pnl.py
+@@ -15,6 +15,7 @@
+ from numpy.typing import NDArray
+ from sortedcontainers import SortedDict
+ 
++from gambit.account_rollback import SortedDictJournal, discard_from
+ from gambit.boundaries import (
+     checked_finite_float,
+     checked_fsum,
+@@ -31,6 +32,17 @@
+ class ContractPNLState:
+     trade_pnl: SortedDict
+     net_pnl: SortedDict
++    open_qtys: NDArray[np.int_]
++    open_prices: NDArray[np.float64]
++    first_trade_timestamp: np.datetime64 | None
++    final_pnl: float
++    new_trades_added: bool
++
++
++@dataclass(frozen=True)
++class _ContractPNLTradeJournal:
++    trade_pnl: SortedDictJournal
++    net_pnl: SortedDictJournal
+     open_qtys: NDArray[np.int_]
+     open_prices: NDArray[np.float64]
+     first_trade_timestamp: np.datetime64 | None
+@@ -119,6 +131,29 @@
+         self.first_trade_timestamp: np.datetime64 | None = None
+         self.final_pnl = np.nan
+         self.new_trades_added = False
++        self._trade_journal: _ContractPNLTradeJournal | None = None
++
++    def _prepare_trade_journal(self) -> _ContractPNLTradeJournal:
++        # Prepare everything before attaching the journal or mutating state.
++        # Keep defensive lot copies; the ledgers themselves retain only deltas.
++        return _ContractPNLTradeJournal(
++            trade_pnl=SortedDictJournal(self._trade_pnl),
++            net_pnl=SortedDictJournal(self._net_pnl),
++            open_qtys=self.open_qtys.copy(),
++            open_prices=self.open_prices.copy(),
++            first_trade_timestamp=self.first_trade_timestamp,
++            final_pnl=self.final_pnl,
++            new_trades_added=self.new_trades_added,
++        )
++
++    def _rollback_trades(self, journal: _ContractPNLTradeJournal) -> None:
++        journal.trade_pnl.rollback()
++        journal.net_pnl.rollback()
++        self.open_qtys = journal.open_qtys
++        self.open_prices = journal.open_prices
++        self.first_trade_timestamp = journal.first_trade_timestamp
++        self.final_pnl = journal.final_pnl
++        self.new_trades_added = journal.new_trades_added
+ 
+     def _snapshot_state(self) -> ContractPNLState:
+         return ContractPNLState(
+@@ -162,9 +197,8 @@
+         self._validate_trade_chronology(trades)
+         timestamps = np.unique([trade.timestamp for trade in trades])
+         first_timestamp = timestamps[0]
+-        for timestamp in list(self._net_pnl.keys()):
+-            if timestamp >= first_timestamp:
+-                del self._net_pnl[timestamp]
++        discard_from(self._net_pnl, first_timestamp,
++                     self._trade_journal.net_pnl if self._trade_journal is not None else None)
+ 
+         # A newly admitted trade at or before expiry invalidates any terminal
+         # value previously derived from the earlier trade set.
+@@ -182,6 +216,8 @@
+         timestamp_groups = groupby(trades, key=attrgetter("timestamp"))
+         for timestamp, (_, grouped_trades) in zip(timestamps, timestamp_groups, strict=True):
+             t_trades = list(grouped_trades)
++            if self._trade_journal is not None:
++                self._trade_journal.trade_pnl.record(timestamp)
+             open_qtys, open_prices, realized_chg = calculate_trade_pnl(
+                 self.open_qtys,
+                 self.open_prices,
+@@ -309,6 +345,8 @@
+             label=f"net P&L for {self.contract.symbol} at {timestamp}",
+         )
+ 
++        if self._trade_journal is not None:
++            self._trade_journal.net_pnl.record(timestamp)
+         self._net_pnl[timestamp] = (price, open_qty, unrealized, net_pnl)
+         if self.contract.expiry is not None and timestamp == self.contract.expiry:
+             self.final_pnl = net_pnl
+--- /dev/null
++++ b/src/gambit/account_rollback.py
+@@ -0,0 +1,86 @@
++"""Internal undo records for ordered accounting ledgers; no history copies."""
++from __future__ import annotations
++
++from typing import Any
++
++from sortedcontainers import SortedDict
++
++_MISSING = object()
++
++
++class SortedDictJournal:
++    """Retain first-touch values and an append frontier for one transaction.
++
++    Ledger values and keys are immutable scalars/tuples. Writes beyond the
++    original maximum need no per-entry undo: rollback discards that suffix.
++    Existing values and inserts into older gaps are recorded before mutation.
++    """
++
++    def __init__(self, mapping: SortedDict) -> None:
++        self.mapping = mapping
++        self.maximum = mapping.peekitem(-1)[0] if mapping else _MISSING
++        self.previous: dict[Any, tuple[Any, Any]] = {}
++
++    def record(self, key: Any) -> None:
++        if self.maximum is _MISSING or key > self.maximum:
++            return
++        if key not in self.previous:
++            index = self._key_index(key)
++            self.previous[key] = self.mapping.peekitem(index) if index is not None else (_MISSING, _MISSING)
++
++    def _key_index(self, key: Any) -> int | None:
++        # datetime64 equality can disagree with hashing across units. Locate
++        # the actual dict key within its ordered equal range, so removal never
++        # deletes a different equal-time key from SortedDict's sorted index.
++        index = self.mapping.bisect_left(key)
++        key_hash = hash(key)
++        while index < len(self.mapping):
++            stored_key, _ = self.mapping.peekitem(index)
++            if stored_key != key:
++                break
++            if hash(stored_key) == key_hash:
++                return index
++            index += 1
++        return None
++
++    def rollback(self) -> None:
++        if self.maximum is _MISSING:
++            self.mapping.clear()
++            return
++        self._repair_partial_index()
++        discard_from(self.mapping, self.maximum, inclusive=False)
++        for key, (original_key, value) in self.previous.items():
++            index = self._key_index(key)
++            if index is not None:
++                self.mapping.popitem(index)
++            if original_key is not _MISSING:
++                self.mapping[original_key] = value
++
++    def _repair_partial_index(self) -> None:
++        # SortedDict inserts into its sorted index before the underlying dict.
++        # A one-shot allocation failure can interrupt that insertion, even
++        # before SortedList updates its reported size. Inspect block metadata
++        # only on rollback; rebuild the index from the still-authoritative dict
++        # if interrupted. Normal admission never copies or scans old keys.
++        index = self.mapping._list
++        size = len(self.mapping)
++        if (len(index) != size or sum(len(block) for block in index._lists) != size
++                or len(index._maxes) != len(index._lists)):
++            index.clear()
++            index.update(dict.keys(self.mapping))
++
++
++def discard_from(
++    mapping: SortedDict,
++    timestamp: Any,
++    journal: SortedDictJournal | None = None,
++    *,
++    inclusive: bool = True,
++) -> None:
++    """Remove only an ordered suffix, recording each value before deletion."""
++    boundary = mapping.bisect_left(timestamp) if inclusive else mapping.bisect_right(timestamp)
++    while len(mapping) > boundary:
++        key, _ = mapping.peekitem(-1)
++        if journal is not None:
++            journal.record(key)
++        mapping.popitem()

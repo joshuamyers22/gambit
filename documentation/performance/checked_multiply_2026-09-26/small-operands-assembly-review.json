@@ -1,0 +1,7 @@
+{
+  "common_path": "orr operands; lsr #31; cbz to mul",
+  "fallback": "negative guard, zero test and original signed division overflow bound remain for wide operands",
+  "proof": "if unsigned OR <= 2^31-1, both operands are in [0,2^31-1]; product <2^62; negatives always go to original rejecting path",
+  "scope": "shared fill/result monetary product",
+  "qualification": false
+}

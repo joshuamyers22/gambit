@@ -1,0 +1,10 @@
+{
+  "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "matplotlib": "3.11.1",
+  "numpy": "2.5.2",
+  "purpose": "Post-campaign descriptive figure only; qualification runtime unchanged",
+  "command": [
+    "/Users/jkm0607/Projects/heartbreakkid/.venv/bin/python",
+    "plot_campaign.py"
+  ]
+}

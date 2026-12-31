@@ -1,0 +1,149 @@
+{
+  "final_pnl": [
+    {
+      "commission": 0.0,
+      "equity": 1002833.1859999999,
+      "fee": 0.0,
+      "net_pnl": 2833.1859999998906,
+      "position": 0.0,
+      "realized": 2833.1859999998906,
+      "timestamp": "2023-01-30 16:00:00",
+      "unrealized": 0.0
+    }
+  ],
+  "frame_comparisons": 540,
+  "gates": {
+    "combined_interval": true,
+    "combined_median": true,
+    "combined_p95": true,
+    "peak_rss": true,
+    "result_and_identity_parity": true,
+    "run_interval": true,
+    "run_median": true,
+    "run_p95": true
+  },
+  "limitation": "30 local pairs: bootstrap assumes independent pairs; no production/tail qualification.",
+  "metrics": {
+    "combined_seconds": {
+      "baseline": {
+        "maximum": 0.16696295817382634,
+        "median": 0.1469471453456208,
+        "minimum": 0.14360266691073775,
+        "p95": 0.16062564834719523
+      },
+      "candidate": {
+        "maximum": 0.15083225001581013,
+        "median": 0.13004116737283766,
+        "minimum": 0.12701625097543,
+        "p95": 0.1501803976017982
+      },
+      "maximum_change_pct": -9.66124961754835,
+      "p95_change_pct": -6.5028535933560505,
+      "paired_bootstrap_95_ci_pct": [
+        10.653344360816408,
+        11.813463205332964
+      ],
+      "paired_median_improvement_pct": 11.497205993369548
+    },
+    "factory_seconds": {
+      "baseline": {
+        "maximum": 0.09588416712358594,
+        "median": 0.08011049998458475,
+        "minimum": 0.07785691693425179,
+        "p95": 0.09295786479488014
+      },
+      "candidate": {
+        "maximum": 0.09936662507243454,
+        "median": 0.08023689594119787,
+        "minimum": 0.07762866606935859,
+        "p95": 0.08775196435162798
+      },
+      "maximum_change_pct": 3.631942637995733,
+      "p95_change_pct": -5.600279712469137,
+      "paired_bootstrap_95_ci_pct": [
+        -0.894492391697177,
+        1.1418595208094184
+      ],
+      "paired_median_improvement_pct": -0.007196415482840779
+    },
+    "peak_rss_bytes": {
+      "baseline": {
+        "maximum": 105971712.0,
+        "median": 102457344.0,
+        "minimum": 100581376.0,
+        "p95": 104992768.0
+      },
+      "candidate": {
+        "maximum": 106774528.0,
+        "median": 102252544.0,
+        "minimum": 99155968.0,
+        "p95": 104762572.8
+      },
+      "maximum_change_pct": 0.7575757575757569,
+      "p95_change_pct": -0.21924862481956797,
+      "paired_bootstrap_95_ci_pct": [
+        -0.2470210939541695,
+        0.8354308575329317
+      ],
+      "paired_median_improvement_pct": -0.11236471506789192
+    },
+    "provenance_seconds": {
+      "baseline": {
+        "maximum": 0.038024500012397766,
+        "median": 0.03516202105674893,
+        "minimum": 0.03435375005938113,
+        "p95": 0.037634222349151966
+      },
+      "candidate": {
+        "maximum": 0.023330584168434143,
+        "median": 0.018055332941003144,
+        "minimum": 0.01760945818386972,
+        "p95": 0.020948568847961715
+      },
+      "maximum_change_pct": -38.643284827342164,
+      "p95_change_pct": -44.336384438580644,
+      "paired_bootstrap_95_ci_pct": [
+        48.04701724283845,
+        48.89879177164514
+      ],
+      "paired_median_improvement_pct": 48.6339199609741
+    },
+    "run_seconds": {
+      "baseline": {
+        "maximum": 0.07179108308628201,
+        "median": 0.066572479554452,
+        "minimum": 0.06515925005078316,
+        "p95": 0.07092353110201656
+      },
+      "candidate": {
+        "maximum": 0.063316083047539,
+        "median": 0.04966087453067303,
+        "minimum": 0.04851108300499618,
+        "p95": 0.05777140206191686
+      },
+      "maximum_change_pct": -11.805087309460639,
+      "p95_change_pct": -18.544097897750824,
+      "paired_bootstrap_95_ci_pct": [
+        24.788423552579708,
+        26.025230248725926
+      ],
+      "paired_median_improvement_pct": 25.532957892600766
+    }
+  },
+  "run_fingerprint": "e2a49036a03a52f940dff67cb3789eadf62e71967ce87b96ce3cc0101cdc835a",
+  "screen_passed": true,
+  "source_changes": [
+    "src/gambit/strategy.py",
+    "src/gambit/execution_identity.py"
+  ],
+  "telemetry": {
+    "orders_accepted": 20,
+    "orders_cancelled": 0,
+    "orders_filled": 20,
+    "orders_open": 0,
+    "orders_proposed": 20,
+    "orders_rejected": 0,
+    "timestamps_processed": 7410,
+    "trades_executed": 20
+  }
+}

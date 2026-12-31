@@ -1,0 +1,22 @@
+--- baseline/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp
++++ candidate/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp
+@@ -62,10 +62,19 @@
+     return a + b;
+ }
+ std::int64_t checked_product(std::int64_t a, std::int64_t b) {
++#if defined(__clang__) || (defined(__GNUC__) && __GNUC__ >= 5)
++    std::int64_t product;
++    // The builtin checks the exact product without evaluating overflowing C++ arithmetic.
++    if (a < 0 || b < 0 || __builtin_mul_overflow(a, b, &product)) {
++        throw std::overflow_error("backtest monetary multiplication overflow");
++    }
++    return product;
++#else
+     if (a < 0 || b < 0 || (b && a > std::numeric_limits<std::int64_t>::max() / b)) {
+         throw std::overflow_error("backtest monetary multiplication overflow");
+     }
+     return a * b;
++#endif
+ }
+ 
+ class TopOfBookBacktester {

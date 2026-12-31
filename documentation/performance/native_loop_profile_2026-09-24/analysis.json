@@ -1,0 +1,428 @@
+{
+  "dense": {
+    "collapsed_table_entries_verified": 12,
+    "main_thread_samples": 17235,
+    "native_exclusive_samples": 11641,
+    "native_fraction_of_main_thread_observations": 0.6754279083260807,
+    "native_frames": [
+      {
+        "exclusive": 6570,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 320,192,...  [0x105d97bb4,0x105d97b34,...]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:136",
+        "inclusive": 6570
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 592  [0x105d97cc4]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:136",
+        "inclusive": 2306
+      },
+      {
+        "exclusive": 1054,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 56,68,...  [0x105d99974,0x105d99980,...]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:270",
+        "inclusive": 1054
+      },
+      {
+        "exclusive": 364,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 428,432,...  [0x105d99ae8,0x105d99aec,...]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:287",
+        "inclusive": 364
+      },
+      {
+        "exclusive": 244,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 708  [0x105d99c00]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:292",
+        "inclusive": 244
+      },
+      {
+        "exclusive": 186,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 32  [0x105d9995c]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:267",
+        "inclusive": 186
+      },
+      {
+        "exclusive": 130,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 460,452  [0x105d99b08,0x105d99b00]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:288",
+        "inclusive": 130
+      },
+      {
+        "exclusive": 120,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 20,16,...  [0x105d99950,0x105d9994c,...]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:266",
+        "inclusive": 120
+      },
+      {
+        "exclusive": 84,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 156,180,...  [0x105d999d8,0x105d999f0,...]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:274",
+        "inclusive": 84
+      },
+      {
+        "exclusive": 54,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 352,336  [0x105d99a9c,0x105d99a8c]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:281",
+        "inclusive": 54
+      },
+      {
+        "exclusive": 30,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 292,228,...  [0x105d99a60,0x105d99a20,...]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:279",
+        "inclusive": 30
+      },
+      {
+        "exclusive": 20,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 324,304  [0x105d99a80,0x105d99a6c]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:280",
+        "inclusive": 20
+      },
+      {
+        "exclusive": 9,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 696  [0x105d99bf4]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:0",
+        "inclusive": 9
+      },
+      {
+        "exclusive": 9,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 48,40  [0x105d9996c,0x105d99964]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:268",
+        "inclusive": 9
+      },
+      {
+        "exclusive": 1,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 52  [0x105d99970]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:269",
+        "inclusive": 1
+      },
+      {
+        "exclusive": 1,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 148  [0x105d999d0]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:273",
+        "inclusive": 1
+      },
+      {
+        "exclusive": 1824,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 284,272,...  [0x105d97b90,0x105d97b84,...]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:133",
+        "inclusive": 1824
+      },
+      {
+        "exclusive": 429,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 240,248,...  [0x105d97b64,0x105d97b6c,...]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:130",
+        "inclusive": 429
+      },
+      {
+        "exclusive": 177,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 260,264,...  [0x105d97b78,0x105d97b7c,...]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:132",
+        "inclusive": 177
+      },
+      {
+        "exclusive": 172,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 256  [0x105d97b74]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:131",
+        "inclusive": 172
+      },
+      {
+        "exclusive": 150,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 728,732,...  [0x105d99c14,0x105d99c18,...]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:292",
+        "inclusive": 150
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 60  [0x105d97ab0]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:118",
+        "inclusive": 19
+      },
+      {
+        "exclusive": 13,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 232,228,...  [0x105d97b5c,0x105d97b58,...]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:128",
+        "inclusive": 13
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 1464  [0x105d9802c]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:143",
+        "inclusive": 2
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 132  [0x105d97af8]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:126",
+        "inclusive": 1
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 1512  [0x105d9805c]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:143",
+        "inclusive": 1
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::result() const  (in _factor_cache.cpython-310-darwin.so) + 676  [0x105d985b4]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:163",
+        "inclusive": 212
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::result() const  (in _factor_cache.cpython-310-darwin.so) + 712  [0x105d985d8]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:164",
+        "inclusive": 193
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::result() const  (in _factor_cache.cpython-310-darwin.so) + 1988  [0x105d98ad4]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:179",
+        "inclusive": 161
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::result() const  (in _factor_cache.cpython-310-darwin.so) + 752  [0x105d98600]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:165",
+        "inclusive": 2
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::result() const  (in _factor_cache.cpython-310-darwin.so) + 1560  [0x105d98928]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:174",
+        "inclusive": 1
+      }
+    ],
+    "native_source_line_exclusive_samples": {
+      "0": 9,
+      "118": 0,
+      "126": 0,
+      "128": 13,
+      "130": 429,
+      "131": 172,
+      "132": 177,
+      "133": 1824,
+      "136": 6570,
+      "143": 0,
+      "163": 0,
+      "164": 0,
+      "165": 0,
+      "174": 0,
+      "179": 0,
+      "266": 120,
+      "267": 186,
+      "268": 9,
+      "269": 1,
+      "270": 1054,
+      "273": 1,
+      "274": 84,
+      "279": 30,
+      "280": 20,
+      "281": 54,
+      "287": 364,
+      "288": 130,
+      "292": 394
+    },
+    "native_symbol_exclusive_samples": {
+      "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so)": 2456,
+      "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so)": 9185
+    },
+    "top_leaves": [
+      {
+        "samples": 17235,
+        "symbol": "semaphore_wait_trap  (in libsystem_kernel.dylib)"
+      },
+      {
+        "samples": 9185,
+        "symbol": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so)"
+      },
+      {
+        "samples": 4576,
+        "symbol": "sha256_block_armv8  (in python3.10)"
+      },
+      {
+        "samples": 2456,
+        "symbol": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so)"
+      },
+      {
+        "samples": 572,
+        "symbol": "_platform_memmove  (in libsystem_platform.dylib)"
+      },
+      {
+        "samples": 342,
+        "symbol": "madvise  (in libsystem_kernel.dylib)"
+      },
+      {
+        "samples": 8,
+        "symbol": "lookdict_unicode_nodummy  (in python3.10)"
+      },
+      {
+        "samples": 7,
+        "symbol": "void_to_void_resolve_descriptors  (in _multiarray_umath.cpython-310-darwin.so)"
+      },
+      {
+        "samples": 6,
+        "symbol": "_PyEval_EvalFrameDefault  (in python3.10)"
+      },
+      {
+        "samples": 6,
+        "symbol": "_platform_memcmp  (in libsystem_platform.dylib)"
+      },
+      {
+        "samples": 5,
+        "symbol": "_PyFunction_Vectorcall  (in python3.10)"
+      },
+      {
+        "samples": 5,
+        "symbol": "_buffer_format_string  (in _multiarray_umath.cpython-310-darwin.so)"
+      }
+    ],
+    "warning": "source line 136 merges all inlined process/queue/rebalance instructions; no precise subdivision"
+  },
+  "dense_completed_replays": 841,
+  "dense_controls": {
+    "fill_count": 190412,
+    "input_sha256": "4935e45d31409271c60b4bea27e2f8ac0026de83160caf54e02aede2745ea035",
+    "order_count": 110491,
+    "result_sha256": "2f27fc9c11e94c7dca71e819f8148fb4d33732cbf71facf3407e3e22853a1250"
+  },
+  "dense_median_diagnostic_seconds": {
+    "hash_verification_ns": 0.006317041,
+    "initialization_ns": 4.625e-06,
+    "materialization_ns": 0.0007865,
+    "processing_ns": 0.015793584
+  },
+  "dense_peak_rss_bytes": 328859648,
+  "dense_processed_records": 1682000000,
+  "diagnostic_only": true,
+  "native_extension_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39",
+  "sparse": {
+    "collapsed_table_entries_verified": 37,
+    "main_thread_samples": 25590,
+    "native_exclusive_samples": 1964,
+    "native_fraction_of_main_thread_observations": 0.07674872997264556,
+    "native_frames": [
+      {
+        "exclusive": 1130,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 320,324,...  [0x1056d3bb4,0x1056d3bb8,...]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:136",
+        "inclusive": 1130
+      },
+      {
+        "exclusive": 585,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 284,272  [0x1056d3b90,0x1056d3b84]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:133",
+        "inclusive": 585
+      },
+      {
+        "exclusive": 130,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 240,248  [0x1056d3b64,0x1056d3b6c]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:130",
+        "inclusive": 130
+      },
+      {
+        "exclusive": 77,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 256  [0x1056d3b74]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:131",
+        "inclusive": 77
+      },
+      {
+        "exclusive": 36,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 260  [0x1056d3b78]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:132",
+        "inclusive": 36
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 60  [0x1056d3ab0]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:118",
+        "inclusive": 7
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 592  [0x1056d3cc4]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:136",
+        "inclusive": 5
+      },
+      {
+        "exclusive": 2,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 708  [0x1056d5c00]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:292",
+        "inclusive": 2
+      },
+      {
+        "exclusive": 1,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 56  [0x1056d5974]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:270",
+        "inclusive": 1
+      },
+      {
+        "exclusive": 1,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 156  [0x1056d59d8]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:274",
+        "inclusive": 1
+      },
+      {
+        "exclusive": 1,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so) + 428  [0x1056d5ae8]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:287",
+        "inclusive": 1
+      },
+      {
+        "exclusive": 1,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 232  [0x1056d3b5c]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:128",
+        "inclusive": 1
+      },
+      {
+        "exclusive": 0,
+        "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so) + 1464  [0x1056d402c]  /Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp:143",
+        "inclusive": 1
+      }
+    ],
+    "native_source_line_exclusive_samples": {
+      "118": 0,
+      "128": 1,
+      "130": 130,
+      "131": 77,
+      "132": 36,
+      "133": 585,
+      "136": 1130,
+      "143": 0,
+      "270": 1,
+      "274": 1,
+      "287": 1,
+      "292": 2
+    },
+    "native_symbol_exclusive_samples": {
+      "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)  (in _factor_cache.cpython-310-darwin.so)": 5,
+      "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so)": 1959
+    },
+    "top_leaves": [
+      {
+        "samples": 25590,
+        "symbol": "semaphore_wait_trap  (in libsystem_kernel.dylib)"
+      },
+      {
+        "samples": 11372,
+        "symbol": "sha256_block_armv8  (in python3.10)"
+      },
+      {
+        "samples": 3573,
+        "symbol": "_aligned_contig_to_strided_size8  (in _multiarray_umath.cpython-310-darwin.so)"
+      },
+      {
+        "samples": 1959,
+        "symbol": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)  (in _factor_cache.cpython-310-darwin.so)"
+      },
+      {
+        "samples": 1583,
+        "symbol": "__bzero  (in libsystem_platform.dylib)"
+      },
+      {
+        "samples": 1379,
+        "symbol": "ULONG_remainder  (in _multiarray_umath.cpython-310-darwin.so)"
+      },
+      {
+        "samples": 760,
+        "symbol": "LONG_add  (in _multiarray_umath.cpython-310-darwin.so)"
+      },
+      {
+        "samples": 626,
+        "symbol": "ULONG_divide  (in _multiarray_umath.cpython-310-darwin.so)"
+      },
+      {
+        "samples": 530,
+        "symbol": "ULONG_bitwise_xor  (in _multiarray_umath.cpython-310-darwin.so)"
+      },
+      {
+        "samples": 456,
+        "symbol": "madvise  (in libsystem_kernel.dylib)"
+      },
+      {
+        "samples": 420,
+        "symbol": "_aligned_cast_long_to_int  (in _multiarray_umath.cpython-310-darwin.so)"
+      },
+      {
+        "samples": 409,
+        "symbol": "PyArray_Where  (in _multiarray_umath.cpython-310-darwin.so)"
+      }
+    ],
+    "warning": "source line 136 merges all inlined process/queue/rebalance instructions; no precise subdivision"
+  },
+  "sparse_controls": {
+    "fill_count": 595838,
+    "input_sha256": "8e03b1e7d62ff6683a055718ef7818cf5188a56bf48084a1df1fb7095369465f",
+    "order_count": 88776,
+    "result_sha256": "5e663f1117533205af50d1297faae98a791b720dff2215386fecb09272c8b2d6"
+  },
+  "sparse_timing": {
+    "execution_seconds": 4.194756107000001,
+    "generation_seconds": 26.232384415000038,
+    "initialization_seconds": 1.575e-05,
+    "input_hash_seconds": 25.81107354000019,
+    "input_initialization_seconds": 2.08e-07,
+    "ledger_verification_seconds": 1.322202958,
+    "load_decode_seconds": 0.0,
+    "manifest_verification_seconds": 2.92e-07,
+    "processing_seconds": 4.190214357,
+    "result_hash_seconds": 0.012247584,
+    "result_materialization_seconds": 0.004526
+  }
+}

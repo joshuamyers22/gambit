@@ -1,0 +1,14 @@
+{
+  "hypothesis": "Replace two aggressor equality branches with unsigned add/mask membership validation, accepting exactly -1/+1 for positive trades.",
+  "variants": 1,
+  "screen": "Three 100m-prefix pairs first; if useful, 30 alternating full-primary pairs plus 30 pairs per dense and chunk-prefix control.",
+  "retention": "At least 10% median execution improvement with paired bootstrap lower bound >0; p95 execution/harness/RSS <=1.05 baseline; exact trace parity and native validation.",
+  "controls": [
+    "1m-dense",
+    "2m-dense",
+    "100m sparse chunk 65536",
+    "100m sparse chunk 1048576"
+  ],
+  "correctness": "Boundary aggressor cases, existing FIFO/market validation, six full independent trace cases, ASan/UBSan, repository checks.",
+  "qualification": false
+}

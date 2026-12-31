@@ -1,0 +1,52 @@
+[
+  {
+    "name": "gambit_markets-1.1.0-cp310-cp310-macosx_15_0_arm64.whl",
+    "bytes": 1028909,
+    "sha256": "3d7481a9b3b56acf59f4e0561518cf9c52978414f8bdb503524d368c4e82d499"
+  },
+  {
+    "name": "gambit_markets-1.1.0-cp310-cp310-macosx_15_0_x86_64.whl",
+    "bytes": 1105971,
+    "sha256": "602a5cbb612d4493cef2b37a1042563e156a36b0bd7d843ebcc9c95418f14037"
+  },
+  {
+    "name": "gambit_markets-1.1.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "bytes": 9370220,
+    "sha256": "226ca0567d227a7b7e97c4037938fe731418aeb50c0afc0f0d9addc055e90eff"
+  },
+  {
+    "name": "gambit_markets-1.1.0-cp311-cp311-macosx_15_0_arm64.whl",
+    "bytes": 1030633,
+    "sha256": "e282a9d7ba07bea8083a14a2d61515e5f4b32b7388e1e0e1d8ca7f748132218c"
+  },
+  {
+    "name": "gambit_markets-1.1.0-cp311-cp311-macosx_15_0_x86_64.whl",
+    "bytes": 1106366,
+    "sha256": "82cb845505333c4250a36853f4e5a27caed5d8f526d550d1f3b5066d762d44ec"
+  },
+  {
+    "name": "gambit_markets-1.1.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "bytes": 9470271,
+    "sha256": "dec2683419b9a217eb62f36a51cb6983aeef4fb34630be1ff99a3f8d2415b49f"
+  },
+  {
+    "name": "gambit_markets-1.1.0-cp312-cp312-macosx_15_0_arm64.whl",
+    "bytes": 1033341,
+    "sha256": "fe131748cf401d3dc65a75712e26b757c10366bc3ae91bd716658d5b94b8d11e"
+  },
+  {
+    "name": "gambit_markets-1.1.0-cp312-cp312-macosx_15_0_x86_64.whl",
+    "bytes": 1112546,
+    "sha256": "3a2091797c5b3be85e055fa5beb4752221a0a79f9f42c7d1a67422fd2b67bef2"
+  },
+  {
+    "name": "gambit_markets-1.1.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "bytes": 9658621,
+    "sha256": "10f1d0f6b1d7c6300e3dd15ea1b0457e7c42717a6af50734e793c31ffa53e981"
+  },
+  {
+    "name": "gambit_markets-1.1.0.tar.gz",
+    "bytes": 460425,
+    "sha256": "673135071560a363c9d0ab640b36425d6031dbbea0be4d0dc6f8d4631cf3c2aa"
+  }
+]

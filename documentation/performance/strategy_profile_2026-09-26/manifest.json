@@ -1,0 +1,55 @@
+{
+  "status": "diagnostic_only",
+  "original_evidence": "/Users/jkm0607/Projects/gambit-evidence/strategy-profile-2026-09-26",
+  "files": {
+    "analysis.json": {
+      "sha256": "6dedfb3919c2700dfb5905d8d6d5cc9fb568f10fd22a62349c74682af6b7b075",
+      "bytes": 14328
+    },
+    "analyze.py": {
+      "sha256": "c3e5778a51aed87e12424e438e6dc04f7f85869570367d7f25c2d16be965b8e6",
+      "bytes": 4515
+    },
+    "checks.json": {
+      "sha256": "a2a04cc40d44c4eead72ea9b51d7780b724de15075e5858dd2c3348ee1f9178e",
+      "bytes": 167
+    },
+    "identity-before.json": {
+      "sha256": "66bfb34b63e9fce49c8f0e78eac7fa77f0f5b33d64311551c710d94769e1e6c4",
+      "bytes": 6711
+    },
+    "inspect_setup.py": {
+      "sha256": "0dfd1d38f74849416a4eb4e59e74d76c6558b5cf9f07383c32c4d1749b615938",
+      "bytes": 2387
+    },
+    "plan.json": {
+      "sha256": "520cf27fec327c545b448cf5713cf07eb447b9c317bfe291cc99d6b4158f6655",
+      "bytes": 973
+    },
+    "profile_strategy.py": {
+      "sha256": "956aac2743a08b24f30b5d8407dc6587a52f26bfcb2cd425f8be3edb9b48dfe6",
+      "bytes": 5865
+    },
+    "raw-evidence.tar.gz": {
+      "sha256": "e56af82a555ba8d733395da4968df55cb6e6b78e533878dce5a26b80d3b85aaf",
+      "bytes": 688080
+    },
+    "setup-profile.json": {
+      "sha256": "b9894dc0b5572c651189810d512a932ffade6e906fe09c027169f9946a215e18",
+      "bytes": 130161
+    },
+    "source-inspection.json": {
+      "sha256": "f3940304e283d024d715d3391a0a7a2a89b570d6ae2aea7acb94679650c0f5ac",
+      "bytes": 5478
+    },
+    "verification.json": {
+      "sha256": "df6a12afca5cf4e009f607501cd0cd07b2eb07ad156ad516d363271a31170654",
+      "bytes": 428
+    },
+    "verify.py": {
+      "sha256": "dff81ffe303d49129071e8eb06aa6b7de38f4a2989fd7b0e4bf1767288eb038a",
+      "bytes": 1758
+    }
+  },
+  "notes": "Source snapshots and raw worker records are in the archive. Diagnostic scripts retain host-specific paths; run profiling in a new evidence directory with plan.json. Only import whitespace changed after capture. No production input or native binary duplicated."
+}

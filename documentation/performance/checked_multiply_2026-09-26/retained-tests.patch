@@ -1,0 +1,35 @@
+--- baseline/tests/test_fifo_backtest.py
++++ tests/test_fifo_backtest.py
+@@ -266,6 +266,32 @@
+         engine.result()
+ 
+ 
++@pytest.mark.parametrize("quantity", [2, 3, 3037000500])
++@pytest.mark.parametrize("overflow", [False, True])
++def test_fifo_notional_at_signed_integer_boundary(quantity, overflow):
++    maximum = 2**63 - 1
++    price = maximum // quantity + int(overflow)
++    events = make_events(4)
++    events["book"]["bid"], events["book"]["ask"] = price, price + 1
++    events["book"]["bid_size"] = 0
++    events["trade_price"], events["trade_size"], events["aggressor"] = price, quantity, -1
++    engine = TopOfBookBacktester(1, maximum, quantity, 2, execution_model="fifo")
++    if overflow:
++        with pytest.raises(OverflowError, match="monetary multiplication overflow"):
++            engine.process_queue_batch(events)
++        with pytest.raises(RuntimeError, match="failed"):
++            engine.result()
++        with pytest.raises(RuntimeError, match="failed"):
++            engine.process_queue_batch(events[:0])
++    else:
++        assert engine.process_queue_batch(events) == 4
++        result = engine.result()
++        assert result["fills"]["quantity"].tolist() == [quantity]
++        assert result["cash"] == maximum - quantity * price
++        assert result["equity"] == maximum
++        assert result["total_fees"] == result["net_pnl"] == 0
++
++
+ @pytest.mark.parametrize("interval", [16, 10000])
+ def test_benchmark_generator_exact_python_trace(interval):
+     from test_top_of_book_benchmark import load_benchmark

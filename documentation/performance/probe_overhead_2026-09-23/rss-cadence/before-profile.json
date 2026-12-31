@@ -1,0 +1,1805 @@
+{
+  "scope": "diagnostic supervisor cProfile; prefix timings excluded from full-volume gate",
+  "functions": [
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'control' of 'select.kqueue' objects>",
+      "calls": 3078,
+      "self_seconds": 5.874649839,
+      "cumulative_seconds": 5.874649839
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'poll' of 'select.poll' objects>",
+      "calls": 12,
+      "self_seconds": 0.024032292,
+      "cumulative_seconds": 0.024032292
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-lat09-probe-overhead/benchmarks/controlled_replay.py",
+      "line": 439,
+      "function": "supervise",
+      "calls": 1,
+      "self_seconds": 0.009471789000000001,
+      "cumulative_seconds": 5.921360625
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method posix.read>",
+      "calls": 3086,
+      "self_seconds": 0.006918716,
+      "cumulative_seconds": 0.006918716
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 554,
+      "function": "select",
+      "calls": 3076,
+      "self_seconds": 0.004646074,
+      "cumulative_seconds": 5.880349291
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _posixsubprocess.fork_exec>",
+      "calls": 7,
+      "self_seconds": 0.00399471,
+      "cumulative_seconds": 0.00399471
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method psutil._psutil_osx.proc_pidtaskinfo_oneshot>",
+      "calls": 3076,
+      "self_seconds": 0.0038124340000000004,
+      "cumulative_seconds": 0.0038124340000000004
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/_common.py",
+      "line": 367,
+      "function": "wrapper",
+      "calls": 6153,
+      "self_seconds": 0.0028847250000000003,
+      "cumulative_seconds": 0.012700915
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/__init__.py",
+      "line": 299,
+      "function": "loads",
+      "calls": 3062,
+      "self_seconds": 0.002104533,
+      "cumulative_seconds": 0.01011879
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/__init__.py",
+      "line": 244,
+      "function": "detect_encoding",
+      "calls": 3061,
+      "self_seconds": 0.001937967,
+      "cumulative_seconds": 0.002708283
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/decoder.py",
+      "line": 332,
+      "function": "decode",
+      "calls": 3062,
+      "self_seconds": 0.001918594,
+      "cumulative_seconds": 0.004742268
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/_psosx.py",
+      "line": 447,
+      "function": "memory_info",
+      "calls": 3076,
+      "self_seconds": 0.001641319,
+      "cumulative_seconds": 0.009455296
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1879,
+      "function": "_internal_poll",
+      "calls": 3090,
+      "self_seconds": 0.0016091310000000002,
+      "cumulative_seconds": 0.003354778
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/_psosx.py",
+      "line": 343,
+      "function": "wrapper",
+      "calls": 6154,
+      "self_seconds": 0.0015404230000000002,
+      "cumulative_seconds": 0.010374733
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/decoder.py",
+      "line": 343,
+      "function": "raw_decode",
+      "calls": 3062,
+      "self_seconds": 0.0014769730000000001,
+      "cumulative_seconds": 0.0014769730000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method posix.waitpid>",
+      "calls": 3082,
+      "self_seconds": 0.001356283,
+      "cumulative_seconds": 0.001356283
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/_psosx.py",
+      "line": 378,
+      "function": "_get_pidtaskinfo",
+      "calls": 3076,
+      "self_seconds": 0.0010126520000000002,
+      "cumulative_seconds": 0.0050686690000000005
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'match' of 're.Pattern' objects>",
+      "calls": 6124,
+      "self_seconds": 0.0010025840000000002,
+      "cumulative_seconds": 0.0010025840000000002
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1703,
+      "function": "_execute_child",
+      "calls": 7,
+      "self_seconds": 0.000751116,
+      "cumulative_seconds": 0.010038749000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.max>",
+      "calls": 9229,
+      "self_seconds": 0.000727248,
+      "cumulative_seconds": 0.000727248
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/__init__.py",
+      "line": 1129,
+      "function": "memory_info",
+      "calls": 3076,
+      "self_seconds": 0.000698788,
+      "cumulative_seconds": 0.011018854000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'startswith' of 'bytes' objects>",
+      "calls": 9267,
+      "self_seconds": 0.000698238,
+      "cumulative_seconds": 0.000698238
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.len>",
+      "calls": 18446,
+      "self_seconds": 0.000696678,
+      "cumulative_seconds": 0.000696678
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1178,
+      "function": "poll",
+      "calls": 3083,
+      "self_seconds": 0.0005648150000000001,
+      "cumulative_seconds": 0.003918634
+    },
+    {
+      "file": "<string>",
+      "line": 1,
+      "function": "<lambda>",
+      "calls": 3075,
+      "self_seconds": 0.00044181600000000004,
+      "cumulative_seconds": 0.00071995
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.isinstance>",
+      "calls": 6972,
+      "self_seconds": 0.00039722700000000005,
+      "cumulative_seconds": 0.00040947700000000005
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 276,
+      "function": "_key_from_fd",
+      "calls": 3079,
+      "self_seconds": 0.00039363,
+      "cumulative_seconds": 0.00039363
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1968,
+      "function": "_communicate",
+      "calls": 6,
+      "self_seconds": 0.000372796,
+      "cumulative_seconds": 0.025119459
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method io.open>",
+      "calls": 17,
+      "self_seconds": 0.000360544,
+      "cumulative_seconds": 0.000376253
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1227,
+      "function": "_close_pipe_fds",
+      "calls": 7,
+      "self_seconds": 0.000309122,
+      "cumulative_seconds": 0.000700957
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method __new__ of type object at 0x1031ae710>",
+      "calls": 3101,
+      "self_seconds": 0.00028213800000000003,
+      "cumulative_seconds": 0.00028213800000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'split' of 'bytes' objects>",
+      "calls": 3061,
+      "self_seconds": 0.00028072300000000003,
+      "cumulative_seconds": 0.00028072300000000003
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 758,
+      "function": "__init__",
+      "calls": 7,
+      "self_seconds": 0.000271962,
+      "cumulative_seconds": 0.010492333000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'acquire' of '_thread.lock' objects>",
+      "calls": 3082,
+      "self_seconds": 0.00027021900000000004,
+      "cumulative_seconds": 0.00027021900000000004
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 461,
+      "function": "run",
+      "calls": 6,
+      "self_seconds": 0.000263166,
+      "cumulative_seconds": 0.034954834000000004
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'decode' of 'bytes' objects>",
+      "calls": 3079,
+      "self_seconds": 0.00025148900000000003,
+      "cumulative_seconds": 0.00025148900000000003
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/encoder.py",
+      "line": 333,
+      "function": "_iterencode_dict",
+      "calls": 1762,
+      "self_seconds": 0.00021312700000000002,
+      "cumulative_seconds": 0.000284433
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'end' of 're.Match' objects>",
+      "calls": 6124,
+      "self_seconds": 0.000195545,
+      "cumulative_seconds": 0.000195545
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method '__exit__' of '_io._IOBase' objects>",
+      "calls": 4,
+      "self_seconds": 0.00016758200000000002,
+      "cumulative_seconds": 0.00016758200000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method time.monotonic_ns>",
+      "calls": 3078,
+      "self_seconds": 0.000145391,
+      "cumulative_seconds": 0.000145391
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'release' of '_thread.lock' objects>",
+      "calls": 3082,
+      "self_seconds": 0.000137526,
+      "cumulative_seconds": 0.000137526
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'append' of 'list' objects>",
+      "calls": 3176,
+      "self_seconds": 0.00012763800000000001,
+      "cumulative_seconds": 0.00012763800000000001
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/contextlib.py",
+      "line": 496,
+      "function": "callback",
+      "calls": 13,
+      "self_seconds": 0.000126666,
+      "cumulative_seconds": 0.000222544
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-lat09-probe-overhead/benchmarks/controlled_replay.py",
+      "line": 47,
+      "function": "command",
+      "calls": 6,
+      "self_seconds": 0.000109791,
+      "cumulative_seconds": 0.035071168
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<psutil._psutil_osx.proc_is_zombie>",
+      "calls": 1,
+      "self_seconds": 0.000100167,
+      "cumulative_seconds": 0.000100167
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-lat09-probe-overhead/benchmarks/controlled_replay.py",
+      "line": 547,
+      "function": "run_trial",
+      "calls": 1,
+      "self_seconds": 9.912400000000001e-05,
+      "cumulative_seconds": 5.9579868750000005
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1927,
+      "function": "_wait",
+      "calls": 18,
+      "self_seconds": 9.562500000000001e-05,
+      "cumulative_seconds": 0.000126418
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'get' of 'dict' objects>",
+      "calls": 1543,
+      "self_seconds": 8.4758e-05,
+      "cumulative_seconds": 8.4758e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/__init__.py",
+      "line": 120,
+      "function": "dump",
+      "calls": 2,
+      "self_seconds": 8.202900000000001e-05,
+      "cumulative_seconds": 0.000490917
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 403,
+      "function": "select",
+      "calls": 12,
+      "self_seconds": 8.087200000000001e-05,
+      "cumulative_seconds": 0.024123874
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/contextlib.py",
+      "line": 533,
+      "function": "__exit__",
+      "calls": 7,
+      "self_seconds": 7.5627e-05,
+      "cumulative_seconds": 9.087300000000001e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/contextlib.py",
+      "line": 452,
+      "function": "__init__",
+      "calls": 7,
+      "self_seconds": 7.4375e-05,
+      "cumulative_seconds": 7.4375e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'close' of '_io.TextIOWrapper' objects>",
+      "calls": 24,
+      "self_seconds": 7.3625e-05,
+      "cumulative_seconds": 7.3625e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/os.py",
+      "line": 620,
+      "function": "get_exec_path",
+      "calls": 6,
+      "self_seconds": 7.066300000000001e-05,
+      "cumulative_seconds": 0.00020908300000000002
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/encoder.py",
+      "line": 413,
+      "function": "_iterencode",
+      "calls": 734,
+      "self_seconds": 6.8327e-05,
+      "cumulative_seconds": 0.00035342800000000003
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/posixpath.py",
+      "line": 71,
+      "function": "join",
+      "calls": 96,
+      "self_seconds": 6.7295e-05,
+      "cumulative_seconds": 9.916100000000001e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method posix.mkdir>",
+      "calls": 1,
+      "self_seconds": 5.3750000000000005e-05,
+      "cumulative_seconds": 5.5917e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 348,
+      "function": "__init__",
+      "calls": 6,
+      "self_seconds": 5.0917e-05,
+      "cumulative_seconds": 9.2458e-05
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/__init__.py",
+      "line": 316,
+      "function": "_init",
+      "calls": 1,
+      "self_seconds": 4.9875000000000006e-05,
+      "cumulative_seconds": 0.000113042
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 56,
+      "function": "parse_parts",
+      "calls": 13,
+      "self_seconds": 4.4209e-05,
+      "cumulative_seconds": 8.921000000000001e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method posix.lstat>",
+      "calls": 12,
+      "self_seconds": 4.2001e-05,
+      "cumulative_seconds": 4.2001e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method psutil._psutil_osx.proc_kinfo_oneshot>",
+      "calls": 1,
+      "self_seconds": 4.0084000000000005e-05,
+      "cumulative_seconds": 4.0084000000000005e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method posix.stat>",
+      "calls": 3,
+      "self_seconds": 3.9167e-05,
+      "cumulative_seconds": 5.0584e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/contextlib.py",
+      "line": 446,
+      "function": "_create_cb_wrapper",
+      "calls": 13,
+      "self_seconds": 3.8836000000000006e-05,
+      "cumulative_seconds": 3.8836000000000006e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/contextlib.py",
+      "line": 514,
+      "function": "_push_exit_callback",
+      "calls": 13,
+      "self_seconds": 3.7458e-05,
+      "cumulative_seconds": 5.7042e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method posix.pipe>",
+      "calls": 20,
+      "self_seconds": 3.7329e-05,
+      "cumulative_seconds": 3.7329e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'write' of '_io.TextIOWrapper' objects>",
+      "calls": 734,
+      "self_seconds": 3.5711000000000004e-05,
+      "cumulative_seconds": 3.5711000000000004e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 569,
+      "function": "_parse_args",
+      "calls": 13,
+      "self_seconds": 3.3912e-05,
+      "cumulative_seconds": 0.000125127
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-lat09-probe-overhead/benchmarks/controlled_replay.py",
+      "line": 65,
+      "function": "observe_conditions",
+      "calls": 2,
+      "self_seconds": 3.3666e-05,
+      "cumulative_seconds": 0.035123292
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 235,
+      "function": "register",
+      "calls": 13,
+      "self_seconds": 3.2210000000000005e-05,
+      "cumulative_seconds": 9.3708e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1110,
+      "function": "communicate",
+      "calls": 6,
+      "self_seconds": 3.217e-05,
+      "cumulative_seconds": 0.025157127
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 210,
+      "function": "__init__",
+      "calls": 7,
+      "self_seconds": 3.0499e-05,
+      "cumulative_seconds": 3.6083e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/os.py",
+      "line": 805,
+      "function": "fsencode",
+      "calls": 91,
+      "self_seconds": 3.0165000000000003e-05,
+      "cumulative_seconds": 4.2712e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method posix.close>",
+      "calls": 27,
+      "self_seconds": 3.0042e-05,
+      "cumulative_seconds": 3.0042e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 216,
+      "function": "_fileobj_lookup",
+      "calls": 26,
+      "self_seconds": 2.9710000000000002e-05,
+      "cumulative_seconds": 7.696000000000001e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1791,
+      "function": "<genexpr>",
+      "calls": 90,
+      "self_seconds": 2.8800000000000002e-05,
+      "cumulative_seconds": 0.000144842
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/posixpath.py",
+      "line": 398,
+      "function": "_joinrealpath",
+      "calls": 2,
+      "self_seconds": 2.7961000000000002e-05,
+      "cumulative_seconds": 9.7291e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.sorted>",
+      "calls": 30,
+      "self_seconds": 2.6999e-05,
+      "cumulative_seconds": 2.6999e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 21,
+      "function": "_fileobj_to_fd",
+      "calls": 26,
+      "self_seconds": 2.5956e-05,
+      "cumulative_seconds": 4.725e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/posixpath.py",
+      "line": 150,
+      "function": "dirname",
+      "calls": 14,
+      "self_seconds": 2.5294000000000002e-05,
+      "cumulative_seconds": 3.9459e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 1064,
+      "function": "resolve",
+      "calls": 2,
+      "self_seconds": 2.5167e-05,
+      "cumulative_seconds": 0.000177583
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/warnings.py",
+      "line": 458,
+      "function": "__enter__",
+      "calls": 6,
+      "self_seconds": 2.2916000000000002e-05,
+      "cumulative_seconds": 2.3458e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/os.py",
+      "line": 675,
+      "function": "__getitem__",
+      "calls": 12,
+      "self_seconds": 2.1668e-05,
+      "cumulative_seconds": 3.9710000000000004e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 239,
+      "function": "splitroot",
+      "calls": 40,
+      "self_seconds": 2.0457e-05,
+      "cumulative_seconds": 2.2832e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 615,
+      "function": "_make_child",
+      "calls": 6,
+      "self_seconds": 1.9959e-05,
+      "cumulative_seconds": 8.5209e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'append' of 'collections.deque' objects>",
+      "calls": 13,
+      "self_seconds": 1.9584e-05,
+      "cumulative_seconds": 1.9584e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/posixpath.py",
+      "line": 41,
+      "function": "_get_sep",
+      "calls": 114,
+      "self_seconds": 1.8759e-05,
+      "cumulative_seconds": 2.2671e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method sys.intern>",
+      "calls": 51,
+      "self_seconds": 1.8247e-05,
+      "cumulative_seconds": 1.8247e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/warnings.py",
+      "line": 165,
+      "function": "simplefilter",
+      "calls": 6,
+      "self_seconds": 1.775e-05,
+      "cumulative_seconds": 4.3375000000000004e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _json.encode_basestring_ascii>",
+      "calls": 236,
+      "self_seconds": 1.7506e-05,
+      "cumulative_seconds": 1.7506e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 248,
+      "function": "unregister",
+      "calls": 13,
+      "self_seconds": 1.7418e-05,
+      "cumulative_seconds": 4.6128e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1037,
+      "function": "__exit__",
+      "calls": 6,
+      "self_seconds": 1.6165000000000002e-05,
+      "cumulative_seconds": 1.9e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 621,
+      "function": "__str__",
+      "calls": 13,
+      "self_seconds": 1.5544000000000002e-05,
+      "cumulative_seconds": 3.0167e-05
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-lat09-probe-overhead/benchmarks/replay_contract.py",
+      "line": 65,
+      "function": "write_json",
+      "calls": 2,
+      "self_seconds": 1.4959e-05,
+      "cumulative_seconds": 0.0008321250000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'remove' of 'list' objects>",
+      "calls": 6,
+      "self_seconds": 1.4832000000000001e-05,
+      "cumulative_seconds": 1.4832000000000001e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 352,
+      "function": "register",
+      "calls": 12,
+      "self_seconds": 1.4419e-05,
+      "cumulative_seconds": 8.945800000000001e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/codecs.py",
+      "line": 309,
+      "function": "__init__",
+      "calls": 13,
+      "self_seconds": 1.4334e-05,
+      "cumulative_seconds": 1.7292e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 366,
+      "function": "unregister",
+      "calls": 12,
+      "self_seconds": 1.408e-05,
+      "cumulative_seconds": 5.5125000000000005e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/warnings.py",
+      "line": 437,
+      "function": "__init__",
+      "calls": 6,
+      "self_seconds": 1.3792000000000001e-05,
+      "cumulative_seconds": 1.3792000000000001e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 203,
+      "function": "__exit__",
+      "calls": 7,
+      "self_seconds": 1.3542e-05,
+      "cumulative_seconds": 3.0208000000000003e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1604,
+      "function": "_get_handles",
+      "calls": 7,
+      "self_seconds": 1.3378000000000001e-05,
+      "cumulative_seconds": 3.8083e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 246,
+      "function": "_cleanup",
+      "calls": 7,
+      "self_seconds": 1.3291e-05,
+      "cumulative_seconds": 1.3291e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1030,
+      "function": "_translate_newlines",
+      "calls": 12,
+      "self_seconds": 1.3087e-05,
+      "cumulative_seconds": 5.1916e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'split' of 'str' objects>",
+      "calls": 11,
+      "self_seconds": 1.2793000000000001e-05,
+      "cumulative_seconds": 1.2793000000000001e-05
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-lat09-probe-overhead/benchmarks/replay_contract.py",
+      "line": 54,
+      "function": "read_json",
+      "calls": 1,
+      "self_seconds": 1.1917000000000001e-05,
+      "cumulative_seconds": 0.000200833
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 608,
+      "function": "_format_parsed_parts",
+      "calls": 9,
+      "self_seconds": 1.1791000000000001e-05,
+      "cumulative_seconds": 1.4623e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/os.py",
+      "line": 755,
+      "function": "encode",
+      "calls": 12,
+      "self_seconds": 1.1162000000000001e-05,
+      "cumulative_seconds": 1.2582e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 269,
+      "function": "close",
+      "calls": 7,
+      "self_seconds": 1.0668e-05,
+      "cumulative_seconds": 1.3125e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'read' of '_io.TextIOWrapper' objects>",
+      "calls": 1,
+      "self_seconds": 1.0583e-05,
+      "cumulative_seconds": 1.5583e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'fileno' of '_io.TextIOWrapper' objects>",
+      "calls": 24,
+      "self_seconds": 1.0500000000000001e-05,
+      "cumulative_seconds": 1.0500000000000001e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1204,
+      "function": "wait",
+      "calls": 18,
+      "self_seconds": 9.789e-06,
+      "cumulative_seconds": 0.000136666
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/decoder.py",
+      "line": 284,
+      "function": "__init__",
+      "calls": 1,
+      "self_seconds": 9.708000000000001e-06,
+      "cumulative_seconds": 9.708000000000001e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/encoder.py",
+      "line": 223,
+      "function": "floatstr",
+      "calls": 25,
+      "self_seconds": 9.708000000000001e-06,
+      "cumulative_seconds": 9.708000000000001e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1184,
+      "function": "_remaining_time",
+      "calls": 24,
+      "self_seconds": 9.586000000000001e-06,
+      "cumulative_seconds": 1.0834e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 533,
+      "function": "unregister",
+      "calls": 1,
+      "self_seconds": 9.125e-06,
+      "cumulative_seconds": 1.9292e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method posix.fspath>",
+      "calls": 220,
+      "self_seconds": 8.910000000000001e-06,
+      "cumulative_seconds": 1.9244e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'close' of '_io.BufferedReader' objects>",
+      "calls": 1,
+      "self_seconds": 8.792e-06,
+      "cumulative_seconds": 8.792e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/warnings.py",
+      "line": 181,
+      "function": "_add_filter",
+      "calls": 6,
+      "self_seconds": 8.668e-06,
+      "cumulative_seconds": 2.5417e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/encoder.py",
+      "line": 104,
+      "function": "__init__",
+      "calls": 2,
+      "self_seconds": 8.625000000000001e-06,
+      "cumulative_seconds": 8.625000000000001e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 67,
+      "function": "__len__",
+      "calls": 19,
+      "self_seconds": 8.455000000000001e-06,
+      "cumulative_seconds": 1.0374000000000001e-05
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-lat09-probe-overhead/benchmarks/controlled_replay.py",
+      "line": 90,
+      "function": "reference_matches",
+      "calls": 1,
+      "self_seconds": 8.375e-06,
+      "cumulative_seconds": 1.1084000000000001e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 853,
+      "function": "__truediv__",
+      "calls": 6,
+      "self_seconds": 7.5e-06,
+      "cumulative_seconds": 9.270900000000001e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'encode' of 'str' objects>",
+      "calls": 97,
+      "self_seconds": 7.381e-06,
+      "cumulative_seconds": 7.381e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 589,
+      "function": "_from_parts",
+      "calls": 7,
+      "self_seconds": 7.247e-06,
+      "cumulative_seconds": 7.8958e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1192,
+      "function": "_check_timeout",
+      "calls": 12,
+      "self_seconds": 7.245e-06,
+      "cumulative_seconds": 8.956e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/encoder.py",
+      "line": 204,
+      "function": "iterencode",
+      "calls": 2,
+      "self_seconds": 6.8330000000000005e-06,
+      "cumulative_seconds": 1.1166000000000001e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 957,
+      "function": "__new__",
+      "calls": 5,
+      "self_seconds": 6.708000000000001e-06,
+      "cumulative_seconds": 7.062500000000001e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method select.poll>",
+      "calls": 6,
+      "self_seconds": 6.499000000000001e-06,
+      "cumulative_seconds": 6.499000000000001e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method posix.getloadavg>",
+      "calls": 2,
+      "self_seconds": 6.334000000000001e-06,
+      "cumulative_seconds": 6.334000000000001e-06
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/_common.py",
+      "line": 216,
+      "function": "__init__",
+      "calls": 1,
+      "self_seconds": 6.334000000000001e-06,
+      "cumulative_seconds": 6.334000000000001e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/posixpath.py",
+      "line": 335,
+      "function": "normpath",
+      "calls": 2,
+      "self_seconds": 6.333e-06,
+      "cumulative_seconds": 8.833e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'isoformat' of 'datetime.datetime' objects>",
+      "calls": 2,
+      "self_seconds": 6.291e-06,
+      "cumulative_seconds": 6.291e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1065,
+      "function": "__del__",
+      "calls": 7,
+      "self_seconds": 6.25e-06,
+      "cumulative_seconds": 7.209000000000001e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/posixpath.py",
+      "line": 389,
+      "function": "realpath",
+      "calls": 2,
+      "self_seconds": 6.209e-06,
+      "cumulative_seconds": 0.000128708
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/encoder.py",
+      "line": 277,
+      "function": "_iterencode_list",
+      "calls": 12,
+      "self_seconds": 5.959e-06,
+      "cumulative_seconds": 1.0583e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'endswith' of 'bytes' objects>",
+      "calls": 84,
+      "self_seconds": 5.9140000000000005e-06,
+      "cumulative_seconds": 5.9140000000000005e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 517,
+      "function": "register",
+      "calls": 1,
+      "self_seconds": 5.834e-06,
+      "cumulative_seconds": 2.8125000000000003e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method now>",
+      "calls": 2,
+      "self_seconds": 5.833000000000001e-06,
+      "cumulative_seconds": 5.833000000000001e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 600,
+      "function": "_from_parsed_parts",
+      "calls": 6,
+      "self_seconds": 5.625e-06,
+      "cumulative_seconds": 6.8330000000000005e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 631,
+      "function": "__fspath__",
+      "calls": 10,
+      "self_seconds": 5.584e-06,
+      "cumulative_seconds": 3.4335e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 64,
+      "function": "__init__",
+      "calls": 7,
+      "self_seconds": 5.584e-06,
+      "cumulative_seconds": 5.584e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 1129,
+      "function": "read_text",
+      "calls": 1,
+      "self_seconds": 5.46e-06,
+      "cumulative_seconds": 8.462500000000001e-05
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/__init__.py",
+      "line": 313,
+      "function": "__init__",
+      "calls": 1,
+      "self_seconds": 5.417e-06,
+      "cumulative_seconds": 0.00011845900000000001
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1914,
+      "function": "_try_wait",
+      "calls": 6,
+      "self_seconds": 5.331e-06,
+      "cumulative_seconds": 2.1875e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _thread.allocate_lock>",
+      "calls": 7,
+      "self_seconds": 5.29e-06,
+      "cumulative_seconds": 5.29e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _abc._abc_instancecheck>",
+      "calls": 7,
+      "self_seconds": 5.251e-06,
+      "cumulative_seconds": 8.751e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'join' of 'bytes' objects>",
+      "calls": 12,
+      "self_seconds": 5.2090000000000004e-06,
+      "cumulative_seconds": 5.2090000000000004e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1867,
+      "function": "_handle_exitstatus",
+      "calls": 7,
+      "self_seconds": 5.127e-06,
+      "cumulative_seconds": 6.8330000000000005e-06
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/_psosx.py",
+      "line": 474,
+      "function": "create_time",
+      "calls": 1,
+      "self_seconds": 5e-06,
+      "cumulative_seconds": 5.2542000000000006e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method sys.exc_info>",
+      "calls": 7,
+      "self_seconds": 4.749000000000001e-06,
+      "cumulative_seconds": 4.749000000000001e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 1111,
+      "function": "open",
+      "calls": 4,
+      "self_seconds": 4.583e-06,
+      "cumulative_seconds": 0.00027125
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'replace' of 'str' objects>",
+      "calls": 24,
+      "self_seconds": 4.5380000000000004e-06,
+      "cumulative_seconds": 4.5380000000000004e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/posixpath.py",
+      "line": 60,
+      "function": "isabs",
+      "calls": 4,
+      "self_seconds": 4.415e-06,
+      "cumulative_seconds": 6.499000000000001e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method time.monotonic>",
+      "calls": 60,
+      "self_seconds": 4.3310000000000005e-06,
+      "cumulative_seconds": 4.3310000000000005e-06
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/__init__.py",
+      "line": 363,
+      "function": "_get_ident",
+      "calls": 1,
+      "self_seconds": 4.25e-06,
+      "cumulative_seconds": 5.8958e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 436,
+      "function": "__init__",
+      "calls": 6,
+      "self_seconds": 4.209e-06,
+      "cumulative_seconds": 4.209e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 94,
+      "function": "join_parsed_parts",
+      "calls": 6,
+      "self_seconds": 4.167e-06,
+      "cumulative_seconds": 4.167e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/json/encoder.py",
+      "line": 259,
+      "function": "_make_iterencode",
+      "calls": 2,
+      "self_seconds": 4.000000000000001e-06,
+      "cumulative_seconds": 4.333e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/warnings.py",
+      "line": 477,
+      "function": "__exit__",
+      "calls": 6,
+      "self_seconds": 3.6290000000000003e-06,
+      "cumulative_seconds": 3.96e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/abc.py",
+      "line": 117,
+      "function": "__instancecheck__",
+      "calls": 7,
+      "self_seconds": 3.4990000000000003e-06,
+      "cumulative_seconds": 1.2250000000000001e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 273,
+      "function": "get_map",
+      "calls": 19,
+      "self_seconds": 3.458e-06,
+      "cumulative_seconds": 3.458e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'join' of 'str' objects>",
+      "calls": 11,
+      "self_seconds": 3.2900000000000003e-06,
+      "cumulative_seconds": 3.2900000000000003e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/codecs.py",
+      "line": 319,
+      "function": "decode",
+      "calls": 1,
+      "self_seconds": 3.2500000000000002e-06,
+      "cumulative_seconds": 5e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'pop' of 'collections.deque' objects>",
+      "calls": 13,
+      "self_seconds": 3.165e-06,
+      "cumulative_seconds": 3.165e-06
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-lat09-probe-overhead/benchmarks/replay_contract.py",
+      "line": 72,
+      "function": "workload",
+      "calls": 2,
+      "self_seconds": 3.084e-06,
+      "cumulative_seconds": 3.084e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.getattr>",
+      "calls": 7,
+      "self_seconds": 3.0420000000000003e-06,
+      "cumulative_seconds": 3.0420000000000003e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/_collections_abc.py",
+      "line": 821,
+      "function": "get",
+      "calls": 6,
+      "self_seconds": 3.041e-06,
+      "cumulative_seconds": 3.0583e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/contextlib.py",
+      "line": 448,
+      "function": "_exit_wrapper",
+      "calls": 13,
+      "self_seconds": 3.0380000000000004e-06,
+      "cumulative_seconds": 7.332e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'rfind' of 'str' objects>",
+      "calls": 7,
+      "self_seconds": 2.9980000000000003e-06,
+      "cumulative_seconds": 2.9980000000000003e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/codecs.py",
+      "line": 260,
+      "function": "__init__",
+      "calls": 13,
+      "self_seconds": 2.9580000000000003e-06,
+      "cumulative_seconds": 2.9580000000000003e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 510,
+      "function": "__init__",
+      "calls": 1,
+      "self_seconds": 2.917e-06,
+      "cumulative_seconds": 3.958e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'unregister' of 'select.poll' objects>",
+      "calls": 12,
+      "self_seconds": 2.8340000000000003e-06,
+      "cumulative_seconds": 2.8340000000000003e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/posixpath.py",
+      "line": 374,
+      "function": "abspath",
+      "calls": 2,
+      "self_seconds": 2.752e-06,
+      "cumulative_seconds": 1.2959e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'startswith' of 'str' objects>",
+      "calls": 21,
+      "self_seconds": 2.707e-06,
+      "cumulative_seconds": 2.707e-06
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-lat09-probe-overhead/benchmarks/controlled_replay.py",
+      "line": 213,
+      "function": "diagnostic_options",
+      "calls": 1,
+      "self_seconds": 2.5e-06,
+      "cumulative_seconds": 2.6250000000000003e-06
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/_common.py",
+      "line": 236,
+      "function": "__init__",
+      "calls": 1,
+      "self_seconds": 2.499e-06,
+      "cumulative_seconds": 8.833e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'clear' of 'dict' objects>",
+      "calls": 7,
+      "self_seconds": 2.4570000000000004e-06,
+      "cumulative_seconds": 2.4570000000000004e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/threading.py",
+      "line": 90,
+      "function": "RLock",
+      "calls": 1,
+      "self_seconds": 2.375e-06,
+      "cumulative_seconds": 2.375e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'pop' of 'dict' objects>",
+      "calls": 13,
+      "self_seconds": 2.291e-06,
+      "cumulative_seconds": 2.291e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'rfind' of 'bytes' objects>",
+      "calls": 7,
+      "self_seconds": 2.25e-06,
+      "cumulative_seconds": 2.25e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 579,
+      "function": "close",
+      "calls": 1,
+      "self_seconds": 2.249e-06,
+      "cumulative_seconds": 7.583e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'register' of 'select.poll' objects>",
+      "calls": 12,
+      "self_seconds": 2.206e-06,
+      "cumulative_seconds": 2.206e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method math.ceil>",
+      "calls": 12,
+      "self_seconds": 2.1240000000000003e-06,
+      "cumulative_seconds": 2.1240000000000003e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/codecs.py",
+      "line": 186,
+      "function": "__init__",
+      "calls": 2,
+      "self_seconds": 2.0000000000000003e-06,
+      "cumulative_seconds": 2.0000000000000003e-06
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/_psosx.py",
+      "line": 370,
+      "function": "_get_kinfo_proc",
+      "calls": 1,
+      "self_seconds": 1.9990000000000003e-06,
+      "cumulative_seconds": 4.2333e-05
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 1092,
+      "function": "stat",
+      "calls": 3,
+      "self_seconds": 1.916e-06,
+      "cumulative_seconds": 5.25e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'strip' of 'str' objects>",
+      "calls": 6,
+      "self_seconds": 1.8760000000000001e-06,
+      "cumulative_seconds": 1.8760000000000001e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'partition' of 'str' objects>",
+      "calls": 12,
+      "self_seconds": 1.791e-06,
+      "cumulative_seconds": 1.791e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _codecs.utf_8_decode>",
+      "calls": 1,
+      "self_seconds": 1.7500000000000002e-06,
+      "cumulative_seconds": 1.7500000000000002e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'fileno' of '_io.BufferedReader' objects>",
+      "calls": 3,
+      "self_seconds": 1.6680000000000002e-06,
+      "cumulative_seconds": 1.6680000000000002e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'lstrip' of 'str' objects>",
+      "calls": 7,
+      "self_seconds": 1.584e-06,
+      "cumulative_seconds": 1.584e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'insert' of 'list' objects>",
+      "calls": 6,
+      "self_seconds": 1.5410000000000002e-06,
+      "cumulative_seconds": 1.5410000000000002e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _abc._abc_subclasscheck>",
+      "calls": 1,
+      "self_seconds": 1.5410000000000002e-06,
+      "cumulative_seconds": 3.1660000000000003e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/os.py",
+      "line": 759,
+      "function": "decode",
+      "calls": 6,
+      "self_seconds": 1.5020000000000002e-06,
+      "cumulative_seconds": 5.46e-06
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-lat09-probe-overhead/benchmarks/controlled_replay.py",
+      "line": 92,
+      "function": "<genexpr>",
+      "calls": 3,
+      "self_seconds": 1.4590000000000001e-06,
+      "cumulative_seconds": 1.6260000000000002e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'endswith' of 'str' objects>",
+      "calls": 12,
+      "self_seconds": 1.416e-06,
+      "cumulative_seconds": 1.416e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method io.text_encoding>",
+      "calls": 4,
+      "self_seconds": 1.415e-06,
+      "cumulative_seconds": 1.415e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'items' of 'dict' objects>",
+      "calls": 24,
+      "self_seconds": 1.336e-06,
+      "cumulative_seconds": 1.336e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'close' of 'select.kqueue' objects>",
+      "calls": 1,
+      "self_seconds": 1.292e-06,
+      "cumulative_seconds": 1.292e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _warnings._filters_mutated>",
+      "calls": 18,
+      "self_seconds": 1.249e-06,
+      "cumulative_seconds": 1.249e-06
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/_psosx.py",
+      "line": 365,
+      "function": "__init__",
+      "calls": 1,
+      "self_seconds": 1.125e-06,
+      "cumulative_seconds": 1.125e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 1034,
+      "function": "__enter__",
+      "calls": 6,
+      "self_seconds": 1.083e-06,
+      "cumulative_seconds": 1.083e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method sys.audit>",
+      "calls": 7,
+      "self_seconds": 1.0420000000000001e-06,
+      "cumulative_seconds": 1.0420000000000001e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _stat.S_ISLNK>",
+      "calls": 12,
+      "self_seconds": 1.04e-06,
+      "cumulative_seconds": 1.04e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method posix.waitstatus_to_exitcode>",
+      "calls": 7,
+      "self_seconds": 1.04e-06,
+      "cumulative_seconds": 1.04e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.id>",
+      "calls": 25,
+      "self_seconds": 1.001e-06,
+      "cumulative_seconds": 1.001e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/contextlib.py",
+      "line": 530,
+      "function": "__enter__",
+      "calls": 7,
+      "self_seconds": 1.001e-06,
+      "cumulative_seconds": 1.001e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/subprocess.py",
+      "line": 2070,
+      "function": "_save_input",
+      "calls": 6,
+      "self_seconds": 9.160000000000001e-07,
+      "cumulative_seconds": 9.160000000000001e-07
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/_collections_abc.py",
+      "line": 78,
+      "function": "_check_methods",
+      "calls": 1,
+      "self_seconds": 8.750000000000001e-07,
+      "cumulative_seconds": 8.750000000000001e-07
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit-lat09-probe-overhead/benchmarks/replay_contract.py",
+      "line": 87,
+      "function": "validate_workload",
+      "calls": 1,
+      "self_seconds": 8.33e-07,
+      "cumulative_seconds": 1.7920000000000002e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.all>",
+      "calls": 1,
+      "self_seconds": 7.91e-07,
+      "cumulative_seconds": 2.25e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method posix.set_blocking>",
+      "calls": 1,
+      "self_seconds": 7.5e-07,
+      "cumulative_seconds": 7.5e-07
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/os.py",
+      "line": 1080,
+      "function": "__subclasshook__",
+      "calls": 1,
+      "self_seconds": 7.5e-07,
+      "cumulative_seconds": 1.6250000000000001e-06
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/selectors.py",
+      "line": 200,
+      "function": "__enter__",
+      "calls": 7,
+      "self_seconds": 7.49e-07,
+      "cumulative_seconds": 7.49e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'add' of 'set' objects>",
+      "calls": 7,
+      "self_seconds": 7.08e-07,
+      "cumulative_seconds": 7.08e-07
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py",
+      "line": 1170,
+      "function": "mkdir",
+      "calls": 1,
+      "self_seconds": 7.08e-07,
+      "cumulative_seconds": 5.6625e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method posix.WIFSTOPPED>",
+      "calls": 7,
+      "self_seconds": 6.660000000000001e-07,
+      "cumulative_seconds": 6.660000000000001e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'reverse' of 'list' objects>",
+      "calls": 13,
+      "self_seconds": 6.27e-07,
+      "cumulative_seconds": 6.27e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+      "calls": 1,
+      "self_seconds": 6.25e-07,
+      "cumulative_seconds": 6.25e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method psutil._psutil_osx.check_pid_range>",
+      "calls": 1,
+      "self_seconds": 6.25e-07,
+      "cumulative_seconds": 6.25e-07
+    },
+    {
+      "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/abc.py",
+      "line": 121,
+      "function": "__subclasscheck__",
+      "calls": 1,
+      "self_seconds": 3.34e-07,
+      "cumulative_seconds": 3.5000000000000004e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'rstrip' of 'bytes' objects>",
+      "calls": 1,
+      "self_seconds": 2.92e-07,
+      "cumulative_seconds": 2.92e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'fileno' of '_io.BufferedWriter' objects>",
+      "calls": 1,
+      "self_seconds": 1.2500000000000002e-07,
+      "cumulative_seconds": 1.2500000000000002e-07
+    },
+    {
+      "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/psutil/__init__.py",
+      "line": 471,
+      "function": "pid",
+      "calls": 2,
+      "self_seconds": 1.2500000000000002e-07,
+      "cumulative_seconds": 1.2500000000000002e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'rstrip' of 'str' objects>",
+      "calls": 1,
+      "self_seconds": 8.3e-08,
+      "cumulative_seconds": 8.3e-08
+    }
+  ]
+}

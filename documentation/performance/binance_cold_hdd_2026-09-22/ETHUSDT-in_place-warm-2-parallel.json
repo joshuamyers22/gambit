@@ -1,0 +1,129 @@
+{
+  "status": "ok",
+  "source": "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08/parquet/symbol=ETHUSDT/month=2025-09/trades.parquet",
+  "symbol": "ETHUSDT",
+  "month": "2025-09",
+  "source_sha256": "9440ec1f41b400026480250f25230d66b781e7b3a6ff53df72519c517aeca374",
+  "receipt_sha256": "efe4623fc2fa5b951f565b61f284c47bfb920654a309b516d52ea755d90c91b4",
+  "source_bytes": 735355465,
+  "controls": {
+    "rows": 99519717,
+    "first_trade_id": 2803461704,
+    "first_timestamp_us": 1756684800316508,
+    "last_trade_id": 2902981420,
+    "last_timestamp_us": 1759276799321346,
+    "missing_trade_ids_within_archive": 0
+  },
+  "path": "in_place",
+  "decode_batch": 65536,
+  "batch": 4096,
+  "capacity": 65536,
+  "pre_buffer": false,
+  "preparation": "optimized",
+  "decode_parallel": true,
+  "arrow_cpu_threads": 4,
+  "storage": {
+    "mode": "warm",
+    "disk_entry_id": 4294969792,
+    "cache_before": {
+      "bytes": 735355465,
+      "page_size": 16384,
+      "pages": 44883,
+      "resident_before": 44883,
+      "resident_after": 44883,
+      "method": "read-only mmap + mincore",
+      "seconds": 0.040578332962468266
+    },
+    "cache_after": {
+      "bytes": 735355465,
+      "page_size": 16384,
+      "pages": 44883,
+      "resident_before": 44883,
+      "resident_after": 44883,
+      "method": "read-only mmap + mincore",
+      "seconds": 0.031964791007339954
+    },
+    "quiet_delta": {
+      "Bytes (Read)": 0,
+      "Bytes (Write)": 0,
+      "Operations (Read)": 0,
+      "Operations (Write)": 0,
+      "Errors (Read)": 0,
+      "Errors (Write)": 0,
+      "Retries (Read)": 0,
+      "Retries (Write)": 0
+    },
+    "counter_before": {
+      "Bytes (Read)": 83560724480,
+      "Bytes (Write)": 147623223296,
+      "Operations (Read)": 650679,
+      "Operations (Write)": 2364249,
+      "Errors (Read)": 0,
+      "Errors (Write)": 0,
+      "Retries (Read)": 0,
+      "Retries (Write)": 0
+    },
+    "counter_delta": {
+      "Bytes (Read)": 0,
+      "Bytes (Write)": 0,
+      "Operations (Read)": 0,
+      "Operations (Write)": 0,
+      "Errors (Read)": 0,
+      "Errors (Write)": 0,
+      "Retries (Read)": 0,
+      "Retries (Write)": 0
+    },
+    "projected_compressed_bytes": 384075253,
+    "device_read_mb_per_replay_second": 0.0,
+    "cache_and_io_gate": true,
+    "hardware_cache": "uncontrolled; OS-cache-cold, not power-on/spin-up cold"
+  },
+  "source_verification_seconds": 0.2662954591214657,
+  "normalized_sha256": null,
+  "wall_seconds": 6.165700250072405,
+  "cpu_seconds": 10.032636,
+  "records_per_second": 16140862.02111939,
+  "stages": {
+    "read_decode_seconds": 1.7154833632521331,
+    "normalize_validate_seconds": 2.2152725169435143,
+    "submit_or_native_seconds": 2.2339126616716385,
+    "drain_seconds": 5.770893767476082e-05
+  },
+  "admission_waits": 0,
+  "peak_rss_bytes": 300023808,
+  "ring_metrics": {
+    "capacity": 65536,
+    "depth": 0,
+    "pushed": 99519717,
+    "popped": 99519717,
+    "dropped": 0,
+    "spins": 2913778,
+    "yields": 44916,
+    "backoffs": 0,
+    "parks": 9188,
+    "park_timeouts": 8,
+    "wakeups": 9180,
+    "closed": true,
+    "active_lease": false
+  },
+  "factors": {
+    "processed": 99519717,
+    "sequence_errors": 0,
+    "instrument_count": 1,
+    "total_quantity": 12044996.29862202,
+    "total_notional": 52054900454.187355,
+    "mean_absolute_return": 1.0487838947908643e-06
+  },
+  "unavailable_factors": [
+    "mean_spread",
+    "mean_mid",
+    "maximum_latency_ns"
+  ],
+  "shutdown": "joined",
+  "cache_state": "verified warm file pages; inspect storage.cache_and_io_gate",
+  "native_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39",
+  "python": "3.10.20 (main, Aug  7 2026, 02:15:13) [Clang 22.1.3 ]",
+  "numpy": "2.2.6",
+  "pyarrow": "25.0.1",
+  "platform": "macOS-15.5-arm64-arm-64bit"
+}

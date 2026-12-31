@@ -1,0 +1,1 @@
+2 4.796040124958381 {'read_decode_seconds': 2.2195385792292655, 'normalize_validate_seconds': 2.150346870534122, 'submit_or_native_seconds': 0.42536420351825655, 'drain_seconds': 3.233388997614384e-05} 6.843578 267.265625

@@ -1,0 +1,14 @@
+{
+  "purpose": "Instruction-level attribution of repeated per-event state and bounds checks on unchanged native loop",
+  "diagnostic_only": true,
+  "optimization": false,
+  "native_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39",
+  "captures": [
+    "30s full sparse",
+    "20s repeated prepared 2m dense"
+  ],
+  "sampler": "/usr/bin/sample -nodsyms",
+  "sampler_option_source": "Installed sample executable strings exposes nodsyms; verify output has unmerged instruction offsets before attributing counts",
+  "limits": "Sampling shares are not cycle shares, branch misses, or recoverable speedups. No new quiet interval; no Docker changes.",
+  "fallback": "If offsets remain merged, document resolution limit and assembly-only findings; do not fabricate subregion timings."
+}

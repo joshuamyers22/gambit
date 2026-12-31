@@ -5,6 +5,8 @@ from __future__ import annotations
 import math
 from collections.abc import Sequence
 from dataclasses import dataclass
+from itertools import groupby
+from operator import attrgetter
 from types import SimpleNamespace
 from typing import Any, Callable, cast
 
@@ -13,6 +15,7 @@ import polars as pl
 from numpy.typing import NDArray
 from sortedcontainers import SortedDict
 
+from gambit.account_rollback import SortedDictJournal, discard_from
 from gambit.boundaries import (
     checked_finite_float,
     checked_fsum,
@@ -29,6 +32,17 @@ from gambit.pq_types import Contract, Trade
 class ContractPNLState:
     trade_pnl: SortedDict
     net_pnl: SortedDict
+    open_qtys: NDArray[np.int_]
+    open_prices: NDArray[np.float64]
+    first_trade_timestamp: np.datetime64 | None
+    final_pnl: float
+    new_trades_added: bool
+
+
+@dataclass(frozen=True)
+class _ContractPNLTradeJournal:
+    trade_pnl: SortedDictJournal
+    net_pnl: SortedDictJournal
     open_qtys: NDArray[np.int_]
     open_prices: NDArray[np.float64]
     first_trade_timestamp: np.datetime64 | None
@@ -117,6 +131,29 @@ class ContractPNL:
         self.first_trade_timestamp: np.datetime64 | None = None
         self.final_pnl = np.nan
         self.new_trades_added = False
+        self._trade_journal: _ContractPNLTradeJournal | None = None
+
+    def _prepare_trade_journal(self) -> _ContractPNLTradeJournal:
+        # Prepare everything before attaching the journal or mutating state.
+        # Keep defensive lot copies; the ledgers themselves retain only deltas.
+        return _ContractPNLTradeJournal(
+            trade_pnl=SortedDictJournal(self._trade_pnl),
+            net_pnl=SortedDictJournal(self._net_pnl),
+            open_qtys=self.open_qtys.copy(),
+            open_prices=self.open_prices.copy(),
+            first_trade_timestamp=self.first_trade_timestamp,
+            final_pnl=self.final_pnl,
+            new_trades_added=self.new_trades_added,
+        )
+
+    def _rollback_trades(self, journal: _ContractPNLTradeJournal) -> None:
+        journal.trade_pnl.rollback()
+        journal.net_pnl.rollback()
+        self.open_qtys = journal.open_qtys
+        self.open_prices = journal.open_prices
+        self.first_trade_timestamp = journal.first_trade_timestamp
+        self.final_pnl = journal.final_pnl
+        self.new_trades_added = journal.new_trades_added
 
     def _snapshot_state(self) -> ContractPNLState:
         return ContractPNLState(
@@ -160,9 +197,12 @@ class ContractPNL:
         self._validate_trade_chronology(trades)
         timestamps = np.unique([trade.timestamp for trade in trades])
         first_timestamp = timestamps[0]
-        for timestamp in list(self._net_pnl.keys()):
-            if timestamp >= first_timestamp:
-                del self._net_pnl[timestamp]
+        # Chronology validation guarantees only the first timestamp could
+        # overwrite the existing trade frontier. Later keys are all appends.
+        if self._trade_journal is not None:
+            self._trade_journal.trade_pnl.record(first_timestamp)
+        discard_from(self._net_pnl, first_timestamp,
+                     self._trade_journal.net_pnl if self._trade_journal is not None else None)
 
         # A newly admitted trade at or before expiry invalidates any terminal
         # value previously derived from the earlier trade set.
@@ -174,8 +214,12 @@ class ContractPNL:
 
         self.new_trades_added = True
 
-        for i, timestamp in enumerate(timestamps):
-            t_trades = [trade for trade in trades if trade.timestamp == timestamp]
+        # Account supplies stable timestamp order. Compare adjacent timestamps
+        # once, retaining np.unique's common-unit keys: equal datetime64 scalars
+        # with different units can have different hashes.
+        timestamp_groups = groupby(trades, key=attrgetter("timestamp"))
+        for timestamp, (_, grouped_trades) in zip(timestamps, timestamp_groups, strict=True):
+            t_trades = list(grouped_trades)
             open_qtys, open_prices, realized_chg = calculate_trade_pnl(
                 self.open_qtys,
                 self.open_prices,
@@ -303,6 +347,8 @@ class ContractPNL:
             label=f"net P&L for {self.contract.symbol} at {timestamp}",
         )
 
+        if self._trade_journal is not None:
+            self._trade_journal.net_pnl.record(timestamp)
         self._net_pnl[timestamp] = (price, open_qty, unrealized, net_pnl)
         if self.contract.expiry is not None and timestamp == self.contract.expiry:
             self.final_pnl = net_pnl

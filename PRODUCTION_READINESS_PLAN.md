@@ -13,6 +13,15 @@
 - External capability survey: gs-quant and pysystemtrade source snapshots,
   retrieved on 2026-09-10; commit references, comparisons, and follow-up work
   are recorded in the external repository survey below.
+- Additional capability survey: QuantPyLib source and selected tests reviewed
+  on 2026-12-30 at `b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41`;
+  QP-01–QP-09 and Milestone 7 below record the resulting improvement backlog.
+- Speed survey: Python/C++ source, bounded profiles, and isolated prototypes
+  reviewed on 2026-12-30; SP-01–SP-09 and Milestone 8 record optimization work.
+  Diagnostic completion does not mean an optimization has been integrated.
+- Additional native reference: `hangukquant/disruptor_cpp` at
+  `09951cb30c0a259493f0680e923ca32f9e14b152`, reviewed 2026-12-30;
+  DQ-01–DQ-03 below record conditional techniques, not a ring replacement.
 
 This plan supersedes the embedded improvement table in
 [`PRODUCTION_TEMPLATE_REVIEW_2026-09-06.md`](PRODUCTION_TEMPLATE_REVIEW_2026-09-06.md)
@@ -72,6 +81,10 @@ work that should be completed during the same hardening cycle when practical.
 The external survey adds P1.5–P1.8 and P2.3–P2.7 in its own backlog below.
 These are capability improvements, not newly reproduced defects or universal
 release blockers. Their adoption triggers identify when they become required.
+The QuantPyLib survey adds QP-01–QP-09 with capability-specific P1/P2 priorities;
+those rows extend existing interfaces and retain the same release-boundary rule.
+SP-01–SP-09 add measured bottlenecks and source-level optimization hypotheses.
+Their evidence and adoption gates are recorded separately from capability work.
 
 Functional follow-up: P0.7 and P0.8 record behavioral gaps reproduced at the
 baseline. P0.9 and the native-ingestion work in P0.3 record source-inspected
@@ -93,7 +106,7 @@ the supported hosted interpreter/platform matrix before release approval.
 | P0.8 | Historical risk decisions reference mutable order identity | Capture immutable decision-time order identity and terms; use that snapshot for audit reports and persistence | Mutating, filling, cancelling, or reusing the original order cannot alter historical audit fields; persisted snapshots round-trip with explicit format compatibility | Core/risk owner | Before production release | Implemented locally 2026-09-11; CI/review pending |
 | P0.9 | Result bundles are read and materialized before resource and shape checks can bound allocation | Add bounded manifest reads, schema validation, and per-table/aggregate resource limits before Arrow materialization | Oversized or malformed bundles fail with bounded payload work and contextual errors; v2/v3/v4 bundles within the supported flat IPC profile still load | Data/storage owner | Before supporting untrusted result bundles | Implemented locally 2026-09-11 for flat IPC; CI/security review pending |
 | P1.1 | Data lifecycle, recovery, and reproducibility obligations are spread across feature docs | Define source-of-truth, retention/deletion, schema ownership, migration, cache rebuild, backup/restore, and corrupt/partial-write procedures for result bundles and factor stores | Version migration and empty-to-current tests pass; backup/restore and interrupted-write exercises meet documented RPO/RTO or explicitly state that data is reproducible and disposable | Data/storage owner | Before relying on persisted production research | In progress; repository contract, synthetic recovery, and storage-fault drills implemented 2026-09-12; owner approval and external-storage drill pending |
-| P1.2 | Experimental native replay has an incomplete acceptance contract and the FIFO path misses the proposed five-second target | Complete `LATENCY_BUDGET.md` from the template; approve a representative strategy, real/preprocessed data, host, capacity, and timer boundary; profile before optimizing | Controlled p50/p95/p99/max and jitter distributions, cold/warm/load/serialization breakdown, memory and saturation results, full reference parity, sanitizer/static-analysis evidence, and an explicit pass/retarget/keep-experimental decision | Native/performance owner | Before native replay promotion | In progress; candidate latency/capacity budget implemented 2026-09-12, workload and threshold approval pending |
+| P1.2 | Experimental native replay lacks representative production acceptance and qualified performance evidence | Complete `LATENCY_BUDGET.md` from the template; approve a representative strategy, real/preprocessed data, host, capacity, and timer boundary; profile before optimizing | Controlled p50/p95/p99/max and jitter distributions, cold/warm/load/serialization breakdown, memory and saturation results, full reference parity, sanitizer/static-analysis evidence, and an explicit pass/retarget/keep-experimental decision | Native/performance owner | Before native replay promotion | In progress; synthetic engineering contract v1 approved under user delegation 2026-09-20 (LAT-01); LAT-04 synthetic full-volume parity and LAT-05 measured optimization complete; LAT-06 comparison complete with original ring retained; LAT-07 synthetic input preparation improved and retained experimental; LAT-08 bounded diagnostics/shutdown complete with probes opt-in; LAT-09 review complete with remain-experimental disposition; production corpus and performance qualification remain open |
 | P1.3 | Dependency and security automation do not fully match the current template | Change Dependabot to the `uv` ecosystem, review cadence/groups, add secret scanning and proportionate Python/C++ static analysis, and test workflow policy | Automated lock/action updates produce reviewable PRs; gitleaks and selected SAST/static-analysis jobs are required; workflow-policy tests enforce pins, permissions, timeouts, and credential handling | Build/security owner | Before ongoing production maintenance | Not started |
 | P1.4 | Option expiry/settlement timing is unresolved and pricing/IV validation is deferred | Characterize expiry behavior; implement the approved supported settlement model and independently validate pricing/IV, or retain experimental status | Hand-calculated expiry/settlement ledger cases and independent pricing/IV corpus pass, with exact event times and documented tolerances | Quant/accounting owner | Before representing options as production-supported | In progress; causal cutoff and post-expiry trade rejection implemented 2026-09-12; settlement model and numerical qualification pending |
 | P2.1 | Legacy duplicate interfaces and source-only test helpers create drift and artifact noise | Remove or delegate `build.sh`/`dist.sh`, retire unused requirements files or generate them from `uv.lock`, consolidate version authority, remove hard-coded developer paths and dormant test functions from `csv_reader.cpp`, and mark historical plans as superseded | `rg` finds no machine-specific source paths; one documented dependency/version/build authority remains; clean artifact contents and `make check` pass | Core/build owner | During hardening cycle | Not started |
@@ -316,6 +329,122 @@ reproduction before selecting its correction.
   experimental until both lifecycle and numerical acceptance pass.
 
 ### P1.2 — Native replay capability and performance
+
+The proposed [latency infrastructure improvement plan](LATENCY_INFRASTRUCTURE_PROJECT_PLAN.md)
+expands this item and Milestone 5 with the 2026-09-20 HFT repository survey,
+prioritized experiments, measurement gates, and rollback criteria. LAT-01 is
+complete under the user-delegated synthetic engineering contract v1 in
+`LATENCY_BUDGET.md` (2026-09-20). Production qualification and measured acceptance
+remain open. LAT-02 is implemented and locally verified; the
+[runner evidence](documentation/performance/controlled_replay_2026-09-20.md)
+records a full-volume characterization and fault/storage checks. LAT-03 diagnosis
+is complete; the [profile and overhead report](documentation/performance/fifo_profile_2026-09-20.md)
+preserves separate FIFO/ring profiles and 60 paired comparisons across two workloads.
+The primary 1% probe-overhead target remains inconclusive. LAT-04
+[independent full-volume trace parity](documentation/performance/fifo_parity_2026-09-20.md)
+is complete for synthetic v1: all three full primary chunk variants and scaling/dense
+controls matched. LAT-05 is complete: [FIFO traversal specialization](documentation/performance/fifo_optimization_2026-09-20.md)
+reduced primary execution p50 from 9.663 to 4.138 seconds across 30 full pairs, with
+57.19% median paired reduction (95% interval 57.06–57.38%). Four control screens,
+six renewed full-volume parity cases and native validation passed. The dense maximum-RSS
+outlier and its allocation/replication follow-up are retained in the report. Keep the
+optimization experimental; development screening does not qualify a percentile or
+a production workload.
+
+LAT-06 is complete as an experiment: the [concurrent handoff comparison](documentation/performance/handoff_optimization_2026-09-20.md)
+covered three local variants, pinned Rigtorp and complete copy/lease/direct factor
+paths. The user rejected batch publication’s throughput/age tradeoff and retained
+the original ring. No concurrent latency improvement or new dependency is adopted;
+the controlled runner, concurrency tests and rejection evidence remain.
+
+LAT-07 is complete for engineering acceptance: the [fused input preparation](documentation/performance/input_preparation_2026-09-20.md)
+reduced full synthetic harness p50 from 57.164 to 33.004 seconds in 30 full primary
+pairs (42.32% paired median reduction; 95% interval 42.11–42.54%). Input/result
+controls and the native FIFO binary are unchanged. Dense/chunk controls and an
+explicit short-tail replication/longer follow-up passed review; 2,247 tests and
+28 ASan/UBSan input tests passed. The fused generator is an explicit experimental
+mode; the original storage loader remains default because buffered/mapped controls
+did not meet the full-harness threshold. Cold-cache and production decode/storage
+claims remain open.
+
+LAT-08 is complete for engineering acceptance: [bounded batch metrics and shutdown
+reporting](documentation/performance/batch_diagnostics_2026-09-20.md) add queue
+high-water/full/age and admission signals, failure accounting, bounded joins and
+process-group cleanup outcomes. Fault tests fixed traceback-held leases and an
+exited worker's helper retaining the protocol pipe. The final 30-pair handoff
+screen measured +13.90% saturated diagnostic overhead (95% interval +9.74–23.14%);
+probes stay opt-in. FIFO controls preserved input/result hashes, but full-volume
+probe qualification remains open. All 2,283 tests and `make check` passed.
+The original native ring/FIFO remain unchanged; no production promotion or new
+logging dependency is adopted.
+
+LAT-09 review is complete: [qualification evidence and disposition](documentation/performance/qualification_decision_2026-09-20.md)
+explicitly retain experimental status. Fresh checks passed 2,283 tests, 208
+ASan/UBSan tests, the 1.8-million-record standalone TSan probe and Clang analysis.
+Three macOS Python wheels plus a source-distribution install each passed 97 native
+tests. The existing six full-volume trace cases were audited against the unchanged
+native binary. Eight controlled checks preserved canonical controls, with primary
+execution 3.982–4.068 seconds; these are not qualified p95 observations. A reviewed
+committed candidate, Linux x86-64 release evidence, full-volume probe review,
+four attested sessions of 50 trials, representative production data/semantics and
+independent review remain required. The [runbook](documentation/operations/replay_qualification.md)
+records rollback and reopening steps. Those were the outstanding requirements
+at the 2026-09-20 review.
+
+The [2026-09-21 promotion follow-up](documentation/performance/qualification_followup_2026-09-21.md)
+committed candidate `126451b` and completed release validation: Linux x86-64 and
+both macOS architectures, Python 3.10–3.12, nine repaired wheels, source
+distribution, isolated installations and the quality/sanitizer jobs passed.
+A demonstrated Linux test-controller memory issue was fixed without changing
+the native implementation, benchmark runner or 512 MiB ceiling. Thirty complete
+full-volume probe pairs gave +0.719% execution overhead, with a 95% interval of
++0.407% to +1.025%; the ≤1% target remains inconclusive. At that review the four-session campaign
+had not started. Joshua Myers is the named reviewer, with signoff pending.
+The [2026-09-23 instrumentation disposition](documentation/performance/probe_overhead_2026-09-23.md)
+retains two additional complete but numerically inconclusive probe campaigns.
+Candidate `bb069b8` applies the contract's separation fallback: ordinary
+`acceptance-v1` excludes optional batch-stage clocks, while keeping all normal
+watchdogs, RSS checks, hashes and compulsory execution timers. Full primary and
+1m/2m dense controls matched; 96 focused tests passed. This resolves the
+instrumentation blocker without claiming a ≤1% pass. The subsequent release
+checks and campaign below do not resolve independent review or P1.2 promotion.
+The [candidate validation and completed campaign](documentation/performance/qualification_campaign_2026-09-23.md)
+validated test-only successor `4e3282a` with 2,295 local tests and 26 successful
+release CI jobs. After explicit Docker-pause authorization, all 200 fresh trials
+passed numerical limits: execution p95 3.996867 s, harness p95 54.484635 s,
+peak RSS 198.53125 MiB. All eight containers were restored. Full-harness serial
+dependence (lag-1 correlation 0.7074) leaves statistical qualification inconclusive.
+The prior interrupted attempt is retained separately. Review the independence
+design next; independent release review and production promotion remain open.
+The subsequently identified Binance HDD archive now has
+[real-trade factor speed evidence](documentation/performance/binance_trade_speed_2026-09-21.md):
+eight complete BTC/ETH trials with exact native direct/ring agreement. These
+trade-only, checksum-prewarmed measurements do not validate passive FIFO quote
+semantics or cold-storage behavior. P1.2 promotion remains open.
+The [2026-09-22 reader optimization](documentation/performance/binance_reader_optimization_2026-09-22.md)
+subsequently reduced median peak RSS by 52–63% in 24 paired comparisons by disabling
+compressed-column read-ahead. Full normalized-stream hashes and factor results
+matched. This is an experimental reader memory improvement; native code and
+production loaders are unchanged, and it does not close P1.2 promotion.
+The [conversion/preparation follow-up](documentation/performance/binance_conversion_optimization_2026-09-22.md)
+retains the same Arrow decimal arithmetic while deduplicating price casts and
+reusing record buffers. Twenty-four pairs reduced median replay time by
+6.77–13.75% with lower RSS; full normalized bytes and factor results matched,
+and 44 focused tests passed. These are experimental reader improvements, with
+P1.2 qualification requirements unchanged.
+The [Parquet decode follow-up](documentation/performance/binance_decode_optimization_2026-09-22.md)
+retains four-thread decoding after 24 paired comparisons: median replay time
+fell 28.40–36.87%, with exact complete normalized bytes and 52 focused tests
+passing. Median RSS increased 21.25–30.88%, with maximum 306.1 MiB. The reader
+remains experimental; those measurements did not establish cold storage.
+The [cold-HDD validation](documentation/performance/binance_cold_hdd_2026-09-22.md)
+subsequently completed 64 verified cold/warm trials on the selected BTC/ETH files:
+four-thread decoding reduced median paired cold replay time by 9.88–23.85%, with
+maximum candidate RSS of 297.3 MiB across both cache states. Physical-device
+counters and zero resident source pages corroborate OS-cache-cold reads; complete
+normalized hashes and factors matched. Retain four-thread decoding and the
+original ring. Hardware-cache coldness and broader production storage remain
+unqualified; P1.2 promotion, FIFO performance and independent review remain open.
 
 Evidence: the [FIFO benchmark](documentation/performance/fifo_backtest_2026-09-04.md)
 records three-year native execution of 9.08–9.15 seconds against the proposed
@@ -598,6 +727,593 @@ Acceptance: helpers match equivalent hand-written rules, behave correctly across
 holidays/DST and repeated timestamps, cannot read future risk results, and retain
 trade lag, pre-trade controls, and callback rollback contracts.
 
+## External repository survey — QuantPyLib
+
+Added to the project plan at the repository owner's request on 2026-12-30.
+Reviewed the private
+[`hangukquant/quantpylib` source snapshot at `b380ac98`](https://github.com/hangukquant/quantpylib/tree/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41),
+the default-branch commit dated 2026-11-25. Later repository push activity does
+not establish that unmerged branch implementations are present in this snapshot.
+
+Method: retrieved 51 selected implementation, test, build, and documentation
+files and compared relevant source paths with Gambit's current implementation,
+feature matrix, and accounting/replay contracts. Six dependency-light upstream
+replay-stream tests passed locally. The broader upstream suite and native
+extensions were not built or executed for this survey. Source presence and
+upstream CI do not replace independent financial or statistical acceptance.
+
+QuantPyLib's
+[license](https://github.com/hangukquant/quantpylib/blob/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41/LICENSE.rst)
+is proprietary/all-rights-reserved. Implement the selected behaviors
+independently; direct source reuse requires separate rights review under P0.4.
+Keep Gambit's Polars/NumPy boundary, optional research dependencies, causal
+ordering, whole-unit quantities, accounting reconciliation, and bounded work.
+
+Existing covariance/stress overlays, FX translation, volatility/VaR sizing, and
+hierarchical controls are delivered foundation, not new survey tasks. Likewise,
+extend the existing point-in-time, walk-forward, forecast, executable-target,
+cost-sensitivity, and factor-DAG interfaces rather than duplicate their work.
+Their current merge, approval, and experimental status remains authoritative.
+
+### QuantPyLib backlog and delivery order
+
+All nine rows are **not started** as of 2026-12-30. Proposed owners are roles to
+assign before implementation; triggers are not calendar commitments. P1 applies
+to the named capability, not automatically to the core package release.
+
+| ID / priority | Improvement and first slice | Depends on | Proposed owner | Due/trigger | Status |
+|---|---|---|---|---|---|
+| QP-01 / P1 | Reproducible strategy randomization tests: one declared null/statistic, deterministic trial seeds, bounded execution, complete result inventory | P1.5/P1.6 interfaces and existing optimizer/provenance contracts | Quant/research + core owner | Before offering strategy significance claims | Not started |
+| QP-02 / P1 | Multiple-testing correction: declared strategy family, synchronized null trials, independently reviewed adjusted p-values | QP-01; P1.6 trial inventory | Quant/statistics owner | Before reporting significance after a multi-strategy search | Not started |
+| QP-03 / P1 | Regression/feature diagnostics: explicit feature/label table, pooled fit, conditioning and influence report | P1.5/P1.6; optional research dependency | Quant/research owner | Feature-validation and factor-attribution workflow | Not started |
+| QP-04 / P1 | Streaming event bars: tick-count and volume reference builders with causal availability and bounded state | Existing resampling/factor interfaces; P1.5 availability contract | Data/native owner | Event-based sampling workflow; LAT-07 input extension | Not started |
+| QP-05 / P1 | Quote-bearing replay inputs and deterministic event clock: offline corpus manifest, explicit source ordering, observed exchange/receive times | P1.2/LAT-01–02 contracts; P0.3 input limits | Data + native/performance owner | Before representative native replay/queue qualification | Not started |
+| QP-06 / P2, conditional | Queue/impact sensitivity: independent reference comparison of two named cancellation/impact assumptions | QP-05 approved quote corpus; P2.4 sensitivity runner | Quant/execution owner | Named workload needs queue-model sensitivity | Not started |
+| QP-07 / P1 for financing-dependent strategies | Financing cash-flow ledger: one signed timestamped funding/borrow/holding-charge event type | P0.2/P0.8–P0.9; P1.5; accounting/schema contract | Quant/accounting + data owner | Before claiming financing-dependent strategy economics | Not started |
+| QP-08 / P2 | Constant-correlation covariance shrinkage behind the existing covariance interface | Existing covariance model; P1.6 fit boundary | Quant/risk owner | Representative out-of-sample comparison justifies another estimator | Not started |
+| QP-09 / P2, conditional | One depth-impact or signed-flow factor with a checked reference and measured optional native path | Existing factor DAG/cache; owned depth or aggressor-labelled inputs | Quant/data + native owner | Named experiment requires the factor | Not started |
+
+Default research order: QP-01, QP-02, QP-03. Run QP-04/QP-05 as a separate
+data/native track when replay qualification is the immediate objective. Move
+QP-07 first when the selected strategy depends materially on financing costs.
+QP-06/08/09 require a named workload before implementation. Preserve current
+defaults until evidence supports an explicit adoption decision.
+
+### QP-01 — Reproducible strategy randomization tests
+
+Source observations: `BaseAlpha.hypothesis_tests` in
+[`alpha.py`](https://github.com/hangukquant/quantpylib/blob/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41/quantpylib/simulator/alpha.py)
+and eligibility-aware shufflers in
+[`quant_stats.py`](https://github.com/hangukquant/quantpylib/blob/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41/quantpylib/simulator/quant_stats.py)
+separate timing, asset-selection, decision, and market-data randomization.
+Gambit's performance metrics and bootstrap confidence helper do not supply a
+declared strategy null test.
+
+- [ ] Add a research-only API over explicit timestamped inputs or an owned
+  backtest factory; begin with one reviewed null and statistic. Distinguish
+  fixed-position diagnostics from full strategy refits/reruns, including costs.
+  Declare eligibility, cross-asset dependence, and block/session assumptions.
+- [ ] Derive deterministic trial seeds from a caller-owned generator/master seed
+  and stable trial IDs. Bound trials, workers, memory, and cancellation time;
+  reuse existing worker infrastructure. Persist input/model/strategy identities,
+  null/statistic definitions, planned/completed trials, failures, and uncertainty.
+
+Acceptance: tiny enumerable cases match exact counts; finite Monte Carlo
+correction includes the observed case; sequential/process results agree for the
+same trial IDs; failures cannot be dropped silently; input mutation, future
+leakage, and eligibility violations fail tests. Quant/domain review must accept
+the null interpretation. Do not inherit upstream global-random reseeding.
+
+### QP-02 — Correction for testing a strategy family
+
+Source observation: `marginal_family_test` and `stepdown_algorithm` in
+[`quant_stats.py`](https://github.com/hangukquant/quantpylib/blob/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41/quantpylib/simulator/quant_stats.py)
+compare randomized criterion vectors across a strategy family. A selected
+optimizer winner needs evidence distinct from a single predeclared test.
+
+- [ ] Persist the full declared candidate family, selection rule, failed
+  candidates, and shared resampling design alongside P1.6 experiment evidence.
+  Use synchronized null realizations where required by the reviewed method;
+  keep untouched held-out evaluation separate from selection and inference.
+- [ ] Implement a reviewed correction with explicit dependence/exchangeability
+  assumptions and expose adjusted results without claiming unsupported
+  error-rate control.
+
+Acceptance: independent tiny-family references; ties/constant statistics;
+single-member reduction; family/order invariance; appropriate monotonic adjusted
+values; explicit missing/failure handling; deterministic seed replay. The
+inspected upstream default callback creates a permuted copy but runs the
+original member: implement and test the intended experiment independently.
+
+### QP-03 — Regression and feature diagnostics
+
+Source observation:
+[`GeneticRegression`](https://github.com/hangukquant/quantpylib/blob/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41/quantpylib/simulator/models.py)
+implements pooled OLS, binning, conditioning, variance-inflation, and influence
+diagnostics. Gambit's K-ratio is not a general feature/forward-label workflow.
+
+- [ ] Accept explicit Polars feature/label columns through a numeric matrix
+  boundary to the existing optional statsmodels dependency. Retain timestamp,
+  symbol/row identity, feature availability, label horizon, fit cutoff, and
+  missing-data decisions. Keep forward labels outside causal feature access.
+- [ ] Fit preprocessing/bin cutpoints only on training data; report coefficients,
+  the uncertainty method, conditioning, leverage, and influence in a versioned
+  research artifact. Review robust/HAC/clustered inference where appropriate.
+  Outcome-based bins remain descriptive, not out-of-sample rule evidence.
+
+Acceptance: known-coefficient references; singular/constant regressors;
+non-finite/missing data; overlapping labels; future-mutation tests; training-only
+preprocessing; deterministic reports; a visible influential-observation example.
+Upstream cross-sectional/time-series fit branches are placeholders and its
+advertised factor-analysis call lacks the referenced implementation at this
+snapshot; they are not completed functionality to adopt.
+
+### QP-04 — Streaming event bars
+
+Source observation:
+[`bars.pyx`](https://github.com/hangukquant/quantpylib/blob/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41/quantpylib/hft/bars.pyx)
+implements streaming OHLC/count/volume/VWAP state and time, tick, volume,
+notional, signed, adaptive, and distance triggers. Gambit's time resampling and
+tick summaries do not provide this event-bar family.
+
+- [ ] Start with independent tick-count/volume reference builders; streaming
+  and batch inputs must agree. Define threshold/overshoot, split-trade,
+  partial-tail, empty-interval, duplicate, and late-event policies before adding
+  signed/adaptive modes. Bound output retention and active-symbol state.
+- [ ] Use integer nanosecond timestamps and explicit completed-bar availability.
+  A bar's opening time must not expose its eventual high/low/close early.
+  Include source/configuration identities in existing factor-cache keys.
+
+Acceptance: hand-derived threshold and VWAP cases; zero volume/large trades;
+interleaved symbols/equal timestamps; chunk-size invariance; memory bounds;
+prefix/future-mutation causality; measured whole-pipeline benefit on owned data.
+Alternative sampling does not itself prove independence or predictive value.
+
+### QP-05 — Quote-bearing replay and deterministic event time
+
+Source observations:
+[`QBNReplay` / `ReplayRuntime`](https://github.com/hangukquant/quantpylib/blob/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41/quantpylib/hft/replay.py),
+[`ReplayWrapper`](https://github.com/hangukquant/quantpylib/blob/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41/quantpylib/hft/replay_wrapper.py),
+and L0 archives distinguish exchange/client time, deterministic source/record
+ordering, timers, and separate order/cancel/response/private-event latency paths.
+Gambit's Binance trade-only benchmark cannot supply missing quotes or observed
+receive latency for FIFO qualification.
+
+- [ ] Define an offline quote/trade corpus manifest with observed timestamps,
+  source IDs/physical ordinals, scales, quality flags, and rights/retention
+  metadata. Implement a reference merge/clock and snapshot/delta continuity
+  checks. Missing fields must fail or remain explicitly unsupported.
+- [ ] Adapt matching semantics to existing `BOOK_DTYPE`/`QUEUE_DTYPE` interfaces;
+  separate modeled latency paths where required. Keep any importer independent
+  of live exchange wrappers. Choose existing Arrow storage or a typed journal
+  from requirements, not by adopting upstream formats automatically.
+
+Acceptance: stable multi-source/equal-time ordering; exchange/client causality;
+gaps/duplicates/backward records; chunk/replay determinism; corrupt/truncated
+inputs; cross-language golden cases if a binary format is selected; bounded
+decompression, all buffering, and shutdown; cancel/fill races when modeled;
+complete loader/replay measurements. Late drops must invalidate qualification
+unless an explicit contract permits them. Bound projection/fanout retention as
+well as reorder queues. LAT-09 remains experimental until its own gates pass.
+
+### QP-06 — Queue and impact assumption sensitivity
+
+Source observation:
+[`ReplayOrderBook`](https://github.com/hangukquant/quantpylib/blob/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41/quantpylib/hft/replay_orderbook.py)
+makes public/private liquidity overlap and cancellation-location policies
+explicit. Gambit's conservative FIFO default retains queue-ahead after quote
+cancellations and supports one active order per instrument.
+
+- [ ] On a QP-05-approved corpus, compare two named queue/impact assumptions in
+  an independent small reference model. Reuse P2.4 to report fill, turnover,
+  cost, and P&L sensitivity while retaining model/input/strategy identities.
+  Keep the conservative default and distinguish assumptions from venue truth.
+
+Acceptance: liquidity conservation, no double-counted depth or reused trade
+volume, integer accounting, partial fills, modify/cancel sequences, same-time
+races, and adversarial depth changes. Public L2 does not establish actual queue
+position; greater model complexity is not independent execution evidence.
+
+### QP-07 — Financing cash-flow ledger
+
+Source observation: holding charges and historical funding inputs in
+[`alpha.py`](https://github.com/hangukquant/quantpylib/blob/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41/quantpylib/simulator/alpha.py)
+address economics excluded by Gambit's automatic accounting. Fill-based charges
+do not model a position accruing costs without a trade.
+
+- [ ] Define one immutable signed cash-flow event type with account/instrument,
+  currency, effective and publication times, rate basis, position eligibility,
+  and source revision. Obtain the sign/calendar policy before implementation.
+- [ ] Integrate events failure-atomically with account equity and a persisted,
+  versioned ledger. Specify bundle migration; retain result compatibility.
+  Do not represent financing as zero-quantity trades or duplicate slippage.
+
+Acceptance: independent long/short payer/receiver ledgers; unchanged prices and
+no trades with nonzero financing; payment-boundary position changes; weekends
+and irregular intervals; missing/future/revised rates; FX/multipliers; rollback,
+save/load, and equity reconciliation. Upstream's zero-return fee shortcut and
+return-series funding adjustment are not accounting contracts to inherit.
+
+### QP-08 — Alternative covariance shrinkage
+
+Source observation:
+[`quant_popt.ledoitwolf_cc`](https://github.com/hangukquant/quantpylib/blob/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41/quantpylib/simulator/quant_popt.py)
+targets constant correlation. Gambit already supports diagonal shrinkage.
+
+- [ ] Add an optional independently validated estimator behind
+  `CovarianceRiskModel` / immutable `CovarianceEstimate`, retaining symbol order,
+  as-of/annualization, complete-case policy, and fit metadata. Preserve the
+  existing default; select the new estimator through P1.6 training-only fits.
+
+Acceptance: published-method reference; symmetry/PSD; single instrument, zero
+variance, identical assets and short histories; no input mutation; causal fit;
+out-of-sample risk calibration and turnover comparisons on a named workload.
+Handle degenerate denominators explicitly rather than copying the upstream
+input-mutating centering/estimation path.
+
+### QP-09 — Depth-impact and signed-flow factors
+
+Source observations:
+[`cfeatures.pyx`](https://github.com/hangukquant/quantpylib/blob/b380ac98c0f3e6e4d75b8c6eca6cebccb82e2c41/quantpylib/hft/cfeatures.pyx)
+and `features.py` extend summary tick statistics with depth-impact prices, VAMP,
+worst consumed price, and signed trade imbalance.
+
+- [ ] Select one demanded factor, implement a checked NumPy reference, and
+  register it through the existing factor DAG/cache identity contract. Require
+  owned depth inputs or explicit aggressor semantics. Add a native path only
+  after correctness and whole-pipeline measurements justify it.
+
+Acceptance: empty/one-sided books; zero/negative/non-finite values; sortedness
+and duplicate levels; insufficient depth; exact partial-level consumption;
+units; prefix causality; chunk/reference parity; bounded memory and measured
+benefit. Insufficient depth cannot be reported as a fully executable price.
+
+## Python and native speed improvement backlog — 2026-12-30
+
+Added at the repository owner's request after a survey of the existing local
+checkout, including its retained provenance/FIFO/input improvements. Profiles
+covered accounting, example setup, and point-in-time reads. Separate Cython and
+C++ prototypes were built outside the checkout; production source and the active
+extensions were unchanged. Native microbenchmarks are not end-to-end speedups.
+
+SP-01 and SP-02 are **implemented and locally verified** as of 2026-12-30; all other
+implementation rows below remain **not started**. The survey/prototype stage is
+complete where stated; retained earlier optimizations are not new tasks. Proposed
+owners for remaining work must be assigned before implementation. P1 applies to the affected
+scaling/capacity boundary; these rows do not create universal release blockers.
+
+### Speed backlog and adoption order
+
+| ID / priority | Optimization | Current evidence | Proposed owner | Due/trigger | Implementation status |
+|---|---|---|---|---|---|
+| SP-01 / P1 | Group sorted trade batches once by timestamp | 1,024-fill complete admission 483.14 → 29.38 ms (93.92% reduction); frame parity and memory controls passed | Core/accounting owner (review); implementing agent under owner task authority | Before large historical fill batches meet a scaling budget | Implemented locally; platform CI and financial/release review remain separate |
+| SP-02 / P1 | Journal affected accounting state instead of copying full histories | 500 streamed fills: 235.81 → 25.16 ms; admission RSS 324.84 → 72.70 MiB; candidate completed 8,000 fills within the same 512 MiB ceiling | Core/accounting owner (review); implementing agent under owner task authority | Before dense streamed execution meets time/memory budgets | Implemented locally; platform CI and financial/release review remain separate |
+| SP-03 / P2 | Resolve bundled example input explicitly | Three fresh-process pairs: factory median 78.62 → 13.28 ms; all result frames matched | Examples/core owner | Example and optimization setup cleanup | Not started |
+| SP-04 / P2 | Give the Cython FIFO append index a native type | Isolated append-heavy kernel improved 52.98%; large-open/one-new-lot control regressed 6.13%; 250 oracle cases passed | Native/accounting owner | Representative FIFO workloads justify a full-extension experiment | Not started |
+| SP-05 / P1 for factor throughput | Reuse the existing tick instrument-map iterator | Extracted C++ loop improved 15.56–27.58% across three instrument counts; aggregate/map parity passed | Native/performance owner | Improve a measured direct/ring factor-processing budget | Not started |
+| SP-06 / P1 for repeated causal reads | Fuse/index point-in-time lookups | 50 scalar reads triggered 250 eager collections and took about 27–28 ms in the small diagnostic; no optimized variant measured | Data/core owner | Point-in-time callbacks become a repeated-read bottleneck | Not started |
+| SP-07 / P2 | Merge portfolio timestamp grids without dense per-strategy union indexes | Source-level O(strategies × union timestamps) space; no timing experiment | Portfolio/core owner | Owned many-strategy/sparse-grid workload shows index cost | Not started |
+| SP-08 / P2 | Reuse CSV scratch and resolve parser dispatch once per schema | Source-level allocation/dispatch/copy hypothesis; no timing experiment | Native/data owner | Real CSV/ZIP profiling identifies material parse/prepare cost | Not started |
+| SP-09 / P2, conditional | Fuse option price/Greek batch calculations | Source-level repeated math/pass hypothesis; no timing experiment | Native/quant-pricing owner | P1.4 numerical qualification and an owned options workload | Not started |
+
+SP-01 and the separate SP-02 transaction change are implemented locally.
+SP-03 is the next small independent cleanup. Validate SP-05 in the actual extension;
+screen SP-04 separately with its retained negative control. Then measure SP-06
+on representative causal reads. Select SP-07–09 only from an owned profile.
+
+### SP-01 — One-pass timestamp grouping
+
+Evidence: `ContractPNL._add_trades` scans every batch trade for each unique
+timestamp after `Account.add_trades` has sorted the batch. Alternating constant-
+price batches of 128/256/512/1,024 fills took median 10.60/35.28/123.24/464.40 ms.
+The original 1,024-fill grouping comprehension consumed 461.75 ms of 511.09 ms
+profiled admission time. This historical survey motivated the change below.
+
+- [x] Group timestamp runs once while preserving stable within-time execution
+  order and timestamp-unit equality/normalization. Retain public validation,
+  exception behavior, and the existing FIFO kernel.
+
+Implemented 2026-12-30 using adjacent-run grouping and the existing common-unit
+NumPy ledger keys. The independent FIFO prefix corpus, repeated/mixed-unit
+timestamps, interleaved symbols, signed fees/commissions, multipliers, late
+multi-symbol error/interruption/overflow rollback, empty input and chronology
+checks pass. The complexity regression fails on the original quadratic scan
+and passes on the candidate. Full local suite: 2,361 passed; financial mutation
+gate: 10/10 killed; remaining local quality and packaging gates passed.
+
+Complete-admission bulk medians for 128/256/512/1,024 fills were
+10.75/35.71/128.72/483.14 → 3.62/7.30/14.68/29.38 ms. At 1,024 fills,
+admission high-water RSS was 73.62 → 73.68 MiB. Streamed controls retain SP-02's
+snapshot cost; an additional ten-pair streamed-500 confirmation regressed only
+0.46%, with comparable RSS. All accounting exports and nine AAPL replay frames
+matched. The 512 MiB ceiling was unchanged; the survey's aborted streamed-1,000
+case was not retried. See the
+[complete report, raw timings/memory, frozen plan and verification record](documentation/performance/timestamp_grouping_2026-12-30.md).
+
+Acceptance: independent accounting/FIFO oracle; repeated and mixed-unit
+timestamps; interleaved symbols; fees/multipliers; numeric failure and rollback;
+measured full-admission scaling and memory. Do not claim kernel-only savings as
+complete backtest improvement. These local checks pass; supported-platform CI,
+independent financial review and production/release approval are not inferred.
+
+### SP-02 — Affected-state rollback journal
+
+Evidence: `Account._snapshot_trade_state` copies prior account/date/cache state;
+`ContractPNL._snapshot_state` copies complete affected contract histories and
+lots. At 500 single-fill admissions, snapshotting consumed 162.86 of 261.45 ms
+profiled time. Three-repetition worker peaks increased from 83.8 MiB at 125 fills
+to 324.1 MiB at 500. A 1,000-fill diagnostic was stopped at 518.9 MiB sampled RSS;
+it is not a completed timing case or a universal backtest memory claim.
+
+- [x] Record appended lengths, new mappings/contracts, overwritten entries,
+  affected cache suffixes, and prior lot state, then commit or restore only
+  affected changes. Use ordered range operations for invalidation. Retain
+  detached trade/order/property snapshots and all failure-atomic guarantees.
+
+Implemented 2026-12-30 with append frontiers, first-touch ordered undo,
+date/group/history lengths, new registrations and defensive FIFO lot copies.
+Valuation reads through the account enlist affected ledgers; nested admission
+is explicitly rejected. Mixed-unit undo preserves original key units, including
+epoch hash collisions. Recoverable partial sorted-index allocation failures
+receive failure-only index repair. Forty new regression cases cover callback,
+interruption, arithmetic and allocation faults, expiry, partial fills, same-time
+updates, cache gaps, detached terms and retry usability. Six seeded model cases
+exercise 600 ordered-map traces. Full gate: 2,401 passed, 10/10 financial mutants
+killed; lint/types/coverage/native warnings/docs/notebooks/package checks passed.
+
+Final 86-worker campaign: streamed 125/250/500 admission medians
+20.82/66.53/235.81 → 6.30/12.75/25.16 ms. At 500 fills, admission high-water
+RSS fell 324.84 → 72.70 MiB (77.62%); wall time improved 89.33%. Candidate-only
+1,000/2,000/4,000/8,000 fills completed at 49.52/101.55/210.45/449.12 ms;
+8,000-fill median admission RSS was 147.63 MiB. All accounting exports and nine
+AAPL frames matched, and extracted-wheel admission/rollback passed. Limits and
+GC behavior were unchanged; the historical aborted 1,000-fill baseline was not
+rerun. Bulk controls retain 1.59–3.29% median overhead. The initial existing-
+ledger control's 6.07% regression, profile and source correction are retained
+alongside the final measurements in the
+[complete report and verification record](documentation/performance/rollback_journal_2026-12-30.md).
+
+Acceptance: `Exception`/`BaseException`, callback/allocation failures,
+multi-symbol and same-timestamp batches, cache restoration, expiry, partial fills,
+and exact equity reconciliation. Measure time/RSS beyond the diagnostic sizes.
+Do not suppress rollback/garbage collection or raise limits to manufacture a pass.
+These local criteria pass; supported-platform CI, independent financial review
+and release approval remain separate. Open-lot work and exceptional index repair
+retain their documented scaling limits; this does not establish universal capacity.
+
+### SP-03 — Explicit example input location
+
+Evidence: `examples/notebooks/build_example_strategy.py` recursively discovers
+the known bundled AAPL file. A process-only explicit-path prototype reduced
+factory median 78.62 → 13.28 ms; complete factory-plus-run median was 125.17 →
+59.96 ms, calculated per worker. All nine frame hashes matched across eight
+ordinary/profile workers. Engine run medians remained about 46.6 ms.
+
+- [ ] Resolve from the example module's location, optionally accept an explicit
+  input override, and update any canonical notebook/generated source together.
+
+Acceptance: same input, parameters and result frames; correct behavior from
+another working directory and on missing input; notebook/source cleanliness;
+fresh-process setup measurements. Describe this as setup savings, not an engine
+optimization, because directory contents affect recursive-search cost.
+
+### SP-04 — Typed Cython append indexing
+
+Evidence: `compute_pnl.pyx` declares `cdef idx` without a C type; generated C++
+boxes and reconverts an integer per append. Isolated same-build extensions with
+`Py_ssize_t idx` passed 250 seeded Python-oracle cases. Five alternating pairs
+showed 11.68% reduction for 32-lot appends and 52.98% for 4,096-lot appends, but
+the large-open/one-new-lot control regressed 6.13%. No unconditional retention
+decision follows from this screen.
+
+- [ ] Make a minimal typed-index worktree candidate and inspect generated code;
+  measure the actual extension, complete accounting path, and representative
+  sparse/dense/open-lot cases before adoption.
+
+Acceptance: independent FIFO/oracle parity, numeric/index boundaries, capacity
+and allocation failure, exception cleanup, and end-to-end time/RSS nonregression.
+Retain the negative control. Workspace reuse and GIL changes are separate tasks
+requiring separate evidence, not extensions of this one-line experiment.
+
+### SP-05 — Reuse the tick-factor lookup result
+
+Evidence: `TickFactorProcessor::process` finds the previous instrument price,
+then performs another lookup through `operator[]` to update it. An extracted
+actual-loop prototype updated the found iterator, inserting only on a miss.
+Five alternating pairs over 262,144 events gave 15.56%, 27.58%, and 21.97% median
+paired reductions for 1/8/4,096 instrument IDs; aggregate and map state matched.
+The active extension was not rebuilt.
+
+- [ ] Validate the minimal iterator-update change through the actual direct-
+  array and original-ring APIs. Preserve arbitrary instrument IDs, first/zero-
+  price behavior, arithmetic ordering, sequence accounting, and C++11 support.
+
+Acceptance: complete snapshots and input identity, new/sparse/zero IDs, numeric
+boundaries, ASan/UBSan/TSan where applicable, memory, and full replay throughput/
+age/CPU measurements. A dense array indexed by unbounded IDs is not an equivalent
+replacement. An extracted-loop gain is not a full pipeline gain.
+
+### SP-06 — Fewer point-in-time query operations
+
+Evidence: `_eligible` filters the frame, sorts, resolves revisions with `unique`,
+and sorts again on each read. Fifty prior-value reads took 26.84/28.32 ms for
+1,000/10,000 rows; profiles recorded 250 eager collections. Expected selected
+values matched; no optimized query/index candidate was measured.
+
+- [ ] First fuse compatible operations into one query/collection and establish
+  whether the last sort is redundant. Then evaluate an immutable symbol/field
+  observation/availability index or bounded adapter cache if still necessary.
+
+Acceptance: later revisions, delayed publication, stale/missing policy, arbitrary
+query order, exact/prior/window parity, input immutability and provenance. Never
+replace the causal contract with a global newest-value cache or future revision
+precomputation. Measure repeated-read and full strategy costs.
+
+### SP-07 — Sparse portfolio time-grid merge
+
+Evidence: `Portfolio._generate_order_iterations` repeatedly unions grids and
+builds an index array over the full union for each strategy. This retains dense
+cross-strategy state even when individual grids are sparse; no representative
+benchmark has yet established savings.
+
+- [ ] Compare a cursor/stable-heap merge or aligned-grid fast path on an owned
+  many-strategy workload. Bound scheduler memory without skipping observable
+  heartbeats or callbacks.
+
+Acceptance: equal-time selected-strategy order, disjoint/overlapping grids,
+date bounds, empty selections, final account calculation, output/provenance
+parity, and measured whole-portfolio time/RSS. Do not infer a speedup from the
+space-complexity observation alone.
+
+### SP-08 — CSV schema and scratch reuse
+
+Evidence: `tokenize_line` allocates selected-field scratch per row; `add_line`
+dispatches dtype strings and grows buffers per cell; materialization copies
+column bytes into NumPy. These remain untimed hypotheses.
+
+- [ ] Profile an owned CSV/ZIP workload, then independently compare reusable
+  scratch, known line lengths, and schema-resolved parser operations. Attempt
+  output ownership-transfer/direct buffers only if copying is material.
+
+Acceptance: input/output limits, integer extrema, malformed fields, decimal/
+thousands semantics, string padding, allocation-failure cleanup, sanitizer/fuzz
+evidence and end-to-end time/RSS. Preserve failure-atomic ownership and the
+unresolved ZIP resource finding; do not relax limits or validation for speed.
+
+### SP-09 — Optional fused options batch
+
+Evidence: price and separate Greek calls repeat `d1`/`d2`, square roots,
+discounts, distributions, and input passes. No fused prototype was measured.
+
+- [ ] After P1.4 numerical qualification and a representative workload, compare
+  a fused array endpoint sharing intermediates while retaining existing APIs
+  and Greek units. Release the GIL only around validated native work.
+
+Acceptance: independent price/Greek references, expiry/zero-volatility/extreme
+domains, declared tolerances and error behavior, array broadcasting/ownership,
+and measured complete-workload benefit. Do not use fast-math or change the
+experimental options label to justify performance claims.
+
+### Speed evidence and stopping rules
+
+The survey used Python 3.10, NumPy 2.2.6, Cython 3.3.0 and Apple Clang 17 on the
+existing M4/macOS host. Ordinary timings and cProfile attribution were separate.
+Small samples do not qualify tails or production capacity. The accounting matrix
+used three repetitions per fresh case process; native prototypes used five
+alternating pairs per case. The main harness capped workers at 60 seconds and
+512 MiB aggregate sampled RSS, with a five-minute total deadline. The stopped
+larger case and revised smaller diagnostic matrix remain distinct evidence.
+
+Before extended implementation experiments, retain a predeclared workload,
+correctness oracle, timing boundary, resource ceilings, regression controls and
+adopt/reject criteria. Run supported-platform and sanitizer checks appropriate
+to the change. Preserve earlier rejected aggressor, state-cache, multiplication,
+and ring-publication experiments; reopen only for a new measured hypothesis or
+explicitly accepted tradeoff. Planning inclusion does not change LAT-09 status.
+
+## External repository survey — disruptor_cpp
+
+Reviewed all 15 files of
+[`hangukquant/disruptor_cpp` at `09951cb3`](https://github.com/hangukquant/disruptor_cpp/tree/09951cb30c0a259493f0680e923ca32f9e14b152),
+the `master` head dated 2025-09-10. It is a small header-only C++20 implementation
+under the [MIT license](https://github.com/hangukquant/disruptor_cpp/blob/09951cb30c0a259493f0680e923ca32f9e14b152/LICENSE).
+Preserve notices and perform normal dependency review for any direct reuse.
+Gambit's native baseline remains C++11; importing the framework or raising the
+language requirement is not necessary for the small technique experiments.
+
+The upstream examples compiled and completed on the existing Clang/macOS host.
+A separate bounded 50,000-record/64-byte-payload check passed sequence/payload,
+wrap/gating, batch-callback, dependency-minimum, and consumer-alert checks. A zero
+batch-size constructor was accepted; an alerted consumer barrier did not unblock
+a deliberately full producer, which the external 0.3-second watchdog killed and
+reaped. These are functional observations, not performance, sanitizer, or
+supported-platform qualification. This source snapshot has no dedicated test/
+benchmark suite or CI workflow and no completed multi-producer sequencer.
+
+### Disruptor technique disposition
+
+| ID / priority | Technique and first slice | Depends on / trigger | Proposed owner | Status |
+|---|---|---|---|---|
+| DQ-01 / P2 | CPU relaxation hint inside the existing bounded spin phase | Owned idle/sparse/saturated handoff CPU and wakeup measurements | Native/performance owner | Not started; conditional experiment |
+| DQ-02 / P2, conditional | Producer-side reserved-span filling to remove an intermediate copy | Measured copy bottleneck in an owned normalization + ring workload; explicit reservation/lifetime contract | Native/data owner | Not started; requirement-gated |
+| DQ-03 / P2, conditional | Immutable event fanout with dependency-sequence gating | Approved multi-consumer workload demonstrates copying/serialization cost | Native/platform owner | Deferred until requirement exists |
+
+### DQ-01 — CPU relaxation within current wait bounds
+
+Source:
+[`wait_strategies.h`](https://github.com/hangukquant/disruptor_cpp/blob/09951cb30c0a259493f0680e923ca32f9e14b152/src/disruptor/wait_strategies.h)
+uses ARM yield/x86 pause hints. Gambit already has bounded polling, periodic OS
+yield, optional backoff, and condition-variable parking. A processor hint is not
+an OS scheduler yield or a substitute for synchronization/parking.
+
+- [ ] Compare only a C++11-compatible hint in the existing polling loop; retain
+  atomic ordering, spin bounds, counter semantics, backoff/park, close and
+  lost-wakeup protection. Keep the original ring and unchanged arrival schedules.
+
+Acceptance: idle/sparse/saturated/burst/stalled-consumer controls; exact payloads
+and counters; wall/CPU/RSS, scheduled admission/queue age, wakeup and shutdown
+bounds. No benefit is established by source inspection. Busy-spin-only upstream
+defaults are not an efficiency recommendation or a new production SLA.
+
+### DQ-02 — Bounded producer reservation/filling
+
+Sources:
+[`sequencer.h`](https://github.com/hangukquant/disruptor_cpp/blob/09951cb30c0a259493f0680e923ca32f9e14b152/src/disruptor/sequencer.h)
+and [`ring_buffer.h`](https://github.com/hangukquant/disruptor_cpp/blob/09951cb30c0a259493f0680e923ca32f9e14b152/src/disruptor/ring_buffer.h)
+separate claim, in-place fill, and publication. Gambit already preallocates slots
+and leases consumer spans; a native producer adapter could avoid one scratch-to-
+ring copy only where a concurrent transport workload actually requires it.
+
+- [ ] First prove copy cost matters relative to direct-array processing. Define
+  bounded `try_claim`/deadline/cancel behavior, wrap spans, invisible unpublished
+  state, single-writer ownership, abort/partial-fill policy, close/publication
+  ordering, retained consumer leases, and maximum reservation lifetime.
+
+Acceptance: exact accepted-prefix bytes, counters, GC/lifetime, competing calls,
+abandoned/failed reservations, overload and close races, ASan/UBSan/TSan and
+complete load/normalize/drain wall/CPU/RSS/age evidence. Upstream `next()` waits
+without a producer cancellation/deadline check; it is not a drop-in admission
+contract. Batch visibility must not reintroduce LAT-06's rejected age tradeoff.
+This cannot be counted as speeding the direct FIFO scan, which bypasses the ring.
+
+### DQ-03 — Requirement-gated dependency fanout
+
+Source:
+[`sequence_barrier.h`](https://github.com/hangukquant/disruptor_cpp/blob/09951cb30c0a259493f0680e923ca32f9e14b152/src/disruptor/sequence_barrier.h)
+and the A/B → C example use minimum predecessor completion to gate downstream
+work and safe slot reuse. The current Gambit handoff is SPSC; a factor DAG does
+not itself establish a need for a concurrent multi-consumer graph.
+
+- [ ] Reconsider only for a measured factor/archive/analytics fanout. Define
+  immutable shared payloads, stage-owned outputs, stable order, required versus
+  optional consumers, per-stage lag bounds, graph/Python-object lifetime, and
+  failure/close behavior before comparing a small reference prototype.
+
+Acceptance: delayed/stalled branches, no early slot reuse, failure propagation,
+lease lifetime, shutdown, complete output parity, and end-to-end CPU/RSS/age
+benefit. A slow required writer gates the whole graph; extra concurrency is not
+automatically useful. Retain SPSC for the current workload.
+
+### Techniques that do not create new work
+
+Preallocation, power-of-two masking, aligned acquire/release cursors, templated
+batch consumption and consumer leases already exist. Cached gating cursors and
+bulk publication overlap the retained
+[LAT-06 rejection evidence](documentation/performance/handoff_optimization_2026-09-20.md):
+the cached-cursor/counter variant gained only 1.12% with an inconclusive interval
+and regressed lease behavior; bulk publication raised saturated diagnostic p99
+age from about 42 μs to 1.85 ms. Do not reopen those changes by renaming them as
+Disruptor adoption. A new measured hypothesis or explicit acceptance of the
+tradeoff remains required.
+
+Any integration must also validate positive capacity/batch sizes, sequence
+boundaries, claim/publication order, callback startup/shutdown failures and
+abandoned reservations. Returning custom upstream exception handlers can advance
+past failed events; Gambit's failure invalidation/audit rules remain mandatory.
+SP-01/SP-02 and the actual-extension SP-05 experiment take precedence over
+transport work. No dependency, replacement ring, or production promotion is
+approved by this survey.
+
 ## Execution details
 
 ### Milestone 1 — Truthful scope and correctness gate
@@ -722,7 +1438,20 @@ Exit: every P0 row is accepted with same-commit evidence and a named approver.
 
 - [x] Copy the template latency-budget structure into `LATENCY_BUDGET.md` and
   link it from the native replay ADR and performance reports. (Candidate budget
-  implemented 2026-09-12; proposed thresholds remain unapproved.)
+  implemented 2026-09-12; superseded by the approved synthetic engineering
+  contract v1 on 2026-09-20.)
+- [x] Define and approve the synthetic engineering workload, reference host,
+  timer boundaries, sample counts, resource limits and failure rules (LAT-01,
+  `gambit-fifo-latency-v1`, user-delegated approval 2026-09-20). This does not
+  close the representative production-corpus or measured acceptance gates.
+- [x] Implement the LAT-02 controlled runner, versioned workload/input manifests,
+  isolated worker time/resource limits, multi-session and paired reports, and
+  storage/failure smoke coverage (2026-09-20). See the runner evidence; full
+  qualification and changed-build/production oracle gates remain below.
+- [x] Complete LAT-03 diagnosis with separate FIFO and concurrent handoff profiles,
+  Python attribution, 30 paired instrumentation comparisons per sparse/dense
+  control, retained raw evidence and three ranked hypotheses (2026-09-20).
+  Primary probe-overhead qualification remains inconclusive; see the profile report.
 - [ ] Approve the representative strategy, order/fill rate, real or validated
   preprocessed corpus, execution semantics, hardware, compiler, repetition
   count, memory/audit capacities, overload policy, and measurement boundary.
@@ -730,17 +1459,31 @@ Exit: every P0 row is accepted with same-commit evidence and a named approver.
   validate their complete order/fill traces before measuring performance.
 - [ ] Measure cold load, preprocessing, warm-up, execution, result materialization,
   verification, and peak resources separately and end-to-end.
-- [ ] Run full-volume independent trace/accounting parity for the accepted
-  workload, not only deterministic native hashes and terminal reconciliation.
+- [x] Run full-volume independent trace/accounting parity for approved synthetic
+  v1 (LAT-04, 2026-09-20): three complete primary chunk variants plus scaling/dense
+  controls, all audit fields and 3,230 portfolio checkpoints matched. Repeat for
+  changed native builds and the eventual representative production workload;
+  this does not complete production-corpus or performance qualification.
 - [ ] Add a reproducible optimized profile and native static analysis. Retain the
   existing C++11/setuptools build if it satisfies the equivalent build contract;
   a CMake/C++ standard migration is not required merely to match the template.
-- [ ] Profile the FIFO path, change one bottleneck at a time, and preserve
-  before/after distributions plus rollback evidence. If the approved target is
-  not met, retarget transparently or keep the capability experimental.
+- [x] Profile the FIFO path and retain one measured traversal optimization
+  (LAT-03/LAT-05, 2026-09-20), with 30 full primary pairs, control distributions,
+  renewed complete trace parity, native validation and preserved rollback builds.
+  See the [optimization report](documentation/performance/fifo_optimization_2026-09-20.md),
+  including the dense RSS outlier investigation. Keep the capability experimental;
+  approved multi-session performance and production qualification remain open.
+
+- [x] Complete LAT-09 evidence review and record **remain experimental** (2026-09-20),
+  with source-matched local checks, explicit unmet qualification gates and a
+  [rollback/reopening runbook](documentation/operations/replay_qualification.md).
+  This is a negative engineering disposition; it is not production approval or
+  independent reviewer signoff. The unchecked production and release gates above
+  remain open.
 
 Exit: an owner explicitly promotes, retargets, or retains the experimental
-status based on production-like correctness and performance evidence.
+status based on production-like correctness and performance evidence. LAT-09's
+engineering retention decision does not mark the production-like evidence complete.
 
 ### Milestone 6 — Research and portfolio workflow improvements
 
@@ -760,6 +1503,63 @@ Exit: each adopted survey row passes its stated acceptance tests and has one
 offline reproducible example. The nine-item survey is a roadmap; capabilities
 outside the approved release scope remain planned and do not hold up the core
 release merely because another library offers them.
+
+### Milestone 7 — QuantPyLib survey improvements
+
+- [ ] Assign accountable owners and select the first owned strategy/corpus;
+  predeclare objective, invariants, independent reference, resource limits, and
+  stopping rules. Preserve current feature labels and P0 release gates.
+- [ ] Deliver QP-01's single-null/statistic slice with deterministic bounded
+  trial execution and a versioned complete evidence record; then QP-02's
+  reviewed family correction. Preserve an untouched held-out evaluation.
+- [ ] Deliver QP-03's explicit feature/label diagnostic report using training-only
+  preprocessing and an offline known-coefficient/influence example.
+- [ ] Where native qualification is selected, deliver QP-04 reference bars and
+  QP-05 quote/receive-time corpus and replay-ordering evidence before extending
+  the native engine or rerunning production qualification.
+- [ ] For financing-dependent research, prioritize QP-07's approved cash-flow
+  contract, independent ledger, and result migration before claiming realistic
+  net strategy economics.
+- [ ] Select QP-06/08/09 only for a named workload; record measured adoption or
+  rejection decisions while retaining current queue/covariance defaults.
+- [ ] Persist adopted configuration/model/input identities and regression
+  evidence; update `FEATURE_STATUS.md`, examples, and release notes to reflect
+  actual implementation and acceptance, not completion of this planning step.
+
+Exit: each selected QP row passes its own acceptance criteria, independent
+domain/statistical review, and applicable supported-platform checks. Rows remain
+optional outside their stated capability triggers. Planning inclusion grants no
+production approval, source-reuse rights, or expansion into live trading; LAT-09
+and existing approval gates remain separate.
+
+### Milestone 8 — Measured Python/native speed improvements
+
+- [ ] Assign owners, freeze representative workloads and baselines, and retain
+  independent parity, resource limits, and stopping rules for each selected SP
+  item. Keep existing local changes and evidence separate from new candidates.
+- [x] Deliver SP-01 grouping first, with independent financial regressions,
+  complete admission/CPU/RSS results and bounded control confirmation retained
+  in the [SP-01 evidence](documentation/performance/timestamp_grouping_2026-12-30.md).
+- [x] Deliver SP-02 journaling as a separate failure-atomic change with stronger
+  rollback and memory validation, complete admission/CPU/RSS measurements through
+  8,000 candidate fills, retained negative controls and allocation-fault evidence:
+  [SP-02 report](documentation/performance/rollback_journal_2026-12-30.md).
+- [ ] Deliver SP-03 example setup independently; compare SP-05 in the actual
+  extension and SP-04 with its retained negative control before adoption.
+- [ ] Measure SP-06 causal reads and select SP-07–09 only when an owned workload
+  identifies a material cost; preserve optional/experimental feature boundaries.
+- [ ] If selected, compare DQ-01 inside the existing wait bounds; gate DQ-02/03
+  on measured copy/fanout requirements. Retain the original ring and earlier
+  LAT-06 rejection unless a new experiment passes its complete-workload gates.
+- [ ] Record complete-workload wall time, CPU, peak RSS, relevant queue age and
+  exact outputs; do not substitute kernel throughput for user-visible benefit.
+- [ ] Retain each adoption/rejection decision and applicable supported-platform,
+  sanitizer, fault-injection, and compatibility evidence before merging.
+
+Exit: every adopted optimization improves its declared useful-work boundary and
+meets correctness, failure, memory, latency/CPU, compatibility, and review gates.
+Rejected or conditional rows may remain unimplemented; no existing safety check,
+resource ceiling, original-ring decision, or production approval is waived.
 
 ## Deferred or explicitly non-applicable items
 

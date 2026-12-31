@@ -1,0 +1,19 @@
+{
+  "archive_sha256": "071a7e940d0c26a8253eee24b38a334a59cb985b3c7c929c2153a0ee83cbfbd6",
+  "coin_id": "bitcoin",
+  "finished_at": "2026-09-21T14:02:10.655576+00:00",
+  "first_timestamp_us": 1756684800178247,
+  "first_trade_id": 5205379727,
+  "key": "data/spot/monthly/trades/BTCUSDT/BTCUSDT-trades-2025-09.zip",
+  "last_timestamp_us": 1759276799498578,
+  "last_trade_id": 5270037600,
+  "missing_trade_ids_within_archive": 0,
+  "month": "2025-09",
+  "parquet_bytes": 493779827,
+  "parquet_path": "parquet/symbol=BTCUSDT/month=2025-09/trades.parquet",
+  "parquet_sha256": "17bcd58a46ee3936ba65249221563e8e7b37ab12c32ca97415dd781658835058",
+  "rows": 64657874,
+  "started_at": "2026-09-21T14:01:29.466658+00:00",
+  "status": "complete",
+  "symbol": "BTCUSDT"
+}

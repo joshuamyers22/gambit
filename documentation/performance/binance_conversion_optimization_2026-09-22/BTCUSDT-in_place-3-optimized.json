@@ -1,0 +1,69 @@
+{
+  "status": "ok",
+  "source": "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08/parquet/symbol=BTCUSDT/month=2025-09/trades.parquet",
+  "symbol": "BTCUSDT",
+  "month": "2025-09",
+  "source_sha256": "17bcd58a46ee3936ba65249221563e8e7b37ab12c32ca97415dd781658835058",
+  "receipt_sha256": "661ec2ef92e69f8f171e3761ccf735eeabbe00914f4f9c26ea5fefa471502cdf",
+  "source_bytes": 493779827,
+  "controls": {
+    "rows": 64657874,
+    "first_trade_id": 5205379727,
+    "first_timestamp_us": 1756684800178247,
+    "last_trade_id": 5270037600,
+    "last_timestamp_us": 1759276799498578,
+    "missing_trade_ids_within_archive": 0
+  },
+  "path": "in_place",
+  "decode_batch": 65536,
+  "batch": 4096,
+  "capacity": 65536,
+  "pre_buffer": false,
+  "preparation": "optimized",
+  "wall_seconds": 5.794170458102599,
+  "cpu_seconds": 6.505475000000001,
+  "records_per_second": 11159125.273848664,
+  "stages": {
+    "read_decode_seconds": 2.6681473031640053,
+    "normalize_validate_seconds": 1.625000208383426,
+    "submit_or_native_seconds": 1.5003476585261524,
+    "drain_seconds": 4.324992187321186e-05
+  },
+  "admission_waits": 0,
+  "peak_rss_bytes": 233766912,
+  "ring_metrics": {
+    "capacity": 65536,
+    "depth": 0,
+    "pushed": 64657874,
+    "popped": 64657874,
+    "dropped": 0,
+    "spins": 1880353,
+    "yields": 29031,
+    "backoffs": 0,
+    "parks": 6086,
+    "park_timeouts": 8,
+    "wakeups": 6078,
+    "closed": true,
+    "active_lease": false
+  },
+  "factors": {
+    "processed": 64657874,
+    "sequence_errors": 0,
+    "instrument_count": 1,
+    "total_quantity": 374551.9937484094,
+    "total_notional": 42259908714.886894,
+    "mean_absolute_return": 4.5253827362863126e-07
+  },
+  "unavailable_factors": [
+    "mean_spread",
+    "mean_mid",
+    "maximum_latency_ns"
+  ],
+  "shutdown": "joined",
+  "cache_state": "SHA256 pre-read; OS cache uncontrolled; not cold-storage evidence",
+  "native_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39",
+  "python": "3.10.20 (main, Aug  7 2026, 02:15:13) [Clang 22.1.3 ]",
+  "numpy": "2.2.6",
+  "pyarrow": "25.0.1",
+  "platform": "macOS-15.5-arm64-arm-64bit"
+}

@@ -1,0 +1,20 @@
+{
+  "jobs": [
+    {
+      "job": "bulk-profile-before",
+      "variant": "before",
+      "mode": "bulk-profile",
+      "n": 1024,
+      "pair": 0
+    },
+    {
+      "job": "bulk-profile-after",
+      "variant": "after",
+      "mode": "bulk-profile",
+      "n": 1024,
+      "pair": 0
+    }
+  ],
+  "worker_timeout_seconds": 60,
+  "rss_ceiling_bytes": 536870912
+}

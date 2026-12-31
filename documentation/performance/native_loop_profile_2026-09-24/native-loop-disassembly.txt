@@ -1,0 +1,799 @@
+__ZN12_GLOBAL__N_119TopOfBookBacktester19process_queue_batchEN8pybind117array_tINS_10QueueEventELi1EEE:
+   37a74:	ff 03 05 d1	sub	sp, sp, #0x140
+   37a78:	fc 6f 0e a9	stp	x28, x27, [sp, #0xe0]
+   37a7c:	fa 67 0f a9	stp	x26, x25, [sp, #0xf0]
+   37a80:	f8 5f 10 a9	stp	x24, x23, [sp, #0x100]
+   37a84:	f6 57 11 a9	stp	x22, x21, [sp, #0x110]
+   37a88:	f4 4f 12 a9	stp	x20, x19, [sp, #0x120]
+   37a8c:	fd 7b 13 a9	stp	x29, x30, [sp, #0x130]
+   37a90:	fd c3 04 91	add	x29, sp, #0x130
+   37a94:	08 a0 43 39	ldrb	w8, [x0, #0xe8]
+   37a98:	c8 36 00 36	tbz	w8, #0x0, 0x38170
+   37a9c:	f3 03 00 aa	mov	x19, x0
+   37aa0:	e8 63 01 91	add	x8, sp, #0x58
+   37aa4:	e0 03 01 aa	mov	x0, x1
+   37aa8:	01 00 80 52	mov	w1, #0x0
+   37aac:	e0 96 ff 97	bl	__ZNK8pybind116buffer7requestEb
+   37ab0:	e8 47 40 f9	ldr	x8, [sp, #0x88]
+   37ab4:	1f 05 00 f1	cmp	x8, #0x1
+   37ab8:	21 33 00 54	b.ne	0x3811c
+   37abc:	e8 63 41 39	ldrb	w8, [sp, #0x58]
+   37ac0:	1f 09 00 72	tst	w8, #0x7
+   37ac4:	c1 32 00 54	b.ne	0x3811c
+   37ac8:	e0 03 13 aa	mov	x0, x19
+   37acc:	f2 14 00 94	bl	0x3ce94 ; symbol stub for: __ZNSt3__15mutex8try_lockEv
+   37ad0:	80 36 00 36	tbz	w0, #0x0, 0x381a0
+   37ad4:	68 02 44 39	ldrb	w8, [x19, #0x100]
+   37ad8:	1f 05 00 71	cmp	w8, #0x1
+   37adc:	c0 37 00 54	b.eq	0x381d4
+   37ae0:	f4 37 40 f9	ldr	x20, [sp, #0x68]
+   37ae4:	f5 2f 40 f9	ldr	x21, [sp, #0x58]
+   37ae8:	08 20 80 52	mov	w8, #0x100
+   37aec:	e8 a3 00 79	strh	w8, [sp, #0x50]
+   37af0:	5a 27 ff 97	bl	__ZN8pybind116detail13get_internalsEv
+   37af4:	59 13 00 94	bl	0x3c858 ; symbol stub for: _PyEval_SaveThread
+   37af8:	e0 07 00 f9	str	x0, [sp, #0x8]
+   37afc:	e0 27 00 f9	str	x0, [sp, #0x48]
+   37b00:	f4 13 00 f9	str	x20, [sp, #0x20]
+   37b04:	74 27 00 b4	cbz	x20, 0x37ff0
+   37b08:	f1 e7 02 b2	mov	x17, #-0x3333333333333334
+   37b0c:	b1 99 99 f2	movk	x17, #0xcccd
+   37b10:	28 00 80 52	mov	w8, #0x1
+   37b14:	03 01 67 9e	fmov	d3, x8
+   37b18:	00 05 80 52	mov	w0, #0x28
+   37b1c:	f4 13 40 f9	ldr	x20, [sp, #0x20]
+   37b20:	e3 0f 80 3d	str	q3, [sp, #0x30]
+   37b24:	10 00 00 14	b	0x37b64
+   37b28:	88 00 80 52	mov	w8, #0x4
+   37b2c:	88 c1 1f b8	stur	w8, [x12, #-0x4]
+   37b30:	ff 0e 00 f9	str	xzr, [x23, #0x18]
+   37b34:	e8 0a 40 f9	ldr	x8, [x23, #0x10]
+   37b38:	08 05 00 f1	subs	x8, x8, #0x1
+   37b3c:	e8 0a 00 f9	str	x8, [x23, #0x10]
+   37b40:	c0 0c 00 54	b.eq	0x37cd8
+   37b44:	a8 0a 40 f9	ldr	x8, [x21, #0x10]
+   37b48:	68 7a 00 f9	str	x8, [x19, #0xf0]
+   37b4c:	68 6e 40 f9	ldr	x8, [x19, #0xd8]
+   37b50:	08 05 00 91	add	x8, x8, #0x1
+   37b54:	68 6e 00 f9	str	x8, [x19, #0xd8]
+   37b58:	b5 62 01 91	add	x21, x21, #0x58
+   37b5c:	94 06 00 f1	subs	x20, x20, #0x1
+   37b60:	80 24 00 54	b.eq	0x37ff0
+   37b64:	a8 56 40 b9	ldr	w8, [x21, #0x54]
+   37b68:	a8 29 00 35	cbnz	w8, 0x3809c
+   37b6c:	a8 26 40 f9	ldr	x8, [x21, #0x48]
+   37b70:	68 29 f8 b7	tbnz	x8, #0x3f, 0x3809c
+   37b74:	48 01 00 b4	cbz	x8, 0x37b9c
+   37b78:	a5 22 40 f9	ldr	x5, [x21, #0x40]
+   37b7c:	bf 04 00 f1	cmp	x5, #0x1
+   37b80:	eb 28 00 54	b.lt	0x3809c
+   37b84:	a9 52 40 b9	ldr	w9, [x21, #0x50]
+   37b88:	3f 05 00 31	cmn	w9, #0x1
+   37b8c:	40 01 00 54	b.eq	0x37bb4
+   37b90:	3f 05 00 71	cmp	w9, #0x1
+   37b94:	00 01 00 54	b.eq	0x37bb4
+   37b98:	41 01 00 14	b	0x3809c
+   37b9c:	a8 52 40 b9	ldr	w8, [x21, #0x50]
+   37ba0:	e8 27 00 35	cbnz	w8, 0x3809c
+   37ba4:	a8 22 40 f9	ldr	x8, [x21, #0x40]
+   37ba8:	a8 27 00 b5	cbnz	x8, 0x3809c
+   37bac:	09 00 80 52	mov	w9, #0x0
+   37bb0:	05 00 80 d2	mov	x5, #0x0
+   37bb4:	a8 02 40 f9	ldr	x8, [x21]
+   37bb8:	6a 6e 40 f9	ldr	x10, [x19, #0xd8]
+   37bbc:	1f 01 0a eb	cmp	x8, x10
+   37bc0:	01 26 00 54	b.ne	0x38080
+   37bc4:	5f 05 00 b1	cmn	x10, #0x1
+   37bc8:	c0 25 00 54	b.eq	0x38080
+   37bcc:	6b 2a 44 a9	ldp	x11, x10, [x19, #0x40]
+   37bd0:	4a 01 0b cb	sub	x10, x10, x11
+   37bd4:	4a fd 43 93	asr	x10, x10, #3
+   37bd8:	4a 7d 11 9b	mul	x10, x10, x17
+   37bdc:	ac 36 47 29	ldp	w12, w13, [x21, #0x38]
+   37be0:	5f 01 0c eb	cmp	x10, x12
+   37be4:	a0 89 40 7a	ccmp	w13, #0x0, #0x0, hi
+   37be8:	c1 24 00 54	b.ne	0x38080
+   37bec:	ad 06 40 f9	ldr	x13, [x21, #0x8]
+   37bf0:	8d 24 f8 b7	tbnz	x13, #0x3f, 0x38080
+   37bf4:	aa 0a 40 f9	ldr	x10, [x21, #0x10]
+   37bf8:	4d 01 0d eb	subs	x13, x10, x13
+   37bfc:	2b 24 00 54	b.lt	0x38080
+   37c00:	6e 72 40 f9	ldr	x14, [x19, #0xe0]
+   37c04:	bf 01 0e eb	cmp	x13, x14
+   37c08:	cc 23 00 54	b.gt	0x38080
+   37c0c:	88 00 00 b4	cbz	x8, 0x37c1c
+   37c10:	6d 7a 40 f9	ldr	x13, [x19, #0xf0]
+   37c14:	5f 01 0d eb	cmp	x10, x13
+   37c18:	4b 23 00 54	b.lt	0x38080
+   37c1c:	a1 82 c2 3c	ldur	q1, [x21, #0x28]
+   37c20:	a0 82 c1 3c	ldur	q0, [x21, #0x18]
+   37c24:	62 38 c0 4e	zip1.2d	v2, v3, v0
+   37c28:	42 34 e0 4e	cmgt.2d	v2, v2, v0
+   37c2c:	21 a8 e0 4e	cmlt.2d	v1, v1, #0
+   37c30:	41 18 81 4e	uzp1.4s	v1, v2, v1
+   37c34:	21 28 61 0e	xtn.4h	v1, v1
+   37c38:	21 a8 70 2e	umaxv.4h	h1, v1
+   37c3c:	2d 00 26 1e	fmov	w13, s1
+   37c40:	0d 22 00 37	tbnz	w13, #0x0, 0x38080
+   37c44:	97 2d a0 9b	umaddl	x23, w12, w0, x11
+   37c48:	e0 06 00 fd	str	d0, [x23, #0x8]
+   37c4c:	eb 0e 40 f9	ldr	x11, [x23, #0x18]
+   37c50:	2b f7 ff b4	cbz	x11, 0x37b34
+   37c54:	6c 2e 40 f9	ldr	x12, [x19, #0x58]
+   37c58:	0d 06 80 52	mov	w13, #0x30
+   37c5c:	6c 31 0d 9b	madd	x12, x11, x13, x12
+   37c60:	e3 03 0c aa	mov	x3, x12
+   37c64:	6b 0c 5d f8	ldr	x11, [x3, #-0x30]!
+   37c68:	6d 46 40 f9	ldr	x13, [x19, #0x88]
+   37c6c:	6b 35 00 9b	madd	x11, x11, x0, x13
+   37c70:	8d 01 5f f8	ldur	x13, [x12, #-0x10]
+   37c74:	6e 81 5f f8	ldur	x14, [x11, #-0x8]
+   37c78:	6e 05 f8 b7	tbnz	x14, #0x3f, 0x37d24
+   37c7c:	68 81 5d f8	ldur	x8, [x11, #-0x28]
+   37c80:	bf 01 00 f1	cmp	x13, #0x0
+   37c84:	0a 00 80 12	mov	w10, #-0x1
+   37c88:	4a c5 8a 5a	cneg	w10, w10, le
+   37c8c:	bf 00 08 eb	cmp	x5, x8
+   37c90:	20 01 4a 7a	ccmp	w9, w10, #0x0, eq
+   37c94:	01 f5 ff 54	b.ne	0x37b34
+   37c98:	a8 26 40 f9	ldr	x8, [x21, #0x48]
+   37c9c:	69 01 5e f8	ldur	x9, [x11, #-0x20]
+   37ca0:	1f 01 09 eb	cmp	x8, x9
+   37ca4:	0a b1 89 9a	csel	x10, x8, x9, lt
+   37ca8:	29 01 0a cb	sub	x9, x9, x10
+   37cac:	69 01 1e f8	stur	x9, [x11, #-0x20]
+   37cb0:	04 01 0a cb	sub	x4, x8, x10
+   37cb4:	e0 03 13 aa	mov	x0, x19
+   37cb8:	e1 03 15 aa	mov	x1, x21
+   37cbc:	e2 03 17 aa	mov	x2, x23
+   37cc0:	1f 07 00 94	bl	__ZN12_GLOBAL__N_119TopOfBookBacktester4fillERKNS_9BookEventERNS_15InstrumentStateERNS_11ReplayOrderExx
+   37cc4:	00 05 80 52	mov	w0, #0x28
+   37cc8:	e3 0f c0 3d	ldr	q3, [sp, #0x30]
+   37ccc:	f1 e7 02 b2	mov	x17, #-0x3333333333333334
+   37cd0:	b1 99 99 f2	movk	x17, #0xcccd
+   37cd4:	98 ff ff 17	b	0x37b34
+   37cd8:	68 5e 40 f9	ldr	x8, [x19, #0xb8]
+   37cdc:	e8 0a 00 f9	str	x8, [x23, #0x10]
+   37ce0:	e8 82 40 39	ldrb	w8, [x23, #0x20]
+   37ce4:	09 01 00 52	eor	w9, w8, #0x1
+   37ce8:	e9 82 00 39	strb	w9, [x23, #0x20]
+   37cec:	e9 0e 40 f9	ldr	x9, [x23, #0x18]
+   37cf0:	e9 00 00 b4	cbz	x9, 0x37d0c
+   37cf4:	6a 2e 40 f9	ldr	x10, [x19, #0x58]
+   37cf8:	0b 06 80 52	mov	w11, #0x30
+   37cfc:	29 29 0b 9b	madd	x9, x9, x11, x10
+   37d00:	4a 00 80 52	mov	w10, #0x2
+   37d04:	2a c1 1f b8	stur	w10, [x9, #-0x4]
+   37d08:	ff 0e 00 f9	str	xzr, [x23, #0x18]
+   37d0c:	e8 02 00 36	tbz	w8, #0x0, 0x37d68
+   37d10:	08 00 80 d2	mov	x8, #0x0
+   37d14:	e9 02 40 f9	ldr	x9, [x23]
+   37d18:	1b 01 09 eb	subs	x27, x8, x9
+   37d1c:	40 f1 ff 54	b.eq	0x37b44
+   37d20:	16 00 00 14	b	0x37d78
+   37d24:	89 01 5e f8	ldur	x9, [x12, #-0x20]
+   37d28:	6e 66 40 f9	ldr	x14, [x19, #0xc8]
+   37d2c:	49 01 09 cb	sub	x9, x10, x9
+   37d30:	3f 01 0e eb	cmp	x9, x14
+   37d34:	0b f0 ff 54	b.lt	0x37b34
+   37d38:	69 81 5d f8	ldur	x9, [x11, #-0x28]
+   37d3c:	ae be 41 a9	ldp	x14, x15, [x21, #0x18]
+   37d40:	bf 01 00 f1	cmp	x13, #0x0
+   37d44:	d0 c1 8f 9a	csel	x16, x14, x15, gt
+   37d48:	3f 01 10 eb	cmp	x9, x16
+   37d4c:	e1 ee ff 54	b.ne	0x37b28
+   37d50:	bf 05 00 f1	cmp	x13, #0x1
+   37d54:	0b 14 00 54	b.lt	0x37fd4
+   37d58:	3f 01 0f eb	cmp	x9, x15
+   37d5c:	6a ee ff 54	b.ge	0x37b28
+   37d60:	09 05 80 52	mov	w9, #0x28
+   37d64:	9f 00 00 14	b	0x37fe0
+   37d68:	68 5a 40 f9	ldr	x8, [x19, #0xb0]
+   37d6c:	e9 02 40 f9	ldr	x9, [x23]
+   37d70:	1b 01 09 eb	subs	x27, x8, x9
+   37d74:	80 ee ff 54	b.eq	0x37b44
+   37d78:	78 a2 45 a9	ldp	x24, x8, [x19, #0x58]
+   37d7c:	19 01 18 cb	sub	x25, x8, x24
+   37d80:	29 ff 44 93	asr	x9, x25, #4
+   37d84:	ea f3 01 b2	mov	x10, #-0x5555555555555556
+   37d88:	6a 55 95 f2	movk	x10, #0xaaab
+   37d8c:	3c 7d 0a 9b	mul	x28, x9, x10
+   37d90:	69 6a 40 f9	ldr	x9, [x19, #0xd0]
+   37d94:	9f 03 09 eb	cmp	x28, x9
+   37d98:	40 1a 00 54	b.eq	0x380e0
+   37d9c:	8c 07 00 91	add	x12, x28, #0x1
+   37da0:	af 02 40 f9	ldr	x15, [x21]
+   37da4:	ae 0a 40 f9	ldr	x14, [x21, #0x10]
+   37da8:	ad 3a 40 b9	ldr	w13, [x21, #0x38]
+   37dac:	69 36 40 f9	ldr	x9, [x19, #0x68]
+   37db0:	1f 01 09 eb	cmp	x8, x9
+   37db4:	e2 00 00 54	b.hs	0x37dd0
+   37db8:	0c 3d 00 a9	stp	x12, x15, [x8]
+   37dbc:	0e 6d 01 a9	stp	x14, x27, [x8, #0x10]
+   37dc0:	1b 11 00 f9	str	x27, [x8, #0x20]
+   37dc4:	16 c1 00 91	add	x22, x8, #0x30
+   37dc8:	0d 7d 05 29	stp	w13, wzr, [x8, #0x28]
+   37dcc:	39 00 00 14	b	0x37eb0
+   37dd0:	ea f3 00 b2	mov	x10, #0x5555555555555555
+   37dd4:	aa aa e0 f2	movk	x10, #0x555, lsl #48
+   37dd8:	9f 01 0a eb	cmp	x12, x10
+   37ddc:	28 1c 00 54	b.hi	0x38160
+   37de0:	28 01 18 cb	sub	x8, x9, x24
+   37de4:	08 fd 44 93	asr	x8, x8, #4
+   37de8:	e9 f3 01 b2	mov	x9, #-0x5555555555555556
+   37dec:	69 55 95 f2	movk	x9, #0xaaab
+   37df0:	08 7d 09 9b	mul	x8, x8, x9
+   37df4:	09 f9 7f d3	lsl	x9, x8, #1
+   37df8:	3f 01 0c eb	cmp	x9, x12
+   37dfc:	29 81 8c 9a	csel	x9, x9, x12, hi
+   37e00:	eb f3 01 b2	mov	x11, #-0x5555555555555556
+   37e04:	4b 55 e0 f2	movk	x11, #0x2aa, lsl #48
+   37e08:	1f 01 0b eb	cmp	x8, x11
+   37e0c:	36 31 8a 9a	csel	x22, x9, x10, lo
+   37e10:	e8 f3 00 b2	mov	x8, #0x5555555555555555
+   37e14:	a8 aa e0 f2	movk	x8, #0x555, lsl #48
+   37e18:	b6 01 00 b4	cbz	x22, 0x37e4c
+   37e1c:	ef 3b 01 a9	stp	x15, x14, [sp, #0x10]
+   37e20:	ed 2b 00 b9	str	w13, [sp, #0x28]
+   37e24:	df 02 08 eb	cmp	x22, x8
+   37e28:	68 17 00 54	b.hi	0x38114
+   37e2c:	fa 03 0c aa	mov	x26, x12
+   37e30:	c8 06 16 8b	add	x8, x22, x22, lsl #1
+   37e34:	00 ed 7c d3	lsl	x0, x8, #4
+   37e38:	4d 14 00 94	bl	0x3cf6c ; symbol stub for: __Znwm
+   37e3c:	ec 03 1a aa	mov	x12, x26
+   37e40:	ed 2b 40 b9	ldr	w13, [sp, #0x28]
+   37e44:	ef 3b 41 a9	ldp	x15, x14, [sp, #0x10]
+   37e48:	02 00 00 14	b	0x37e50
+   37e4c:	00 00 80 d2	mov	x0, #0x0
+   37e50:	09 06 80 52	mov	w9, #0x30
+   37e54:	88 03 09 9b	madd	x8, x28, x9, x0
+   37e58:	ec 17 00 f9	str	x12, [sp, #0x28]
+   37e5c:	0c 3d 00 a9	stp	x12, x15, [x8]
+   37e60:	0e 6d 01 a9	stp	x14, x27, [x8, #0x10]
+   37e64:	dc 02 09 9b	madd	x28, x22, x9, x0
+   37e68:	1b 11 00 f9	str	x27, [x8, #0x20]
+   37e6c:	0d 7d 05 29	stp	w13, wzr, [x8, #0x28]
+   37e70:	16 c1 00 91	add	x22, x8, #0x30
+   37e74:	1a 01 19 cb	sub	x26, x8, x25
+   37e78:	e0 03 1a aa	mov	x0, x26
+   37e7c:	e1 03 18 aa	mov	x1, x24
+   37e80:	e2 03 19 aa	mov	x2, x25
+   37e84:	7c 14 00 94	bl	0x3d074 ; symbol stub for: _memcpy
+   37e88:	7a da 05 a9	stp	x26, x22, [x19, #0x58]
+   37e8c:	7c 36 00 f9	str	x28, [x19, #0x68]
+   37e90:	78 00 00 b4	cbz	x24, 0x37e9c
+   37e94:	e0 03 18 aa	mov	x0, x24
+   37e98:	32 14 00 94	bl	0x3cf60 ; symbol stub for: __ZdlPv
+   37e9c:	f1 e7 02 b2	mov	x17, #-0x3333333333333334
+   37ea0:	b1 99 99 f2	movk	x17, #0xcccd
+   37ea4:	e3 0f c0 3d	ldr	q3, [sp, #0x30]
+   37ea8:	00 05 80 52	mov	w0, #0x28
+   37eac:	ec 17 40 f9	ldr	x12, [sp, #0x28]
+   37eb0:	76 32 00 f9	str	x22, [x19, #0x60]
+   37eb4:	7f 03 00 f1	cmp	x27, #0x0
+   37eb8:	08 04 80 52	mov	w8, #0x20
+   37ebc:	09 03 80 52	mov	w9, #0x18
+   37ec0:	28 c1 88 9a	csel	x8, x9, x8, gt
+   37ec4:	ba 6a 68 f8	ldr	x26, [x21, x8]
+   37ec8:	68 26 49 a9	ldp	x8, x9, [x19, #0x90]
+   37ecc:	1f 01 09 eb	cmp	x8, x9
+   37ed0:	e2 00 00 54	b.hs	0x37eec
+   37ed4:	1a 7d 00 a9	stp	x26, xzr, [x8]
+   37ed8:	16 a1 00 91	add	x22, x8, #0x28
+   37edc:	09 00 80 92	mov	x9, #-0x1
+   37ee0:	1f 25 01 a9	stp	xzr, x9, [x8, #0x10]
+   37ee4:	09 11 00 f9	str	x9, [x8, #0x20]
+   37ee8:	38 00 00 14	b	0x37fc8
+   37eec:	78 46 40 f9	ldr	x24, [x19, #0x88]
+   37ef0:	19 01 18 cb	sub	x25, x8, x24
+   37ef4:	28 ff 43 93	asr	x8, x25, #3
+   37ef8:	16 7d 11 9b	mul	x22, x8, x17
+   37efc:	c8 06 00 91	add	x8, x22, #0x1
+   37f00:	eb e7 03 b2	mov	x11, #0x6666666666666666
+   37f04:	cb cc e0 f2	movk	x11, #0x666, lsl #48
+   37f08:	1f 01 0b eb	cmp	x8, x11
+   37f0c:	e8 12 00 54	b.hi	0x38168
+   37f10:	29 01 18 cb	sub	x9, x9, x24
+   37f14:	29 fd 43 93	asr	x9, x9, #3
+   37f18:	29 7d 11 9b	mul	x9, x9, x17
+   37f1c:	2a f9 7f d3	lsl	x10, x9, #1
+   37f20:	5f 01 08 eb	cmp	x10, x8
+   37f24:	48 81 88 9a	csel	x8, x10, x8, hi
+   37f28:	ea e7 00 b2	mov	x10, #0x3333333333333333
+   37f2c:	6a 66 e0 f2	movk	x10, #0x333, lsl #48
+   37f30:	3f 01 0a eb	cmp	x9, x10
+   37f34:	1b 31 8b 9a	csel	x27, x8, x11, lo
+   37f38:	e8 e7 03 b2	mov	x8, #0x6666666666666666
+   37f3c:	c8 cc e0 f2	movk	x8, #0x666, lsl #48
+   37f40:	3b 01 00 b4	cbz	x27, 0x37f64
+   37f44:	7f 03 08 eb	cmp	x27, x8
+   37f48:	68 0e 00 54	b.hi	0x38114
+   37f4c:	fc 03 0c aa	mov	x28, x12
+   37f50:	68 0b 1b 8b	add	x8, x27, x27, lsl #2
+   37f54:	00 f1 7d d3	lsl	x0, x8, #3
+   37f58:	05 14 00 94	bl	0x3cf6c ; symbol stub for: __Znwm
+   37f5c:	09 05 80 52	mov	w9, #0x28
+   37f60:	04 00 00 14	b	0x37f70
+   37f64:	fc 03 0c aa	mov	x28, x12
+   37f68:	00 00 80 d2	mov	x0, #0x0
+   37f6c:	09 05 80 52	mov	w9, #0x28
+   37f70:	c8 02 09 9b	madd	x8, x22, x9, x0
+   37f74:	1a 7d 00 a9	stp	x26, xzr, [x8]
+   37f78:	7b 03 09 9b	madd	x27, x27, x9, x0
+   37f7c:	16 a1 00 91	add	x22, x8, #0x28
+   37f80:	1a 01 19 cb	sub	x26, x8, x25
+   37f84:	09 00 80 92	mov	x9, #-0x1
+   37f88:	1f 25 01 a9	stp	xzr, x9, [x8, #0x10]
+   37f8c:	09 11 00 f9	str	x9, [x8, #0x20]
+   37f90:	e0 03 1a aa	mov	x0, x26
+   37f94:	e1 03 18 aa	mov	x1, x24
+   37f98:	e2 03 19 aa	mov	x2, x25
+   37f9c:	36 14 00 94	bl	0x3d074 ; symbol stub for: _memcpy
+   37fa0:	7a da 08 a9	stp	x26, x22, [x19, #0x88]
+   37fa4:	7b 4e 00 f9	str	x27, [x19, #0x98]
+   37fa8:	78 00 00 b4	cbz	x24, 0x37fb4
+   37fac:	e0 03 18 aa	mov	x0, x24
+   37fb0:	ec 13 00 94	bl	0x3cf60 ; symbol stub for: __ZdlPv
+   37fb4:	f1 e7 02 b2	mov	x17, #-0x3333333333333334
+   37fb8:	b1 99 99 f2	movk	x17, #0xcccd
+   37fbc:	e3 0f c0 3d	ldr	q3, [sp, #0x30]
+   37fc0:	00 05 80 52	mov	w0, #0x28
+   37fc4:	ec 03 1c aa	mov	x12, x28
+   37fc8:	76 4a 00 f9	str	x22, [x19, #0x90]
+   37fcc:	ec 0e 00 f9	str	x12, [x23, #0x18]
+   37fd0:	dd fe ff 17	b	0x37b44
+   37fd4:	3f 01 0e eb	cmp	x9, x14
+   37fd8:	8d da ff 54	b.le	0x37b28
+   37fdc:	09 06 80 52	mov	w9, #0x30
+   37fe0:	a9 6a 69 f8	ldr	x9, [x21, x9]
+   37fe4:	69 25 3e a9	stp	x9, x9, [x11, #-0x20]
+   37fe8:	68 29 3f a9	stp	x8, x10, [x11, #-0x10]
+   37fec:	d2 fe ff 17	b	0x37b34
+   37ff0:	e0 07 40 f9	ldr	x0, [sp, #0x8]
+   37ff4:	40 00 00 b4	cbz	x0, 0x37ffc
+   37ff8:	15 12 00 94	bl	0x3c84c ; symbol stub for: _PyEval_RestoreThread
+   37ffc:	e0 03 13 aa	mov	x0, x19
+   38000:	a2 13 00 94	bl	0x3ce88 ; symbol stub for: __ZNSt3__15mutex6unlockEv
+   38004:	e0 67 40 f9	ldr	x0, [sp, #0xc8]
+   38008:	f3 13 40 f9	ldr	x19, [sp, #0x20]
+   3800c:	00 01 00 b4	cbz	x0, 0x3802c
+   38010:	e8 43 43 39	ldrb	w8, [sp, #0xd0]
+   38014:	1f 05 00 71	cmp	w8, #0x1
+   38018:	a1 00 00 54	b.ne	0x3802c
+   3801c:	af 11 00 94	bl	0x3c6d8 ; symbol stub for: _PyBuffer_Release
+   38020:	e0 67 40 f9	ldr	x0, [sp, #0xc8]
+   38024:	40 00 00 b4	cbz	x0, 0x3802c
+   38028:	ce 13 00 94	bl	0x3cf60 ; symbol stub for: __ZdlPv
+   3802c:	e0 57 40 f9	ldr	x0, [sp, #0xa8]
+   38030:	60 00 00 b4	cbz	x0, 0x3803c
+   38034:	e0 5b 00 f9	str	x0, [sp, #0xb0]
+   38038:	ca 13 00 94	bl	0x3cf60 ; symbol stub for: __ZdlPv
+   3803c:	e0 4b 40 f9	ldr	x0, [sp, #0x90]
+   38040:	60 00 00 b4	cbz	x0, 0x3804c
+   38044:	e0 4f 00 f9	str	x0, [sp, #0x98]
+   38048:	c6 13 00 94	bl	0x3cf60 ; symbol stub for: __ZdlPv
+   3804c:	e8 1f c2 39	ldrsb	w8, [sp, #0x87]
+   38050:	68 00 f8 36	tbz	w8, #0x1f, 0x3805c
+   38054:	e0 3b 40 f9	ldr	x0, [sp, #0x70]
+   38058:	c2 13 00 94	bl	0x3cf60 ; symbol stub for: __ZdlPv
+   3805c:	e0 03 13 aa	mov	x0, x19
+   38060:	fd 7b 53 a9	ldp	x29, x30, [sp, #0x130]
+   38064:	f4 4f 52 a9	ldp	x20, x19, [sp, #0x120]
+   38068:	f6 57 51 a9	ldp	x22, x21, [sp, #0x110]
+   3806c:	f8 5f 50 a9	ldp	x24, x23, [sp, #0x100]
+   38070:	fa 67 4f a9	ldp	x26, x25, [sp, #0xf0]
+   38074:	fc 6f 4e a9	ldp	x28, x27, [sp, #0xe0]
+   38078:	ff 03 05 91	add	sp, sp, #0x140
+   3807c:	c0 03 5f d6	ret
+   38080:	00 02 80 52	mov	w0, #0x10
+   38084:	bd 13 00 94	bl	0x3cf78 ; symbol stub for: ___cxa_allocate_exception
+   38088:	f4 03 00 aa	mov	x20, x0
+   3808c:	a1 00 00 90	adrp	x1, 20 ; 0x4c000
+   38090:	21 98 1d 91	add	x1, x1, #0x766 ; literal pool for: "invalid, gapped, reordered, or unsupported book event"
+   38094:	0e 13 00 94	bl	0x3cccc ; symbol stub for: __ZNSt11logic_errorC2EPKc
+   38098:	07 00 00 14	b	0x380b4
+   3809c:	00 02 80 52	mov	w0, #0x10
+   380a0:	b6 13 00 94	bl	0x3cf78 ; symbol stub for: ___cxa_allocate_exception
+   380a4:	f4 03 00 aa	mov	x20, x0
+   380a8:	a1 00 00 90	adrp	x1, 20 ; 0x4c000
+   380ac:	21 10 22 91	add	x1, x1, #0x884 ; literal pool for: "invalid queue trade event"
+   380b0:	07 13 00 94	bl	0x3cccc ; symbol stub for: __ZNSt11logic_errorC2EPKc
+   380b4:	c8 00 00 90	adrp	x8, 24 ; 0x50000
+   380b8:	08 55 40 f9	ldr	x8, [x8, #0xa8] ; literal pool symbol address: __ZTVSt16invalid_argument
+   380bc:	08 41 00 91	add	x8, x8, #0x10
+   380c0:	88 02 00 f9	str	x8, [x20]
+   380c4:	c1 00 00 90	adrp	x1, 24 ; 0x50000
+   380c8:	21 1c 41 f9	ldr	x1, [x1, #0x238] ; literal pool symbol address: __ZTISt16invalid_argument
+   380cc:	c2 00 00 90	adrp	x2, 24 ; 0x50000
+   380d0:	42 18 40 f9	ldr	x2, [x2, #0x30] ; literal pool symbol address: __ZNSt16invalid_argumentD1Ev
+   380d4:	e0 03 14 aa	mov	x0, x20
+   380d8:	c6 13 00 94	bl	0x3cff0 ; symbol stub for: ___cxa_throw
+   380dc:	81 00 00 14	b	0x382e0
+   380e0:	00 02 80 52	mov	w0, #0x10
+   380e4:	a5 13 00 94	bl	0x3cf78 ; symbol stub for: ___cxa_allocate_exception
+   380e8:	f4 03 00 aa	mov	x20, x0
+   380ec:	a1 00 00 90	adrp	x1, 20 ; 0x4c000
+   380f0:	21 20 20 91	add	x1, x1, #0x808 ; literal pool for: "order audit capacity exhausted"
+   380f4:	02 13 00 94	bl	0x3ccfc ; symbol stub for: __ZNSt13runtime_errorC1EPKc
+   380f8:	c1 00 00 90	adrp	x1, 24 ; 0x50000
+   380fc:	21 30 40 f9	ldr	x1, [x1, #0x60] ; literal pool symbol address: __ZTISt13runtime_error
+   38100:	c2 00 00 90	adrp	x2, 24 ; 0x50000
+   38104:	42 10 40 f9	ldr	x2, [x2, #0x20] ; literal pool symbol address: __ZNSt13runtime_errorD1Ev
+   38108:	e0 03 14 aa	mov	x0, x20
+   3810c:	b9 13 00 94	bl	0x3cff0 ; symbol stub for: ___cxa_throw
+   38110:	74 00 00 14	b	0x382e0
+   38114:	cb 2a ff 97	bl	__ZSt28__throw_bad_array_new_lengthB8ne190102v
+   38118:	72 00 00 14	b	0x382e0
+   3811c:	00 02 80 52	mov	w0, #0x10
+   38120:	96 13 00 94	bl	0x3cf78 ; symbol stub for: ___cxa_allocate_exception
+   38124:	f3 03 00 aa	mov	x19, x0
+   38128:	a1 00 00 90	adrp	x1, 20 ; 0x4c000
+   3812c:	21 4c 21 91	add	x1, x1, #0x853 ; literal pool for: "queue events must be one-dimensional and aligned"
+   38130:	e7 12 00 94	bl	0x3cccc ; symbol stub for: __ZNSt11logic_errorC2EPKc
+   38134:	c8 00 00 90	adrp	x8, 24 ; 0x50000
+   38138:	08 55 40 f9	ldr	x8, [x8, #0xa8] ; literal pool symbol address: __ZTVSt16invalid_argument
+   3813c:	08 41 00 91	add	x8, x8, #0x10
+   38140:	68 02 00 f9	str	x8, [x19]
+   38144:	c1 00 00 90	adrp	x1, 24 ; 0x50000
+   38148:	21 1c 41 f9	ldr	x1, [x1, #0x238] ; literal pool symbol address: __ZTISt16invalid_argument
+   3814c:	c2 00 00 90	adrp	x2, 24 ; 0x50000
+   38150:	42 18 40 f9	ldr	x2, [x2, #0x30] ; literal pool symbol address: __ZNSt16invalid_argumentD1Ev
+   38154:	e0 03 13 aa	mov	x0, x19
+   38158:	a6 13 00 94	bl	0x3cff0 ; symbol stub for: ___cxa_throw
+   3815c:	61 00 00 14	b	0x382e0
+   38160:	e8 39 ff 97	bl	__ZNKSt3__16vectorIP11_typeobjectNS_9allocatorIS2_EEE20__throw_length_errorB8ne190102Ev
+   38164:	5f 00 00 14	b	0x382e0
+   38168:	e6 39 ff 97	bl	__ZNKSt3__16vectorIP11_typeobjectNS_9allocatorIS2_EEE20__throw_length_errorB8ne190102Ev
+   3816c:	5d 00 00 14	b	0x382e0
+   38170:	00 02 80 52	mov	w0, #0x10
+   38174:	81 13 00 94	bl	0x3cf78 ; symbol stub for: ___cxa_allocate_exception
+   38178:	f3 03 00 aa	mov	x19, x0
+   3817c:	a1 00 00 90	adrp	x1, 20 ; 0x4c000
+   38180:	21 9c 20 91	add	x1, x1, #0x827 ; literal pool for: "queue events require execution_model='fifo'"
+   38184:	b2 b3 ff 97	bl	__ZNSt16invalid_argumentC1B8ne190102EPKc
+   38188:	c1 00 00 90	adrp	x1, 24 ; 0x50000
+   3818c:	21 1c 41 f9	ldr	x1, [x1, #0x238] ; literal pool symbol address: __ZTISt16invalid_argument
+   38190:	c2 00 00 90	adrp	x2, 24 ; 0x50000
+   38194:	42 18 40 f9	ldr	x2, [x2, #0x30] ; literal pool symbol address: __ZNSt16invalid_argumentD1Ev
+   38198:	e0 03 13 aa	mov	x0, x19
+   3819c:	95 13 00 94	bl	0x3cff0 ; symbol stub for: ___cxa_throw
+   381a0:	00 02 80 52	mov	w0, #0x10
+   381a4:	75 13 00 94	bl	0x3cf78 ; symbol stub for: ___cxa_allocate_exception
+   381a8:	f3 03 00 aa	mov	x19, x0
+   381ac:	a1 00 00 90	adrp	x1, 20 ; 0x4c000
+   381b0:	21 2c 1d 91	add	x1, x1, #0x74b ; literal pool for: "backtest is already in use"
+   381b4:	d2 12 00 94	bl	0x3ccfc ; symbol stub for: __ZNSt13runtime_errorC1EPKc
+   381b8:	c1 00 00 90	adrp	x1, 24 ; 0x50000
+   381bc:	21 30 40 f9	ldr	x1, [x1, #0x60] ; literal pool symbol address: __ZTISt13runtime_error
+   381c0:	c2 00 00 90	adrp	x2, 24 ; 0x50000
+   381c4:	42 10 40 f9	ldr	x2, [x2, #0x20] ; literal pool symbol address: __ZNSt13runtime_errorD1Ev
+   381c8:	e0 03 13 aa	mov	x0, x19
+   381cc:	89 13 00 94	bl	0x3cff0 ; symbol stub for: ___cxa_throw
+   381d0:	44 00 00 14	b	0x382e0
+   381d4:	00 02 80 52	mov	w0, #0x10
+   381d8:	68 13 00 94	bl	0x3cf78 ; symbol stub for: ___cxa_allocate_exception
+   381dc:	f5 03 00 aa	mov	x21, x0
+   381e0:	a1 00 00 90	adrp	x1, 20 ; 0x4c000
+   381e4:	21 84 1c 91	add	x1, x1, #0x721 ; literal pool for: "backtest is failed; create a new instance"
+   381e8:	c5 12 00 94	bl	0x3ccfc ; symbol stub for: __ZNSt13runtime_errorC1EPKc
+   381ec:	c1 00 00 90	adrp	x1, 24 ; 0x50000
+   381f0:	21 30 40 f9	ldr	x1, [x1, #0x60] ; literal pool symbol address: __ZTISt13runtime_error
+   381f4:	c2 00 00 90	adrp	x2, 24 ; 0x50000
+   381f8:	42 10 40 f9	ldr	x2, [x2, #0x20] ; literal pool symbol address: __ZNSt13runtime_errorD1Ev
+   381fc:	e0 03 15 aa	mov	x0, x21
+   38200:	7c 13 00 94	bl	0x3cff0 ; symbol stub for: ___cxa_throw
+   38204:	37 00 00 14	b	0x382e0
+   38208:	90 25 ff 97	bl	___clang_call_terminate
+   3820c:	23 00 00 14	b	0x38298
+   38210:	f4 03 00 aa	mov	x20, x0
+   38214:	e0 03 15 aa	mov	x0, x21
+   38218:	67 13 00 94	bl	0x3cfb4 ; symbol stub for: ___cxa_free_exception
+   3821c:	e0 03 13 aa	mov	x0, x19
+   38220:	1a 13 00 94	bl	0x3ce88 ; symbol stub for: __ZNSt3__15mutex6unlockEv
+   38224:	e0 63 01 91	add	x0, sp, #0x58
+   38228:	3c 7a ff 97	bl	__ZN8pybind1111buffer_infoD2Ev
+   3822c:	e0 03 14 aa	mov	x0, x20
+   38230:	8f 12 00 94	bl	0x3cc6c ; symbol stub for: __Unwind_Resume
+   38234:	f4 03 00 aa	mov	x20, x0
+   38238:	e0 63 01 91	add	x0, sp, #0x58
+   3823c:	37 7a ff 97	bl	__ZN8pybind1111buffer_infoD2Ev
+   38240:	e0 03 14 aa	mov	x0, x20
+   38244:	8a 12 00 94	bl	0x3cc6c ; symbol stub for: __Unwind_Resume
+   38248:	0c 00 00 14	b	0x38278
+   3824c:	f4 03 00 aa	mov	x20, x0
+   38250:	e0 03 13 aa	mov	x0, x19
+   38254:	58 13 00 94	bl	0x3cfb4 ; symbol stub for: ___cxa_free_exception
+   38258:	e0 03 14 aa	mov	x0, x20
+   3825c:	84 12 00 94	bl	0x3cc6c ; symbol stub for: __Unwind_Resume
+   38260:	7a 25 ff 97	bl	___clang_call_terminate
+   38264:	f4 03 00 aa	mov	x20, x0
+   38268:	e0 63 01 91	add	x0, sp, #0x58
+   3826c:	2b 7a ff 97	bl	__ZN8pybind1111buffer_infoD2Ev
+   38270:	e0 03 14 aa	mov	x0, x20
+   38274:	7e 12 00 94	bl	0x3cc6c ; symbol stub for: __Unwind_Resume
+   38278:	f4 03 00 aa	mov	x20, x0
+   3827c:	e0 03 13 aa	mov	x0, x19
+   38280:	4d 13 00 94	bl	0x3cfb4 ; symbol stub for: ___cxa_free_exception
+   38284:	e0 63 01 91	add	x0, sp, #0x58
+   38288:	24 7a ff 97	bl	__ZN8pybind1111buffer_infoD2Ev
+   3828c:	e0 03 14 aa	mov	x0, x20
+   38290:	77 12 00 94	bl	0x3cc6c ; symbol stub for: __Unwind_Resume
+   38294:	0a 00 00 14	b	0x382bc
+   38298:	f4 03 00 aa	mov	x20, x0
+   3829c:	e0 03 13 aa	mov	x0, x19
+   382a0:	fa 12 00 94	bl	0x3ce88 ; symbol stub for: __ZNSt3__15mutex6unlockEv
+   382a4:	e0 63 01 91	add	x0, sp, #0x58
+   382a8:	1c 7a ff 97	bl	__ZN8pybind1111buffer_infoD2Ev
+   382ac:	e0 03 14 aa	mov	x0, x20
+   382b0:	6f 12 00 94	bl	0x3cc6c ; symbol stub for: __Unwind_Resume
+   382b4:	07 00 00 14	b	0x382d0
+   382b8:	01 00 00 14	b	0x382bc
+   382bc:	f5 03 00 aa	mov	x21, x0
+   382c0:	e0 03 14 aa	mov	x0, x20
+   382c4:	3c 13 00 94	bl	0x3cfb4 ; symbol stub for: ___cxa_free_exception
+   382c8:	e0 03 15 aa	mov	x0, x21
+   382cc:	01 00 00 14	b	0x382d0
+   382d0:	30 13 00 94	bl	0x3cf90 ; symbol stub for: ___cxa_begin_catch
+   382d4:	28 00 80 52	mov	w8, #0x1
+   382d8:	68 02 04 39	strb	w8, [x19, #0x100]
+   382dc:	42 13 00 94	bl	0x3cfe4 ; symbol stub for: ___cxa_rethrow
+   382e0:	20 00 20 d4	brk	#0x1
+   382e4:	f4 03 00 aa	mov	x20, x0
+   382e8:	30 13 00 94	bl	0x3cfa8 ; symbol stub for: ___cxa_end_catch
+   382ec:	e0 23 01 91	add	x0, sp, #0x48
+   382f0:	38 8b ff 97	bl	__ZN8pybind1118gil_scoped_releaseD1Ev
+   382f4:	e0 03 13 aa	mov	x0, x19
+   382f8:	e4 12 00 94	bl	0x3ce88 ; symbol stub for: __ZNSt3__15mutex6unlockEv
+   382fc:	e0 63 01 91	add	x0, sp, #0x58
+   38300:	06 7a ff 97	bl	__ZN8pybind1111buffer_infoD2Ev
+   38304:	e0 03 14 aa	mov	x0, x20
+   38308:	59 12 00 94	bl	0x3cc6c ; symbol stub for: __Unwind_Resume
+   3830c:	4f 25 ff 97	bl	___clang_call_terminate
+
+__ZN12_GLOBAL__N_119TopOfBookBacktester4fillERKNS_9BookEventERNS_15InstrumentStateERNS_11ReplayOrderExx:
+   3993c:	ff 43 02 d1	sub	sp, sp, #0x90
+   39940:	fc 6f 03 a9	stp	x28, x27, [sp, #0x30]
+   39944:	fa 67 04 a9	stp	x26, x25, [sp, #0x40]
+   39948:	f8 5f 05 a9	stp	x24, x23, [sp, #0x50]
+   3994c:	f6 57 06 a9	stp	x22, x21, [sp, #0x60]
+   39950:	f4 4f 07 a9	stp	x20, x19, [sp, #0x70]
+   39954:	fd 7b 08 a9	stp	x29, x30, [sp, #0x80]
+   39958:	fd 03 02 91	add	x29, sp, #0x80
+   3995c:	68 10 40 f9	ldr	x8, [x3, #0x20]
+   39960:	1f 01 00 f1	cmp	x8, #0x0
+   39964:	09 55 88 da	cneg	x9, x8, mi
+   39968:	3f 01 04 eb	cmp	x9, x4
+   3996c:	29 b1 84 9a	csel	x9, x9, x4, lt
+   39970:	89 14 00 b4	cbz	x9, 0x39c00
+   39974:	2a 01 05 aa	orr	x10, x9, x5
+   39978:	4a 15 f8 b7	tbnz	x10, #0x3f, 0x39c20
+   3997c:	a5 00 00 b4	cbz	x5, 0x39990
+   39980:	0a 00 f0 92	mov	x10, #0x7fffffffffffffff
+   39984:	4a 0d c5 9a	sdiv	x10, x10, x5
+   39988:	5f 01 09 eb	cmp	x10, x9
+   3998c:	ab 14 00 54	b.lt	0x39c20
+   39990:	2b 7d 05 9b	mul	x11, x9, x5
+   39994:	6a 9b 86 d2	mov	x10, #0x34db
+   39998:	ca f6 ba f2	movk	x10, #0xd7b6, lsl #16
+   3999c:	4a d0 db f2	movk	x10, #0xde82, lsl #32
+   399a0:	6a 63 e8 f2	movk	x10, #0x431b, lsl #48
+   399a4:	6c 7d 4a 9b	smulh	x12, x11, x10
+   399a8:	8d fd 52 93	asr	x13, x12, #18
+   399ac:	ac fd 4c 8b	add	x12, x13, x12, lsr #63
+   399b0:	0d c0 40 b9	ldr	w13, [x0, #0xc0]
+   399b4:	ee 47 88 52	mov	w14, #0x423f
+   399b8:	ee 01 a0 72	movk	w14, #0xf, lsl #16
+   399bc:	8f 31 0e 9b	madd	x15, x12, x14, x12
+   399c0:	6f 01 0f cb	sub	x15, x11, x15
+   399c4:	ee 39 0d 9b	madd	x14, x15, x13, x14
+   399c8:	ca 7d 4a 9b	smulh	x10, x14, x10
+   399cc:	4e fd 52 93	asr	x14, x10, #18
+   399d0:	ca fd 4a 8b	add	x10, x14, x10, lsr #63
+   399d4:	95 29 0d 9b	madd	x21, x12, x13, x10
+   399d8:	1f 05 00 f1	cmp	x8, #0x1
+   399dc:	eb 02 00 54	b.lt	0x39a38
+   399e0:	0c 54 40 f9	ldr	x12, [x0, #0xa8]
+   399e4:	6a 00 80 52	mov	w10, #0x3
+   399e8:	8d 01 0b eb	subs	x13, x12, x11
+   399ec:	6b 10 00 54	b.lt	0x39bf8
+   399f0:	bf 02 0d eb	cmp	x21, x13
+   399f4:	2c 10 00 54	b.gt	0x39bf8
+   399f8:	f6 03 00 aa	mov	x22, x0
+   399fc:	ca 8e 47 f8	ldr	x10, [x22, #0x78]!
+   39a00:	d3 82 5f f8	ldur	x19, [x22, #-0x8]
+   39a04:	4f 01 13 cb	sub	x15, x10, x19
+   39a08:	ed fd 43 93	asr	x13, x15, #3
+   39a0c:	ee b6 8d d2	mov	x14, #0x6db7
+   39a10:	6e db b6 f2	movk	x14, #0xb6db, lsl #16
+   39a14:	ae 6d db f2	movk	x14, #0xdb6d, lsl #32
+   39a18:	ce b6 ed f2	movk	x14, #0x6db6, lsl #48
+   39a1c:	b7 7d 0e 9b	mul	x23, x13, x14
+   39a20:	cd 2e 40 f9	ldr	x13, [x22, #0x58]
+   39a24:	ff 02 0d eb	cmp	x23, x13
+   39a28:	a0 10 00 54	b.eq	0x39c3c
+   39a2c:	8b 01 0b cb	sub	x11, x12, x11
+   39a30:	6b 01 15 cb	sub	x11, x11, x21
+   39a34:	16 00 00 14	b	0x39a8c
+   39a38:	f6 03 00 aa	mov	x22, x0
+   39a3c:	ca 8e 47 f8	ldr	x10, [x22, #0x78]!
+   39a40:	d3 82 5f f8	ldur	x19, [x22, #-0x8]
+   39a44:	4f 01 13 cb	sub	x15, x10, x19
+   39a48:	ec fd 43 93	asr	x12, x15, #3
+   39a4c:	ed b6 8d d2	mov	x13, #0x6db7
+   39a50:	6d db b6 f2	movk	x13, #0xb6db, lsl #16
+   39a54:	ad 6d db f2	movk	x13, #0xdb6d, lsl #32
+   39a58:	cd b6 ed f2	movk	x13, #0x6db6, lsl #48
+   39a5c:	97 7d 0d 9b	mul	x23, x12, x13
+   39a60:	cc 2e 40 f9	ldr	x12, [x22, #0x58]
+   39a64:	ff 02 0c eb	cmp	x23, x12
+   39a68:	a0 0e 00 54	b.eq	0x39c3c
+   39a6c:	0c 54 40 f9	ldr	x12, [x0, #0xa8]
+   39a70:	6b 01 15 cb	sub	x11, x11, x21
+   39a74:	6d f9 40 d2	eor	x13, x11, #0x7fffffffffffffff
+   39a78:	bf 01 0c eb	cmp	x13, x12
+   39a7c:	6b 10 00 54	b.lt	0x39c88
+   39a80:	8d 01 0b aa	orr	x13, x12, x11
+   39a84:	2d 10 f8 b7	tbnz	x13, #0x3f, 0x39c88
+   39a88:	8b 01 0b 8b	add	x11, x12, x11
+   39a8c:	0c 7c 40 f9	ldr	x12, [x0, #0xf8]
+   39a90:	ad fa 40 d2	eor	x13, x21, #0x7fffffffffffffff
+   39a94:	bf 01 0c eb	cmp	x13, x12
+   39a98:	ab 0e 00 54	b.lt	0x39c6c
+   39a9c:	8d 01 15 aa	orr	x13, x12, x21
+   39aa0:	6d 0e f8 b7	tbnz	x13, #0x3f, 0x39c6c
+   39aa4:	8c 01 15 8b	add	x12, x12, x21
+   39aa8:	1f 01 00 f1	cmp	x8, #0x0
+   39aac:	38 c5 89 da	cneg	x24, x9, le
+   39ab0:	49 00 40 f9	ldr	x9, [x2]
+   39ab4:	29 01 18 8b	add	x9, x9, x24
+   39ab8:	49 00 00 f9	str	x9, [x2]
+   39abc:	08 01 18 cb	sub	x8, x8, x24
+   39ac0:	68 10 00 f9	str	x8, [x3, #0x20]
+   39ac4:	0b 54 00 f9	str	x11, [x0, #0xa8]
+   39ac8:	0c 7c 00 f9	str	x12, [x0, #0xf8]
+   39acc:	7c 00 40 f9	ldr	x28, [x3]
+   39ad0:	3a 00 40 f9	ldr	x26, [x1]
+   39ad4:	3b 08 40 f9	ldr	x27, [x1, #0x10]
+   39ad8:	39 38 40 b9	ldr	w25, [x1, #0x38]
+   39adc:	09 40 40 f9	ldr	x9, [x0, #0x80]
+   39ae0:	5f 01 09 eb	cmp	x10, x9
+   39ae4:	42 01 00 54	b.hs	0x39b0c
+   39ae8:	5c 69 00 a9	stp	x28, x26, [x10]
+   39aec:	5b 61 01 a9	stp	x27, x24, [x10, #0x10]
+   39af0:	45 55 02 a9	stp	x5, x21, [x10, #0x20]
+   39af4:	54 e1 00 91	add	x20, x10, #0x38
+   39af8:	59 7d 06 29	stp	w25, wzr, [x10, #0x30]
+   39afc:	d4 02 00 f9	str	x20, [x22]
+   39b00:	68 10 40 f9	ldr	x8, [x3, #0x20]
+   39b04:	e8 07 00 b5	cbnz	x8, 0x39c00
+   39b08:	3b 00 00 14	b	0x39bf4
+   39b0c:	48 92 84 d2	mov	x8, #0x2492
+   39b10:	28 49 b2 f2	movk	x8, #0x9249, lsl #16
+   39b14:	88 24 c9 f2	movk	x8, #0x4924, lsl #32
+   39b18:	48 92 e0 f2	movk	x8, #0x492, lsl #48
+   39b1c:	ea 06 00 91	add	x10, x23, #0x1
+   39b20:	5f 01 08 eb	cmp	x10, x8
+   39b24:	a8 0c 00 54	b.hi	0x39cb8
+   39b28:	29 01 13 cb	sub	x9, x9, x19
+   39b2c:	29 fd 43 93	asr	x9, x9, #3
+   39b30:	eb b6 8d d2	mov	x11, #0x6db7
+   39b34:	6b db b6 f2	movk	x11, #0xb6db, lsl #16
+   39b38:	ab 6d db f2	movk	x11, #0xdb6d, lsl #32
+   39b3c:	cb b6 ed f2	movk	x11, #0x6db6, lsl #48
+   39b40:	29 7d 0b 9b	mul	x9, x9, x11
+   39b44:	2b f9 7f d3	lsl	x11, x9, #1
+   39b48:	7f 01 0a eb	cmp	x11, x10
+   39b4c:	6a 81 8a 9a	csel	x10, x11, x10, hi
+   39b50:	2b 49 92 d2	mov	x11, #0x9249
+   39b54:	8b 24 a9 f2	movk	x11, #0x4924, lsl #16
+   39b58:	4b 92 c4 f2	movk	x11, #0x2492, lsl #32
+   39b5c:	2b 49 e0 f2	movk	x11, #0x249, lsl #48
+   39b60:	3f 01 0b eb	cmp	x9, x11
+   39b64:	54 31 88 9a	csel	x20, x10, x8, lo
+   39b68:	e2 0f 02 a9	stp	x2, x3, [sp, #0x20]
+   39b6c:	e0 0f 00 f9	str	x0, [sp, #0x18]
+   39b70:	34 01 00 b4	cbz	x20, 0x39b94
+   39b74:	ef 97 00 a9	stp	x15, x5, [sp, #0x8]
+   39b78:	9f 02 08 eb	cmp	x20, x8
+   39b7c:	08 0a 00 54	b.hi	0x39cbc
+   39b80:	88 e6 7a d3	lsl	x8, x20, #6
+   39b84:	00 0d 14 cb	sub	x0, x8, x20, lsl #3
+   39b88:	f9 0c 00 94	bl	0x3cf6c ; symbol stub for: __Znwm
+   39b8c:	ef 97 40 a9	ldp	x15, x5, [sp, #0x8]
+   39b90:	02 00 00 14	b	0x39b98
+   39b94:	00 00 80 d2	mov	x0, #0x0
+   39b98:	08 07 80 52	mov	w8, #0x38
+   39b9c:	e9 02 08 9b	madd	x9, x23, x8, x0
+   39ba0:	3c 69 00 a9	stp	x28, x26, [x9]
+   39ba4:	3b 61 01 a9	stp	x27, x24, [x9, #0x10]
+   39ba8:	97 02 08 9b	madd	x23, x20, x8, x0
+   39bac:	25 55 02 a9	stp	x5, x21, [x9, #0x20]
+   39bb0:	39 7d 06 29	stp	w25, wzr, [x9, #0x30]
+   39bb4:	34 e1 00 91	add	x20, x9, #0x38
+   39bb8:	35 01 0f cb	sub	x21, x9, x15
+   39bbc:	e0 03 15 aa	mov	x0, x21
+   39bc0:	e1 03 13 aa	mov	x1, x19
+   39bc4:	e2 03 0f aa	mov	x2, x15
+   39bc8:	2b 0d 00 94	bl	0x3d074 ; symbol stub for: _memcpy
+   39bcc:	e8 0f 40 f9	ldr	x8, [sp, #0x18]
+   39bd0:	15 51 07 a9	stp	x21, x20, [x8, #0x70]
+   39bd4:	17 41 00 f9	str	x23, [x8, #0x80]
+   39bd8:	73 00 00 b4	cbz	x19, 0x39be4
+   39bdc:	e0 03 13 aa	mov	x0, x19
+   39be0:	e0 0c 00 94	bl	0x3cf60 ; symbol stub for: __ZdlPv
+   39be4:	e2 0f 42 a9	ldp	x2, x3, [sp, #0x20]
+   39be8:	d4 02 00 f9	str	x20, [x22]
+   39bec:	68 10 40 f9	ldr	x8, [x3, #0x20]
+   39bf0:	88 00 00 b5	cbnz	x8, 0x39c00
+   39bf4:	2a 00 80 52	mov	w10, #0x1
+   39bf8:	6a 2c 00 b9	str	w10, [x3, #0x2c]
+   39bfc:	5f 0c 00 f9	str	xzr, [x2, #0x18]
+   39c00:	fd 7b 48 a9	ldp	x29, x30, [sp, #0x80]
+   39c04:	f4 4f 47 a9	ldp	x20, x19, [sp, #0x70]
+   39c08:	f6 57 46 a9	ldp	x22, x21, [sp, #0x60]
+   39c0c:	f8 5f 45 a9	ldp	x24, x23, [sp, #0x50]
+   39c10:	fa 67 44 a9	ldp	x26, x25, [sp, #0x40]
+   39c14:	fc 6f 43 a9	ldp	x28, x27, [sp, #0x30]
+   39c18:	ff 43 02 91	add	sp, sp, #0x90
+   39c1c:	c0 03 5f d6	ret
+   39c20:	00 02 80 52	mov	w0, #0x10
+   39c24:	d5 0c 00 94	bl	0x3cf78 ; symbol stub for: ___cxa_allocate_exception
+   39c28:	f3 03 00 aa	mov	x19, x0
+   39c2c:	81 00 00 f0	adrp	x1, 19 ; 0x4c000
+   39c30:	21 e8 1e 91	add	x1, x1, #0x7ba ; literal pool for: "backtest monetary multiplication overflow"
+   39c34:	ab 8e ff 97	bl	__ZNSt14overflow_errorC1B8ne190102EPKc
+   39c38:	1a 00 00 14	b	0x39ca0
+   39c3c:	00 02 80 52	mov	w0, #0x10
+   39c40:	ce 0c 00 94	bl	0x3cf78 ; symbol stub for: ___cxa_allocate_exception
+   39c44:	f3 03 00 aa	mov	x19, x0
+   39c48:	81 00 00 f0	adrp	x1, 19 ; 0x4c000
+   39c4c:	21 70 1e 91	add	x1, x1, #0x79c ; literal pool for: "fill audit capacity exhausted"
+   39c50:	2b 0c 00 94	bl	0x3ccfc ; symbol stub for: __ZNSt13runtime_errorC1EPKc
+   39c54:	a1 00 00 f0	adrp	x1, 23 ; 0x50000
+   39c58:	21 30 40 f9	ldr	x1, [x1, #0x60] ; literal pool symbol address: __ZTISt13runtime_error
+   39c5c:	a2 00 00 f0	adrp	x2, 23 ; 0x50000
+   39c60:	42 10 40 f9	ldr	x2, [x2, #0x20] ; literal pool symbol address: __ZNSt13runtime_errorD1Ev
+   39c64:	e0 03 13 aa	mov	x0, x19
+   39c68:	e2 0c 00 94	bl	0x3cff0 ; symbol stub for: ___cxa_throw
+   39c6c:	00 02 80 52	mov	w0, #0x10
+   39c70:	c2 0c 00 94	bl	0x3cf78 ; symbol stub for: ___cxa_allocate_exception
+   39c74:	f3 03 00 aa	mov	x19, x0
+   39c78:	81 00 00 f0	adrp	x1, 19 ; 0x4c000
+   39c7c:	21 90 1f 91	add	x1, x1, #0x7e4 ; literal pool for: "backtest monetary addition overflow"
+   39c80:	98 8e ff 97	bl	__ZNSt14overflow_errorC1B8ne190102EPKc
+   39c84:	07 00 00 14	b	0x39ca0
+   39c88:	00 02 80 52	mov	w0, #0x10
+   39c8c:	bb 0c 00 94	bl	0x3cf78 ; symbol stub for: ___cxa_allocate_exception
+   39c90:	f3 03 00 aa	mov	x19, x0
+   39c94:	81 00 00 f0	adrp	x1, 19 ; 0x4c000
+   39c98:	21 90 1f 91	add	x1, x1, #0x7e4 ; literal pool for: "backtest monetary addition overflow"
+   39c9c:	91 8e ff 97	bl	__ZNSt14overflow_errorC1B8ne190102EPKc
+   39ca0:	a1 00 00 f0	adrp	x1, 23 ; 0x50000
+   39ca4:	21 18 41 f9	ldr	x1, [x1, #0x230] ; literal pool symbol address: __ZTISt14overflow_error
+   39ca8:	a2 00 00 f0	adrp	x2, 23 ; 0x50000
+   39cac:	42 14 40 f9	ldr	x2, [x2, #0x28] ; literal pool symbol address: __ZNSt14overflow_errorD1Ev
+   39cb0:	e0 03 13 aa	mov	x0, x19
+   39cb4:	cf 0c 00 94	bl	0x3cff0 ; symbol stub for: ___cxa_throw
+   39cb8:	12 33 ff 97	bl	__ZNKSt3__16vectorIP11_typeobjectNS_9allocatorIS2_EEE20__throw_length_errorB8ne190102Ev
+   39cbc:	e1 23 ff 97	bl	__ZSt28__throw_bad_array_new_lengthB8ne190102v
+   39cc0:	f4 03 00 aa	mov	x20, x0
+   39cc4:	e0 03 13 aa	mov	x0, x19
+   39cc8:	bb 0c 00 94	bl	0x3cfb4 ; symbol stub for: ___cxa_free_exception
+   39ccc:	e0 03 14 aa	mov	x0, x20
+   39cd0:	e7 0b 00 94	bl	0x3cc6c ; symbol stub for: __Unwind_Resume
+   39cd4:	f4 03 00 aa	mov	x20, x0
+   39cd8:	e0 03 13 aa	mov	x0, x19
+   39cdc:	b6 0c 00 94	bl	0x3cfb4 ; symbol stub for: ___cxa_free_exception
+   39ce0:	e0 03 14 aa	mov	x0, x20
+   39ce4:	e2 0b 00 94	bl	0x3cc6c ; symbol stub for: __Unwind_Resume
+   39ce8:	f4 03 00 aa	mov	x20, x0
+   39cec:	e0 03 13 aa	mov	x0, x19
+   39cf0:	b1 0c 00 94	bl	0x3cfb4 ; symbol stub for: ___cxa_free_exception
+   39cf4:	e0 03 14 aa	mov	x0, x20
+   39cf8:	dd 0b 00 94	bl	0x3cc6c ; symbol stub for: __Unwind_Resume
+   39cfc:	f4 03 00 aa	mov	x20, x0
+   39d00:	e0 03 13 aa	mov	x0, x19
+   39d04:	ac 0c 00 94	bl	0x3cfb4 ; symbol stub for: ___cxa_free_exception
+   39d08:	e0 03 14 aa	mov	x0, x20
+   39d0c:	d8 0b 00 94	bl	0x3cc6c ; symbol stub for: __Unwind_Resume

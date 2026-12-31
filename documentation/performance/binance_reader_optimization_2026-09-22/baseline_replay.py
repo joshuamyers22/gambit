@@ -1,0 +1,231 @@
+"""Stream verified Binance individual-trade Parquet through native tick factors.
+
+Optional benchmark dependency: pyarrow. No quotes, receive latency, fills or
+strategy P&L are inferred from trades. Run in a subprocess with an outer timeout
+because filesystem reads themselves cannot be cancelled by the worker deadline.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import platform
+import queue
+import resource
+import sys
+import threading
+import time
+from pathlib import Path
+
+import numpy as np
+
+from gambit import _factor_cache
+from gambit.factor_cache import TICK_DTYPE, TickFactorProcessor, TickRing
+
+COLUMNS = ["trade_id", "timestamp", "price", "quantity", "is_buyer_maker", "is_best_match"]
+UNAVAILABLE = ["mean_spread", "mean_mid", "maximum_latency_ns"]
+
+
+def sha256(path):
+    digest = hashlib.sha256()
+    with Path(path).open("rb") as stream:
+        for block in iter(lambda: stream.read(8 * 1024 * 1024), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def normalize(batch, offset, previous_id=None, previous_time=None):
+    """Validate source order and convert one bounded batch to the public tick ABI.
+
+    Decimal price/quantity become float64, as required by the existing factor ABI.
+    Sequence is replay ordinal; source IDs are separately audited, including gaps.
+    Zero bid/ask and receive=event are explicitly unsupported-field placeholders.
+    """
+    import pyarrow as pa
+
+    if not len(batch) or any(batch.column(name).null_count for name in COLUMNS):
+        raise ValueError("empty batch or null trade field")
+    if batch.schema.field("timestamp").type != pa.timestamp("us", tz="UTC"):
+        raise ValueError("expected UTC microsecond timestamp")
+    ids = batch.column("trade_id").to_numpy()
+    stamps = batch.column("timestamp").cast(pa.int64()).to_numpy()
+    if (ids[0] < 0 or np.any(ids[1:] <= ids[:-1]) or
+            previous_id is not None and ids[0] <= previous_id):
+        raise ValueError("trade IDs must increase")
+    if (stamps[0] < 0 or stamps[-1] > np.iinfo(np.int64).max // 1000 or
+            np.any(stamps[1:] < stamps[:-1]) or
+            previous_time is not None and stamps[0] < previous_time):
+        raise ValueError("invalid or decreasing timestamps")
+    records = np.zeros(len(batch), dtype=TICK_DTYPE)
+    records["sequence"] = np.arange(offset, offset + len(batch), dtype=np.uint64)
+    records["event_time_ns"] = stamps * 1000
+    records["receive_time_ns"] = records["event_time_ns"]
+    for name in ("price", "quantity"):
+        values = batch.column(name).cast(pa.float64()).to_numpy()
+        if not np.all(np.isfinite(values) & (values > 0)):
+            raise ValueError(f"invalid {name}")
+        records[name] = values
+    records["instrument_id"] = 1  # one symbol per replay
+    records["flags"] = batch.column("is_buyer_maker").to_numpy(zero_copy_only=False)
+    records["flags"] |= batch.column("is_best_match").to_numpy(zero_copy_only=False).astype(np.uint32) << 1
+    gaps = int(ids[-1]) - int(ids[0]) + 1 - len(ids)
+    if previous_id is not None:
+        gaps += int(ids[0]) - previous_id - 1
+    return records, dict(first_trade_id=int(ids[0]), last_trade_id=int(ids[-1]),
+                         first_timestamp_us=int(stamps[0]), last_timestamp_us=int(stamps[-1]),
+                         missing_trade_ids_within_archive=gaps)
+
+
+def run(root, receipt_path, *, path="direct", decode_batch=65536, batch=4096,
+        capacity=65536, timeout=600):
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+
+    if (path not in ("direct", "in_place") or not 0 < batch <= capacity <= 1048576 or
+            capacity < 2 or capacity & (capacity - 1) or not 0 < decode_batch <= 1048576 or
+            not 0 < timeout <= 3600):
+        raise ValueError("invalid replay bounds")
+    receipt_bytes = Path(receipt_path).read_bytes()
+    receipt = json.loads(receipt_bytes)
+    if receipt["status"] != "complete":
+        raise ValueError("source receipt is not complete")
+    source = Path(root) / receipt["parquet_path"]
+    stat = source.stat()
+    digest = sha256(source)  # outside timing; explicitly warms the file cache
+    if digest != receipt["parquet_sha256"] or stat.st_size != receipt["parquet_bytes"]:
+        raise ValueError("source does not match receipt")
+    processor = TickFactorProcessor()
+    ring = TickRing(capacity)
+    stop = threading.Event()
+    finished = threading.Event()
+    errors = queue.Queue(maxsize=1)
+    stages = dict(read_decode_seconds=0., normalize_validate_seconds=0.,
+                  submit_or_native_seconds=0., drain_seconds=0.)
+    count = gaps = waits = 0
+    previous_id = previous_time = None
+    first = None
+    cpu = time.process_time()
+    started = time.perf_counter()
+    deadline = started + timeout
+
+    def check():
+        if stop.is_set() or time.perf_counter() > deadline:
+            raise TimeoutError("streaming replay stopped or timed out")
+
+    def consume():
+        try:
+            while True:
+                check()
+                received = ring.wait_process_batch(processor, batch, spin_count=256, timeout_seconds=.01)
+                if not received and finished.is_set() and not ring.depth:
+                    break
+        except BaseException as exc:
+            errors.put_nowait(exc)
+            stop.set()
+            ring.close()
+
+    thread = threading.Thread(target=consume, daemon=True) if path == "in_place" else None
+    if thread:
+        thread.start()
+    try:
+        before = time.perf_counter()
+        parquet = pq.ParquetFile(source, page_checksum_verification=True)
+        metadata = parquet.schema_arrow.metadata or {}
+        if (metadata.get(b"symbol", b"").decode() != receipt["symbol"] or
+                metadata.get(b"archive_sha256", b"").decode() != receipt["archive_sha256"] or
+                parquet.metadata.num_rows != receipt["rows"]):
+            raise ValueError("Parquet metadata differs from source receipt")
+        batches = iter(parquet.iter_batches(batch_size=decode_batch, columns=COLUMNS, use_threads=False))
+        stages["read_decode_seconds"] += time.perf_counter() - before
+        while True:
+            check()
+            before = time.perf_counter()
+            raw = next(batches, None)
+            stages["read_decode_seconds"] += time.perf_counter() - before
+            if raw is None:
+                break
+            before = time.perf_counter()
+            records, control = normalize(raw, count, previous_id, previous_time)
+            if first is None:
+                first = control
+            previous_id, previous_time = control["last_trade_id"], control["last_timestamp_us"]
+            gaps += control["missing_trade_ids_within_archive"]
+            stages["normalize_validate_seconds"] += time.perf_counter() - before
+            before = time.perf_counter()
+            for offset in range(0, len(records), batch):
+                check()
+                part = records[offset:offset + batch]
+                if path == "direct":
+                    processor.process_batch(part)
+                else:
+                    while capacity - ring.depth < len(part):
+                        check()
+                        waits += 1
+                        time.sleep(0)
+                    if ring.push_batch(part) != len(part):
+                        raise AssertionError("partial ring acceptance")
+            count += len(records)
+            stages["submit_or_native_seconds"] += time.perf_counter() - before
+        before = time.perf_counter()
+        finished.set()
+        ring.close()
+        if thread:
+            thread.join(max(0., deadline - time.perf_counter()))
+            if thread.is_alive():
+                raise TimeoutError("consumer did not drain")
+        if not errors.empty():
+            raise errors.get_nowait()
+        stages["drain_seconds"] = time.perf_counter() - before
+        elapsed = time.perf_counter() - started
+        cpu_seconds = time.process_time() - cpu
+    finally:
+        stop.set()
+        ring.close()
+        if thread:
+            thread.join(.25)
+    snapshot = processor.snapshot
+    controls = dict(rows=count, first_trade_id=first["first_trade_id"] if first else None,
+                    first_timestamp_us=first["first_timestamp_us"] if first else None,
+                    last_trade_id=previous_id, last_timestamp_us=previous_time,
+                    missing_trade_ids_within_archive=gaps)
+    if any(value != receipt[key] for key, value in controls.items()):
+        raise AssertionError("decoded archive controls differ from receipt")
+    if snapshot["processed"] != count or snapshot["sequence_errors"]:
+        raise AssertionError("factor accounting mismatch")
+    metrics = ring.metrics if thread else None
+    if metrics and (metrics["pushed"] != count or metrics["popped"] != count or
+                    metrics["dropped"] or metrics["depth"]):
+        raise AssertionError("ring accounting mismatch")
+    after = source.stat()
+    if (stat.st_size, stat.st_mtime_ns) != (after.st_size, after.st_mtime_ns):
+        raise AssertionError("source changed during replay")
+    return dict(status="ok", source=str(source), symbol=receipt["symbol"], month=receipt["month"],
+                source_sha256=digest, receipt_sha256=hashlib.sha256(receipt_bytes).hexdigest(),
+                source_bytes=stat.st_size, controls=controls, path=path, decode_batch=decode_batch,
+                batch=batch, capacity=capacity, wall_seconds=elapsed, cpu_seconds=cpu_seconds,
+                records_per_second=count / elapsed, stages=stages, admission_waits=waits,
+                peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss *
+                (1 if sys.platform == "darwin" else 1024), ring_metrics=metrics,
+                factors={k: v for k, v in snapshot.items() if k not in UNAVAILABLE},
+                unavailable_factors=UNAVAILABLE, shutdown="joined" if thread else "no_worker",
+                cache_state="SHA256 pre-read; OS cache uncontrolled; not cold-storage evidence",
+                native_sha256=sha256(_factor_cache.__file__), python=sys.version,
+                numpy=np.__version__, pyarrow=pa.__version__, platform=platform.platform())
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, required=True)
+    parser.add_argument("--receipt", type=Path, required=True)
+    parser.add_argument("--path", choices=("direct", "in_place"), default="direct")
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    result = run(args.root, args.receipt, path=args.path)
+    args.output.write_text(json.dumps(result, indent=2) + "\n")
+    print(json.dumps(dict(status=result["status"], symbol=result["symbol"], path=result["path"],
+                          seconds=result["wall_seconds"], ticks_per_second=result["records_per_second"])))
+
+
+if __name__ == "__main__":
+    main()

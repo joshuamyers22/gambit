@@ -1,0 +1,145 @@
+{
+  "bootstrap_resamples": 10000,
+  "conditions_after": {
+    "load_average": [
+      2.8779296875,
+      2.9931640625,
+      2.9365234375
+    ],
+    "observed_at": "2026-09-23T02:42:22.896924+00:00",
+    "power": "Now drawing from 'AC Power'",
+    "power_settings": "AC Power:\n Sleep On Power Button 1\n lowpowermode         0\n standby              0\n powernap             1\n ttyskeepawake        1\n womp                 1\n displaysleep         10\n networkoversleep     0\n sleep                1\n autorestart          0\n tcpkeepalive         1\n disksleep            10",
+    "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  },
+  "diagnostic_only": true,
+  "full_volume": true,
+  "input_result_parity": true,
+  "limitations": [
+    "compulsory native-call clocks retained in both modes",
+    "parent RSS polling and outer watchdogs retained",
+    "single development session, correlated noise possible",
+    "prefix results do not establish full-volume overhead or production tails"
+  ],
+  "measured_ticks_per_trial": 946944000,
+  "metrics": {
+    "execution_seconds": {
+      "conclusion": "inconclusive_at_1_percent",
+      "full": {
+        "count": 30,
+        "jitter": 0.03978063799999987,
+        "maximum": 4.111734642,
+        "p50": 4.071954004,
+        "p95": 4.111598140000001,
+        "p99": 4.111734642,
+        "p99_9": null
+      },
+      "median_relative_overhead": 0.008212560526991597,
+      "pair_relative_overheads": [
+        0.0025109488452863538,
+        0.012880780669270564,
+        0.005125840394821779,
+        0.024375709574022686,
+        0.014668201855123186,
+        0.011262965638667577,
+        -0.012183334707107418,
+        3.3504362829894774e-05,
+        -0.002086556513565707,
+        0.015432214385683096,
+        0.004287642799839286,
+        -0.0013670083830576996,
+        0.010887636329895978,
+        0.01836863339830397,
+        0.012088339964716255,
+        0.0005240847676504234,
+        0.014991010425204676,
+        0.009696408857218008,
+        0.005285203291632179,
+        -0.007001670802453064,
+        0.00988259971561245,
+        0.016752373953816013,
+        -0.012680032902963267,
+        -0.00517877833516589,
+        0.019383931498373697,
+        -0.0003864956757668736,
+        0.03331477984654496,
+        0.006728712196765185,
+        -0.015245921069107826,
+        0.01291320502178106
+      ],
+      "paired_bootstrap_95_interval": [
+        0.0015175168064683886,
+        0.01248456031699341
+      ],
+      "timers_only": {
+        "count": 30,
+        "jitter": 0.06248320600000046,
+        "maximum": 4.100665514,
+        "p50": 4.038182308,
+        "p95": 4.096866481,
+        "p99": 4.100665514,
+        "p99_9": null
+      }
+    },
+    "harness_seconds": {
+      "conclusion": "within_1_percent",
+      "full": {
+        "count": 30,
+        "jitter": 0.4436007089999947,
+        "maximum": 56.56213225,
+        "p50": 56.118531541,
+        "p95": 56.522021042,
+        "p99": 56.56213225,
+        "p99_9": null
+      },
+      "median_relative_overhead": 0.0013614831366894897,
+      "pair_relative_overheads": [
+        -0.002608200957860407,
+        -0.0016031306016095481,
+        -0.0020312092771488377,
+        0.0038037222689379924,
+        -0.0015796119404604125,
+        -0.0003684208787398946,
+        0.006023657765537926,
+        -0.004593061761718253,
+        0.003850895584798897,
+        0.012152069812839672,
+        -0.0001145803453419525,
+        -0.0018363321359107232,
+        0.006960141634961614,
+        0.0059582136449909395,
+        0.014708487640814116,
+        0.0011116400619408662,
+        -0.00146400707501404,
+        0.002426094959216085,
+        -0.002837256277631983,
+        -0.004375828706720264,
+        0.003937600434262611,
+        0.013200818580135554,
+        -0.0030624454255372413,
+        -0.00040197973113353935,
+        0.007369531233375914,
+        0.007443596253865481,
+        0.01302115406736859,
+        0.0016113262114381133,
+        -0.00024543370931318087,
+        0.006276249296566894
+      ],
+      "paired_bootstrap_95_interval": [
+        -0.0009329934030737896,
+        0.0049479070396267755
+      ],
+      "timers_only": {
+        "count": 30,
+        "jitter": 0.4693048330000025,
+        "maximum": 56.307873375,
+        "p50": 55.838568542,
+        "p95": 56.232733291,
+        "p99": 56.307873375,
+        "p99_9": null
+      }
+    }
+  },
+  "pairs": 30,
+  "schema": "gambit-replay-diagnosis-v1",
+  "seed": 20260920
+}

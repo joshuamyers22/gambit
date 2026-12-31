@@ -1,0 +1,6 @@
+{
+  "sortedcontainers": "2.4.0",
+  "harness_sha256": "750e74af02fc5c880cf2c5a8fb70265cab8cba467242c518dbb655fa7a89a9be",
+  "wheel_smoke_sha256": "fc1337ce92da3d8b616560fc7ef5aa83a6c3ee00db8197fe60b9133d7615562b",
+  "verification": "source identities, final rubric, resource bounds, links and both patch reconstructions passed"
+}

@@ -1,0 +1,16 @@
+--- baseline/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp
++++ variant2/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp
+@@ -127,10 +127,12 @@
+         try {
+             for (std::uint64_t index = 0; index < count; ++index) {
+                 const auto& event = input[index];
++                // Evaluate both side comparisons without branching between valid sides.
+                 if (event.reserved || event.trade_size < 0 ||
+                     (event.trade_size == 0 && (event.aggressor || event.trade_price)) ||
+                     (event.trade_size > 0 && (event.trade_price <= 0 ||
+-                     (event.aggressor != -1 && event.aggressor != 1)))) {
++                     (static_cast<unsigned>(event.aggressor != -1) &
++                      static_cast<unsigned>(event.aggressor != 1))))) {
+                     throw std::invalid_argument("invalid queue trade event");
+                 }
+                 process<true>(event.book, &event);

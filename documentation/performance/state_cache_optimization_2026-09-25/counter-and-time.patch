@@ -1,0 +1,68 @@
+--- baseline/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp
++++ candidate/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp
+@@ -104,7 +104,7 @@
+         const auto* input = static_cast<const BookEvent*>(info.ptr);
+         py::gil_scoped_release release;
+         try {
+-            for (std::uint64_t index = 0; index < count; ++index) process<false>(input[index], nullptr);
++            for (std::uint64_t index = 0; index < count; ++index) process<false>(input[index], nullptr, processed_, last_receive_time_);
+         } catch (...) {
+             // Earlier events may have been applied. Never publish them as a valid run.
+             failed_ = true;
+@@ -123,6 +123,9 @@
+         if (failed_) throw std::runtime_error("backtest is failed; create a new instance");
+         const auto count = static_cast<std::uint64_t>(info.size);
+         const auto* input = static_cast<const QueueEvent*>(info.ptr);
++        // These counters are private to traversal while the batch owns the mutex.
++        auto processed = processed_;
++        auto last_receive_time = last_receive_time_;
+         py::gil_scoped_release release;
+         try {
+             for (std::uint64_t index = 0; index < count; ++index) {
+@@ -133,12 +136,17 @@
+                      (event.aggressor != -1 && event.aggressor != 1)))) {
+                     throw std::invalid_argument("invalid queue trade event");
+                 }
+-                process<true>(event.book, &event);
++                process<true>(event.book, &event, processed, last_receive_time);
+             }
+         } catch (...) {
++            // Preserve the successfully applied prefix even when a later event fails.
++            processed_ = processed;
++            last_receive_time_ = last_receive_time;
+             failed_ = true;
+             throw;
+         }
++        processed_ = processed;
++        last_receive_time_ = last_receive_time;
+         return count;
+     }
+ 
+@@ -191,12 +199,13 @@
+     }
+ 
+     template <bool Fifo>
+-    void process(const BookEvent& event, const QueueEvent* queue_event) {
+-        if (event.sequence != processed_ || processed_ == std::numeric_limits<std::uint64_t>::max() ||
++    void process(const BookEvent& event, const QueueEvent* queue_event,
++                 std::uint64_t& processed, std::int64_t& last_receive_time) {
++        if (event.sequence != processed || processed == std::numeric_limits<std::uint64_t>::max() ||
+             event.instrument_id >= instruments_.size() || event.flags ||
+             event.event_time_ns < 0 || event.receive_time_ns < event.event_time_ns ||
+             event.receive_time_ns - event.event_time_ns > maximum_feed_age_ns_ ||
+-            (processed_ && event.receive_time_ns < last_receive_time_) ||
++            (processed && event.receive_time_ns < last_receive_time) ||
+             event.bid <= 0 || event.ask < event.bid || event.bid_size < 0 || event.ask_size < 0) {
+             throw std::invalid_argument("invalid, gapped, reordered, or unsupported book event");
+         }
+@@ -213,8 +222,8 @@
+             }
+         }
+         if (--state.countdown == 0) rebalance<Fifo>(event, state);
+-        last_receive_time_ = event.receive_time_ns;
+-        ++processed_;
++        last_receive_time = event.receive_time_ns;
++        ++processed;
+     }
+ 
+     // Keep the infrequent order lifecycle out of the validated per-event traversal.

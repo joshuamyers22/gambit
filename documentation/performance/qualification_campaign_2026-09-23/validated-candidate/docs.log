@@ -1,0 +1,103 @@
+Running Sphinx v8.1.3
+loading translations [en]... done
+making output directory... done
+Converting `source_suffix = '.rst'` to `source_suffix = {'.rst': 'restructuredtext'}`.
+[autosummary] generating autosummary for: accounting_assumptions.rst, api_reference.rst, architecture.rst, contract_universes.rst, core_concepts.rst, data_lifecycle.rst, examples.rst, factor_research.rst, getting_started.rst, index.rst, installation.rst, market_data_guide.rst, native_io.rst, pitfalls.rst, platform_support.rst, risk_examples.rst, risk_guide.rst, strategy_guide.rst, testing.rst, user_guide.rst
+building [mo]: targets for 0 po files that are out of date
+writing output... 
+building [html]: targets for 20 source files that are out of date
+updating environment: [new config] 20 added, 0 changed, 0 removed
+reading sources... [  5%] accounting_assumptions
+reading sources... [ 10%] api_reference
+reading sources... [ 15%] architecture
+reading sources... [ 20%] contract_universes
+reading sources... [ 25%] core_concepts
+reading sources... [ 30%] data_lifecycle
+reading sources... [ 35%] examples
+reading sources... [ 40%] factor_research
+reading sources... [ 45%] getting_started
+reading sources... [ 50%] index
+reading sources... [ 55%] installation
+reading sources... [ 60%] market_data_guide
+reading sources... [ 65%] native_io
+reading sources... [ 70%] pitfalls
+reading sources... [ 75%] platform_support
+reading sources... [ 80%] risk_examples
+reading sources... [ 85%] risk_guide
+reading sources... [ 90%] strategy_guide
+reading sources... [ 95%] testing
+reading sources... [100%] user_guide
+
+looking for now-outdated files... none found
+pickling environment... done
+checking consistency... done
+preparing documents... done
+copying assets... 
+copying downloadable files... [100%] ../../../examples/point_in_time_strategy.py
+
+copying static files... 
+Writing evaluated template result to /Users/jkm0607/Projects/gambit-lat09-acceptance-validation/documentation/generated/_static/basic.css
+Writing evaluated template result to /Users/jkm0607/Projects/gambit-lat09-acceptance-validation/documentation/generated/_static/language_data.js
+Writing evaluated template result to /Users/jkm0607/Projects/gambit-lat09-acceptance-validation/documentation/generated/_static/documentation_options.js
+copying static files: done
+copying extra files... 
+copying extra files: done
+copying assets: done
+writing output... [  5%] accounting_assumptions
+writing output... [ 10%] api_reference
+writing output... [ 15%] architecture
+writing output... [ 20%] contract_universes
+writing output... [ 25%] core_concepts
+writing output... [ 30%] data_lifecycle
+writing output... [ 35%] examples
+writing output... [ 40%] factor_research
+writing output... [ 45%] getting_started
+writing output... [ 50%] index
+writing output... [ 55%] installation
+writing output... [ 60%] market_data_guide
+writing output... [ 65%] native_io
+writing output... [ 70%] pitfalls
+writing output... [ 75%] platform_support
+writing output... [ 80%] risk_examples
+writing output... [ 85%] risk_guide
+writing output... [ 90%] strategy_guide
+writing output... [ 95%] testing
+writing output... [100%] user_guide
+
+generating indices... genindex py-modindex done
+highlighting module code... [  3%] gambit.account
+highlighting module code... [  7%] gambit.backtest_result
+highlighting module code... [ 10%] gambit.configuration
+highlighting module code... [ 14%] gambit.control_plane
+highlighting module code... [ 17%] gambit.cost_diagnostics
+highlighting module code... [ 21%] gambit.cost_sensitivity
+highlighting module code... [ 24%] gambit.covariance_risk
+highlighting module code... [ 28%] gambit.currency
+highlighting module code... [ 31%] gambit.evaluator
+highlighting module code... [ 34%] gambit.execution_costs
+highlighting module code... [ 38%] gambit.factor_cache
+highlighting module code... [ 41%] gambit.factor_dag
+highlighting module code... [ 45%] gambit.factor_identity
+highlighting module code... [ 48%] gambit.factor_operations
+highlighting module code... [ 52%] gambit.holiday_calendars
+highlighting module code... [ 55%] gambit.instruments
+highlighting module code... [ 59%] gambit.market_data
+highlighting module code... [ 62%] gambit.optimize
+highlighting module code... [ 66%] gambit.position_sizing
+highlighting module code... [ 69%] gambit.pq_types
+highlighting module code... [ 72%] gambit.risk
+highlighting module code... [ 76%] gambit.risk_measures
+highlighting module code... [ 79%] gambit.risk_reporting
+highlighting module code... [ 83%] gambit.stages
+highlighting module code... [ 86%] gambit.strategy_builder
+highlighting module code... [ 90%] gambit.strategy_components
+highlighting module code... [ 93%] gambit.target_positions
+highlighting module code... [ 97%] gambit.universe
+highlighting module code... [100%] gambit.var_risk
+
+writing additional pages... search done
+dumping search index in English (code: en)... done
+dumping object inventory... done
+build succeeded.
+
+The HTML pages are in documentation/generated.

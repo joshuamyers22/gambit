@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "wheel": "gambit_markets-1.1.0-cp310-cp310-macosx_11_0_arm64.whl",
+  "sha256": "26ae803b63693d154c4e27087fd3e0710469b5116f4c1e2fd675e456e529ec24",
+  "stdout": "wheel import, admission and cross-symbol rollback passed\n",
+  "scope": "extracted wheel in isolated Python; locked environment dependencies; no clean dependency installation"
+}

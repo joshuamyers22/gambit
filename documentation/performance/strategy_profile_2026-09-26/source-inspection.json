@@ -1,0 +1,173 @@
+{
+  "by_target": {
+    "builtins.dict": 5,
+    "builtins.float": 2,
+    "gambit.execution_costs.FixedPercentageSlippage": 1,
+    "gambit.execution_costs.PerUnitCharge": 2,
+    "gambit.strategy_components.BracketOrderEntryRule": 1,
+    "gambit.strategy_components.ClosePositionExitRule": 2,
+    "gambit.strategy_components.SimpleMarketSimulator": 1,
+    "gambit.strategy_inputs.PriceFuncArrays": 1,
+    "gambit.strategy_inputs.PriceFuncDict": 5,
+    "gambit.strategy_inputs.VectorIndicator": 1,
+    "gambit.strategy_inputs.VectorSignal": 3,
+    "numpy.ndarray": 6
+  },
+  "calls": [
+    {
+      "object_id": 5316530720,
+      "source_sha256": "a5357c3ec4007d139d9a12be89a137eec2edf6707749d75293ed5292f063c838",
+      "target": "gambit.strategy_inputs.PriceFuncDict"
+    },
+    {
+      "error": "TypeError",
+      "object_id": 4318472952,
+      "target": "builtins.dict"
+    },
+    {
+      "object_id": 5316525936,
+      "source_sha256": "4c14c55d5ac7ef97d49a446b1a3015d1cbc104809a2b622003239662e99081de",
+      "target": "gambit.strategy_inputs.VectorIndicator"
+    },
+    {
+      "error": "OSError",
+      "object_id": 4332487120,
+      "target": "numpy.ndarray"
+    },
+    {
+      "object_id": 5316526880,
+      "source_sha256": "c1368b7e354c22cc9fc4585c77a0d0b85742f56730c1bfbaa14bf3e0a4d08d07",
+      "target": "gambit.strategy_inputs.VectorSignal"
+    },
+    {
+      "error": "OSError",
+      "object_id": 4332487120,
+      "target": "numpy.ndarray"
+    },
+    {
+      "object_id": 5316526880,
+      "source_sha256": "c1368b7e354c22cc9fc4585c77a0d0b85742f56730c1bfbaa14bf3e0a4d08d07",
+      "target": "gambit.strategy_inputs.VectorSignal"
+    },
+    {
+      "error": "OSError",
+      "object_id": 4332487120,
+      "target": "numpy.ndarray"
+    },
+    {
+      "object_id": 5316526880,
+      "source_sha256": "c1368b7e354c22cc9fc4585c77a0d0b85742f56730c1bfbaa14bf3e0a4d08d07",
+      "target": "gambit.strategy_inputs.VectorSignal"
+    },
+    {
+      "error": "OSError",
+      "object_id": 4332487120,
+      "target": "numpy.ndarray"
+    },
+    {
+      "object_id": 5316545472,
+      "source_sha256": "378e673b4ded4540240a31227d1bd29536652dfca725b7febfa5788130dede44",
+      "target": "gambit.strategy_components.BracketOrderEntryRule"
+    },
+    {
+      "object_id": 5316530720,
+      "source_sha256": "a5357c3ec4007d139d9a12be89a137eec2edf6707749d75293ed5292f063c838",
+      "target": "gambit.strategy_inputs.PriceFuncDict"
+    },
+    {
+      "error": "TypeError",
+      "object_id": 4318472952,
+      "target": "builtins.dict"
+    },
+    {
+      "object_id": 5316527824,
+      "source_sha256": "552bdc3c75f79fbeb96e860c88ca927cd82f559d3aaa6cfd13f9baac08b4a9b3",
+      "target": "gambit.strategy_inputs.PriceFuncArrays"
+    },
+    {
+      "error": "OSError",
+      "object_id": 4332487120,
+      "target": "numpy.ndarray"
+    },
+    {
+      "error": "OSError",
+      "object_id": 4332487120,
+      "target": "numpy.ndarray"
+    },
+    {
+      "object_id": 5316547520,
+      "source_sha256": "d07df971858cf135f130068f8971a5438a59cbf53cc9ed351dc85c15008e4e6a",
+      "target": "gambit.strategy_components.ClosePositionExitRule"
+    },
+    {
+      "object_id": 5316530720,
+      "source_sha256": "a5357c3ec4007d139d9a12be89a137eec2edf6707749d75293ed5292f063c838",
+      "target": "gambit.strategy_inputs.PriceFuncDict"
+    },
+    {
+      "error": "TypeError",
+      "object_id": 4318472952,
+      "target": "builtins.dict"
+    },
+    {
+      "error": "TypeError",
+      "object_id": 4318459152,
+      "target": "builtins.float"
+    },
+    {
+      "object_id": 5316547520,
+      "source_sha256": "d07df971858cf135f130068f8971a5438a59cbf53cc9ed351dc85c15008e4e6a",
+      "target": "gambit.strategy_components.ClosePositionExitRule"
+    },
+    {
+      "object_id": 5316530720,
+      "source_sha256": "a5357c3ec4007d139d9a12be89a137eec2edf6707749d75293ed5292f063c838",
+      "target": "gambit.strategy_inputs.PriceFuncDict"
+    },
+    {
+      "error": "TypeError",
+      "object_id": 4318472952,
+      "target": "builtins.dict"
+    },
+    {
+      "error": "TypeError",
+      "object_id": 4318459152,
+      "target": "builtins.float"
+    },
+    {
+      "object_id": 5316532768,
+      "source_sha256": "b0c74b8b578b38bf16f9f67202e7ff49cbf28f7cab32ec98298e9a7a314f9c51",
+      "target": "gambit.strategy_components.SimpleMarketSimulator"
+    },
+    {
+      "object_id": 5316530720,
+      "source_sha256": "a5357c3ec4007d139d9a12be89a137eec2edf6707749d75293ed5292f063c838",
+      "target": "gambit.strategy_inputs.PriceFuncDict"
+    },
+    {
+      "error": "TypeError",
+      "object_id": 4318472952,
+      "target": "builtins.dict"
+    },
+    {
+      "object_id": 5049420448,
+      "source_sha256": "caf40e0ebf09735d6c682bf91c8d7c8aa401b0b866d453d8771388c3953ddc17",
+      "target": "gambit.execution_costs.FixedPercentageSlippage"
+    },
+    {
+      "object_id": 5049425648,
+      "source_sha256": "5773f08d4e09c3561af0f0063d91c5895280ca620b5f4bdb4f425e0089431f5f",
+      "target": "gambit.execution_costs.PerUnitCharge"
+    },
+    {
+      "object_id": 5049425648,
+      "source_sha256": "5773f08d4e09c3561af0f0063d91c5895280ca620b5f4bdb4f425e0089431f5f",
+      "target": "gambit.execution_costs.PerUnitCharge"
+    }
+  ],
+  "diagnostic_only": true,
+  "manifest_unchanged": true,
+  "recommendation": "Consider source-only deduplication within a single provenance capture; continue describing current parameters and registrations.",
+  "total_calls": 30,
+  "unique_target_objects": 12
+}

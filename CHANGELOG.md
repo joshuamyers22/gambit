@@ -136,6 +136,16 @@ have not yet been released are collected below.
 
 ### Changed
 
+- Group sorted accounting fills in one pass by timestamp, preserving stable
+  FIFO order and mixed-unit timestamp normalization while avoiding a full-batch
+  scan for every timestamp. Public admission validation and rollback remain intact.
+- Journal affected accounting changes during admission instead of copying
+  retained histories. Rollback restores appended histories, registrations,
+  overwritten entries, valuation caches, FIFO lots and expiry state, including
+  recoverable partial sorted-index allocation failures and mixed datetime units.
+  Valuation reads through the account participate in rollback; nested admission
+  on the same account now raises `RuntimeError`.
+
 - Expiring contracts now reject executions after their inclusive expiry
   timestamp and freeze P&L at the last account-grid mark at or before expiry,
   without reading post-expiry prices. The core account still does not exercise,

@@ -1,0 +1,637 @@
+{
+  "date": "2026-12-30",
+  "python": "3.10.20 (main, Aug  7 2026, 02:15:13) [Clang 22.1.3 ]",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "machine": "arm64",
+  "numpy": "2.2.6",
+  "polars": "1.44.1",
+  "sources": {
+    "src/gambit/account.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+    "src/gambit/contract_pnl.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+    "src/gambit/execution_snapshots.py": "0dabe4d047ced889f8105d98c6708b8b5e104e51c58268ccfaa7ac5172a4bb5a",
+    "src/gambit/pq_types.py": "bc0eb698ce02a61a3b237933780cefa9437bb27cd6825d227c97e43fcfe625e1",
+    "src/gambit/strategy.py": "be080a8a219849c61385b98ffa2e3c7fbca8b99f5e876655589de329a2da6c89",
+    "src/gambit/compute_pnl.pyx": "e3f8f2f90e89dd3313cda6e10bb1d932399d52562df6b464bc06410696ec8e10",
+    "src/gambit/account_rollback.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75",
+    "src/gambit/compute_pnl.cpython-310-darwin.so": "b0c4b209f4a16b77bff643d1dfd128e9e38bf6316e95fbbe1875d5ed0a2d9c47"
+  },
+  "variants": {
+    "before": {
+      "account": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+      "contract_pnl": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f"
+    },
+    "after": {
+      "account": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+      "contract_pnl": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563"
+    }
+  },
+  "worker_timeout_seconds": 60,
+  "campaign_timeout_seconds": 300,
+  "rss_ceiling_bytes": 536870912,
+  "repeats_per_worker": 3,
+  "allocation_scope": "worker including setup, all repeats, and untimed evidence exports",
+  "jobs": [
+    {
+      "job": "stream-125-0-before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 0,
+      "variant": "before"
+    },
+    {
+      "job": "stream-125-0-after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 0,
+      "variant": "after"
+    },
+    {
+      "job": "stream-125-1-after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 1,
+      "variant": "after"
+    },
+    {
+      "job": "stream-125-1-before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 1,
+      "variant": "before"
+    },
+    {
+      "job": "stream-125-2-before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 2,
+      "variant": "before"
+    },
+    {
+      "job": "stream-125-2-after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 2,
+      "variant": "after"
+    },
+    {
+      "job": "stream-125-3-after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 3,
+      "variant": "after"
+    },
+    {
+      "job": "stream-125-3-before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 3,
+      "variant": "before"
+    },
+    {
+      "job": "stream-125-4-before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 4,
+      "variant": "before"
+    },
+    {
+      "job": "stream-125-4-after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 4,
+      "variant": "after"
+    },
+    {
+      "job": "stream-250-0-before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 0,
+      "variant": "before"
+    },
+    {
+      "job": "stream-250-0-after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 0,
+      "variant": "after"
+    },
+    {
+      "job": "stream-250-1-after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 1,
+      "variant": "after"
+    },
+    {
+      "job": "stream-250-1-before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 1,
+      "variant": "before"
+    },
+    {
+      "job": "stream-250-2-before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 2,
+      "variant": "before"
+    },
+    {
+      "job": "stream-250-2-after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 2,
+      "variant": "after"
+    },
+    {
+      "job": "stream-250-3-after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 3,
+      "variant": "after"
+    },
+    {
+      "job": "stream-250-3-before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 3,
+      "variant": "before"
+    },
+    {
+      "job": "stream-250-4-before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 4,
+      "variant": "before"
+    },
+    {
+      "job": "stream-250-4-after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 4,
+      "variant": "after"
+    },
+    {
+      "job": "stream-500-0-before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 0,
+      "variant": "before"
+    },
+    {
+      "job": "stream-500-0-after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 0,
+      "variant": "after"
+    },
+    {
+      "job": "stream-500-1-after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 1,
+      "variant": "after"
+    },
+    {
+      "job": "stream-500-1-before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 1,
+      "variant": "before"
+    },
+    {
+      "job": "stream-500-2-before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 2,
+      "variant": "before"
+    },
+    {
+      "job": "stream-500-2-after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 2,
+      "variant": "after"
+    },
+    {
+      "job": "stream-500-3-after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 3,
+      "variant": "after"
+    },
+    {
+      "job": "stream-500-3-before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 3,
+      "variant": "before"
+    },
+    {
+      "job": "stream-500-4-before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 4,
+      "variant": "before"
+    },
+    {
+      "job": "stream-500-4-after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 4,
+      "variant": "after"
+    },
+    {
+      "job": "stream-500-5-after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 5,
+      "variant": "after"
+    },
+    {
+      "job": "stream-500-5-before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 5,
+      "variant": "before"
+    },
+    {
+      "job": "stream-500-6-before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 6,
+      "variant": "before"
+    },
+    {
+      "job": "stream-500-6-after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 6,
+      "variant": "after"
+    },
+    {
+      "job": "stream-500-7-after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 7,
+      "variant": "after"
+    },
+    {
+      "job": "stream-500-7-before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 7,
+      "variant": "before"
+    },
+    {
+      "job": "stream-500-8-before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 8,
+      "variant": "before"
+    },
+    {
+      "job": "stream-500-8-after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 8,
+      "variant": "after"
+    },
+    {
+      "job": "stream-500-9-after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 9,
+      "variant": "after"
+    },
+    {
+      "job": "stream-500-9-before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 9,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-128-0-before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 0,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-128-0-after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 0,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-128-1-after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 1,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-128-1-before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 1,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-128-2-before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 2,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-128-2-after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 2,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-128-3-after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 3,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-128-3-before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 3,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-128-4-before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 4,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-128-4-after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 4,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-1024-0-before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 0,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-1024-0-after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 0,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-1024-1-after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 1,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-1024-1-before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 1,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-1024-2-before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 2,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-1024-2-after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 2,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-1024-3-after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 3,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-1024-3-before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 3,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-1024-4-before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 4,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-1024-4-after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 4,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-existing-1024-0-before",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 0,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-existing-1024-0-after",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 0,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-existing-1024-1-after",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 1,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-existing-1024-1-before",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 1,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-existing-1024-2-before",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 2,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-existing-1024-2-after",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 2,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-existing-1024-3-after",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 3,
+      "variant": "after"
+    },
+    {
+      "job": "bulk-existing-1024-3-before",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 3,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-existing-1024-4-before",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 4,
+      "variant": "before"
+    },
+    {
+      "job": "bulk-existing-1024-4-after",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 4,
+      "variant": "after"
+    },
+    {
+      "job": "growth-1000-0-after",
+      "mode": "growth",
+      "n": 1000,
+      "pair": 0,
+      "variant": "after"
+    },
+    {
+      "job": "growth-1000-1-after",
+      "mode": "growth",
+      "n": 1000,
+      "pair": 1,
+      "variant": "after"
+    },
+    {
+      "job": "growth-1000-2-after",
+      "mode": "growth",
+      "n": 1000,
+      "pair": 2,
+      "variant": "after"
+    },
+    {
+      "job": "growth-2000-0-after",
+      "mode": "growth",
+      "n": 2000,
+      "pair": 0,
+      "variant": "after"
+    },
+    {
+      "job": "growth-2000-1-after",
+      "mode": "growth",
+      "n": 2000,
+      "pair": 1,
+      "variant": "after"
+    },
+    {
+      "job": "growth-2000-2-after",
+      "mode": "growth",
+      "n": 2000,
+      "pair": 2,
+      "variant": "after"
+    },
+    {
+      "job": "growth-4000-0-after",
+      "mode": "growth",
+      "n": 4000,
+      "pair": 0,
+      "variant": "after"
+    },
+    {
+      "job": "growth-4000-1-after",
+      "mode": "growth",
+      "n": 4000,
+      "pair": 1,
+      "variant": "after"
+    },
+    {
+      "job": "growth-4000-2-after",
+      "mode": "growth",
+      "n": 4000,
+      "pair": 2,
+      "variant": "after"
+    },
+    {
+      "job": "growth-8000-0-after",
+      "mode": "growth",
+      "n": 8000,
+      "pair": 0,
+      "variant": "after"
+    },
+    {
+      "job": "growth-8000-1-after",
+      "mode": "growth",
+      "n": 8000,
+      "pair": 1,
+      "variant": "after"
+    },
+    {
+      "job": "growth-8000-2-after",
+      "mode": "growth",
+      "n": 8000,
+      "pair": 2,
+      "variant": "after"
+    },
+    {
+      "job": "profile-before",
+      "mode": "profile",
+      "n": 500,
+      "pair": 0,
+      "variant": "before"
+    },
+    {
+      "job": "profile-after",
+      "mode": "profile",
+      "n": 500,
+      "pair": 0,
+      "variant": "after"
+    },
+    {
+      "job": "example-before",
+      "mode": "example",
+      "n": 0,
+      "pair": 0,
+      "variant": "before"
+    },
+    {
+      "job": "example-after",
+      "mode": "example",
+      "n": 0,
+      "pair": 0,
+      "variant": "after"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+.................FFFF                                                    [100%]
+=================================== FAILURES ===================================
+_____________ test_admission_never_copies_retained_sorted_ledgers ______________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1078c3040>
+
+    def test_admission_never_copies_retained_sorted_ledgers(monkeypatch):
+        account, _timestamps, _first, _second, _new, trades = scenario()
+    
+        def forbidden_copy(_self):
+            raise AssertionError("retained ledger copied during admission")
+        monkeypatch.setattr(SortedDict, "copy", forbidden_copy)
+>       account.add_trades(trades)
+
+tests/test_account_rollback_journal.py:245: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/gambit/account.py:237: in add_trades
+    state = self._snapshot_trade_state(list(trades_by_contract))
+src/gambit/account.py:184: in _snapshot_trade_state
+    contract_states={
+src/gambit/account.py:185: in <dictcomp>
+    symbol: self.symbol_pnls[symbol]._snapshot_state()
+src/gambit/contract_pnl.py:125: in _snapshot_state
+    trade_pnl=self._trade_pnl.copy(),
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+_self = SortedDict({np.datetime64('2026-01-05T09:30:00.000000000'): (3, 0.0, -0.1, 0.25, 3, 100.0)})
+
+    def forbidden_copy(_self):
+>       raise AssertionError("retained ledger copied during admission")
+E       AssertionError: retained ledger copied during admission
+
+tests/test_account_rollback_journal.py:243: AssertionError
+_________ test_single_fill_does_not_iterate_retained_cache_prefix[32] __________
+
+count = 32
+
+    @pytest.mark.parametrize("count", [32, 256])
+    def test_single_fill_does_not_iterate_retained_cache_prefix(count):
+        class CountingDict(SortedDict):
+            reads = 0
+    
+            def __iter__(self):
+                for key in super().__iter__():
+                    type(self).reads += 1
+                    yield key
+    
+        timestamps = np.datetime64("2026-01-05T09:30", "ns") + np.arange(count + 1) * np.timedelta64(1, "s")
+        group = ContractGroup.get("undo-linear")
+        contract = Contract.create("UNDO-LINEAR", group)
+        account = Account([group], timestamps, lambda *_: 100.0, SimpleNamespace())
+        account.add_trades([fill(contract, timestamp) for timestamp in timestamps[:-1]])
+        account.equity(timestamps[-2])
+        ledger = account.symbol_pnls[contract.symbol]
+        ledger._trade_pnl = CountingDict(ledger._trade_pnl)
+        ledger._net_pnl = CountingDict(ledger._net_pnl)
+        account._pnl = CountingDict(account._pnl)
+        CountingDict.reads = 0
+        account.add_trades([fill(contract, timestamps[-1])])
+>       assert CountingDict.reads <= 8
+E       AssertionError: assert 98 <= 8
+E        +  where 98 = <class 'test_account_rollback_journal.test_single_fill_does_not_iterate_retained_cache_prefix.<locals>.CountingDict'>.reads
+
+tests/test_account_rollback_journal.py:271: AssertionError
+_________ test_single_fill_does_not_iterate_retained_cache_prefix[256] _________
+
+count = 256
+
+    @pytest.mark.parametrize("count", [32, 256])
+    def test_single_fill_does_not_iterate_retained_cache_prefix(count):
+        class CountingDict(SortedDict):
+            reads = 0
+    
+            def __iter__(self):
+                for key in super().__iter__():
+                    type(self).reads += 1
+                    yield key
+    
+        timestamps = np.datetime64("2026-01-05T09:30", "ns") + np.arange(count + 1) * np.timedelta64(1, "s")
+        group = ContractGroup.get("undo-linear")
+        contract = Contract.create("UNDO-LINEAR", group)
+        account = Account([group], timestamps, lambda *_: 100.0, SimpleNamespace())
+        account.add_trades([fill(contract, timestamp) for timestamp in timestamps[:-1]])
+        account.equity(timestamps[-2])
+        ledger = account.symbol_pnls[contract.symbol]
+        ledger._trade_pnl = CountingDict(ledger._trade_pnl)
+        ledger._net_pnl = CountingDict(ledger._net_pnl)
+        account._pnl = CountingDict(account._pnl)
+        CountingDict.reads = 0
+        account.add_trades([fill(contract, timestamps[-1])])
+>       assert CountingDict.reads <= 8
+E       AssertionError: assert 770 <= 8
+E        +  where 770 = <class 'test_account_rollback_journal.test_single_fill_does_not_iterate_retained_cache_prefix.<locals>.CountingDict'>.reads
+
+tests/test_account_rollback_journal.py:271: AssertionError
+__________ test_nested_admission_is_rejected_and_outer_batch_restored __________
+
+    def test_nested_admission_is_rejected_and_outer_batch_restored():
+        account, timestamps, first, _second, _new, trades = scenario()
+        before = account_state(account)
+        attempted = False
+    
+        def price(*_args):
+            nonlocal attempted
+            if not attempted:
+                attempted = True
+                account.add_trades([fill(first, timestamps[1])])
+            return 110.0
+    
+        account.symbol_pnls[first.symbol]._price_function = price
+>       with pytest.raises(RuntimeError, match="admission.*active"):
+E       Failed: DID NOT RAISE RuntimeError
+
+tests/test_account_rollback_journal.py:288: Failed
+=========================== short test summary info ============================
+FAILED tests/test_account_rollback_journal.py::test_admission_never_copies_retained_sorted_ledgers
+FAILED tests/test_account_rollback_journal.py::test_single_fill_does_not_iterate_retained_cache_prefix[32]
+FAILED tests/test_account_rollback_journal.py::test_single_fill_does_not_iterate_retained_cache_prefix[256]
+FAILED tests/test_account_rollback_journal.py::test_nested_admission_is_rejected_and_outer_batch_restored
+4 failed, 17 passed in 0.10s

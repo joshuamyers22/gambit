@@ -1,0 +1,596 @@
+{
+  "complete_screen_trials": 300,
+  "failed_trials": 1,
+  "independent_parity": {
+    "elapsed_seconds": 337.5086951670237,
+    "limits": {
+      "cpu_seconds": 86400.0,
+      "progress_seconds": 120.0,
+      "rss_bytes": 4294967296,
+      "wall_seconds": 86400.0
+    },
+    "performance_qualification": false,
+    "planned": [
+      {
+        "aggregate_records_per_second": 10,
+        "chunk_size": 65521,
+        "configuration": {
+          "audit_capacity": 1000000,
+          "cash": 10000000000000,
+          "execution_model": "fifo",
+          "fee_ppm": 100,
+          "instruments": 8,
+          "latency_ns": 1000000,
+          "maximum_feed_age_ns": 1000000000,
+          "rebalance_events": 10000,
+          "target_lots": 100
+        },
+        "record_bytes": 88,
+        "scenario": "fifo-3y-sparse-v1",
+        "seed": 20260904,
+        "ticks": 946944000
+      },
+      {
+        "aggregate_records_per_second": 10,
+        "chunk_size": 65536,
+        "configuration": {
+          "audit_capacity": 1000000,
+          "cash": 10000000000000,
+          "execution_model": "fifo",
+          "fee_ppm": 100,
+          "instruments": 8,
+          "latency_ns": 1000000,
+          "maximum_feed_age_ns": 1000000000,
+          "rebalance_events": 10000,
+          "target_lots": 100
+        },
+        "record_bytes": 88,
+        "scenario": "fifo-3y-sparse-v1",
+        "seed": 20260904,
+        "ticks": 946944000
+      },
+      {
+        "aggregate_records_per_second": 10,
+        "chunk_size": 1048576,
+        "configuration": {
+          "audit_capacity": 1000000,
+          "cash": 10000000000000,
+          "execution_model": "fifo",
+          "fee_ppm": 100,
+          "instruments": 8,
+          "latency_ns": 1000000,
+          "maximum_feed_age_ns": 1000000000,
+          "rebalance_events": 10000,
+          "target_lots": 100
+        },
+        "record_bytes": 88,
+        "scenario": "fifo-3y-sparse-v1",
+        "seed": 20260904,
+        "ticks": 946944000
+      },
+      {
+        "aggregate_records_per_second": 10,
+        "chunk_size": 65521,
+        "configuration": {
+          "audit_capacity": 1000000,
+          "cash": 10000000000000,
+          "execution_model": "fifo",
+          "fee_ppm": 100,
+          "instruments": 8,
+          "latency_ns": 1000000,
+          "maximum_feed_age_ns": 1000000000,
+          "rebalance_events": 10000,
+          "target_lots": 100
+        },
+        "record_bytes": 88,
+        "scenario": "fifo-2y-sparse-v1",
+        "seed": 20260904,
+        "ticks": 631584000
+      },
+      {
+        "aggregate_records_per_second": 10,
+        "chunk_size": 65521,
+        "configuration": {
+          "audit_capacity": 1000000,
+          "cash": 10000000000000,
+          "execution_model": "fifo",
+          "fee_ppm": 100,
+          "instruments": 8,
+          "latency_ns": 1000000,
+          "maximum_feed_age_ns": 1000000000,
+          "rebalance_events": 16,
+          "target_lots": 100
+        },
+        "record_bytes": 88,
+        "scenario": "fifo-1m-dense-v1",
+        "seed": 20260904,
+        "ticks": 1000000
+      },
+      {
+        "aggregate_records_per_second": 10,
+        "chunk_size": 65521,
+        "configuration": {
+          "audit_capacity": 1000000,
+          "cash": 10000000000000,
+          "execution_model": "fifo",
+          "fee_ppm": 100,
+          "instruments": 8,
+          "latency_ns": 1000000,
+          "maximum_feed_age_ns": 1000000000,
+          "rebalance_events": 16,
+          "target_lots": 100
+        },
+        "record_bytes": 88,
+        "scenario": "fifo-2m-dense-v1",
+        "seed": 20260904,
+        "ticks": 2000000
+      }
+    ],
+    "primary_chunk_controls_equal": true,
+    "schema": "gambit-independent-fifo-parity-v1",
+    "status": "exact_trace_match",
+    "total_cpu_seconds": 354.57868500000006,
+    "trials": [
+      {
+        "directory": "01-fifo-3y-sparse-v1-65521",
+        "status": "exact_trace_match"
+      },
+      {
+        "directory": "02-fifo-3y-sparse-v1-65536",
+        "status": "exact_trace_match"
+      },
+      {
+        "directory": "03-fifo-3y-sparse-v1-1048576",
+        "status": "exact_trace_match"
+      },
+      {
+        "directory": "04-fifo-2y-sparse-v1-65521",
+        "status": "exact_trace_match"
+      },
+      {
+        "directory": "05-fifo-1m-dense-v1-65521",
+        "status": "exact_trace_match"
+      },
+      {
+        "directory": "06-fifo-2m-dense-v1-65521",
+        "status": "exact_trace_match"
+      }
+    ]
+  },
+  "limitations": "Development screening without a newly attested quiet interval; no qualification. Variant1 primary maximum RSS +14.62%; large-chunk baseline RSS failure unresolved.",
+  "partial_screen_successes": 3,
+  "pilot_trials": 6,
+  "qualification": false,
+  "results": {
+    "chunk-65536-prefix": {
+      "comparison": {
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260920,
+        "comparisons": {
+          "execution_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.01795858100000003,
+              "maximum": 0.446108839,
+              "p50": 0.42815025799999995,
+              "p95": 0.44012418699999994,
+              "p99": 0.446108839,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.010538316999999991,
+              "maximum": 0.221508111,
+              "p50": 0.21096979400000002,
+              "p95": 0.21984824,
+              "p99": 0.221508111,
+              "p99_9": null
+            },
+            "p95_ratio": 0.4995141064583211
+          },
+          "harness_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.2404115830000002,
+              "maximum": 6.106813291,
+              "p50": 5.866401708,
+              "p95": 6.094371542,
+              "p99": 6.106813291,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.29923012500000024,
+              "maximum": 5.877953542,
+              "p50": 5.578723417,
+              "p95": 5.857711667,
+              "p99": 5.877953542,
+              "p99_9": null
+            },
+            "p95_ratio": 0.9611674684798861
+          },
+          "peak_rss_bytes": {
+            "baseline": {
+              "count": 30,
+              "jitter": 10534912,
+              "maximum": 133513216,
+              "p50": 122978304,
+              "p95": 131416064,
+              "p99": 133513216,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 10911744,
+              "maximum": 132235264,
+              "p50": 121323520,
+              "p95": 131727360,
+              "p99": 132235264,
+              "p99_9": null
+            },
+            "p95_ratio": 1.002368781947388
+          }
+        },
+        "interpretation": "screening only; requires session, instrumentation and correctness review",
+        "median_execution_reduction": 0.5033014220498658,
+        "paired_bootstrap_95_interval": [
+          0.4890978801463091,
+          0.5141039608427
+        ],
+        "status": "retention_signal"
+      },
+      "every_pair_identity_and_controls_matched": true,
+      "maximum_ratios": {
+        "execution_seconds": 0.49653378645564117,
+        "harness_seconds": 0.9625238666888204,
+        "peak_rss_bytes": 0.9904282734077801
+      },
+      "trials": 60
+    },
+    "dense-1m": {
+      "comparison": {
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260920,
+        "comparisons": {
+          "execution_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.0014564570000000013,
+              "maximum": 0.010312167,
+              "p50": 0.00885571,
+              "p95": 0.009923793,
+              "p99": 0.010312167,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.0010489580000000009,
+              "maximum": 0.010273084,
+              "p50": 0.009224126,
+              "p95": 0.010186124999999999,
+              "p99": 0.010273084,
+              "p99_9": null
+            },
+            "p95_ratio": 1.0264346505413806
+          },
+          "harness_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.027636333000000013,
+              "maximum": 0.331057708,
+              "p50": 0.303421375,
+              "p95": 0.326913959,
+              "p99": 0.331057708,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.030978581999999977,
+              "maximum": 0.334744791,
+              "p50": 0.303766209,
+              "p95": 0.3290925,
+              "p99": 0.334744791,
+              "p99_9": null
+            },
+            "p95_ratio": 1.00666395832917
+          },
+          "peak_rss_bytes": {
+            "baseline": {
+              "count": 30,
+              "jitter": 24363008,
+              "maximum": 122863616,
+              "p50": 98500608,
+              "p95": 120668160,
+              "p99": 122863616,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 27131904,
+              "maximum": 125845504,
+              "p50": 98713600,
+              "p95": 114868224,
+              "p99": 125845504,
+              "p99_9": null
+            },
+            "p95_ratio": 0.9519348268839104
+          }
+        },
+        "interpretation": "screening only; requires session, instrumentation and correctness review",
+        "median_execution_reduction": -0.04982304652501157,
+        "paired_bootstrap_95_interval": [
+          -0.06703907691234856,
+          -0.036797574711902814
+        ],
+        "status": "no_retention_signal"
+      },
+      "every_pair_identity_and_controls_matched": true,
+      "maximum_ratios": {
+        "execution_seconds": 0.9962100109511415,
+        "harness_seconds": 1.0111372818421132,
+        "peak_rss_bytes": 1.0242699026536872
+      },
+      "trials": 60
+    },
+    "dense-2m": {
+      "comparison": {
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260920,
+        "comparisons": {
+          "execution_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.004397334000000003,
+              "maximum": 0.02241146,
+              "p50": 0.018014126,
+              "p95": 0.020015381,
+              "p99": 0.02241146,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.004916372000000002,
+              "maximum": 0.023861415,
+              "p50": 0.018945042999999998,
+              "p95": 0.021923414999999998,
+              "p99": 0.023861415,
+              "p99_9": null
+            },
+            "p95_ratio": 1.0953283877034365
+          },
+          "harness_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.06472162599999998,
+              "maximum": 0.653507042,
+              "p50": 0.588785416,
+              "p95": 0.613171625,
+              "p99": 0.653507042,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.05915983299999994,
+              "maximum": 0.6476765,
+              "p50": 0.588516667,
+              "p95": 0.6435755,
+              "p99": 0.6476765,
+              "p99_9": null
+            },
+            "p95_ratio": 1.0495846085506646
+          },
+          "peak_rss_bytes": {
+            "baseline": {
+              "count": 30,
+              "jitter": 38305792,
+              "maximum": 157761536,
+              "p50": 119455744,
+              "p95": 153354240,
+              "p99": 157761536,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 37699584,
+              "maximum": 157204480,
+              "p50": 119504896,
+              "p95": 143261696,
+              "p99": 157204480,
+              "p99_9": null
+            },
+            "p95_ratio": 0.9341880341880342
+          }
+        },
+        "interpretation": "screening only; requires session, instrumentation and correctness review",
+        "median_execution_reduction": -0.057286048284705626,
+        "paired_bootstrap_95_interval": [
+          -0.0728921529490788,
+          -0.04483604134031105
+        ],
+        "status": "no_retention_signal"
+      },
+      "every_pair_identity_and_controls_matched": true,
+      "maximum_ratios": {
+        "execution_seconds": 1.0646970344636182,
+        "harness_seconds": 0.9910780731877714,
+        "peak_rss_bytes": 0.996468999896147
+      },
+      "trials": 60
+    },
+    "primary": {
+      "comparison": {
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260920,
+        "comparisons": {
+          "execution_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.06690665100000004,
+              "maximum": 4.097245369,
+              "p50": 4.030338718,
+              "p95": 4.078873931,
+              "p99": 4.097245369,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.1293531080000001,
+              "maximum": 2.14353819,
+              "p50": 2.014185082,
+              "p95": 2.066160413,
+              "p99": 2.14353819,
+              "p99_9": null
+            },
+            "p95_ratio": 0.5065516728273698
+          },
+          "harness_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.8435325410000019,
+              "maximum": 56.003944208,
+              "p50": 55.160411667,
+              "p95": 55.954241833,
+              "p99": 56.003944208,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 2.955708999999999,
+              "maximum": 56.005518541,
+              "p50": 53.049809541,
+              "p95": 55.67279125,
+              "p99": 56.005518541,
+              "p99_9": null
+            },
+            "p95_ratio": 0.9949699866573117
+          },
+          "peak_rss_bytes": {
+            "baseline": {
+              "count": 30,
+              "jitter": 16646144,
+              "maximum": 229982208,
+              "p50": 213336064,
+              "p95": 229687296,
+              "p99": 229982208,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 51871744,
+              "maximum": 263602176,
+              "p50": 211730432,
+              "p95": 235978752,
+              "p99": 263602176,
+              "p99_9": null
+            },
+            "p95_ratio": 1.0273913973892574
+          }
+        },
+        "interpretation": "screening only; requires session, instrumentation and correctness review",
+        "median_execution_reduction": 0.49970685192785136,
+        "paired_bootstrap_95_interval": [
+          0.49634186681740955,
+          0.5007313418408943
+        ],
+        "status": "retention_signal"
+      },
+      "every_pair_identity_and_controls_matched": true,
+      "maximum_ratios": {
+        "execution_seconds": 0.5231656874196835,
+        "harness_seconds": 1.000028111109356,
+        "peak_rss_bytes": 1.146185082282539
+      },
+      "trials": 60
+    },
+    "variant3/2m": {
+      "comparison": {
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260920,
+        "comparisons": {
+          "execution_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.004569210999999997,
+              "maximum": 0.022246959999999996,
+              "p50": 0.017677749,
+              "p95": 0.020768128999999996,
+              "p99": 0.022246959999999996,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.005885665000000002,
+              "maximum": 0.024169707999999998,
+              "p50": 0.018284042999999996,
+              "p95": 0.024146873,
+              "p99": 0.024169707999999998,
+              "p99_9": null
+            },
+            "p95_ratio": 1.1626888970113776
+          },
+          "harness_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.10305245900000004,
+              "maximum": 0.680290292,
+              "p50": 0.577237833,
+              "p95": 0.646122209,
+              "p99": 0.680290292,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.08776020799999995,
+              "maximum": 0.656563083,
+              "p50": 0.568802875,
+              "p95": 0.63592575,
+              "p99": 0.656563083,
+              "p99_9": null
+            },
+            "p95_ratio": 0.9842189931595433
+          },
+          "peak_rss_bytes": {
+            "baseline": {
+              "count": 30,
+              "jitter": 46579712,
+              "maximum": 166346752,
+              "p50": 119767040,
+              "p95": 156516352,
+              "p99": 166346752,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 36388864,
+              "maximum": 156123136,
+              "p50": 119734272,
+              "p95": 154484736,
+              "p99": 156123136,
+              "p99_9": null
+            },
+            "p95_ratio": 0.9870197843609337
+          }
+        },
+        "interpretation": "screening only; requires session, instrumentation and correctness review",
+        "median_execution_reduction": -0.03812366322653149,
+        "paired_bootstrap_95_interval": [
+          -0.06265108911728479,
+          -0.023584265313041364
+        ],
+        "status": "no_retention_signal"
+      },
+      "every_pair_identity_and_controls_matched": true,
+      "maximum_ratios": {
+        "execution_seconds": 1.0864274489638135,
+        "harness_seconds": 0.9651219350341692,
+        "peak_rss_bytes": 0.93854033290653
+      },
+      "trials": 60
+    }
+  },
+  "retained_native_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39",
+  "retained_source_sha256": "f105edf624b52419ce35d1951f3554842b9f0168eb83cbb0c857812f1eeaca37",
+  "source_variants": 3,
+  "status": "audited; all three variants rejected; baseline retained",
+  "unexecuted": "direction controls; variant3 1m and sparse screens"
+}

@@ -1,0 +1,42 @@
+{
+  "trials": 60,
+  "pairs": 30,
+  "records_per_worker": 946944000,
+  "total_records": 56816640000,
+  "candidate": "8db690605fa35092be50083642f102caf93ccd40",
+  "canonical_parity": true,
+  "identity_and_build_match": true,
+  "conditions": "AC, low-power off, no reported thermal warning",
+  "peak_rss_mib": 223.171875,
+  "metrics": {
+    "execution_seconds": {
+      "median_relative_overhead": 0.008212560526991597,
+      "paired_bootstrap_95_interval": [
+        0.0015175168064683886,
+        0.01248456031699341
+      ],
+      "first_half_median": 0.010887636329895978,
+      "second_half_median": 0.006728712196765185,
+      "timers_first_median": 0.005285203291632179,
+      "full_first_median": 0.009696408857218008,
+      "minimum": -0.015245921069107826,
+      "maximum": 0.03331477984654496,
+      "upper_bound_within_target": false
+    },
+    "harness_seconds": {
+      "median_relative_overhead": 0.0013614831366894897,
+      "paired_bootstrap_95_interval": [
+        -0.0009329934030737896,
+        0.0049479070396267755
+      ],
+      "first_half_median": -0.0001145803453419525,
+      "second_half_median": 0.0016113262114381133,
+      "timers_first_median": -0.0001145803453419525,
+      "full_first_median": 0.0016113262114381133,
+      "minimum": -0.004593061761718253,
+      "maximum": 0.014708487640814116,
+      "upper_bound_within_target": true
+    }
+  },
+  "instrumentation_gate": "inconclusive_at_1_percent"
+}
