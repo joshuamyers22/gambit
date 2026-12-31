@@ -136,6 +136,14 @@ have not yet been released are collected below.
 
 ### Changed
 
+- Stream portfolio heartbeats with a stable heap merge and a direct loop for
+  aligned grids, removing dense cross-grid indexes and inactive-strategy scans.
+  Preserve callback/tie order, pending fills, date bounds and final accounting.
+  The private `_generate_order_iterations` helper now yields `(strategy, index)`
+  events. Complete sparse portfolio runs improve 79.39%/89.49% locally; full
+  CPU/RSS, controls and output/provenance evidence are in the
+  [SP-07 report](documentation/performance/portfolio_merge_2026-12-31.md).
+
 - Fuse point-in-time eligibility and revision selection into one lazy query and
   omit the redundant final sort and repeated prior-read minimum query. Causal
   exact/prior/window behavior and input fingerprints are preserved. Local
@@ -229,6 +237,11 @@ have not yet been released are collected below.
   ``ESZ16`` is December 2016).
 
 ### Fixed
+
+- Update locked Soup Sieve/Tornado dependencies to the newest compatible branches
+  and explicitly audit Python 3.10/3.11/3.12 in CI, retaining failures from every
+  interpreter. Remaining Bleach and older-branch advisories continue to fail the
+  strict audit; no suppression or supported-Python policy change is introduced.
 
 - Declare and lock Cython/setuptools in the development extra so the standalone
   FIFO allocation-check builder works after a clean frozen install. Retain its

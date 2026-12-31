@@ -1,0 +1,652 @@
+{
+  "campaign/aligned32-00-after.log.gz": {
+    "raw_sha256": "4d18bc185738945f85fab84c90eab938b01862284a5afd6195e7d4528e263662",
+    "raw_bytes": 618339,
+    "compressed_bytes": 18526
+  },
+  "campaign/aligned32-00-before.log.gz": {
+    "raw_sha256": "5a8bbe6d28647e25f5d6eba9cf58a913687893b7118d9d6b282feb61f9295d11",
+    "raw_bytes": 618339,
+    "compressed_bytes": 18526
+  },
+  "campaign/aligned32-01-after.log.gz": {
+    "raw_sha256": "9cf02f8f7864f812ab18947d16696210a953a48a5f7e6f1251ab3eaa3828c427",
+    "raw_bytes": 618350,
+    "compressed_bytes": 18529
+  },
+  "campaign/aligned32-01-before.log.gz": {
+    "raw_sha256": "c8cebafe24252754d8b765647568995c8690fcace1aea2260b1e16c192038adf",
+    "raw_bytes": 618350,
+    "compressed_bytes": 18529
+  },
+  "campaign/aligned32-02-after.log.gz": {
+    "raw_sha256": "1e35415accca26c3b4957156cddfe86798de2c3aa98f238a49387e82d9d69aa5",
+    "raw_bytes": 618350,
+    "compressed_bytes": 18530
+  },
+  "campaign/aligned32-02-before.log.gz": {
+    "raw_sha256": "b60e919c2bf9fab1db5f223e4159c71a87ea41100423bb52d4c0da86fd93f4bb",
+    "raw_bytes": 618339,
+    "compressed_bytes": 18528
+  },
+  "campaign/aligned32-03-after.log.gz": {
+    "raw_sha256": "08bfb955ccdcab3c42a2e1ba3a28fd2df3505fc2bbf972efd2085e75b90d5114",
+    "raw_bytes": 618339,
+    "compressed_bytes": 18528
+  },
+  "campaign/aligned32-03-before.log.gz": {
+    "raw_sha256": "778c1241e7ee91d80f17f85da02b992eeacd02c07ec13e9bf844a63924db58ae",
+    "raw_bytes": 618338,
+    "compressed_bytes": 18527
+  },
+  "campaign/aligned32-04-after.log.gz": {
+    "raw_sha256": "c3ddb3d2ea4dcad7faf2ad1fac1786658598c7fceb4612b363f8626c7f3e0e85",
+    "raw_bytes": 618350,
+    "compressed_bytes": 18531
+  },
+  "campaign/aligned32-04-before.log.gz": {
+    "raw_sha256": "d4b7ed9b7368622b5ced5a7ff8f23d51b5b871a4dcf7713684f696df0ed61e82",
+    "raw_bytes": 618339,
+    "compressed_bytes": 18528
+  },
+  "campaign/aligned32-05-after.log.gz": {
+    "raw_sha256": "f77f4f1b8761c8b2c409a35ea6394e0f2aecb4744e724b09ffb447faccf939b1",
+    "raw_bytes": 618338,
+    "compressed_bytes": 18525
+  },
+  "campaign/aligned32-05-before.log.gz": {
+    "raw_sha256": "ba144c2930b96b1b68e01729c0635cd35c46a03c330feb8f447f45f54d18a259",
+    "raw_bytes": 618350,
+    "compressed_bytes": 18528
+  },
+  "campaign/aligned32-06-after.log.gz": {
+    "raw_sha256": "629dfca96ad48e4a45e6a7dfd89fc028c0e7498d99b7c92e0dea0c7221b317bf",
+    "raw_bytes": 618338,
+    "compressed_bytes": 18526
+  },
+  "campaign/aligned32-06-before.log.gz": {
+    "raw_sha256": "e4af813b62647b84f04816849652313f932af5d3c1a94eb60396a9523dc9c415",
+    "raw_bytes": 618339,
+    "compressed_bytes": 18527
+  },
+  "campaign/aligned32-07-after.log.gz": {
+    "raw_sha256": "225d3ff0aac31da53677397b2154316270a4df4b72413704ac796af61d8be5f2",
+    "raw_bytes": 618338,
+    "compressed_bytes": 18525
+  },
+  "campaign/aligned32-07-before.log.gz": {
+    "raw_sha256": "ec2c6d9419711cb4394d2dfe94924a17cc2418e981c3e83e3a4b17b4cbcd1d36",
+    "raw_bytes": 618338,
+    "compressed_bytes": 18526
+  },
+  "campaign/aligned32-08-after.log.gz": {
+    "raw_sha256": "0a6c6670f2c12a034d8c7026ea115612f279319649ea2e56e18f1bb020a1ccfa",
+    "raw_bytes": 618339,
+    "compressed_bytes": 18525
+  },
+  "campaign/aligned32-08-before.log.gz": {
+    "raw_sha256": "44c937964fe33466f6af3ba1e461f2c0b26c0e6c2f0b4ceb5a10b9b8ec76751a",
+    "raw_bytes": 618339,
+    "compressed_bytes": 18524
+  },
+  "campaign/aligned32-09-after.log.gz": {
+    "raw_sha256": "afe765ca38ebd1df44f1425c224ec5efd0606af8894de3be29382c56f8b9b961",
+    "raw_bytes": 618337,
+    "compressed_bytes": 18524
+  },
+  "campaign/aligned32-09-before.log.gz": {
+    "raw_sha256": "7879f3f312a9ad4694b3ffbcd9b57c48f7c4fce48309653cf2a345eb7fbeebb4",
+    "raw_bytes": 618337,
+    "compressed_bytes": 18526
+  },
+  "campaign/bounded32-00-after.log.gz": {
+    "raw_sha256": "3858a4e95500f0c6ec914ddcaceb046dad9b6e90c22f0b744e7ef664104907d2",
+    "raw_bytes": 267028,
+    "compressed_bytes": 9292
+  },
+  "campaign/bounded32-00-before.log.gz": {
+    "raw_sha256": "a96dcc573e2371c603134de37b353bd1781b89c2b2df7098f3856d7f4d29e181",
+    "raw_bytes": 267017,
+    "compressed_bytes": 9286
+  },
+  "campaign/bounded32-01-after.log.gz": {
+    "raw_sha256": "cc3f381866c9812fde7d11bda6b4935d1ca184f98aea86fa58bf64ef9218bc8e",
+    "raw_bytes": 267030,
+    "compressed_bytes": 9288
+  },
+  "campaign/bounded32-01-before.log.gz": {
+    "raw_sha256": "9f0ecb7f2043434cccab30780e0853df6b3599cb0db4474688215211c5357aec",
+    "raw_bytes": 267029,
+    "compressed_bytes": 9285
+  },
+  "campaign/bounded32-02-after.log.gz": {
+    "raw_sha256": "1da1d0f8b69ec972f3e26469d8e13d7eca751262add9d484c282a2d8d8e915ba",
+    "raw_bytes": 267030,
+    "compressed_bytes": 9290
+  },
+  "campaign/bounded32-02-before.log.gz": {
+    "raw_sha256": "739863f587dd27779df47b26daaa71cc6c562a00a3b97c36169ef35892223d9b",
+    "raw_bytes": 267027,
+    "compressed_bytes": 9285
+  },
+  "campaign/bounded32-03-after.log.gz": {
+    "raw_sha256": "2e42e859e682327ab493fe67edac7d06a33149d1e906717882745cf647ab7e0b",
+    "raw_bytes": 267019,
+    "compressed_bytes": 9290
+  },
+  "campaign/bounded32-03-before.log.gz": {
+    "raw_sha256": "9311ff21ffd1cba2cb95f213f4397ecc300aa94e6574b4676333e245851b4d37",
+    "raw_bytes": 267017,
+    "compressed_bytes": 9282
+  },
+  "campaign/bounded32-04-after.log.gz": {
+    "raw_sha256": "ee2e966f2e8b0e7cae58b9ce64cc6d3ad5622f833198fb5696b2addc877af4d8",
+    "raw_bytes": 267028,
+    "compressed_bytes": 9290
+  },
+  "campaign/bounded32-04-before.log.gz": {
+    "raw_sha256": "e5a6066d27594d75732a3f7084f1543e4f5c25b4079110d747e5f3d0a1d12f0d",
+    "raw_bytes": 267017,
+    "compressed_bytes": 9282
+  },
+  "campaign/bounded32-05-after.log.gz": {
+    "raw_sha256": "1cc17ef77de9ef55197b765d26c264639a8377e384e6ad9a60d221c1d6464a47",
+    "raw_bytes": 267031,
+    "compressed_bytes": 9290
+  },
+  "campaign/bounded32-05-before.log.gz": {
+    "raw_sha256": "28a02fba554e256c66a24bb4e6657f42dbc75887f4b3c413212514a61e001052",
+    "raw_bytes": 267018,
+    "compressed_bytes": 9282
+  },
+  "campaign/bounded32-06-after.log.gz": {
+    "raw_sha256": "ca6085cfc6f7fc365fe96a2918e3f56b17d09bc8e9533262311ff1bb9b60d229",
+    "raw_bytes": 267019,
+    "compressed_bytes": 9287
+  },
+  "campaign/bounded32-06-before.log.gz": {
+    "raw_sha256": "28006a1d170e8d2bde6ecdbf9e74d9ebd865ad566bce18535621ac504d04ede2",
+    "raw_bytes": 267028,
+    "compressed_bytes": 9286
+  },
+  "campaign/bounded32-07-after.log.gz": {
+    "raw_sha256": "ba36d9f6c331b09133726566edc5a66aa2c06eab8597f92f2177a4abed46eaf4",
+    "raw_bytes": 267026,
+    "compressed_bytes": 9289
+  },
+  "campaign/bounded32-07-before.log.gz": {
+    "raw_sha256": "c0c328ab21bf62035f5e142c92822c75545a1c5631e504e7f268dea68faeba61",
+    "raw_bytes": 267018,
+    "compressed_bytes": 9283
+  },
+  "campaign/bounded32-08-after.log.gz": {
+    "raw_sha256": "c1891f4353c71c017ee2eaa819237f4243c049294e20d05efb296468b6be2e7c",
+    "raw_bytes": 267029,
+    "compressed_bytes": 9290
+  },
+  "campaign/bounded32-08-before.log.gz": {
+    "raw_sha256": "67f04531a4b7b6b52e8270c2be3f74895b371e44cb1ae078ba8e6fc78588443d",
+    "raw_bytes": 267018,
+    "compressed_bytes": 9284
+  },
+  "campaign/bounded32-09-after.log.gz": {
+    "raw_sha256": "5f50af08d15d4fabc0d898bad1f62a95b00c49efb45bacc48e6c7f92b0c5a33c",
+    "raw_bytes": 267029,
+    "compressed_bytes": 9291
+  },
+  "campaign/bounded32-09-before.log.gz": {
+    "raw_sha256": "573aa796629799a1e93a3c58e1649080b135d2fea483324fa36d07e5c354a62b",
+    "raw_bytes": 267016,
+    "compressed_bytes": 9282
+  },
+  "campaign/disjoint32-00-after.log.gz": {
+    "raw_sha256": "a92cb2e356cd7c2b96498092dcbdf626eca583b14605e6c14e72f33e3d0abf28",
+    "raw_bytes": 618351,
+    "compressed_bytes": 24190
+  },
+  "campaign/disjoint32-00-before.log.gz": {
+    "raw_sha256": "7f9ec41bdd0ba50d72f692010997c264c86ce0e3846ed99498d03ff3611c2cd7",
+    "raw_bytes": 618329,
+    "compressed_bytes": 24182
+  },
+  "campaign/disjoint32-01-after.log.gz": {
+    "raw_sha256": "46f1480ee2fc5ce9956b34074b92cac9baba284242cd3a475aad0bd9c7f32157",
+    "raw_bytes": 618340,
+    "compressed_bytes": 24182
+  },
+  "campaign/disjoint32-01-before.log.gz": {
+    "raw_sha256": "d34d29058de2d78a8017939c1ed4d5c06b551fe48e576b1db57bf6424e47e40d",
+    "raw_bytes": 618329,
+    "compressed_bytes": 24181
+  },
+  "campaign/disjoint32-02-after.log.gz": {
+    "raw_sha256": "9292492b2f104099314affb7807f2e07194944bd39159a5c4c41d365f1046383",
+    "raw_bytes": 618351,
+    "compressed_bytes": 24184
+  },
+  "campaign/disjoint32-02-before.log.gz": {
+    "raw_sha256": "9dd32ac619ca2b61e2570003efd7a5058e97415d14d12dc2f5c3d3157063e97c",
+    "raw_bytes": 618350,
+    "compressed_bytes": 24187
+  },
+  "campaign/disjoint32-03-after.log.gz": {
+    "raw_sha256": "440417366f003c4e4986d1ee1a6e14cc8458497636ae648020e183b486e284cf",
+    "raw_bytes": 618350,
+    "compressed_bytes": 24187
+  },
+  "campaign/disjoint32-03-before.log.gz": {
+    "raw_sha256": "e67ff7bb698f3d6f404d199fc28e89aff1b4bec1ba0a36411da71816a0ce2f58",
+    "raw_bytes": 618338,
+    "compressed_bytes": 24181
+  },
+  "campaign/disjoint32-04-after.log.gz": {
+    "raw_sha256": "06b61c8b2d4a59fefb9e08344f9b2f4e6b41b4d7c212e069113cad9a508baf56",
+    "raw_bytes": 618337,
+    "compressed_bytes": 24182
+  },
+  "campaign/disjoint32-04-before.log.gz": {
+    "raw_sha256": "e4481bd93e770350ac956a02c23f22d9a5f6569c398dba13c49f472db081e374",
+    "raw_bytes": 618329,
+    "compressed_bytes": 24179
+  },
+  "campaign/disjoint32-05-after.log.gz": {
+    "raw_sha256": "e700bdd8b4fc186c6e10c66827c28f960c4643c34162ed5b7d678954eb3d5eda",
+    "raw_bytes": 618329,
+    "compressed_bytes": 24178
+  },
+  "campaign/disjoint32-05-before.log.gz": {
+    "raw_sha256": "ae9d7935b6b2cca9a410e3a10a50afd5b7d935362bd174c75ce5c69ca6543ef1",
+    "raw_bytes": 618339,
+    "compressed_bytes": 24183
+  },
+  "campaign/disjoint32-06-after.log.gz": {
+    "raw_sha256": "5c48c01cf27f9d3c71ef23de4141b3e007c03a04920d67e9847db0e6d1daee8b",
+    "raw_bytes": 618340,
+    "compressed_bytes": 24183
+  },
+  "campaign/disjoint32-06-before.log.gz": {
+    "raw_sha256": "fc12b1fd60de1e7ed2ffb0e17530bf8635f913e476384ecf7f4649e1cf3da8cd",
+    "raw_bytes": 618340,
+    "compressed_bytes": 24185
+  },
+  "campaign/disjoint32-07-after.log.gz": {
+    "raw_sha256": "fb959c084aa0cae96a73c77b7b1b305fad2a2dc3875c33e2548ce7fcede8920f",
+    "raw_bytes": 618340,
+    "compressed_bytes": 24180
+  },
+  "campaign/disjoint32-07-before.log.gz": {
+    "raw_sha256": "1543070898328bd445b04afc1da6732ec1067394bf7228b366e5b88c87f65ef5",
+    "raw_bytes": 618330,
+    "compressed_bytes": 24180
+  },
+  "campaign/disjoint32-08-after.log.gz": {
+    "raw_sha256": "a76235a53f7d03efc46b88cb305817d7e8983f54a9e7a56482cfd8ebcd61f0eb",
+    "raw_bytes": 618329,
+    "compressed_bytes": 24179
+  },
+  "campaign/disjoint32-08-before.log.gz": {
+    "raw_sha256": "ed72d2609256ccfd1f5e70098cbb0d222bc8f91a600c4203be2a5e26ebe5d557",
+    "raw_bytes": 618340,
+    "compressed_bytes": 24181
+  },
+  "campaign/disjoint32-09-after.log.gz": {
+    "raw_sha256": "d7b73edcc620cc6367665034d22598e16dd200d53a39c2ea01a615c225a7daad",
+    "raw_bytes": 618349,
+    "compressed_bytes": 24185
+  },
+  "campaign/disjoint32-09-before.log.gz": {
+    "raw_sha256": "3c4ac2ff5fb081acec722f1368aa2941a41ab17b9c68b4a933f48c7bd01a3194",
+    "raw_bytes": 618351,
+    "compressed_bytes": 24187
+  },
+  "campaign/disjoint64-00-after.log.gz": {
+    "raw_sha256": "bcccb1d1ac6419e89aad10bb8c28af48f0b986899db324c4e0fef1f62e2be168",
+    "raw_bytes": 2195162,
+    "compressed_bytes": 71383
+  },
+  "campaign/disjoint64-00-before.log.gz": {
+    "raw_sha256": "5ef0f885ee7404269286185a7babc253bca129f39084b751ba3fcbc74fb2ee42",
+    "raw_bytes": 2195173,
+    "compressed_bytes": 71395
+  },
+  "campaign/disjoint64-01-after.log.gz": {
+    "raw_sha256": "393e21a9fbd168b957c138bb6d62b7b0799c9e842c06ca6f3bf254457fb7c4b7",
+    "raw_bytes": 2195186,
+    "compressed_bytes": 71395
+  },
+  "campaign/disjoint64-01-before.log.gz": {
+    "raw_sha256": "56dcf6c388873b0ba43b2311d209b3620e7a33b3b837c4ebd251ea7134f05d2f",
+    "raw_bytes": 2195162,
+    "compressed_bytes": 71390
+  },
+  "campaign/disjoint64-02-after.log.gz": {
+    "raw_sha256": "dd03a058db47ce75fd1adb82072dff8706773a439e45337874c314144f058806",
+    "raw_bytes": 2195175,
+    "compressed_bytes": 71390
+  },
+  "campaign/disjoint64-02-before.log.gz": {
+    "raw_sha256": "041d5b3ce93faddc1295cc40190c803849968b07925903bedecf290469f9ec81",
+    "raw_bytes": 2195173,
+    "compressed_bytes": 71397
+  },
+  "campaign/disjoint64-03-after.log.gz": {
+    "raw_sha256": "5b0fa26f54d3f9bfe792b5967a1f673b43ef282ba708cb552231ea094913baa1",
+    "raw_bytes": 2195174,
+    "compressed_bytes": 71390
+  },
+  "campaign/disjoint64-03-before.log.gz": {
+    "raw_sha256": "d6ccde8fdcd88352052cfacc40b600933cbcbe9720f402e8b1deae0c3f959609",
+    "raw_bytes": 2195162,
+    "compressed_bytes": 71388
+  },
+  "campaign/disjoint64-04-after.log.gz": {
+    "raw_sha256": "d071271fdf9eaf09f0e0606c6a3d1543518793c4e72e1f635cd70c4bcc016fc7",
+    "raw_bytes": 2195186,
+    "compressed_bytes": 71391
+  },
+  "campaign/disjoint64-04-before.log.gz": {
+    "raw_sha256": "27f518d9d62aa65c36a2fd6d9f13ecb1f513c7c661308c1dd1d7e0c51e1edd59",
+    "raw_bytes": 2195162,
+    "compressed_bytes": 71393
+  },
+  "campaign/disjoint64-05-after.log.gz": {
+    "raw_sha256": "dd259dfa0ce6ac59ac7879c9d7f4b45ce99fafc6d756af4f6c762cb35bba3cd7",
+    "raw_bytes": 2195184,
+    "compressed_bytes": 71389
+  },
+  "campaign/disjoint64-05-before.log.gz": {
+    "raw_sha256": "5c9a03dd211d87fff80a4702c8e1f8b45180741b4f5e557afee07e2b2eb8b993",
+    "raw_bytes": 2195171,
+    "compressed_bytes": 71392
+  },
+  "campaign/disjoint64-06-after.log.gz": {
+    "raw_sha256": "36568d85d29ee7ebde5dc3853608c8ae6b57c5f1abb3d78dfde5d16d86599906",
+    "raw_bytes": 2195162,
+    "compressed_bytes": 71384
+  },
+  "campaign/disjoint64-06-before.log.gz": {
+    "raw_sha256": "95dd8ead9dbd9a3492934a8b9a8ed62fd621a8f92eccd3c1f27e270bf23c1900",
+    "raw_bytes": 2195163,
+    "compressed_bytes": 71390
+  },
+  "campaign/disjoint64-07-after.log.gz": {
+    "raw_sha256": "6e8432ba296b7280250c94aefd24d95e80bd6236636fe833f973631c39e95178",
+    "raw_bytes": 2195164,
+    "compressed_bytes": 71385
+  },
+  "campaign/disjoint64-07-before.log.gz": {
+    "raw_sha256": "1cf69deb1210137ab7b947fe2f2486130273059d7f76c1ab59dd050651199b8c",
+    "raw_bytes": 2195172,
+    "compressed_bytes": 71396
+  },
+  "campaign/disjoint64-08-after.log.gz": {
+    "raw_sha256": "2e2f9abfc8433fa3576b46ef6ba7708539c880806b30c8dda04a3cbbb3357fbc",
+    "raw_bytes": 2195163,
+    "compressed_bytes": 71385
+  },
+  "campaign/disjoint64-08-before.log.gz": {
+    "raw_sha256": "09f1235ba1299b9274aef36cb6620e4dc57b6e069810c4d325f77f21504ae567",
+    "raw_bytes": 2195173,
+    "compressed_bytes": 71395
+  },
+  "campaign/disjoint64-09-after.log.gz": {
+    "raw_sha256": "8b6e4dc6b111bdaffd0d7ef44a18414230789172d9c62e69c41f031107183f97",
+    "raw_bytes": 2195163,
+    "compressed_bytes": 71387
+  },
+  "campaign/disjoint64-09-before.log.gz": {
+    "raw_sha256": "d1d76feeb4b48d99c5af423c79c1395dd6123ff128c54d1caa70d5e0b8e20499",
+    "raw_bytes": 2195161,
+    "compressed_bytes": 71387
+  },
+  "campaign/overlap32-00-after.log.gz": {
+    "raw_sha256": "fb7c3a401d3ce898319c9daa78f4a7a9d049ef048fbedb7742ab3dab25a64bf6",
+    "raw_bytes": 618350,
+    "compressed_bytes": 19165
+  },
+  "campaign/overlap32-00-before.log.gz": {
+    "raw_sha256": "70b8f1a899f9148324ffc8ee3430e0775962d0778b16ebd10312188b0792a5c8",
+    "raw_bytes": 618339,
+    "compressed_bytes": 19158
+  },
+  "campaign/overlap32-01-after.log.gz": {
+    "raw_sha256": "fb5a101732141f3916f740d9b91d5b1a3d174762f353d35f0f61c283877a2b4c",
+    "raw_bytes": 618337,
+    "compressed_bytes": 19157
+  },
+  "campaign/overlap32-01-before.log.gz": {
+    "raw_sha256": "862670d733420aa5b2ccf5e33c7b11fc45acf3a106d02d31e445bfcdf5a4a3f5",
+    "raw_bytes": 618350,
+    "compressed_bytes": 19166
+  },
+  "campaign/overlap32-02-after.log.gz": {
+    "raw_sha256": "60569a86de3bc18620a1d022b387cc069b7a2f626760973566bc289d06a08812",
+    "raw_bytes": 618350,
+    "compressed_bytes": 19163
+  },
+  "campaign/overlap32-02-before.log.gz": {
+    "raw_sha256": "bd745d4d33184b952873ce9d12f6137b6fe0998281160e6b12328229e27cde76",
+    "raw_bytes": 618338,
+    "compressed_bytes": 19160
+  },
+  "campaign/overlap32-03-after.log.gz": {
+    "raw_sha256": "88829ea9d982afe4213fc95229472bf92db33b119f36d424f566695bd467c450",
+    "raw_bytes": 618349,
+    "compressed_bytes": 19162
+  },
+  "campaign/overlap32-03-before.log.gz": {
+    "raw_sha256": "cf7150fa9964199fb63beb1878dd8b171785ff7c5531497fe90ee0cd00b8f1d9",
+    "raw_bytes": 618339,
+    "compressed_bytes": 19160
+  },
+  "campaign/overlap32-04-after.log.gz": {
+    "raw_sha256": "5d8743794c972bd406f72fef8bc77b0a22e08b50a6053616d8ebc77b0ff10695",
+    "raw_bytes": 618349,
+    "compressed_bytes": 19163
+  },
+  "campaign/overlap32-04-before.log.gz": {
+    "raw_sha256": "0fff768350026587f7392a5bd874c35fd4e6031aebed0b4d4366c450fba7c6f2",
+    "raw_bytes": 618349,
+    "compressed_bytes": 19164
+  },
+  "campaign/overlap32-05-after.log.gz": {
+    "raw_sha256": "e0ece59b9fdd8d2bca3eba9b440d98d1fc6c2b19270a2a4486a062fcc79d90fa",
+    "raw_bytes": 618348,
+    "compressed_bytes": 19162
+  },
+  "campaign/overlap32-05-before.log.gz": {
+    "raw_sha256": "dec599c099ace23256e31ee871a67e9ee5e202985b47aff7c298a73ba6e37ad4",
+    "raw_bytes": 618328,
+    "compressed_bytes": 19154
+  },
+  "campaign/overlap32-06-after.log.gz": {
+    "raw_sha256": "6c14a27cfce0d8a33e846feec7fd33e4fec7d4154118bf2b8a703d5561270fa1",
+    "raw_bytes": 618328,
+    "compressed_bytes": 19156
+  },
+  "campaign/overlap32-06-before.log.gz": {
+    "raw_sha256": "35282d58156f1e8557639f01e049402303cdd1c6558ab4559c65211cce3af22f",
+    "raw_bytes": 618326,
+    "compressed_bytes": 19153
+  },
+  "campaign/overlap32-07-after.log.gz": {
+    "raw_sha256": "b2373eba551e67cf7a18cfd753ec3194ef9b240f201a643ebc8002a780313f1c",
+    "raw_bytes": 618339,
+    "compressed_bytes": 19159
+  },
+  "campaign/overlap32-07-before.log.gz": {
+    "raw_sha256": "32c283f37a92099b169d580e7886a57bdee11410aef9f7165f82e5a9c2c8b541",
+    "raw_bytes": 618350,
+    "compressed_bytes": 19164
+  },
+  "campaign/overlap32-08-after.log.gz": {
+    "raw_sha256": "ceac0bafa00f0a1f4b622af4ca5e7a8d8e6785bea5d9a4ad117bddb7b299b838",
+    "raw_bytes": 618350,
+    "compressed_bytes": 19163
+  },
+  "campaign/overlap32-08-before.log.gz": {
+    "raw_sha256": "d020d07af0a4a62bc27563da3d39618d8b0f516b17fc8d95e00c731c947e684a",
+    "raw_bytes": 618350,
+    "compressed_bytes": 19161
+  },
+  "campaign/overlap32-09-after.log.gz": {
+    "raw_sha256": "17eccf307c007fe4884ac69503ef01676f402079d343598afb71c943565302df",
+    "raw_bytes": 618327,
+    "compressed_bytes": 19156
+  },
+  "campaign/overlap32-09-before.log.gz": {
+    "raw_sha256": "a71e339da6a7e68c96c4f57f9770d5fee4c5a2ef2a8912784476d295320891fc",
+    "raw_bytes": 618339,
+    "compressed_bytes": 19159
+  },
+  "campaign/single-00-after.log.gz": {
+    "raw_sha256": "d0326624512573a02bf538336296946829cb04a1a9ea2599504aa9f49a481643",
+    "raw_bytes": 125283,
+    "compressed_bytes": 15659
+  },
+  "campaign/single-00-before.log.gz": {
+    "raw_sha256": "1aad3e5c65db86c506a4ccc6a4ffe05fb4a481f71b8b69ad3c9adbb500b51e2d",
+    "raw_bytes": 125284,
+    "compressed_bytes": 15662
+  },
+  "campaign/single-01-after.log.gz": {
+    "raw_sha256": "ed3c58743b23048abe00f876072a2dedf78a83e431f43afcf774abb5a5836b91",
+    "raw_bytes": 125271,
+    "compressed_bytes": 15655
+  },
+  "campaign/single-01-before.log.gz": {
+    "raw_sha256": "4626b6cf22be7276114e9ad527d5d42dc80b64db9c9b86091e57cdc0a5806308",
+    "raw_bytes": 125272,
+    "compressed_bytes": 15659
+  },
+  "campaign/single-02-after.log.gz": {
+    "raw_sha256": "f9142008a53bca76f76c391f0d57dae1de23e5bf2cb5be6b6a1b8891558b13d3",
+    "raw_bytes": 125283,
+    "compressed_bytes": 15660
+  },
+  "campaign/single-02-before.log.gz": {
+    "raw_sha256": "f1e125480c011859d60c034b25340716f711f9633252ac173872af360f4f6b8c",
+    "raw_bytes": 125283,
+    "compressed_bytes": 15656
+  },
+  "campaign/single-03-after.log.gz": {
+    "raw_sha256": "1c31f28727e2d984ffbbb8b2f00cc50882149bfa16802da04bd7fc958d69e7c8",
+    "raw_bytes": 125283,
+    "compressed_bytes": 15658
+  },
+  "campaign/single-03-before.log.gz": {
+    "raw_sha256": "7cecec70135cb05f4f607fbf539ac4c613c35717a08baf69a14ae8a04e8ba35c",
+    "raw_bytes": 125283,
+    "compressed_bytes": 15660
+  },
+  "campaign/single-04-after.log.gz": {
+    "raw_sha256": "39a36e792ccfa72f962b94ab90812285c108f4b5be67a985f6d6e014fc59c0c1",
+    "raw_bytes": 125283,
+    "compressed_bytes": 15661
+  },
+  "campaign/single-04-before.log.gz": {
+    "raw_sha256": "a6cb533f083a0eadb2139c6a725fb45bc4928b837ad87fd9e8fbc70e4ae31f92",
+    "raw_bytes": 125282,
+    "compressed_bytes": 15658
+  },
+  "campaign/single-05-after.log.gz": {
+    "raw_sha256": "24d3d2af9e288a82dfcd649931bd5717cf6ba7f93a217c057833cb9ef1669eaa",
+    "raw_bytes": 125283,
+    "compressed_bytes": 15659
+  },
+  "campaign/single-05-before.log.gz": {
+    "raw_sha256": "a34861af984b5605de05bf033a71c8d3d08dbd799334989902d8a8b4ddc2432f",
+    "raw_bytes": 125283,
+    "compressed_bytes": 15660
+  },
+  "campaign/single-06-after.log.gz": {
+    "raw_sha256": "e86e88fbbf699dd5e52210f5fa833a0ec2af8c16af1a85733888d7d89b227a60",
+    "raw_bytes": 125284,
+    "compressed_bytes": 15661
+  },
+  "campaign/single-06-before.log.gz": {
+    "raw_sha256": "25cf75240b28d129c394c6ab1566ceeed64816026bca974a1ed595c3ad61219f",
+    "raw_bytes": 125283,
+    "compressed_bytes": 15660
+  },
+  "campaign/single-07-after.log.gz": {
+    "raw_sha256": "40c237d0dde8ffc9d94232091abf1101d8b720394f39fd762970d8aaf80c5d47",
+    "raw_bytes": 125283,
+    "compressed_bytes": 15660
+  },
+  "campaign/single-07-before.log.gz": {
+    "raw_sha256": "3db8d1d9523c14ef3d2dd5b9fb3bdc220f6e4ebbe8ff15fa8abca7a458ce37a4",
+    "raw_bytes": 125284,
+    "compressed_bytes": 15661
+  },
+  "campaign/single-08-after.log.gz": {
+    "raw_sha256": "d4e6363facb9280dd9ec11ea0ca71b5afb1d75f8596c273d951e58e33a1362f7",
+    "raw_bytes": 125269,
+    "compressed_bytes": 15657
+  },
+  "campaign/single-08-before.log.gz": {
+    "raw_sha256": "94f94724abdb635464b7ae5ff4c49777b768e03d3043827254de4da26e2e20d9",
+    "raw_bytes": 125282,
+    "compressed_bytes": 15660
+  },
+  "campaign/single-09-after.log.gz": {
+    "raw_sha256": "d952dadb655a0c8ca4323fc1163bb3c2158f83b9e3a64e3e94ba225fc1e90bd9",
+    "raw_bytes": 125280,
+    "compressed_bytes": 15658
+  },
+  "campaign/single-09-before.log.gz": {
+    "raw_sha256": "eefbecad58ea91d124af07c673151af38a35866994a55b92c5ee2dba783d9b72",
+    "raw_bytes": 125271,
+    "compressed_bytes": 15656
+  },
+  "profile-after-aligned32.log.gz": {
+    "raw_sha256": "23318d669fe3c5ae1e587df05a0ce3d3ee5f1bce8cd96035d31288b4ef5f8f1a",
+    "raw_bytes": 619729,
+    "compressed_bytes": 19019
+  },
+  "profile-after-disjoint32.log.gz": {
+    "raw_sha256": "74092172edd3334c5f767834027c13e8d9cc493cc04f573e15d14fddc3eaac41",
+    "raw_bytes": 619736,
+    "compressed_bytes": 24671
+  },
+  "profile-after-overlap32.log.gz": {
+    "raw_sha256": "64463776cc7d72e1c214e30246b44bb2a1e5b41366881a6325118c3ba05a4c9f",
+    "raw_bytes": 619763,
+    "compressed_bytes": 19656
+  },
+  "profile-after-single.log.gz": {
+    "raw_sha256": "6ef452b686d8738db5dc495e18c10a39f7106bf302d7f3a142df663d4c13e1da",
+    "raw_bytes": 126673,
+    "compressed_bytes": 16168
+  },
+  "profile-before-aligned32.log.gz": {
+    "raw_sha256": "0a0e6d8b91bdbdb91d2dfc091c46b73a65c205ec3578b52c246bb097ca2857e7",
+    "raw_bytes": 624396,
+    "compressed_bytes": 19464
+  },
+  "profile-before-disjoint32.log.gz": {
+    "raw_sha256": "1671c519e33ede9d840daf0a1f6c08a86c104a3fbf745eed72cd1940418e39ce",
+    "raw_bytes": 624373,
+    "compressed_bytes": 25103
+  },
+  "profile-before-overlap32.log.gz": {
+    "raw_sha256": "5e25bb6d32cf57883918803ef3e03ca13d0e3ea70387a18edc8ee0f7750c4383",
+    "raw_bytes": 624419,
+    "compressed_bytes": 20096
+  },
+  "profile-before-single.log.gz": {
+    "raw_sha256": "27de001a21772484283a787bf539a76e51883c51785390830fcbb316070c817b",
+    "raw_bytes": 126892,
+    "compressed_bytes": 16273
+  },
+  "wheel-disjoint32.log.gz": {
+    "raw_sha256": "e1eb3696c3ed05ee98fe0f44319fdd26d94aae5d691a8cc3924a914604c126fe",
+    "raw_bytes": 618339,
+    "compressed_bytes": 24184
+  },
+  "wheel-aligned32.log.gz": {
+    "raw_sha256": "f2436cbb9fa2ef9545042510d2806a37766be91b2e31301d90398e38690670a0",
+    "raw_bytes": 618349,
+    "compressed_bytes": 18528
+  }
+}

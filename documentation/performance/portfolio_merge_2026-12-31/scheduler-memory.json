@@ -1,0 +1,74 @@
+{
+  "disjoint32": {
+    "before": {
+      "prepare_wall_seconds": 0.019413416972383857,
+      "prepare_cpu_seconds": 0.019411000000000067,
+      "retained_traced_bytes": 4332568,
+      "peak_prepare_traced_bytes": 4333184,
+      "dense_union_and_index_bytes": 4325376,
+      "heartbeat_count": 16384
+    },
+    "after": {
+      "prepare_wall_seconds": 0.00015070801600813866,
+      "prepare_cpu_seconds": 0.00015100000000001224,
+      "retained_traced_bytes": 8784,
+      "peak_prepare_traced_bytes": 9777,
+      "dense_union_and_index_bytes": 0,
+      "heartbeat_count": 16384
+    }
+  },
+  "overlap32": {
+    "before": {
+      "prepare_wall_seconds": 0.002810165984556079,
+      "prepare_cpu_seconds": 0.002809999999999979,
+      "retained_traced_bytes": 547864,
+      "peak_prepare_traced_bytes": 548480,
+      "dense_union_and_index_bytes": 540672,
+      "heartbeat_count": 16384
+    },
+    "after": {
+      "prepare_wall_seconds": 0.00016370799858123064,
+      "prepare_cpu_seconds": 0.00016299999999991321,
+      "retained_traced_bytes": 8784,
+      "peak_prepare_traced_bytes": 9777,
+      "dense_union_and_index_bytes": 0,
+      "heartbeat_count": 16384
+    }
+  },
+  "aligned32": {
+    "before": {
+      "prepare_wall_seconds": 0.00110941706225276,
+      "prepare_cpu_seconds": 0.0011100000000000554,
+      "retained_traced_bytes": 142360,
+      "peak_prepare_traced_bytes": 142976,
+      "dense_union_and_index_bytes": 135168,
+      "heartbeat_count": 16384
+    },
+    "after": {
+      "prepare_wall_seconds": 0.00010975007899105549,
+      "prepare_cpu_seconds": 0.00010900000000002574,
+      "retained_traced_bytes": 912,
+      "peak_prepare_traced_bytes": 3202,
+      "dense_union_and_index_bytes": 0,
+      "heartbeat_count": 16384
+    }
+  },
+  "single": {
+    "before": {
+      "prepare_wall_seconds": 0.0001870839623734355,
+      "prepare_cpu_seconds": 0.00018700000000002048,
+      "retained_traced_bytes": 66352,
+      "peak_prepare_traced_bytes": 66536,
+      "dense_union_and_index_bytes": 65536,
+      "heartbeat_count": 4096
+    },
+    "after": {
+      "prepare_wall_seconds": 2.420798409730196e-05,
+      "prepare_cpu_seconds": 2.2999999999995246e-05,
+      "retained_traced_bytes": 616,
+      "peak_prepare_traced_bytes": 1281,
+      "dense_union_and_index_bytes": 0,
+      "heartbeat_count": 4096
+    }
+  }
+}

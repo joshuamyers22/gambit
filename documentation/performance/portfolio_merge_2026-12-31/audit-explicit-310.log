@@ -1,0 +1,17 @@
+uv export --frozen --all-extras --no-extra dev --no-extra docs --no-dev --no-emit-project | \
+		uv tool run --python "3.10" pip-audit==2.10.1 --strict --disable-pip --no-deps -r /dev/stdin
+Installed 29 packages in 14ms
+WARNING:pip_audit._cli:--no-deps is supported, but users are encouraged to fully hash their pinned dependencies
+WARNING:pip_audit._cli:Consider using a tool like `pip-compile`: https://pip-tools.readthedocs.io/en/latest/#using-hashes
+Found 8 known vulnerabilities in 3 packages
+Name      Version ID                  Fix Versions
+--------- ------- ------------------- ------------
+bleach    6.4.0   GHSA-g75f-g53v-794x
+soupsieve 2.10    CVE-2026-126190     4.0.0
+soupsieve 2.10    CVE-2026-126193     3.0.2
+soupsieve 2.10    CVE-2026-126191     3.0.2
+tornado   6.5.10  CVE-2026-116577     6.6
+tornado   6.5.10  CVE-2026-115927     6.6
+tornado   6.5.10  CVE-2026-116578     6.6
+tornado   6.5.10  CVE-2026-126347     6.6.1
+make: *** [audit] Error 1

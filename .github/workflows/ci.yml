@@ -32,7 +32,12 @@ jobs:
         with:
           version: "0.12.7"
       - name: Audit locked core and optional runtime dependencies
-        run: make audit
+        run: |
+          gambit_audit_status=0
+          for gambit_audit_python in 3.10 3.11 3.12; do
+            make audit AUDIT_PYTHON="$gambit_audit_python" || gambit_audit_status=1
+          done
+          exit "$gambit_audit_status"
 
   native-compiler-warnings:
     needs: lock

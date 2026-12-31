@@ -1,0 +1,1 @@
+{"status": "passed", "cases": [{"injected_failure": "none", "returncode": 0, "all_versions_visited": true}, {"injected_failure": "3.10", "returncode": 1, "all_versions_visited": true}, {"injected_failure": "3.11", "returncode": 1, "all_versions_visited": true}, {"injected_failure": "3.12", "returncode": 1, "all_versions_visited": true}]}

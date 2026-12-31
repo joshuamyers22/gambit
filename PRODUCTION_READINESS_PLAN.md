@@ -976,7 +976,7 @@ covered accounting, example setup, and point-in-time reads. Separate Cython and
 C++ prototypes were built outside the checkout; production source and the active
 extensions were unchanged. Native microbenchmarks are not end-to-end speedups.
 
-SP-01–SP-06 are **implemented and locally verified** as of 2026-12-31; all other
+SP-01–SP-07 are **implemented and locally verified** as of 2026-12-31; all other
 implementation rows below remain **not started**. The survey/prototype stage is
 complete where stated; retained earlier optimizations are not new tasks. Proposed
 owners for remaining work must be assigned before implementation. P1 applies to the affected
@@ -992,12 +992,12 @@ scaling/capacity boundary; these rows do not create universal release blockers.
 | SP-04 / P2 | Give the Cython FIFO append index a native type | Actual complete append-4,096 kernel 39.29 → 17.58 µs (55.25%); accounting 48.60 → 48.59 ms (0.03%); retained open-lot control −0.99% kernel / +0.02% accounting within 5% tolerance; allocation/cleanup prerequisite verified | Native/accounting owner (review); implementing agent under owner task authority | Representative FIFO workloads justify a full-extension experiment | Implemented locally; supported-platform CI and independent financial/release review remain separate |
 | SP-05 / P1 for factor throughput | Reuse the existing tick instrument-map iterator | Actual 8-ID extension: complete pipeline time −3.55% direct / −5.41% original ring; exact snapshots, ASan/UBSan and SPSC TSan pass; one-ID control investigated | Native/performance owner (review); implementing agent under owner task authority | Improve a measured direct/ring factor-processing budget | Implemented locally; supported-platform CI and independent review remain separate |
 | SP-06 / P1 for repeated causal reads | Fuse point-in-time lookups | 50 prior reads: 250 → 50 native collections; time −33.33% / −36.22% at 1k/10k rows; complete traded strategy −9.90% / −12.76%; exact/window/oracle/provenance and RSS controls pass | Data/core owner (review); implementing agent under owner task authority | Point-in-time callbacks become a repeated-read bottleneck | Implemented locally; supported-platform CI and independent financial/release review remain separate |
-| SP-07 / P2 | Merge portfolio timestamp grids without dense per-strategy union indexes | Source-level O(strategies × union timestamps) space; no timing experiment | Portfolio/core owner | Owned many-strategy/sparse-grid workload shows index cost | Not started |
+| SP-07 / P2 | Stream portfolio grids without dense cross-grid indexes | Complete disjoint portfolio time −79.39% at 32×512 / −89.49% at 64×1,024; large RSS −20.25%; overlap/aligned/single/bounded controls improve; exact tables/provenance/heartbeat traces pass | Portfolio/core owner (review); implementing agent under owner task authority | Owned many-strategy/sparse-grid workload shows index cost | Implemented locally; supported-platform CI and independent financial/release review remain separate |
 | SP-08 / P2 | Reuse CSV scratch and resolve parser dispatch once per schema | Source-level allocation/dispatch/copy hypothesis; no timing experiment | Native/data owner | Real CSV/ZIP profiling identifies material parse/prepare cost | Not started |
 | SP-09 / P2, conditional | Fuse option price/Greek batch calculations | Source-level repeated math/pass hypothesis; no timing experiment | Native/quant-pricing owner | P1.4 numerical qualification and an owned options workload | Not started |
 
-SP-01–SP-06 are implemented locally. Next select SP-07–09 from an owned profile,
-starting with representative sparse multi-strategy scheduling for SP-07. Retain
+SP-01–SP-07 are implemented locally. Next select SP-08/09 from an owned profile,
+starting with representative CSV/ZIP parse/prepare costs for SP-08. Retain
 SP-04’s negative control and distinguish its native gain from negligible accounting
 improvement. SP-06 query fusion meets its rubric; defer an index/cache until a
 larger owned workload establishes a remaining bottleneck.
@@ -1251,19 +1251,53 @@ CI, independent financial review and existing release approval remain separate.
 
 ### SP-07 — Sparse portfolio time-grid merge
 
-Evidence: `Portfolio._generate_order_iterations` repeatedly unions grids and
-builds an index array over the full union for each strategy. This retains dense
-cross-strategy state even when individual grids are sparse; no representative
-benchmark has yet established savings.
+Original profile: repeated unions and a dense index array per strategy retain
+O(strategies × union timestamps) storage and dispatch scans inactive strategies.
+At 32 disjoint 512-point grids the actual helper allocates 4,325,376 array bytes;
+most scheduler time is inactive-strategy checks, not useful callbacks.
 
-- [ ] Compare a cursor/stable-heap merge or aligned-grid fast path on an owned
-  many-strategy workload. Bound scheduler memory without skipping observable
-  heartbeats or callbacks.
+- [x] Replace dense scheduling with stable heap events and an aligned-grid direct
+  loop; retain every selected heartbeat, selected order at ties, date bounds,
+  preparation before dispatch and final accounting. The private helper now
+  returns `(strategy,index)` events; public operations remain unchanged.
+- [x] Compare independent event/oracle traces, mixed units, lagged pending fills,
+  fees/multipliers, selected/empty/invalid cases, no-event final valuation,
+  preparation/dispatch exceptions, all output tables and provenance.
+- [x] Measure full portfolio runs, setup, CPU, process RSS and scheduler storage
+  across disjoint/overlapping/aligned/single/bounded controls before adoption.
+
+Completed locally 2026-12-31. Ten alternating fresh-process pairs per six cases
+(120 workers, 90.86 s) reduce complete disjoint portfolio time **386.830 → 79.738
+ms (79.39%)** at 32×512 and **2,862.289 → 300.703 ms (89.49%)** at 64×1,024.
+Large peak RSS falls **154.094 → 122.883 MiB (20.25%)**. Overlap/aligned/single/
+bounded time improves 32.07%/14.85%/13.31%/80.09%; all wall/CPU controls improve
+and no RSS/setup tolerance is exceeded. Primary retained scheduler allocations
+fall from 4,332,568 to 8,784 traced bytes. Common-unit heap state is O(strategies);
+mixed-unit normalization can allocate O(total input), never dense cross indexes.
+
+Both frozen packages pass 49 independent-event/sparse-strategy tests; candidate
+and wheel pass 57 focused tests. Initial full gate passes 2,474 tests. After the
+separate dependency updates below, frozen full gate passes 2,448 with 26 optional
+PyArrow replay tests skipped; those same 26 separately pass with PyArrow 25.0.1.
+All financial mutations and quality/artifact checks pass. All campaign tables,
+provenance and heartbeat hashes agree; wheel disjoint/aligned portfolios match.
+See [SP-07 evidence](documentation/performance/portfolio_merge_2026-12-31.md).
 
 Acceptance: equal-time selected-strategy order, disjoint/overlapping grids,
 date bounds, empty selections, final account calculation, output/provenance
-parity, and measured whole-portfolio time/RSS. Do not infer a speedup from the
-space-complexity observation alone.
+parity, and measured whole-portfolio time/RSS. Local adoption criteria pass;
+source-matched supported-platform CI, independent financial review and release
+approval remain separate. Known starting-revision Linux tick-factor SIGSEGVs
+remain native/release blockers; no native failure is bypassed in SP-07.
+
+The user-linked dependency audit is separately remediated as far as compatible
+releases allow: only Soup Sieve/Tornado package names change in the lock, after
+the performance campaign. CI now explicitly audits Python 3.10/3.11/3.12 without
+stopping after the first failure. Strict current audits retain **eight findings
+on 3.10, one each on current 3.11/3.12**. Bleach has no patched release; older
+compatible branches retain additional advisories. Dependency/release owners must
+resolve these before release; no advisory suppression, dependency removal or
+silent supported-Python change is authorized by this local speed adoption.
 
 ### SP-08 — CSV schema and scratch reuse
 
@@ -1654,7 +1688,9 @@ and existing approval gates remain separate.
   control and allocation/cleanup verification: [SP-04 evidence](documentation/performance/fifo_index_2026-12-30.md).
 - [x] Retain SP-06 query fusion after causal/oracle, full traded-strategy and
   time/CPU/RSS verification: [SP-06 evidence](documentation/performance/point_in_time_2026-12-31.md).
-- [ ] Select SP-07–09 only when an owned workload identifies a material cost;
+- [x] Retain SP-07 after full-portfolio speed/RSS gains, independent heartbeat/
+  financial/provenance parity and adverse controls: [SP-07 evidence](documentation/performance/portfolio_merge_2026-12-31.md).
+- [ ] Select SP-08/09 only when an owned workload identifies a material cost;
   preserve optional/experimental feature boundaries.
 - [ ] If selected, compare DQ-01 inside the existing wait bounds; gate DQ-02/03
   on measured copy/fanout requirements. Retain the original ring and earlier

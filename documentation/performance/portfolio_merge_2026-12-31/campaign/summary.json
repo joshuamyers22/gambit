@@ -1,0 +1,198 @@
+{
+  "workers": 120,
+  "elapsed_seconds": 90.85618208302185,
+  "cases": {
+    "disjoint32": {
+      "medians": {
+        "before": {
+          "wall_seconds": 0.38683018751908094,
+          "cpu_seconds": 0.386822,
+          "peak_rss_bytes": 101146624.0
+        },
+        "after": {
+          "wall_seconds": 0.07973810448311269,
+          "cpu_seconds": 0.07918449999999999,
+          "peak_rss_bytes": 96772096.0
+        }
+      },
+      "setup": {
+        "before": {
+          "wall_seconds": 0.14611174998572096,
+          "cpu_seconds": 0.14611249999999998
+        },
+        "after": {
+          "wall_seconds": 0.14926610403927043,
+          "cpu_seconds": 0.149266
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": 79.38679372607665,
+        "cpu_seconds": 79.52947350460936,
+        "peak_rss_bytes": 4.324937231716208
+      },
+      "output_sha256": "ac5bd8923ce0ddd50284150627dd39d7d2fe0551f1788cb0de8e045a91a40a48",
+      "trace_sha256": "9e870596d0ec92a88fcfe6737c3c4577eb9fe5748c98bab352e7fb6f1a91f55b",
+      "heartbeats": 16384
+    },
+    "disjoint64": {
+      "medians": {
+        "before": {
+          "wall_seconds": 2.862289062468335,
+          "cpu_seconds": 2.8617165,
+          "peak_rss_bytes": 161579008.0
+        },
+        "after": {
+          "wall_seconds": 0.3007027704734355,
+          "cpu_seconds": 0.3006965,
+          "peak_rss_bytes": 128851968.0
+        }
+      },
+      "setup": {
+        "before": {
+          "wall_seconds": 0.3040515625034459,
+          "cpu_seconds": 0.304046
+        },
+        "after": {
+          "wall_seconds": 0.3050792705034837,
+          "cpu_seconds": 0.3050705
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": 89.494325558645,
+        "cpu_seconds": 89.49244273498091,
+        "peak_rss_bytes": 20.25451226931657
+      },
+      "output_sha256": "59e8757c7a685c02b3d25516c578b54e76dc298383ad8720543b976fac7da3ec",
+      "trace_sha256": "0760088a5b07c2bdc6f37ab99299059bbee42c2e740f323fa899895d5d5a02b3",
+      "heartbeats": 65536
+    },
+    "overlap32": {
+      "medians": {
+        "before": {
+          "wall_seconds": 0.11889741697814316,
+          "cpu_seconds": 0.11888850000000001,
+          "peak_rss_bytes": 96616448.0
+        },
+        "after": {
+          "wall_seconds": 0.0807726249913685,
+          "cpu_seconds": 0.08076749999999999,
+          "peak_rss_bytes": 97812480.0
+        }
+      },
+      "setup": {
+        "before": {
+          "wall_seconds": 0.15207683306653053,
+          "cpu_seconds": 0.1520765
+        },
+        "after": {
+          "wall_seconds": 0.15263502049492672,
+          "cpu_seconds": 0.1526355
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": 32.06528195123289,
+        "cpu_seconds": 32.06449740723451,
+        "peak_rss_bytes": -1.237917585212811
+      },
+      "output_sha256": "9b3c1a51c29074661a4d335d220c987f844d23f3b4adc723fa4d8b78caf5658f",
+      "trace_sha256": "72fc90c34a459ac62f262b759889d8b838c508356c14e410611e7c9ddce6e9d6",
+      "heartbeats": 16384
+    },
+    "aligned32": {
+      "medians": {
+        "before": {
+          "wall_seconds": 0.08907162555260584,
+          "cpu_seconds": 0.08907200000000001,
+          "peak_rss_bytes": 96788480.0
+        },
+        "after": {
+          "wall_seconds": 0.07584725052583963,
+          "cpu_seconds": 0.07584749999999998,
+          "peak_rss_bytes": 96067584.0
+        }
+      },
+      "setup": {
+        "before": {
+          "wall_seconds": 0.15226733352756128,
+          "cpu_seconds": 0.15226800000000001
+        },
+        "after": {
+          "wall_seconds": 0.15113027050392702,
+          "cpu_seconds": 0.15113000000000001
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": 14.84689983451113,
+        "cpu_seconds": 14.846977725884702,
+        "peak_rss_bytes": 0.7448159119763043
+      },
+      "output_sha256": "56a242dcb2324344c2a462a5f3c2d1c524d89789dd4fc26ff54840a4e3d3a6bc",
+      "trace_sha256": "fdf8d890b4ce617839b2b73582133012310d669d9d28b8c17510ca77d5de2424",
+      "heartbeats": 16384
+    },
+    "single": {
+      "medians": {
+        "before": {
+          "wall_seconds": 0.021846874500624835,
+          "cpu_seconds": 0.02184649999999999,
+          "peak_rss_bytes": 85811200.0
+        },
+        "after": {
+          "wall_seconds": 0.018939978443086147,
+          "cpu_seconds": 0.01894,
+          "peak_rss_bytes": 85983232.0
+        }
+      },
+      "setup": {
+        "before": {
+          "wall_seconds": 0.006638582970481366,
+          "cpu_seconds": 0.006639000000000006
+        },
+        "after": {
+          "wall_seconds": 0.006619375490117818,
+          "cpu_seconds": 0.006619
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": 13.305775420898536,
+        "cpu_seconds": 13.304190602613664,
+        "peak_rss_bytes": -0.20047732696897302
+      },
+      "output_sha256": "4bc9643480d7cedee550bed51c6d911036bf7771f221f45fb596531d73a6a7bd",
+      "trace_sha256": "51ba105e1ce8493cdb54ff008eedb846433c151c0a27a943535e195ad9410193",
+      "heartbeats": 4096
+    },
+    "bounded32": {
+      "medians": {
+        "before": {
+          "wall_seconds": 0.015927542001008987,
+          "cpu_seconds": 0.01592750000000004,
+          "peak_rss_bytes": 88285184.0
+        },
+        "after": {
+          "wall_seconds": 0.003171229036524892,
+          "cpu_seconds": 0.0031714999999999938,
+          "peak_rss_bytes": 87957504.0
+        }
+      },
+      "setup": {
+        "before": {
+          "wall_seconds": 0.15195518755353987,
+          "cpu_seconds": 0.151955
+        },
+        "after": {
+          "wall_seconds": 0.15372016647597775,
+          "cpu_seconds": 0.15371999999999997
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": 80.08965202336934,
+        "cpu_seconds": 80.08789828912268,
+        "peak_rss_bytes": 0.37116080541894636
+      },
+      "output_sha256": "8d37ab99134fa3543dbd6213276ebe0a2e676f3489f49b11330eeb2d45177fc6",
+      "trace_sha256": "e590bda52a345a90cf4ce61072123c01b716275256f0ed1364460d5043bc9dd4",
+      "heartbeats": 512
+    }
+  }
+}

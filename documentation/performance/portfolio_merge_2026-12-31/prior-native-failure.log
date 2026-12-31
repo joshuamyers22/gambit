@@ -1,0 +1,21 @@
+2026-12-31T05:15:01.3028443Z .......                                                                  [  8%]
+2026-12-31T05:15:01.3684650Z tests/test_accounting_oracle.py ............                             [ 10%]
+2026-12-31T05:15:01.3803824Z tests/test_binance_trade_replay.py ssssssssssssssssssssssssss            [ 16%]
+2026-12-31T05:15:01.5703398Z Fatal Python error: Segmentation fault
+2026-12-31T05:15:01.5703646Z 
+2026-12-31T05:15:01.5703798Z Current thread 0x00007fee0b0a6bc0 (most recent call first):
+2026-12-31T05:15:01.5704860Z   File "/home/runner/work/gambit/gambit/benchmarks/controlled_handoff.py", line 63 in measure
+2026-12-31T05:15:01.5705510Z   File "/home/runner/work/gambit/gambit/tests/test_controlled_handoff.py", line 146 in test_consumer_failure_releases_lease_and_never_returns_factors
+2026-12-31T05:15:01.5706337Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/_pytest/python.py", line 167 in pytest_pyfunc_call
+2026-12-31T05:15:01.5706994Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/pluggy/_callers.py", line 121 in _multicall
+2026-12-31T05:15:01.5707727Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/pluggy/_manager.py", line 120 in _hookexec
+2026-12-31T05:15:01.5708422Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/pluggy/_hooks.py", line 512 in __call__
+2026-12-31T05:15:01.5709141Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/_pytest/python.py", line 1707 in runtest
+2026-12-31T05:15:01.5709850Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/_pytest/runner.py", line 184 in pytest_runtest_call
+2026-12-31T05:15:01.5710683Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/pluggy/_callers.py", line 121 in _multicall
+2026-12-31T05:15:01.5711402Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/pluggy/_manager.py", line 120 in _hookexec
+2026-12-31T05:15:01.5712092Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/pluggy/_hooks.py", line 512 in __call__
+2026-12-31T05:15:01.5712703Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/_pytest/runner.py", line 250 in <lambda>
+2026-12-31T05:15:01.5713275Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/_pytest/runner.py", line 361 in from_call
+2026-12-31T05:15:01.5713711Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/_pytest/runner.py", line 249 in call_and_report
+2026-12-31T05:15:01.5714144Z   File "/home/runner/work/gambit/gambit/.venv/lib/python3.12/site-packages/_pytest/runner.py", line 139 in runtestprotocol

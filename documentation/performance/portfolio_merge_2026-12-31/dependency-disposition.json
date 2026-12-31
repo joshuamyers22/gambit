@@ -1,0 +1,40 @@
+{
+  "removed_versions": [
+    [
+      "soupsieve",
+      "2.9.2"
+    ],
+    [
+      "tornado",
+      "6.5.8"
+    ]
+  ],
+  "added_versions": [
+    [
+      "soupsieve",
+      "2.10"
+    ],
+    [
+      "soupsieve",
+      "4.1.6"
+    ],
+    [
+      "tornado",
+      "6.5.10"
+    ],
+    [
+      "tornado",
+      "6.6.2"
+    ]
+  ],
+  "other_package_versions_unchanged": true,
+  "strict_audit_counts": {
+    "3.10": 8,
+    "3.11": 1,
+    "3.12": 1
+  },
+  "no_ignored_advisories": true,
+  "measurement_precedes_dependency_updates": true,
+  "unchanged_measurement_lock_sha256": "caaaad25267089628fb82bf07dc716a2e1812e782ab2dcfb6fec9ab30f8abe35",
+  "remaining": "Bleach has no patched release; Python 3.10/older compatible dependency branches retain additional known advisories. Release blocker retained."
+}
