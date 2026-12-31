@@ -301,6 +301,7 @@ jobs:
           tests/test_numpy_leak_runner.py
           tests/test_factor_cache.py
           tests/test_tick_ring.py
+          tests/test_tick_factor_iterator.py
           tests/test_public_api.py
       - name: Run native leak stress probe
         env:

@@ -1,0 +1,858 @@
+{
+  "revision": "950934e",
+  "date": "2026-12-30",
+  "python": "3.10.20 (main, Aug  7 2026, 02:15:13) [Clang 22.1.3 ]",
+  "numpy": "2.2.6",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "events": 1048576,
+  "batch": 4096,
+  "capacity": 65536,
+  "spin_count": 256,
+  "timeout_seconds": 0.001,
+  "backoff_count": 0,
+  "builds": {
+    "before": {
+      "python": "3.10.20 (main, Aug  7 2026, 02:15:13) [Clang 22.1.3 ]",
+      "platform": "macOS-15.5-arm64-arm-64bit",
+      "source": "/Users/jkm0607/Projects/gambit",
+      "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+      "compile_args": [
+        "-std=c++11",
+        "-O3"
+      ],
+      "commands": [
+        [
+          "c++",
+          "-Wno-unused-result",
+          "-Wsign-compare",
+          "-Wunreachable-code",
+          "-DNDEBUG",
+          "-g",
+          "-fwrapv",
+          "-O3",
+          "-Wall",
+          "-O3",
+          "-arch",
+          "arm64",
+          "-mmacosx-version-min=11.0",
+          "-Wno-nullability-completeness",
+          "-Wno-expansion-to-defined",
+          "-Wno-undef-prefix",
+          "-fPIC",
+          "-I/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/pybind11/include",
+          "-I/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/include",
+          "-I/Users/jkm0607/Projects/gambit/.venv/include",
+          "-I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10",
+          "-c",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/src/gambit/cpp/factor_cache/mapped_column.cpp",
+          "-o",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/objects/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/src/gambit/cpp/factor_cache/mapped_column.o",
+          "-std=c++11",
+          "-O3"
+        ],
+        [
+          "c++",
+          "-Wno-unused-result",
+          "-Wsign-compare",
+          "-Wunreachable-code",
+          "-DNDEBUG",
+          "-g",
+          "-fwrapv",
+          "-O3",
+          "-Wall",
+          "-O3",
+          "-arch",
+          "arm64",
+          "-mmacosx-version-min=11.0",
+          "-Wno-nullability-completeness",
+          "-Wno-expansion-to-defined",
+          "-Wno-undef-prefix",
+          "-fPIC",
+          "-I/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/pybind11/include",
+          "-I/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/include",
+          "-I/Users/jkm0607/Projects/gambit/.venv/include",
+          "-I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10",
+          "-c",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/src/gambit/cpp/factor_cache/tick_ring.cpp",
+          "-o",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/objects/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/src/gambit/cpp/factor_cache/tick_ring.o",
+          "-std=c++11",
+          "-O3"
+        ],
+        [
+          "c++",
+          "-Wno-unused-result",
+          "-Wsign-compare",
+          "-Wunreachable-code",
+          "-DNDEBUG",
+          "-g",
+          "-fwrapv",
+          "-O3",
+          "-Wall",
+          "-O3",
+          "-arch",
+          "arm64",
+          "-mmacosx-version-min=11.0",
+          "-Wno-nullability-completeness",
+          "-Wno-expansion-to-defined",
+          "-Wno-undef-prefix",
+          "-fPIC",
+          "-I/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/pybind11/include",
+          "-I/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/include",
+          "-I/Users/jkm0607/Projects/gambit/.venv/include",
+          "-I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10",
+          "-c",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp",
+          "-o",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/objects/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/src/gambit/cpp/factor_cache/top_of_book_backtest.o",
+          "-std=c++11",
+          "-O3"
+        ],
+        [
+          "c++",
+          "-Wno-unused-result",
+          "-Wsign-compare",
+          "-Wunreachable-code",
+          "-DNDEBUG",
+          "-g",
+          "-fwrapv",
+          "-O3",
+          "-Wall",
+          "-O3",
+          "-arch",
+          "arm64",
+          "-mmacosx-version-min=11.0",
+          "-Wno-nullability-completeness",
+          "-Wno-expansion-to-defined",
+          "-Wno-undef-prefix",
+          "-fPIC",
+          "-bundle",
+          "-undefined",
+          "dynamic_lookup",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/objects/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/src/gambit/cpp/factor_cache/mapped_column.o",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/objects/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/src/gambit/cpp/factor_cache/tick_ring.o",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/objects/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/src/gambit/cpp/factor_cache/top_of_book_backtest.o",
+          "-L/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/lib",
+          "-o",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/before/built/gambit/_factor_cache.cpython-310-darwin.so"
+        ]
+      ],
+      "sanitized": false,
+      "rigtorp_commit": null,
+      "native_sha256": "a09301590e01ef9f9d13f6ba4741744564adb73d84b4fc5f62e9f9a7dc3df037",
+      "sources": {
+        "src/gambit/cpp/factor_cache/mapped_column.cpp": "8c079133383304c233d19e0fd98a651365c30312d1ccc9ba1a988c2708834ab6",
+        "src/gambit/cpp/factor_cache/tick_ring.cpp": "ca994a629890f22723dc040b342e4ec758d866333f6ec99ef6311280849a285e",
+        "src/gambit/cpp/factor_cache/spsc_ring.hpp": "23a5a570b9c315ef18b4ce516532ca5cf3570779902128d19dd0b89e907494a2",
+        "src/gambit/cpp/factor_cache/top_of_book_backtest.cpp": "f105edf624b52419ce35d1951f3554842b9f0168eb83cbb0c857812f1eeaca37"
+      }
+    },
+    "after": {
+      "python": "3.10.20 (main, Aug  7 2026, 02:15:13) [Clang 22.1.3 ]",
+      "platform": "macOS-15.5-arm64-arm-64bit",
+      "source": "/Users/jkm0607/Projects/gambit",
+      "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+      "compile_args": [
+        "-std=c++11",
+        "-O3"
+      ],
+      "commands": [
+        [
+          "c++",
+          "-Wno-unused-result",
+          "-Wsign-compare",
+          "-Wunreachable-code",
+          "-DNDEBUG",
+          "-g",
+          "-fwrapv",
+          "-O3",
+          "-Wall",
+          "-O3",
+          "-arch",
+          "arm64",
+          "-mmacosx-version-min=11.0",
+          "-Wno-nullability-completeness",
+          "-Wno-expansion-to-defined",
+          "-Wno-undef-prefix",
+          "-fPIC",
+          "-I/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/pybind11/include",
+          "-I/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/include",
+          "-I/Users/jkm0607/Projects/gambit/.venv/include",
+          "-I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10",
+          "-c",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/src/gambit/cpp/factor_cache/mapped_column.cpp",
+          "-o",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/objects/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/src/gambit/cpp/factor_cache/mapped_column.o",
+          "-std=c++11",
+          "-O3"
+        ],
+        [
+          "c++",
+          "-Wno-unused-result",
+          "-Wsign-compare",
+          "-Wunreachable-code",
+          "-DNDEBUG",
+          "-g",
+          "-fwrapv",
+          "-O3",
+          "-Wall",
+          "-O3",
+          "-arch",
+          "arm64",
+          "-mmacosx-version-min=11.0",
+          "-Wno-nullability-completeness",
+          "-Wno-expansion-to-defined",
+          "-Wno-undef-prefix",
+          "-fPIC",
+          "-I/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/pybind11/include",
+          "-I/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/include",
+          "-I/Users/jkm0607/Projects/gambit/.venv/include",
+          "-I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10",
+          "-c",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/src/gambit/cpp/factor_cache/tick_ring.cpp",
+          "-o",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/objects/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/src/gambit/cpp/factor_cache/tick_ring.o",
+          "-std=c++11",
+          "-O3"
+        ],
+        [
+          "c++",
+          "-Wno-unused-result",
+          "-Wsign-compare",
+          "-Wunreachable-code",
+          "-DNDEBUG",
+          "-g",
+          "-fwrapv",
+          "-O3",
+          "-Wall",
+          "-O3",
+          "-arch",
+          "arm64",
+          "-mmacosx-version-min=11.0",
+          "-Wno-nullability-completeness",
+          "-Wno-expansion-to-defined",
+          "-Wno-undef-prefix",
+          "-fPIC",
+          "-I/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/pybind11/include",
+          "-I/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/include",
+          "-I/Users/jkm0607/Projects/gambit/.venv/include",
+          "-I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10",
+          "-c",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp",
+          "-o",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/objects/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/src/gambit/cpp/factor_cache/top_of_book_backtest.o",
+          "-std=c++11",
+          "-O3"
+        ],
+        [
+          "c++",
+          "-Wno-unused-result",
+          "-Wsign-compare",
+          "-Wunreachable-code",
+          "-DNDEBUG",
+          "-g",
+          "-fwrapv",
+          "-O3",
+          "-Wall",
+          "-O3",
+          "-arch",
+          "arm64",
+          "-mmacosx-version-min=11.0",
+          "-Wno-nullability-completeness",
+          "-Wno-expansion-to-defined",
+          "-Wno-undef-prefix",
+          "-fPIC",
+          "-bundle",
+          "-undefined",
+          "dynamic_lookup",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/objects/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/src/gambit/cpp/factor_cache/mapped_column.o",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/objects/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/src/gambit/cpp/factor_cache/tick_ring.o",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/objects/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/src/gambit/cpp/factor_cache/top_of_book_backtest.o",
+          "-L/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/lib",
+          "-o",
+          "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/after/built/gambit/_factor_cache.cpython-310-darwin.so"
+        ]
+      ],
+      "sanitized": false,
+      "rigtorp_commit": null,
+      "native_sha256": "402b9ba2f5419a8ce12c724568146864c4f772f56ba17d3a930c956a5bc9ced4",
+      "sources": {
+        "src/gambit/cpp/factor_cache/mapped_column.cpp": "8c079133383304c233d19e0fd98a651365c30312d1ccc9ba1a988c2708834ab6",
+        "src/gambit/cpp/factor_cache/tick_ring.cpp": "4842465d9ee1942202793b2cf896016aafa2869f5b247994f2cecdcdc2d84bd9",
+        "src/gambit/cpp/factor_cache/spsc_ring.hpp": "23a5a570b9c315ef18b4ce516532ca5cf3570779902128d19dd0b89e907494a2",
+        "src/gambit/cpp/factor_cache/top_of_book_backtest.cpp": "f105edf624b52419ce35d1951f3554842b9f0168eb83cbb0c857812f1eeaca37"
+      }
+    }
+  },
+  "sources": {
+    "src/gambit/cpp/factor_cache/tick_ring.cpp": "4842465d9ee1942202793b2cf896016aafa2869f5b247994f2cecdcdc2d84bd9",
+    "src/gambit/cpp/factor_cache/spsc_ring.hpp": "23a5a570b9c315ef18b4ce516532ca5cf3570779902128d19dd0b89e907494a2",
+    "benchmarks/crypto_tick_parity.py": "217fce15b291360f3ff109e5c90911e2d5d06deba5aa1be2ad66d216c49b9fbd"
+  },
+  "harness_sha256": "c1ba416c047b50539a1655a9844c794ddfa8588f7cb40f6ed6f6afb35920338f",
+  "jobs": [
+    {
+      "api": "direct",
+      "ids": 1,
+      "pair": 0,
+      "variant": "before",
+      "job": "direct-1-0-before"
+    },
+    {
+      "api": "direct",
+      "ids": 1,
+      "pair": 0,
+      "variant": "after",
+      "job": "direct-1-0-after"
+    },
+    {
+      "api": "direct",
+      "ids": 1,
+      "pair": 1,
+      "variant": "after",
+      "job": "direct-1-1-after"
+    },
+    {
+      "api": "direct",
+      "ids": 1,
+      "pair": 1,
+      "variant": "before",
+      "job": "direct-1-1-before"
+    },
+    {
+      "api": "direct",
+      "ids": 1,
+      "pair": 2,
+      "variant": "before",
+      "job": "direct-1-2-before"
+    },
+    {
+      "api": "direct",
+      "ids": 1,
+      "pair": 2,
+      "variant": "after",
+      "job": "direct-1-2-after"
+    },
+    {
+      "api": "direct",
+      "ids": 1,
+      "pair": 3,
+      "variant": "after",
+      "job": "direct-1-3-after"
+    },
+    {
+      "api": "direct",
+      "ids": 1,
+      "pair": 3,
+      "variant": "before",
+      "job": "direct-1-3-before"
+    },
+    {
+      "api": "direct",
+      "ids": 1,
+      "pair": 4,
+      "variant": "before",
+      "job": "direct-1-4-before"
+    },
+    {
+      "api": "direct",
+      "ids": 1,
+      "pair": 4,
+      "variant": "after",
+      "job": "direct-1-4-after"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 0,
+      "variant": "before",
+      "job": "direct-8-0-before"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 0,
+      "variant": "after",
+      "job": "direct-8-0-after"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 1,
+      "variant": "after",
+      "job": "direct-8-1-after"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 1,
+      "variant": "before",
+      "job": "direct-8-1-before"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 2,
+      "variant": "before",
+      "job": "direct-8-2-before"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 2,
+      "variant": "after",
+      "job": "direct-8-2-after"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 3,
+      "variant": "after",
+      "job": "direct-8-3-after"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 3,
+      "variant": "before",
+      "job": "direct-8-3-before"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 4,
+      "variant": "before",
+      "job": "direct-8-4-before"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 4,
+      "variant": "after",
+      "job": "direct-8-4-after"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 5,
+      "variant": "after",
+      "job": "direct-8-5-after"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 5,
+      "variant": "before",
+      "job": "direct-8-5-before"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 6,
+      "variant": "before",
+      "job": "direct-8-6-before"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 6,
+      "variant": "after",
+      "job": "direct-8-6-after"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 7,
+      "variant": "after",
+      "job": "direct-8-7-after"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 7,
+      "variant": "before",
+      "job": "direct-8-7-before"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 8,
+      "variant": "before",
+      "job": "direct-8-8-before"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 8,
+      "variant": "after",
+      "job": "direct-8-8-after"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 9,
+      "variant": "after",
+      "job": "direct-8-9-after"
+    },
+    {
+      "api": "direct",
+      "ids": 8,
+      "pair": 9,
+      "variant": "before",
+      "job": "direct-8-9-before"
+    },
+    {
+      "api": "direct",
+      "ids": 4096,
+      "pair": 0,
+      "variant": "before",
+      "job": "direct-4096-0-before"
+    },
+    {
+      "api": "direct",
+      "ids": 4096,
+      "pair": 0,
+      "variant": "after",
+      "job": "direct-4096-0-after"
+    },
+    {
+      "api": "direct",
+      "ids": 4096,
+      "pair": 1,
+      "variant": "after",
+      "job": "direct-4096-1-after"
+    },
+    {
+      "api": "direct",
+      "ids": 4096,
+      "pair": 1,
+      "variant": "before",
+      "job": "direct-4096-1-before"
+    },
+    {
+      "api": "direct",
+      "ids": 4096,
+      "pair": 2,
+      "variant": "before",
+      "job": "direct-4096-2-before"
+    },
+    {
+      "api": "direct",
+      "ids": 4096,
+      "pair": 2,
+      "variant": "after",
+      "job": "direct-4096-2-after"
+    },
+    {
+      "api": "direct",
+      "ids": 4096,
+      "pair": 3,
+      "variant": "after",
+      "job": "direct-4096-3-after"
+    },
+    {
+      "api": "direct",
+      "ids": 4096,
+      "pair": 3,
+      "variant": "before",
+      "job": "direct-4096-3-before"
+    },
+    {
+      "api": "direct",
+      "ids": 4096,
+      "pair": 4,
+      "variant": "before",
+      "job": "direct-4096-4-before"
+    },
+    {
+      "api": "direct",
+      "ids": 4096,
+      "pair": 4,
+      "variant": "after",
+      "job": "direct-4096-4-after"
+    },
+    {
+      "api": "ring",
+      "ids": 1,
+      "pair": 0,
+      "variant": "before",
+      "job": "ring-1-0-before"
+    },
+    {
+      "api": "ring",
+      "ids": 1,
+      "pair": 0,
+      "variant": "after",
+      "job": "ring-1-0-after"
+    },
+    {
+      "api": "ring",
+      "ids": 1,
+      "pair": 1,
+      "variant": "after",
+      "job": "ring-1-1-after"
+    },
+    {
+      "api": "ring",
+      "ids": 1,
+      "pair": 1,
+      "variant": "before",
+      "job": "ring-1-1-before"
+    },
+    {
+      "api": "ring",
+      "ids": 1,
+      "pair": 2,
+      "variant": "before",
+      "job": "ring-1-2-before"
+    },
+    {
+      "api": "ring",
+      "ids": 1,
+      "pair": 2,
+      "variant": "after",
+      "job": "ring-1-2-after"
+    },
+    {
+      "api": "ring",
+      "ids": 1,
+      "pair": 3,
+      "variant": "after",
+      "job": "ring-1-3-after"
+    },
+    {
+      "api": "ring",
+      "ids": 1,
+      "pair": 3,
+      "variant": "before",
+      "job": "ring-1-3-before"
+    },
+    {
+      "api": "ring",
+      "ids": 1,
+      "pair": 4,
+      "variant": "before",
+      "job": "ring-1-4-before"
+    },
+    {
+      "api": "ring",
+      "ids": 1,
+      "pair": 4,
+      "variant": "after",
+      "job": "ring-1-4-after"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 0,
+      "variant": "before",
+      "job": "ring-8-0-before"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 0,
+      "variant": "after",
+      "job": "ring-8-0-after"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 1,
+      "variant": "after",
+      "job": "ring-8-1-after"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 1,
+      "variant": "before",
+      "job": "ring-8-1-before"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 2,
+      "variant": "before",
+      "job": "ring-8-2-before"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 2,
+      "variant": "after",
+      "job": "ring-8-2-after"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 3,
+      "variant": "after",
+      "job": "ring-8-3-after"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 3,
+      "variant": "before",
+      "job": "ring-8-3-before"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 4,
+      "variant": "before",
+      "job": "ring-8-4-before"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 4,
+      "variant": "after",
+      "job": "ring-8-4-after"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 5,
+      "variant": "after",
+      "job": "ring-8-5-after"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 5,
+      "variant": "before",
+      "job": "ring-8-5-before"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 6,
+      "variant": "before",
+      "job": "ring-8-6-before"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 6,
+      "variant": "after",
+      "job": "ring-8-6-after"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 7,
+      "variant": "after",
+      "job": "ring-8-7-after"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 7,
+      "variant": "before",
+      "job": "ring-8-7-before"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 8,
+      "variant": "before",
+      "job": "ring-8-8-before"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 8,
+      "variant": "after",
+      "job": "ring-8-8-after"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 9,
+      "variant": "after",
+      "job": "ring-8-9-after"
+    },
+    {
+      "api": "ring",
+      "ids": 8,
+      "pair": 9,
+      "variant": "before",
+      "job": "ring-8-9-before"
+    },
+    {
+      "api": "ring",
+      "ids": 4096,
+      "pair": 0,
+      "variant": "before",
+      "job": "ring-4096-0-before"
+    },
+    {
+      "api": "ring",
+      "ids": 4096,
+      "pair": 0,
+      "variant": "after",
+      "job": "ring-4096-0-after"
+    },
+    {
+      "api": "ring",
+      "ids": 4096,
+      "pair": 1,
+      "variant": "after",
+      "job": "ring-4096-1-after"
+    },
+    {
+      "api": "ring",
+      "ids": 4096,
+      "pair": 1,
+      "variant": "before",
+      "job": "ring-4096-1-before"
+    },
+    {
+      "api": "ring",
+      "ids": 4096,
+      "pair": 2,
+      "variant": "before",
+      "job": "ring-4096-2-before"
+    },
+    {
+      "api": "ring",
+      "ids": 4096,
+      "pair": 2,
+      "variant": "after",
+      "job": "ring-4096-2-after"
+    },
+    {
+      "api": "ring",
+      "ids": 4096,
+      "pair": 3,
+      "variant": "after",
+      "job": "ring-4096-3-after"
+    },
+    {
+      "api": "ring",
+      "ids": 4096,
+      "pair": 3,
+      "variant": "before",
+      "job": "ring-4096-3-before"
+    },
+    {
+      "api": "ring",
+      "ids": 4096,
+      "pair": 4,
+      "variant": "before",
+      "job": "ring-4096-4-before"
+    },
+    {
+      "api": "ring",
+      "ids": 4096,
+      "pair": 4,
+      "variant": "after",
+      "job": "ring-4096-4-after"
+    }
+  ],
+  "worker_timeout_seconds": 60,
+  "rss_ceiling_bytes": 536870912,
+  "campaign_timeout_seconds": 300
+}

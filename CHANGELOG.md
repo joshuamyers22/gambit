@@ -136,6 +136,10 @@ have not yet been released are collected below.
 
 ### Changed
 
+- Reuse the existing last-price map iterator in native tick-factor replay,
+  inserting only on a miss. Direct-array and original-ring behavior retain
+  sparse/zero IDs, zero-price transitions, arithmetic order and sequence state;
+  actual-extension pipeline and sanitizer evidence is retained for SP-05.
 - Resolve the bundled AAPL example input relative to the strategy helper module,
   making setup independent of the working directory and avoiding recursive file
   discovery. Missing input reports the intended bundled path without fallback.

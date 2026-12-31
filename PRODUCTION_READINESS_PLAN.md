@@ -976,7 +976,7 @@ covered accounting, example setup, and point-in-time reads. Separate Cython and
 C++ prototypes were built outside the checkout; production source and the active
 extensions were unchanged. Native microbenchmarks are not end-to-end speedups.
 
-SP-01–SP-03 are **implemented and locally verified** as of 2026-12-30; all other
+SP-01–SP-03 and SP-05 are **implemented and locally verified** as of 2026-12-30; all other
 implementation rows below remain **not started**. The survey/prototype stage is
 complete where stated; retained earlier optimizations are not new tasks. Proposed
 owners for remaining work must be assigned before implementation. P1 applies to the affected
@@ -990,14 +990,14 @@ scaling/capacity boundary; these rows do not create universal release blockers.
 | SP-02 / P1 | Journal affected accounting state instead of copying full histories | 500 streamed fills: 235.81 → 25.16 ms; admission RSS 324.84 → 72.70 MiB; candidate completed 8,000 fills within the same 512 MiB ceiling | Core/accounting owner (review); implementing agent under owner task authority | Before dense streamed execution meets time/memory budgets | Implemented locally; platform CI and financial/release review remain separate |
 | SP-03 / P2 | Resolve bundled example input explicitly | Ten fresh-process root pairs: setup 81.62 → 13.23 ms (83.79% reduction); nine-frame parity, foreign CWD, missing-input and notebook controls passed | Examples/core owner (review); implementing agent under owner task authority | Example and optimization setup cleanup | Implemented locally; supported-platform CI and existing release review remain separate |
 | SP-04 / P2 | Give the Cython FIFO append index a native type | Isolated append-heavy kernel improved 52.98%; large-open/one-new-lot control regressed 6.13%; 250 oracle cases passed | Native/accounting owner | Representative FIFO workloads justify a full-extension experiment | Not started |
-| SP-05 / P1 for factor throughput | Reuse the existing tick instrument-map iterator | Extracted C++ loop improved 15.56–27.58% across three instrument counts; aggregate/map parity passed | Native/performance owner | Improve a measured direct/ring factor-processing budget | Not started |
+| SP-05 / P1 for factor throughput | Reuse the existing tick instrument-map iterator | Actual 8-ID extension: complete pipeline time −3.55% direct / −5.41% original ring; exact snapshots, ASan/UBSan and SPSC TSan pass; one-ID control investigated | Native/performance owner (review); implementing agent under owner task authority | Improve a measured direct/ring factor-processing budget | Implemented locally; supported-platform CI and independent review remain separate |
 | SP-06 / P1 for repeated causal reads | Fuse/index point-in-time lookups | 50 scalar reads triggered 250 eager collections and took about 27–28 ms in the small diagnostic; no optimized variant measured | Data/core owner | Point-in-time callbacks become a repeated-read bottleneck | Not started |
 | SP-07 / P2 | Merge portfolio timestamp grids without dense per-strategy union indexes | Source-level O(strategies × union timestamps) space; no timing experiment | Portfolio/core owner | Owned many-strategy/sparse-grid workload shows index cost | Not started |
 | SP-08 / P2 | Reuse CSV scratch and resolve parser dispatch once per schema | Source-level allocation/dispatch/copy hypothesis; no timing experiment | Native/data owner | Real CSV/ZIP profiling identifies material parse/prepare cost | Not started |
 | SP-09 / P2, conditional | Fuse option price/Greek batch calculations | Source-level repeated math/pass hypothesis; no timing experiment | Native/quant-pricing owner | P1.4 numerical qualification and an owned options workload | Not started |
 
-SP-01–SP-03 are implemented locally. Next validate SP-05 in the actual extension;
-screen SP-04 separately with its retained negative control. Then measure SP-06
+SP-01–SP-03 and SP-05 are implemented locally. Next screen SP-04 separately with
+its retained negative control. Then measure SP-06
 on representative causal reads. Select SP-07–09 only from an owned profile.
 
 ### SP-01 — One-pass timestamp grouping
@@ -1139,16 +1139,41 @@ then performs another lookup through `operator[]` to update it. An extracted
 actual-loop prototype updated the found iterator, inserting only on a miss.
 Five alternating pairs over 262,144 events gave 15.56%, 27.58%, and 21.97% median
 paired reductions for 1/8/4,096 instrument IDs; aggregate and map state matched.
-The active extension was not rebuilt.
+Those were extracted-loop observations; the actual extension results follow.
 
-- [ ] Validate the minimal iterator-update change through the actual direct-
+- [x] Validate the minimal iterator-update change through the actual direct-
   array and original-ring APIs. Preserve arbitrary instrument IDs, first/zero-
   price behavior, arithmetic ordering, sequence accounting, and C++11 support.
+
+Implemented 2026-12-30: update the found iterator, `emplace` only on a miss.
+Full before/after factor extensions were built with matching C++11/`-O3` flags;
+only `tick_ring.cpp` differs in their native sources. Fourteen new direct/ring
+cases cover independent prefix and hand-calculated snapshots, sparse/zero/max
+IDs, map growth, per-instrument probes, zero/negative prices, sequence gaps/wrap
+and numeric boundaries. Candidate and ASan/UBSan suites each pass 47 focused
+tests; standalone original-SPSC TSan passes 1.8 million records. Full local gate:
+2,418 tests, 10/10 financial mutants, remaining quality/packaging gates passed.
+The built wheel passes all 14 new cases; hosted sanitizers include them.
+
+An 80-worker, 1,048,576-event warm-file campaign measured complete load/hash/
+replay/verification/output time, replay time, CPU, peak RSS and batch queue age.
+At eight IDs, complete wall medians were 31.18 → 30.07 ms direct and
+51.83 → 49.03 ms through the original ring (3.55%/5.41% reduction); loaded-input
+replay improved 22.99%/12.34%. Ring batch-age p99 fell 180.74 → 167.69 µs;
+memory remained comparable. All 40 paired snapshots and input identities match
+exactly. The initial one-ID ring CPU regression (+9.46%) remains retained; a
+single predeclared 20-pair confirmation did not reproduce it (complete CPU
+−4.72%, complete wall −3.23%). The 512 MiB ceiling, original ring, waits and GC
+were unchanged. See the [complete results, control investigation and sanitizer
+evidence](documentation/performance/tick_iterator_2026-12-30.md).
 
 Acceptance: complete snapshots and input identity, new/sparse/zero IDs, numeric
 boundaries, ASan/UBSan/TSan where applicable, memory, and full replay throughput/
 age/CPU measurements. A dense array indexed by unbounded IDs is not an equivalent
-replacement. An extracted-loop gain is not a full pipeline gain.
+replacement. An extracted-loop gain is not a full pipeline gain. Local criteria
+pass; source-matched supported-platform CI and independent review remain separate.
+These short synthetic factor replays do not waive LAT-09 statistical/production
+qualification, establish per-tick tail latency, or qualify a general strategy.
 
 ### SP-06 — Fewer point-in-time query operations
 
@@ -1564,8 +1589,10 @@ and existing approval gates remain separate.
 - [x] Deliver SP-03 example setup independently, retaining default/non-default
   output parity, missing/foreign-CWD behavior, notebook checks and fresh-process
   setup/engine/RSS evidence in the [SP-03 report](documentation/performance/example_input_2026-12-30.md).
-- [ ] Compare SP-05 in the actual extension and SP-04 with its retained negative
-  control before adoption.
+- [x] Compare and retain SP-05 in the actual extension with direct/original-ring
+  complete pipelines, exact snapshot parity, CPU/RSS/age, sanitizer checks and
+  the retained one-ID control investigation: [SP-05 evidence](documentation/performance/tick_iterator_2026-12-30.md).
+- [ ] Screen SP-04 with its retained negative control before adoption.
 - [ ] Measure SP-06 causal reads and select SP-07–09 only when an owned workload
   identifies a material cost; preserve optional/experimental feature boundaries.
 - [ ] If selected, compare DQ-01 inside the existing wait bounds; gate DQ-02/03

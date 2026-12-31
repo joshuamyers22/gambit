@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "wheel_sha256": "456628ebbe52778dfa91e84401e59b5877189249335bd35a7c9f26d4a222f48a",
+  "sdist_sha256": "62875c5c95cef7c0adcf344b8cf6058636b8526144c47e614b9e23807ec945ed",
+  "cpp_sha256": "4842465d9ee1942202793b2cf896016aafa2869f5b247994f2cecdcdc2d84bd9",
+  "result": {
+    "wall_seconds": 0.9894079170189798,
+    "sampled_peak_rss_bytes": 88965120,
+    "returncode": 0
+  },
+  "scope": "extracted built wheel, locked installed dependencies, 14 direct/original-ring cases; not a fresh dependency installation"
+}
