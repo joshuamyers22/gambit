@@ -122,6 +122,17 @@ exchangeability, Holm correction, held-out and evidence requirements.
 
 .. autoclass:: gambit.FamilyRandomizationResultError
 
+Experimental regression diagnostics
+------------------------------------
+
+See :doc:`regression_diagnostics` for the Statsmodels-only inference engine,
+feature/label clocks, training boundary, covariance assumptions and evidence.
+
+.. automodule:: gambit.regression_diagnostics
+   :members: RegressionDiagnosticSchema, RegressionDiagnosticData, RegressionDiagnosticConfig, RegressionDiagnosticRunner, RegressionDiagnosticResult
+
+.. autoclass:: gambit.RegressionDiagnosticResultError
+
 Configuration and stages
 ------------------------
 

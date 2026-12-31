@@ -1,0 +1,20 @@
+{
+  "import_path": "/Users/jkm0607/Projects/gambit-evidence/qp03-regression-2026-12-31/wheel/gambit/__init__.py",
+  "source_wheel_results_equal": true,
+  "results_sha256": "877c54fa541df5356b5a053e9063108ce8497c94b44dd6e41c7530d5e40f678c",
+  "environment": {
+    "base_git_revision": null,
+    "lockfile_sha256": null,
+    "numpy": "2.2.6",
+    "package": "1.1.0",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "polars": "1.44.1",
+    "python": "3.10.20",
+    "scipy": "1.15.3",
+    "source_sha256": {
+      "_regression_fit.py": "8cf76a859032cee7320fc2c7339bec7d06d1df432dc29350bbefa8d4d0912fcf",
+      "regression_diagnostics.py": "339cee88361d9bff33da417d528c9e51879b642c2189e2c7cf4daac36cd4e325"
+    },
+    "statsmodels": "0.15.0"
+  }
+}

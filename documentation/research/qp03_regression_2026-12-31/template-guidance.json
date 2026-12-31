@@ -1,0 +1,15 @@
+{
+  "source": "local production-project-template",
+  "purpose": "guidance adapted to Gambit; no governance/source wholesale adoption",
+  "sha256": {
+    "README.md": "71518b0e600c2099280ef471301df00eac1be40d6eca46db15255ea88e0df4b3",
+    "AGENTS.md": "902132acc9c37998a0e6f77518592280a7e695eab3d66b056485b7cf83fcf801",
+    "PERSONAL_ENGINEERING_DEFAULTS.md": "e7b3a77ab03e802d05538348567f627132b8d45d17f9108884dde735828640ea",
+    "docs/PYTHON_ENGINEERING_GUIDE.md": "9b6ae36bc08a34f0100dce2d4cf2947f110fc5114773070505d12539015d6f9e",
+    "docs/QUANT_STATISTICAL_LEARNING_POINT_OF_VIEW.md": "0af1bda6d7bf93fef1c33c683bec510d06ba7e2b3f9bacbe29b515f9ab0f0399",
+    "templates/STATISTICAL_ANALYSIS_PLAN.md": "f816984c5e7fc41a735feef5ca2e05cdc3fa987a5aeecb66f0ddb9616d8b6142",
+    "templates/AGENTIC_VERIFICATION_LOOP.md": "426a11484eb026b45e2c51e6cb69a16f58768627dad7a9b5502a7de0ee5fc17f",
+    "templates/ADVERSARIAL_CODE_ARCHITECTURE_REVIEW.md": "340c54d3b0373bc70ebac07038d38e304cc3b9f54e643c59c77e4cf80698bd1e",
+    "archetypes/python-data-quant/src/__package__/regression.py": "ada3de87838334cd8abc3539b79352142e050d8c7045f2eb6919b64a83fbb836"
+  }
+}

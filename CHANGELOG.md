@@ -7,6 +7,14 @@ have not yet been released are collected below.
 
 ### Added
 
+- Experimental QP-03 regression/feature diagnostics use Statsmodels as the sole
+  statistics package over an explicit Polars/NumPy boundary. Published training
+  rows fit pooled OLS, scaling and feature bins; retained evidence includes
+  original-unit uncertainty, rank/conditioning/VIF, classical influence, a mean
+  response baseline, predictions and all purge/missing decisions. Atomic versioned
+  bundles bind source/plan/input identities without model pickles; an owned
+  known-coefficient/influential-row example includes an offline plot. Actual-data
+  inference review and production approval remain separate.
 - Experimental QP-02 strategy-family randomization declares all lag/direction/cost
   candidates, reruns them on shared seeded null paths, and applies Holm correction
   to valid marginal permutation p-values. Complete rectangular evidence retains

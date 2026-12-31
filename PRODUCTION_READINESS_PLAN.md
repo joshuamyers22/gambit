@@ -769,8 +769,8 @@ Their current merge, approval, and experimental status remains authoritative.
 
 ### QuantPyLib backlog and delivery order
 
-QP-01 and QP-02's declared research slices are **implemented and locally verified** as
-of 2026-12-31; QP-03–QP-09 remain **not started**. Proposed owners for remaining
+QP-01–QP-03's declared research slices are **implemented and locally verified** as
+of 2026-12-31; QP-04–QP-09 remain **not started**. Proposed owners for remaining
 work are roles to assign before implementation; triggers are not calendar commitments. P1 applies
 to the named capability, not automatically to the core package release.
 
@@ -778,7 +778,7 @@ to the named capability, not automatically to the core package release.
 |---|---|---|---|---|---|
 | QP-01 / P1 | Reproducible strategy randomization tests: one declared null/statistic, deterministic trial seeds, bounded execution, complete result inventory | P1.5/P1.6 interfaces and existing optimizer/provenance contracts | Quant/research + core owner (review); implementing agent under owner task authority | Before offering strategy significance claims | Initial research slice implemented locally 2026-12-31; owned lagged-sign return rule/cost reruns, synchronized block permutations, exact/Monte Carlo inference, bounded workers and complete versioned evidence; real-strategy null/domain review and hosted/release gates remain separate |
 | QP-02 / P1 | Multiple-testing correction: declared strategy family, synchronized null trials, independently reviewed adjusted p-values | QP-01; P1.6 trial inventory | Quant/statistics owner (domain review); implementing agent under owner task authority | Before reporting significance after a multi-strategy search | Research implementation complete locally 2026-12-31; Holm correction independently verified against tiny closed-testing references, complete shared-path inventory and held-out/evidence boundaries; actual-family/null and production approval remain separate |
-| QP-03 / P1 | Regression/feature diagnostics: explicit feature/label table, pooled fit, conditioning and influence report | P1.5/P1.6; optional research dependency | Quant/research owner | Feature-validation and factor-attribution workflow | Not started |
+| QP-03 / P1 | Regression/feature diagnostics: explicit feature/label table, pooled fit, conditioning and influence report | P1.5/P1.6; optional research dependency | Quant/research owner (domain review); implementing agent under owner task authority | Feature-validation and factor-attribution workflow | Research implementation complete locally 2026-12-31; Statsmodels-only pooled OLS, causal publication/purge boundary, training-only preprocessing/bins, explicit uncertainty and retained influence evidence; actual-corpus/statistical and production approvals remain separate |
 | QP-04 / P1 | Streaming event bars: tick-count and volume reference builders with causal availability and bounded state | Existing resampling/factor interfaces; P1.5 availability contract | Data/native owner | Event-based sampling workflow; LAT-07 input extension | Not started |
 | QP-05 / P1 | Quote-bearing replay inputs and deterministic event clock: offline corpus manifest, explicit source ordering, observed exchange/receive times | P1.2/LAT-01–02 contracts; P0.3 input limits | Data + native/performance owner | Before representative native replay/queue qualification | Not started |
 | QP-06 / P2, conditional | Queue/impact sensitivity: independent reference comparison of two named cancellation/impact assumptions | QP-05 approved quote corpus; P2.4 sensitivity runner | Quant/execution owner | Named workload needs queue-model sensitivity | Not started |
@@ -792,8 +792,11 @@ QP-07 first when the selected strategy depends materially on financing costs.
 QP-06/08/09 require a named workload before implementation. Preserve current
 defaults until evidence supports an explicit adoption decision.
 
-QP-01 and QP-02's initial implementations are complete; QP-03 is the next default research
-item. QP-01 alone does not supply family/selection-adjusted p-values or
+QP-01–QP-03's initial implementations are complete. QP-04's tick-count/volume
+event-bar reference slice is the next unstarted item on the data/native track;
+QP-05 supplies quote-bearing replay inputs. Prioritize QP-07 for a named
+financing-dependent strategy; QP-06/08/09 retain their workload triggers.
+QP-01 alone does not supply family/selection-adjusted p-values or
 close the deferred CI stabilization and production gates.
 
 ### QP-01 — Reproducible strategy randomization tests
@@ -908,14 +911,44 @@ Source observation:
 implements pooled OLS, binning, conditioning, variance-inflation, and influence
 diagnostics. Gambit's K-ratio is not a general feature/forward-label workflow.
 
-- [ ] Accept explicit Polars feature/label columns through a numeric matrix
+- [x] Accept explicit Polars feature/label columns through a numeric matrix
   boundary to the existing optional statsmodels dependency. Retain timestamp,
   symbol/row identity, feature availability, label horizon, fit cutoff, and
   missing-data decisions. Keep forward labels outside causal feature access.
-- [ ] Fit preprocessing/bin cutpoints only on training data; report coefficients,
+- [x] Fit preprocessing/bin cutpoints only on training data; report coefficients,
   the uncertainty method, conditioning, leverage, and influence in a versioned
   research artifact. Review robust/HAC/clustered inference where appropriate.
   Outcome-based bins remain descriptive, not out-of-sample rule evidence.
+
+Implemented 2026-12-31 under the owner's QP-03 request and explicit Statsmodels-
+only statistics preference, guided by production-project-template's Python,
+statistical-analysis and bounded verification guidance. The owned Polars snapshot
+declares feature/label units, UTC clocks, publication/horizon columns and row/
+symbol/source identities. Features cannot publish after their observation; only
+complete labels published by the fit cutoff enter training. All purged, missing,
+excluded, evaluation and unseen rows remain visible; feature-only access excludes
+forward labels. Later rows use frozen training scaling, cutpoints, mean-response
+baseline and OLS coefficients. Bins and label associations remain descriptive.
+
+Statsmodels supplies OLS, covariance/tests/intervals, VIF and classical OLS
+influence at an explicit NumPy design boundary. Coefficients/covariance return in
+original units. Constants are explicitly dropped; nonunique singular fits and
+unsupported uncertainty have no coefficient inference. HC3 requires independent
+observations and is suppressed for overlapping serial labels; HAC is restricted
+to one regular series with explicit adequate horizon lags; one-way cluster/t
+inference declares group independence and small-sample corrections. No automatic
+dependence proof, strategy-selection correction or final-assessment claim is made.
+
+Version-1 atomic JSON/Arrow evidence retains original inputs, all row decisions,
+plan/configuration/training/source identities, preprocessing, coefficients,
+conditioning/VIF/correlations, influence and individual later predictions. It
+loads without importing Statsmodels or reconstructing executable models. Analytic
+coefficients, independent sandwich/QR/leave-one-out references, future mutation,
+singularity/missing/overlap and hostile persistence cases pass. The owned synthetic
+example exposes a planted influential row without deleting it and includes a
+self-contained plot. See [QP-03 implementation and evidence](documentation/research/qp03_regression_2026-12-31.md).
+Actual-data estimand, dependence, stability, independent quant/research review and
+production promotion remain separate gates. Existing stabilization is deferred.
 
 Acceptance: known-coefficient references; singular/constant regressors;
 non-finite/missing data; overlapping labels; future-mutation tests; training-only
@@ -1780,8 +1813,9 @@ release merely because another library offers them.
 - [x] Deliver QP-02's family correction, verified against independent numerical
   references, with complete shared-path and selection evidence. Preserve an
   untouched held-out evaluation; actual-family/null review remains separate.
-- [ ] Deliver QP-03's explicit feature/label diagnostic report using training-only
-  preprocessing and an offline known-coefficient/influence example.
+- [x] Deliver QP-03's explicit feature/label diagnostic report using training-only
+  preprocessing, Statsmodels-only statistics and an offline known-coefficient/
+  influence example; actual-corpus/statistical approval remains separate.
 - [ ] Where native qualification is selected, deliver QP-04 reference bars and
   QP-05 quote/receive-time corpus and replay-ordering evidence before extending
   the native engine or rerunning production qualification.

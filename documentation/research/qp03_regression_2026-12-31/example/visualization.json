@@ -1,0 +1,8 @@
+{
+  "engine": "Plotly visualization only; no statistical inference",
+  "python_package_version": "7.0.0",
+  "javascript_version": "4.0.0",
+  "asset": "influence.html",
+  "license": "plotly-LICENSE.txt",
+  "publication_normalization": "trailing line whitespace stripped from generated HTML"
+}

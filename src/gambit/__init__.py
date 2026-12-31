@@ -195,6 +195,14 @@ from gambit.randomization import (
     StrategyRandomizationRunner,
 )
 from gambit.randomization_io import RandomizationResultError
+from gambit.regression_diagnostics import (
+    RegressionDiagnosticConfig,
+    RegressionDiagnosticData,
+    RegressionDiagnosticResult,
+    RegressionDiagnosticRunner,
+    RegressionDiagnosticSchema,
+)
+from gambit.regression_diagnostics_io import RegressionDiagnosticResultError
 from gambit.research_workers import ResearchExecutionLimits
 from gambit.risk import (
     DecisionStatus,
@@ -281,6 +289,12 @@ from gambit.var_risk import (
 from gambit.walk_forward_io import WalkForwardResultError
 
 __all__ = [
+    "RegressionDiagnosticConfig",
+    "RegressionDiagnosticData",
+    "RegressionDiagnosticResult",
+    "RegressionDiagnosticResultError",
+    "RegressionDiagnosticRunner",
+    "RegressionDiagnosticSchema",
     "FamilyCandidateOutcome",
     "FamilyRandomizationResult",
     "FamilyRandomizationResultError",

@@ -111,6 +111,23 @@ references cannot prove an external search was complete. See the
 These APIs remain experimental; actual-family/null review and production gates
 remain open. QP-01's existing formats and behavior are unchanged.
 
+## Experimental regression diagnostics
+
+`RegressionDiagnosticSchema`, `RegressionDiagnosticData`,
+`RegressionDiagnosticConfig`, `RegressionDiagnosticRunner`,
+`RegressionDiagnosticResult` and `RegressionDiagnosticResultError` are QP-03's
+experimental descriptive boundary. Polars owns explicit UTC feature/forward-label
+tables and units; only published complete training rows fit preprocessing and
+Statsmodels pooled OLS. Statsmodels is the sole statistics package. HC3/HAC/one-way
+cluster uncertainty has explicit assumptions; unsupported or nonidentified
+inference is suppressed. Full row decisions, frozen feature bins, original-unit
+coefficients, conditioning/VIF and classical influence are persisted with plan,
+input, training, configuration and source identities. Version-1 atomic evidence
+contains bounded JSON/Arrow snapshots, never executable model pickles. See the
+[diagnostic contract](documentation/source/regression_diagnostics.rst).
+Retrospective evaluation and coefficient exploration do not grant final-assessment,
+actual-corpus statistical, strategy-selection or production approval.
+
 ## Experimental forecast APIs
 
 `ForecastScaleCap`, `ForecastScalarEstimator`, `FittedForecastScalars`,

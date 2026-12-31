@@ -1,0 +1,12 @@
+{
+  "sources": {
+    "__init__.py": "c3a77aa74b211c67c7d49e942363ee34ba5d354e0ab9d3935fc4912f32adad5e",
+    "regression_diagnostics.py": "339cee88361d9bff33da417d528c9e51879b642c2189e2c7cf4daac36cd4e325",
+    "_regression_fit.py": "8cf76a859032cee7320fc2c7339bec7d06d1df432dc29350bbefa8d4d0912fcf",
+    "regression_diagnostics_io.py": "2e6a9ccfbb1e8ff5afa97e6a2d50b170a0e39aa419a28a764b8344513032159d"
+  },
+  "artifacts": {
+    "gambit_markets-1.1.0.tar.gz": "d912fb41b0eb23c3f8024f86528efcd811a0a07e635910dc1ab42caa8042c327",
+    "gambit_markets-1.1.0-cp310-cp310-macosx_11_0_arm64.whl": "921445daff678554e352715db82881401ece45be7697ab73e442f0e8cb70f961"
+  }
+}
