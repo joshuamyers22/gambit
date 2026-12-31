@@ -1,0 +1,8 @@
+from pathlib import Path
+import importlib.util,sys,types,pytest
+extension=next(Path('/evidence/linux-sanitized').glob('_options*.so'))
+spec=importlib.util.spec_from_file_location('sanitized._options',extension)
+module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+package=types.ModuleType('gambit');package._options=module;package.black_scholes_greeks=module.black_scholes_greeks
+sys.modules['gambit']=package;sys.modules['gambit._options']=module
+raise SystemExit(pytest.main(['--noconftest','-p','no:cacheprovider','-q','/source/tests/test_option_batch.py','/source/tests/test_option_numerical_qualification.py']))

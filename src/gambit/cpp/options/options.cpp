@@ -101,6 +101,47 @@ double implied_vol(bool call, double price, double S, double K, double t, double
     return iv;
 }
 
+BlackScholesGreeks black_scholes_greeks(bool call, double S, double K, double t,
+                                       double r, double sigma, double q) {
+    const double root_t = sqrt(t);
+    const double deviation = sigma * root_t;
+    const double variance = sigma * sigma;
+    const double D1 = (log(S / K) + ((r - q) + 0.5 * variance) * t) / deviation;
+    const double D2 = D1 - deviation;
+    const double discount_q = exp(-q * t);
+    const double discount_r = exp(-r * t);
+    const double discounted_s = S * discount_q;
+    const double discounted_k = K * discount_r;
+    // Finite inputs can still overflow an intermediate and accidentally leave
+    // finite but incorrect outputs (for example, inf - finite in D2). Reject
+    // that numerical domain rather than admitting it as a saturated tail.
+    if (!std::isfinite(variance) || !std::isfinite(deviation) || deviation <= 0 ||
+        !std::isfinite(D1) || !std::isfinite(D2) ||
+        !std::isfinite(discount_q) || discount_q <= 0 ||
+        !std::isfinite(discount_r) || discount_r <= 0 ||
+        !std::isfinite(discounted_s) || discounted_s <= 0 ||
+        !std::isfinite(discounted_k) || discounted_k <= 0) {
+        const double invalid = std::numeric_limits<double>::quiet_NaN();
+        return {invalid, invalid, invalid, invalid, invalid, invalid};
+    }
+    const double density = pdf(D1);
+    const double N1 = cdf(call ? D1 : -D1);
+    const double N2 = cdf(call ? D2 : -D2);
+    const double first_term = (discounted_s * density * sigma) / (2 * root_t);
+    const double dividend_term = -q * discounted_s * N1;
+    const double rate_term = r * discounted_k * N2;
+    const double sign = call ? 1.0 : -1.0;
+    return {
+        sign * (N1 * discounted_s - N2 * discounted_k),
+        sign * discount_q * N1,
+        (discount_q * density) / (S * deviation),
+        call ? -(first_term + dividend_term + rate_term) / 365.0
+             : (-first_term + dividend_term + rate_term) / 365.0,
+        discounted_s * density * root_t * 0.01,
+        sign * t * discounted_k * N2 * 0.01,
+    };
+}
+
 int test_options() {
     double S = 9.3;
     double K = 10.0;

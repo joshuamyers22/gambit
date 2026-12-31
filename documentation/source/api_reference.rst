@@ -120,3 +120,10 @@ Factor research
 
 .. automodule:: gambit.factor_operations
    :members:
+
+Experimental option pricing
+---------------------------
+
+See :doc:`options_pricing` for domain, units and numerical qualification.
+
+.. autofunction:: gambit.black_scholes_greeks

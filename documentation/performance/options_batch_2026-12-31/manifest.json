@@ -1,0 +1,214 @@
+{
+  "evidence_files": {
+    "allocator.log.gz": {
+      "bytes": 120,
+      "sha256": "895223ac40a5607df4e6a688dbaa652c0795abd2e1851323a77ac8150452f130"
+    },
+    "artifact-checks-final.log.gz": {
+      "bytes": 187,
+      "sha256": "95353055857dd62475d0024fdc247354ea9f3b50ccddd1405649aca949eaac97"
+    },
+    "benchmark.py": {
+      "bytes": 11905,
+      "sha256": "f2c0bfadbdf9b465efe07d77a54f6377c0c585ddcec7397797d8244c46f1e3b0"
+    },
+    "build-identity-311.json": {
+      "bytes": 2952,
+      "sha256": "e42219c3e115a53acddfe011f7e305884860bcc383e12242e0bdb89e0b5dd929"
+    },
+    "build-identity-312.json": {
+      "bytes": 2974,
+      "sha256": "d0a51308afdb631aff56aa7c67c77dc075f839c14b28e3231bbff6fd4c6da14a"
+    },
+    "campaign/campaign.json": {
+      "bytes": 10239,
+      "sha256": "319d074073d7b5e7e08f47d620833224ec1769ff97ad54e4c77b7543b51c9000"
+    },
+    "campaign/rows.json.gz": {
+      "bytes": 8588,
+      "sha256": "2b5ce6f6dfa81968ac8deb7f0f8f6a0beef27afe340e8cf0a2026738c9f5a56c"
+    },
+    "campaign/summary.json": {
+      "bytes": 3029,
+      "sha256": "c0e03a7ba83e6211b17a166d74b8f386d70464cea26759e4ade293ad95f73c6f"
+    },
+    "campaign/workers.tar.gz": {
+      "bytes": 13420,
+      "sha256": "c5e8411e80ec63d73ad10cade613cf896261bbc393ab4d52e9ebf37d62dd874c"
+    },
+    "confirmation/campaign.json": {
+      "bytes": 10287,
+      "sha256": "1b3d014f77246187ef2ae283517c2b470eb21467a12b8c4eb874ede2a5455247"
+    },
+    "confirmation/rows.json.gz": {
+      "bytes": 9159,
+      "sha256": "d0e068c7351eb83b852829563109682fda738f7c0d90816cd8eed6af9e716eb3"
+    },
+    "confirmation/summary.json": {
+      "bytes": 3064,
+      "sha256": "24deaf60d674e3f7ec9d561d68a9b824c500f81eda1ae39916026ff6054b6744"
+    },
+    "confirmation/workers.tar.gz": {
+      "bytes": 13969,
+      "sha256": "7c89e1e33904c8df5cb34d3f2a5f8e8e1209cfdf9b50031c044573e452ddbe82"
+    },
+    "coverage-policy-final.log.gz": {
+      "bytes": 170,
+      "sha256": "945b1ee3287625f4a114b42363d50bb29d9be18099414921829583930c946a92"
+    },
+    "docs-final.log.gz": {
+      "bytes": 1179,
+      "sha256": "c451e6088de5c6590a8324302ac61271d91a9977801e9fa1a0230328d4495607"
+    },
+    "fixture-identity.json": {
+      "bytes": 464,
+      "sha256": "f82986d226262e4beb90835733385cf8a5e2ac2fcc6c7d64d5088d7a74da9ef9"
+    },
+    "focused-311-domain.log.gz": {
+      "bytes": 59,
+      "sha256": "b36069117df4945229a0368d7406aed9aaaddde003e4ee4ef5b6e835b1f624ef"
+    },
+    "focused-312-domain.log.gz": {
+      "bytes": 59,
+      "sha256": "064bf0e5f7523ab45b67ff04e66e00258cff66ef8713ad6c95c6c1a047b42299"
+    },
+    "focused-numeric-final.log.gz": {
+      "bytes": 59,
+      "sha256": "51e5eb1e68c0ecfc75146b783683a2afd1ab8d28ceccd7a0f2be8c887b462ee1"
+    },
+    "full-tests-final-domain.log.gz": {
+      "bytes": 5253,
+      "sha256": "988e9d227763a9e0f0bab20d94306411ba56ea908b198d8210f28a478a8255d2"
+    },
+    "identity.json": {
+      "bytes": 4192,
+      "sha256": "35a471adc433b1d0779765cbe5204d9a55b70584efcaf8a5d91bd298f6b800cb"
+    },
+    "implementation.patch.gz": {
+      "bytes": 3148,
+      "sha256": "6c118c4e5f2d191986aa54bb7b2a9dea76584913d758bb262ed64ef8bfc92ffe"
+    },
+    "linux-build-identity.json": {
+      "bytes": 2488,
+      "sha256": "e301d28fc83315b351c22a4c2c01a0748a10848c1494158b3697fc9310756e3b"
+    },
+    "linux-checks.sh": {
+      "bytes": 1393,
+      "sha256": "0d67dc5d20d443726d400f06e16310bc808a73b6f708646acafab53d6c8d4ea9"
+    },
+    "linux-numeric-probe.log.gz": {
+      "bytes": 79,
+      "sha256": "7247d8ead8a29d552e289220c3e9ee8224a131229e68675948472dcfd591b97b"
+    },
+    "linux-sanitized-tests.log.gz": {
+      "bytes": 62,
+      "sha256": "21a7b301eefc648dd8bac38c3666aec5498612f304f9bf78071ad5e0f8a52503"
+    },
+    "linux-tests.py.txt": {
+      "bytes": 641,
+      "sha256": "33a9436106925984d990713c7f4843eaa961c66c8c4e2c170a27d874e42084b0"
+    },
+    "lock-check.log.gz": {
+      "bytes": 49,
+      "sha256": "e44f7217b8da56266e65bc88c8d3dd95f1fb6b02c46e5101ca9659c20883d2ab"
+    },
+    "macos-numeric-probe-final.log.gz": {
+      "bytes": 79,
+      "sha256": "7247d8ead8a29d552e289220c3e9ee8224a131229e68675948472dcfd591b97b"
+    },
+    "mutations.log.gz": {
+      "bytes": 321,
+      "sha256": "b86d6fcd20aae59d12cc995f7558e655c8d45434f779840aef16b53df44ed11d"
+    },
+    "mypy.log.gz": {
+      "bytes": 64,
+      "sha256": "8c1b4ed1d2db4f4ffaebeaa34d446cd694271e8eb382ae3b7d6a45bb73c6835b"
+    },
+    "native-warnings-final.log.gz": {
+      "bytes": 20,
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+    },
+    "notebook-clean.log.gz": {
+      "bytes": 20,
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+    },
+    "oracle-requirements.txt": {
+      "bytes": 14,
+      "sha256": "a699f46ed76bd216f1081b6b2330e4fb45d7c8c5a5354b208694d6590a5a8645"
+    },
+    "original-options.cpp.txt": {
+      "bytes": 4742,
+      "sha256": "57cd89fc8967a25089fb6d1507dc6dc66da8ff7c06a53943d7be9f7838809a41"
+    },
+    "original-options.hpp.txt": {
+      "bytes": 1230,
+      "sha256": "565ae8607dca5b739d63aabcf1702a75ee9af870b99c15e4202fc4f8d5bcbd0d"
+    },
+    "original-pybind.cpp.txt": {
+      "bytes": 375,
+      "sha256": "e6ac1e9d16d7c189fb3d7c081027813e6a697465fe8bd219ff00a17fcaf6cfce"
+    },
+    "original-pybind_options.cpp.txt": {
+      "bytes": 7990,
+      "sha256": "e86136bfa0b56b3f5462ac54cf1d3908f954d5990af7ba5796f99e8e00650325"
+    },
+    "profile-before.log.gz": {
+      "bytes": 1259,
+      "sha256": "b9804a1d82594966b700c28a71156edca4b5b8abe48ddf034987afab08c85cdf"
+    },
+    "qualification-before.json": {
+      "bytes": 20312,
+      "sha256": "9d48f343a661f0dc4e9dfcf28060ee418e36e2239af47419bdeb14898954ef08"
+    },
+    "reference-generation-final.log.gz": {
+      "bytes": 73,
+      "sha256": "8d4366801de467b3fad2d8f10f36ae2ae8e1d550482a77fa338d1ff356b63f1d"
+    },
+    "reference.json": {
+      "bytes": 45711,
+      "sha256": "e043c18d5a06cdd5a02925a0a4f59610404734dd815c13c66e32fc7e2d74c262"
+    },
+    "reference.py": {
+      "bytes": 6512,
+      "sha256": "76d550f66d14dc25751befd8a1815b92c91dabc6ad6b9ca1f0ec615588ade2df"
+    },
+    "ruff-final.log.gz": {
+      "bytes": 39,
+      "sha256": "f3af4d142827f5aad2eb0c72d556d325488a57fb6219aac10afeb51085667d53"
+    },
+    "unfused.py": {
+      "bytes": 1105,
+      "sha256": "992be3c26c43479a9dbd992f97e2dcca9237c24ccbcca3423988bb8e425fd077"
+    },
+    "verification.md": {
+      "bytes": 4946,
+      "sha256": "202aea5dcbc951f3979b2940d53b62e3e5bba3e479cea91b3ec075432b89b12e"
+    },
+    "verify_wheel.py": {
+      "bytes": 2644,
+      "sha256": "6f595dcf0bd2571743a2bbe28e9a8f95167c649a67e875e0365298a70fd331af"
+    },
+    "wheel-check-final.log.gz": {
+      "bytes": 100,
+      "sha256": "c3fc0b6a93cf7ee86706518d7213078eea0fdd926eb5aa6455f2f93822c65d32"
+    },
+    "wheel-tests.log.gz": {
+      "bytes": 59,
+      "sha256": "e20dca505f7d1c16f35f523c6608b17d0268db8d0cbe2cacc92d170cc410f068"
+    },
+    "wheel-verification.json": {
+      "bytes": 9281,
+      "sha256": "68b90e16141b22ceac6d247df20884a182ef0cd85e73932e363578bd30b18c8b"
+    }
+  },
+  "implementation_files": {
+    "src/gambit/__init__.py": "ff3a63a294b6ed6225bc3392bb768f7ee492a3bb024442ec39cf0554d8744207",
+    "src/gambit/cpp/options/options.cpp": "0e35b5098db6651e3d5402b91b3c78a948a289a1e377880315c259422bb06352",
+    "src/gambit/cpp/options/options.hpp": "4dc5979b13e194a24edcd4af843724733976b411d677deae344b4996c8fddc63",
+    "src/gambit/cpp/options/pybind_options.cpp": "f954e62e1294267ec8b2cab816d732234bb47bbedd0b68db1b1aed88580978da",
+    "tests/test_option_batch.py": "7bad8ca8a8eb1b2b3172b5a0d563f6d4ea51f0290386ee238b944deaebe32d73",
+    "tests/test_option_numerical_qualification.py": "f35f3307be2d95ac660b2929a0afcff5d259a13ee113258d26a5e51b1f56db7a",
+    "tests/native_options_allocator_probe.py": "9abbeca6795c520aa414229c8a9f676a6790fd1a3ae9f65a05becf050c65bdac",
+    "tests/native_options_numeric_probe.cpp": "f2232bd4501ad99959a622529b2f865b98e4a00d03cc9c097ccd42b85206ef45"
+  }
+}

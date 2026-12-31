@@ -312,6 +312,20 @@ Violations now fail closed; callback failure restores these five fields.
 Custom metadata, order-type-specific terms and other external state remain
 outside this scoped rollback contract; this is not global order immutability.
 
+## Experimental fused option batch
+
+`black_scholes_greeks(call, S, K, t, r, sigma, q=0.0)` returns detached NumPy-owned
+float64 arrays named `price`, `delta`, `gamma`, `theta`, `vega`, and `rho`, with
+NumPy broadcast shapes (zero-dimensional arrays for all-scalar input). Flags are
+boolean; other terms are real numeric inputs. S/K/t/sigma must be positive and
+finite, r/q finite. The endpoint rejects expiry, zero volatility, invalid shapes,
+types and nonrepresentable results without returning partial outputs. Snapshots
+precede GIL-released numerical work; input, output and cross-output buffers never
+alias. Concurrent mutation during snapshot capture needs caller synchronization.
+Theta is per day/365; vega/rho per percentage point. Existing individual APIs and
+their legacy out-of-domain behavior are unchanged. This additive experimental
+endpoint does not approve options settlement/lifecycle or production promotion.
+
 ## Deprecation implementation
 
 Deprecations must include all of the following:

@@ -7,7 +7,19 @@ try:
 except PackageNotFoundError:  # pragma: no cover - source trees are normally installed
     __version__ = "0+unknown"
 
-from gambit._options import black_scholes_price, cdf, d1, d2, delta, gamma, implied_vol, rho, theta, vega
+from gambit._options import (
+    black_scholes_greeks,
+    black_scholes_price,
+    cdf,
+    d1,
+    d2,
+    delta,
+    gamma,
+    implied_vol,
+    rho,
+    theta,
+    vega,
+)
 from gambit.account import Account, ContractPNL, df_roundtrip_trade, roundtrip_trades
 from gambit.backtest_result import (
     BacktestBundleError,
@@ -451,6 +463,7 @@ __all__ = [
     "analyze_account_risk",
     "assert_",
     "attribute_exposure",
+    "black_scholes_greeks",
     "black_scholes_price",
     "calculate_risk",
     "calibrate_factor_cache",

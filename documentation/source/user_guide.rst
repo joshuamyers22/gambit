@@ -18,4 +18,5 @@ The user guide explains the model behind the API. Begin with
    risk_examples
    factor_research
    native_io
+   options_pricing
    pitfalls

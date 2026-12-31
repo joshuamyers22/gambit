@@ -7,6 +7,13 @@ have not yet been released are collected below.
 
 ### Added
 
+- Experimental `black_scholes_greeks` calculates European price, delta, gamma,
+  theta, vega and rho together with NumPy broadcasting, detached input snapshots,
+  NumPy-owned outputs and GIL-released numerical work. It preserves existing
+  Greek units and rejects degenerate/invalid/nonrepresentable batches atomically.
+  Existing individual option APIs remain unchanged. SP-09 includes independent
+  high-precision pricing/Greek/IV references and owned-chain profiling; lifecycle,
+  settlement and independent financial/release approval remain separate.
 - Experimental executable exposure targets convert base-currency sizing output
   through point-in-time positive local prices, contract multipliers, FX, and
   explicit whole-lot rounding. An inclusive per-instrument base-currency

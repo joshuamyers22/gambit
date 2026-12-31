@@ -108,7 +108,7 @@ the supported hosted interpreter/platform matrix before release approval.
 | P1.1 | Data lifecycle, recovery, and reproducibility obligations are spread across feature docs | Define source-of-truth, retention/deletion, schema ownership, migration, cache rebuild, backup/restore, and corrupt/partial-write procedures for result bundles and factor stores | Version migration and empty-to-current tests pass; backup/restore and interrupted-write exercises meet documented RPO/RTO or explicitly state that data is reproducible and disposable | Data/storage owner | Before relying on persisted production research | In progress; repository contract, synthetic recovery, and storage-fault drills implemented 2026-09-12; owner approval and external-storage drill pending |
 | P1.2 | Experimental native replay lacks representative production acceptance and qualified performance evidence | Complete `LATENCY_BUDGET.md` from the template; approve a representative strategy, real/preprocessed data, host, capacity, and timer boundary; profile before optimizing | Controlled p50/p95/p99/max and jitter distributions, cold/warm/load/serialization breakdown, memory and saturation results, full reference parity, sanitizer/static-analysis evidence, and an explicit pass/retarget/keep-experimental decision | Native/performance owner | Before native replay promotion | In progress; synthetic engineering contract v1 approved under user delegation 2026-09-20 (LAT-01); LAT-04 synthetic full-volume parity and LAT-05 measured optimization complete; LAT-06 comparison complete with original ring retained; LAT-07 synthetic input preparation improved and retained experimental; LAT-08 bounded diagnostics/shutdown complete with probes opt-in; LAT-09 review complete with remain-experimental disposition; production corpus and performance qualification remain open |
 | P1.3 | Dependency and security automation do not fully match the current template | Change Dependabot to the `uv` ecosystem, review cadence/groups, add secret scanning and proportionate Python/C++ static analysis, and test workflow policy | Automated lock/action updates produce reviewable PRs; gitleaks and selected SAST/static-analysis jobs are required; workflow-policy tests enforce pins, permissions, timeouts, and credential handling | Build/security owner | Before ongoing production maintenance | Not started |
-| P1.4 | Option expiry/settlement timing is unresolved and pricing/IV validation is deferred | Characterize expiry behavior; implement the approved supported settlement model and independently validate pricing/IV, or retain experimental status | Hand-calculated expiry/settlement ledger cases and independent pricing/IV corpus pass, with exact event times and documented tolerances | Quant/accounting owner | Before representing options as production-supported | In progress; causal cutoff and post-expiry trade rejection implemented 2026-09-12; settlement model and numerical qualification pending |
+| P1.4 | Option expiry/settlement timing and numerical qualification require explicit scope | Characterize expiry behavior; implement the approved supported settlement model and independently validate pricing/IV, or retain experimental status | Hand-calculated expiry/settlement ledger cases and independent pricing/IV corpus pass, with exact event times and documented tolerances | Quant/accounting owner (review); implementing agent for numerical/SP-09 slice | Before representing options as production-supported | In progress; causal cutoff/post-expiry rejection implemented 2026-09-12; independent numerical engineering corpus and SP-09 locally verified 2026-12-31 for the declared positive/representable model domain; settlement-model approval, independent financial review and hosted qualification remain open |
 | P2.1 | Legacy duplicate interfaces and source-only test helpers create drift and artifact noise | Remove or delegate `build.sh`/`dist.sh`, retire unused requirements files or generate them from `uv.lock`, consolidate version authority, remove hard-coded developer paths and dormant test functions from `csv_reader.cpp`, and mark historical plans as superseded | `rg` finds no machine-specific source paths; one documented dependency/version/build authority remains; clean artifact contents and `make check` pass | Core/build owner | During hardening cycle | Not started |
 | P2.2 | The factor-cache CLI deployment model is undecided | Record it as an in-environment library utility, or add the template's pinned non-root container and smoke test if it is operated independently | ADR states the decision. Library-utility path documents the Docker exception; standalone path builds a digest-pinned image, runs as non-root, and passes CI smoke/restore tests | Product/operations owner | Before operating CLI outside a research environment | Decision required |
 
@@ -324,9 +324,21 @@ reproduction before selecting its correction.
   with execution lag and accounting. Explicitly reject unsupported behavior.
 - [x] Add hand-calculated cases at, before, and after expiry; correct event and
   ledger timing without inventing prices or exposing future settlement data.
-- [ ] Validate pricing and implied volatility against independent reference
-  cases, including boundary values and numerical tolerances. Keep the feature
-  experimental until both lifecycle and numerical acceptance pass.
+- [x] Validate pricing and implied volatility against independent reference
+  cases, including boundary values and numerical tolerances. Numerical
+  engineering slice completed 2026-12-31 under the explicit owner request:
+  36 high-precision price/Greek cases, 26 identifiable IV inverses and eight
+  independent payoff quadratures. References use mpmath at 80/110 digits,
+  numerical price derivatives and bracketed inversion, never Gambit's solver.
+  Original algorithms pass unchanged. See [SP-09 qualification and evidence](documentation/performance/options_batch_2026-12-31.md).
+
+Qualification is scoped to positive finite S/K/t/sigma, finite r/q and
+representable model terms. Expiry/zero-volatility price limits do not make all
+Greeks differentiable; the additive fused batch rejects them explicitly while
+individual APIs retain legacy behavior. Ill-conditioned/rounded-to-bound premiums
+are not asserted to identify a unique IV. Quant/accounting-owner financial
+review, supported hosted checks and settlement/lifecycle approval remain open.
+Keep options experimental; completing this numerical subtask does not close P1.4.
 
 ### P1.2 — Native replay capability and performance
 
@@ -976,8 +988,10 @@ covered accounting, example setup, and point-in-time reads. Separate Cython and
 C++ prototypes were built outside the checkout; production source and the active
 extensions were unchanged. Native microbenchmarks are not end-to-end speedups.
 
-SP-01–SP-08 are **implemented and locally verified** as of 2026-12-31; SP-09
-remains **not started** and conditional. The survey/prototype stage is
+SP-01–SP-09 are **implemented and locally verified** as of 2026-12-31. SP-09's
+numerical engineering and owned-profile prerequisites are complete within its
+declared domain; independent financial/release and hosted gates remain separate.
+The survey/prototype stage is
 complete where stated; retained earlier optimizations are not new tasks. Proposed
 owners for remaining work must be assigned before implementation. P1 applies to the affected
 scaling/capacity boundary; these rows do not create universal release blockers.
@@ -994,11 +1008,12 @@ scaling/capacity boundary; these rows do not create universal release blockers.
 | SP-06 / P1 for repeated causal reads | Fuse point-in-time lookups | 50 prior reads: 250 → 50 native collections; time −33.33% / −36.22% at 1k/10k rows; complete traded strategy −9.90% / −12.76%; exact/window/oracle/provenance and RSS controls pass | Data/core owner (review); implementing agent under owner task authority | Point-in-time callbacks become a repeated-read bottleneck | Implemented locally; supported-platform CI and independent financial/release review remain separate |
 | SP-07 / P2 | Stream portfolio grids without dense cross-grid indexes | Complete disjoint portfolio time −79.39% at 32×512 / −89.49% at 64×1,024; large RSS −20.25%; overlap/aligned/single/bounded controls improve; exact tables/provenance/heartbeat traces pass | Portfolio/core owner (review); implementing agent under owner task authority | Owned many-strategy/sparse-grid workload shows index cost | Implemented locally; supported-platform CI and independent financial/release review remain separate |
 | SP-08 / P2 | Reuse CSV scratch and resolve parser dispatch once per schema | Bundled 47,931-row actual-extension full CSV wall −11.18% primary / −9.99% confirmation, ZIP about −8%; C++ allocations 48,108 → 175; exact outputs, limits and cleanup verified | Native/data owner (review); implementing agent under owner task authority | Owned bundled CSV/ZIP parse/prepare profile completed | Implemented locally; hosted CI stabilization explicitly deferred, independent security/release review remains separate |
-| SP-09 / P2, conditional | Fuse option price/Greek batch calculations | Source-level repeated math/pass hypothesis; no timing experiment | Native/quant-pricing owner | P1.4 numerical qualification and an owned options workload | Not started |
+| SP-09 / P2 | Fuse option price/Greek batch calculations | Owned 47,812-option chain: complete final fused vs native unfused time −46.90%, CPU improved, RSS unchanged; original-API path −85.27%; independent numerical corpus, broadcast/ownership/allocation-failure and sanitizer controls pass | Native/quant-pricing owner (review); implementing agent under owner task authority | P1.4 numerical engineering slice and owned-chain profile completed | Implemented locally; options remain experimental, settlement approval and independent financial/hosted/release qualification remain open |
 
-SP-01–SP-08 are implemented locally. SP-09 remains conditional on P1.4 numerical
-qualification and an owned options profile. Existing CI stabilization is deferred
-at the owner's request for the SP-08 slice; its blockers remain open. Retain
+SP-01–SP-09 are implemented locally. SP-09 qualifies and profiles the declared
+European positive-input pricing domain without approving settlement/lifecycle.
+Existing CI stabilization remains deferred at the owner's request; its blockers
+remain open. Retain
 SP-04’s negative control and distinguish its native gain from negligible accounting
 improvement. SP-06 query fusion meets its rubric; defer an index/cache until a
 larger owned workload establishes a remaining bottleneck.
@@ -1341,12 +1356,36 @@ unresolved ZIP resource finding; do not relax limits or validation for speed.
 
 ### SP-09 — Optional fused options batch
 
-Evidence: price and separate Greek calls repeat `d1`/`d2`, square roots,
-discounts, distributions, and input passes. No fused prototype was measured.
+**Implemented and locally verified 2026-12-31** under the owner's explicit request,
+with the implementing agent assigned the native/quant-pricing implementation.
 
-- [ ] After P1.4 numerical qualification and a representative workload, compare
-  a fused array endpoint sharing intermediates while retaining existing APIs
-  and Greek units. Release the GIL only around validated native work.
+- [x] Complete the P1.4 numerical engineering prerequisite with independently
+  generated high-precision price/Greek/IV cases, declared tolerances, inverse
+  conditioning and boundary/domain characterization; preserve experimental status.
+- [x] Profile the owned bundled options data, retaining all workload assumptions
+  and exclusions. 47,812 positive-IV rows are used; 119 zero-IV rows are excluded.
+- [x] Compare `black_scholes_greeks`, sharing d1/d2, root time, discounts and
+  normal probabilities/density, against both the unchanged original APIs and an
+  otherwise-identical native unfused batch. Retain existing APIs/Greek units.
+  Snapshot/broadcast and validate inputs before GIL-released native work.
+
+Ten alternating fresh-process pairs across seven cases (210 workers) reduce
+complete owned-chain calculation plus six exposure aggregates from 3.6578 to
+1.9422 ms (46.90%) against the equivalent native unfused control. Original APIs,
+including scalar-only vega, take 13.1885 ms (85.27% reduction). A four-chain case
+improves 47.27%; strided inputs 45.82%; small/scalar/empty controls and memory
+meet declared tolerances. Peak process RSS is unchanged. Outputs match the
+unchanged APIs within the declared tolerances, with maximum observed price
+difference 1.14e-12 on the owned campaign. No fast-math or IV solver change.
+
+The new endpoint returns six independent NumPy-owned float64 arrays under NumPy
+broadcasting, including scalar and empty shapes. It rejects expiry, zero
+volatility, invalid/non-finite terms and nonrepresentable results without
+publishing partial output. Forty-five NumPy allocation failures cover input
+snapshots and output creation, with no retained buffers/policies. Focused
+3.10/3.11/3.12 tests, Linux binding ASan/UBSan checks and 20,000-case native
+ASan/UBSan probes on macOS/Linux (LSan on Linux) pass. Full local quality and
+wheel/sdist evidence is retained in the [SP-09 report](documentation/performance/options_batch_2026-12-31.md).
 
 Acceptance: independent price/Greek references, expiry/zero-volatility/extreme
 domains, declared tolerances and error behavior, array broadcasting/ownership,
@@ -1718,8 +1757,11 @@ and existing approval gates remain separate.
 - [x] Retain SP-08 after owned bundled CSV/ZIP profiling, independent source
   variants, complete extension time/CPU/RSS and exact output controls, allocation
   failures and sanitizer/fuzz checks: [SP-08 evidence](documentation/performance/csv_schema_2026-12-31.md).
-- [ ] Select SP-09 only after P1.4 numerical qualification and an owned options
-  workload identify a material cost; preserve experimental feature boundaries.
+- [x] Retain SP-09 after the scoped P1.4 numerical prerequisite, owned-chain
+  profiling, equivalent native-unfused controls, complete batch/exposure gains,
+  fault injection and sanitizer evidence: [SP-09 report](documentation/performance/options_batch_2026-12-31.md).
+  Settlement/lifecycle, independent financial/release review and hosted gates
+  remain separate; preserve experimental feature boundaries.
 - [ ] If selected, compare DQ-01 inside the existing wait bounds; gate DQ-02/03
   on measured copy/fanout requirements. Retain the original ring and earlier
   LAT-06 rejection unless a new experiment passes its complete-workload gates.
