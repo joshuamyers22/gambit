@@ -1,0 +1,19 @@
+{
+  "reason": "Hosted Python 3.11/3.12 NumPy typing requires an explicit annotation for times",
+  "measured_source_sha256": "8a5466ef0f9bbaf5c7fae6ade5ef57b1316403028bcd80924c6ce8d523cc2607",
+  "patched_source_sha256": "d339dd5313123fd336ea6012098e770c045643fc9370f09d5d01a3e1519b267b",
+  "runtime_bytecode_unchanged": true,
+  "checked_python_versions": [
+    "3.10",
+    "3.11",
+    "3.12"
+  ],
+  "mypy_source_files": 59,
+  "focused_tests_passed": 57,
+  "ruff": "passed",
+  "evidence": [
+    "https://github.com/joshuamyers22/gambit/actions/runs/52910519386/job/163806699942",
+    "https://github.com/joshuamyers22/gambit/actions/runs/52910519386/job/163806700024"
+  ],
+  "scope": "one local-variable annotation; performance campaign and wheel records predate this follow-up"
+}

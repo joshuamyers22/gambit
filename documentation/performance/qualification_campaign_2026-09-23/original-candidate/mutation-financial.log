@@ -1,0 +1,11 @@
+KILLED   max-order-exact-boundary-rejected: 2 failed, 131 passed in 0.48s
+KILLED   positive-position-exact-boundary-rejected: 9 failed, 124 passed in 0.48s
+KILLED   negative-position-exact-boundary-rejected: 2 failed, 131 passed in 0.58s
+KILLED   pending-position-exposure-ignored: 15 failed, 118 passed in 0.47s
+KILLED   accepted-policy-result-treated-as-rejection: 45 failed, 88 passed in 0.51s
+KILLED   realized-pnl-contract-multiplier-removed: 8 failed, 24 passed in 0.48s
+KILLED   unrealized-pnl-contract-multiplier-removed: 11 failed, 21 passed in 0.50s
+KILLED   commission-added-instead-of-deducted: 10 failed, 22 passed in 0.48s
+KILLED   fee-added-instead-of-deducted: 8 failed, 24 passed in 0.53s
+KILLED   missing-mark-resets-unrealized-pnl: 1 failed, 31 passed in 0.55s
+financial mutation score: 10/10 killed

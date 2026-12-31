@@ -1,0 +1,210 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "path": "direct",
+    "median_paired_wall_effect_percent": -6.7690064118601345,
+    "median_paired_rss_reduction_percent": 9.597586958163905,
+    "wall_effect_percent": [
+      -10.72880579415295,
+      -5.974075521815259,
+      -7.378469272549082,
+      -6.159543551171187,
+      -8.196513819452178,
+      -5.684448104704232
+    ],
+    "rss_reduction_percent": [
+      12.511019190343797,
+      9.717388277878324,
+      9.561891515994436,
+      9.39522583339133,
+      9.350325529851776,
+      9.633282400333377
+    ],
+    "median_paired_preparation_reduction_percent": 17.671583800968687,
+    "modes": {
+      "baseline": {
+        "wall_median": 5.104140104027465,
+        "wall_min": 5.0649831250775605,
+        "wall_max": 5.2651383329648525,
+        "rss_median_mib": 224.828125,
+        "rss_max_mib": 230.421875,
+        "stages_median": {
+          "read_decode_seconds": 2.771538351662457,
+          "normalize_validate_seconds": 2.0205852311337367,
+          "submit_or_native_seconds": 0.31899773608893156,
+          "drain_seconds": 1.8083141185343266e-05
+        }
+      },
+      "optimized": {
+        "wall_median": 4.7762065414572135,
+        "wall_min": 4.665749665815383,
+        "wall_max": 4.8335805418901145,
+        "rss_median_mib": 203.25,
+        "rss_max_mib": 204.5,
+        "stages_median": {
+          "read_decode_seconds": 2.813685810309835,
+          "normalize_validate_seconds": 1.6672334263566881,
+          "submit_or_native_seconds": 0.29424792889039963,
+          "drain_seconds": 1.7416547052562237e-05
+        }
+      }
+    },
+    "screen_pass": true
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "in_place",
+    "median_paired_wall_effect_percent": -8.96410254667025,
+    "median_paired_rss_reduction_percent": 11.25745877596423,
+    "wall_effect_percent": [
+      -12.453784808667157,
+      -5.586651524501796,
+      -11.415312471490434,
+      -8.794733289816726,
+      -9.133471803523774,
+      -5.879252904521448
+    ],
+    "rss_reduction_percent": [
+      15.263285610288769,
+      12.145626362975525,
+      9.929928666119558,
+      13.068285280728375,
+      10.369291188952934,
+      8.565762538382804
+    ],
+    "median_paired_preparation_reduction_percent": 21.001143343982154,
+    "modes": {
+      "baseline": {
+        "wall_median": 6.580038561951369,
+        "wall_min": 6.385441416874528,
+        "wall_max": 6.742821500170976,
+        "rss_median_mib": 252.46875,
+        "rss_max_mib": 257.9375,
+        "stages_median": {
+          "read_decode_seconds": 2.789908832521178,
+          "normalize_validate_seconds": 2.101655958336778,
+          "submit_or_native_seconds": 1.652853776467964,
+          "drain_seconds": 4.412501584738493e-05
+        }
+      },
+      "optimized": {
+        "wall_median": 6.012354333419353,
+        "wall_min": 5.794170458102599,
+        "wall_max": 6.159217375097796,
+        "rss_median_mib": 223.1328125,
+        "rss_max_mib": 226.609375,
+        "stages_median": {
+          "read_decode_seconds": 2.725939918542281,
+          "normalize_validate_seconds": 1.6872102963970974,
+          "submit_or_native_seconds": 1.6087752637686208,
+          "drain_seconds": 4.377099685370922e-05
+        }
+      }
+    },
+    "screen_pass": true
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "direct",
+    "median_paired_wall_effect_percent": -13.752338130806224,
+    "median_paired_rss_reduction_percent": 12.138050142091084,
+    "wall_effect_percent": [
+      -13.802502720198905,
+      -13.639716209766206,
+      -14.818035809556063,
+      -13.702173541413543,
+      -10.801704061439054,
+      -15.842455842495639
+    ],
+    "rss_reduction_percent": [
+      11.49068322981367,
+      12.723288398964073,
+      13.501690196858219,
+      11.552811885218095,
+      10.335707019328588,
+      14.212564826363817
+    ],
+    "median_paired_preparation_reduction_percent": 30.74559827593845,
+    "modes": {
+      "baseline": {
+        "wall_median": 8.156185395433567,
+        "wall_min": 7.964861375046894,
+        "wall_max": 8.277614208869636,
+        "rss_median_mib": 233.3671875,
+        "rss_max_mib": 238.015625,
+        "stages_median": {
+          "read_decode_seconds": 4.361226692679338,
+          "normalize_validate_seconds": 3.2908735282253474,
+          "submit_or_native_seconds": 0.5033227241365239,
+          "drain_seconds": 1.527089625597e-05
+        }
+      },
+      "optimized": {
+        "wall_median": 7.036091104382649,
+        "wall_min": 6.865511167095974,
+        "wall_max": 7.206522625172511,
+        "rss_median_mib": 204.515625,
+        "rss_max_mib": 206.578125,
+        "stages_median": {
+          "read_decode_seconds": 4.289386430988088,
+          "normalize_validate_seconds": 2.2886418143752962,
+          "submit_or_native_seconds": 0.4492240570252761,
+          "drain_seconds": 1.6791047528386116e-05
+        }
+      }
+    },
+    "screen_pass": true
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "in_place",
+    "median_paired_wall_effect_percent": -12.057859888986734,
+    "median_paired_rss_reduction_percent": 12.072667792285834,
+    "wall_effect_percent": [
+      -12.604650709984144,
+      -11.511069067989322,
+      -16.3110597969212,
+      -5.400809445280375,
+      -8.348107814816984,
+      -15.895204145934727
+    ],
+    "rss_reduction_percent": [
+      12.844092201585088,
+      11.30124338298658,
+      16.696547336764787,
+      7.22194575765116,
+      8.47198434059212,
+      16.669571785486028
+    ],
+    "median_paired_preparation_reduction_percent": 29.916481194949682,
+    "modes": {
+      "baseline": {
+        "wall_median": 10.155366166378371,
+        "wall_min": 9.945932749891654,
+        "wall_max": 10.62103429203853,
+        "rss_median_mib": 256.8515625,
+        "rss_max_mib": 270.171875,
+        "stages_median": {
+          "read_decode_seconds": 4.296434702468105,
+          "normalize_validate_seconds": 3.364602872869,
+          "submit_or_native_seconds": 2.5024449449265376,
+          "drain_seconds": 3.9749895222485065e-05
+        }
+      },
+      "optimized": {
+        "wall_median": 8.907429916900583,
+        "wall_min": 8.69228266691789,
+        "wall_max": 9.584664958063513,
+        "rss_median_mib": 225.125,
+        "rss_max_mib": 233.796875,
+        "stages_median": {
+          "read_decode_seconds": 4.229376649367623,
+          "normalize_validate_seconds": 2.3373874148819596,
+          "submit_or_native_seconds": 2.356247058371082,
+          "drain_seconds": 3.7770951166749e-05
+        }
+      }
+    },
+    "screen_pass": true
+  }
+]

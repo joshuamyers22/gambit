@@ -1,0 +1,10 @@
+Building source distribution...
+error: Failed to build `/Users/jkm0607/Projects/gambit-lat09-acceptance-probes`
+  Caused by: Failed to resolve requirements from `build-system.requires`
+  Caused by: No solution found when resolving: `setuptools>=75`, `wheel`, `cython>=3.0`, `numpy>=1.26`, `pybind11>=2.13`
+  Caused by: Request failed after 3 retries in 4.2s
+  Caused by: Failed to fetch: `https://pypi.org/simple/setuptools/`
+  Caused by: error sending request for url (https://pypi.org/simple/setuptools/)
+  Caused by: client error (Connect)
+  Caused by: dns error
+  Caused by: failed to lookup address information: nodename nor servname provided, or not known

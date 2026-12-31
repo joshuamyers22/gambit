@@ -1,0 +1,33 @@
+[
+  {
+    "mode": "success",
+    "wall_seconds": 0.9039320830488577,
+    "sampled_peak_rss_bytes": 79020032,
+    "returncode": 0,
+    "output": "{\"mode\": \"success\", \"raw_stats\": [2, 2, 2, 0], \"numpy_stats\": null, \"memory_error\": false}\n"
+  },
+  {
+    "mode": "raw0",
+    "status": "failed",
+    "error": "worker exit -11; see original-fault-raw0.log",
+    "output": ""
+  },
+  {
+    "mode": "raw1",
+    "status": "failed",
+    "error": "worker exit -11; see original-fault-raw1.log",
+    "output": ""
+  },
+  {
+    "mode": "numpy0",
+    "status": "failed",
+    "error": "worker exit 1; see original-fault-numpy0.log",
+    "output": "{\"mode\": \"numpy0\", \"raw_stats\": [2, 2, 0, 2], \"numpy_stats\": [1, 0, 0, 1], \"memory_error\": true}\nTraceback (most recent call last):\n  File \"/Users/jkm0607/Projects/gambit/documentation/performance/fifo_index_2026-12-30/allocation_probe.py\", line 61, in <module>\n    main()\n  File \"/Users/jkm0607/Projects/gambit/documentation/performance/fifo_index_2026-12-30/allocation_probe.py\", line 53, in main\n    assert stats[1] == stats[2] and stats[3] == 0, \"raw P&L buffers retained after return/error\"\nAssertionError: raw P&L buffers retained after return/error\n"
+  },
+  {
+    "mode": "numpy1",
+    "status": "failed",
+    "error": "worker exit 1; see original-fault-numpy1.log",
+    "output": "{\"mode\": \"numpy1\", \"raw_stats\": [2, 2, 0, 2], \"numpy_stats\": [2, 1, 1, 1], \"memory_error\": true}\nTraceback (most recent call last):\n  File \"/Users/jkm0607/Projects/gambit/documentation/performance/fifo_index_2026-12-30/allocation_probe.py\", line 61, in <module>\n    main()\n  File \"/Users/jkm0607/Projects/gambit/documentation/performance/fifo_index_2026-12-30/allocation_probe.py\", line 53, in main\n    assert stats[1] == stats[2] and stats[3] == 0, \"raw P&L buffers retained after return/error\"\nAssertionError: raw P&L buffers retained after return/error\n"
+  }
+]

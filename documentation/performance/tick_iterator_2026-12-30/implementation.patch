@@ -1,0 +1,22 @@
+diff --git a/src/gambit/cpp/factor_cache/tick_ring.cpp b/src/gambit/cpp/factor_cache/tick_ring.cpp
+index ffc61b4..f3254db 100644
+--- a/src/gambit/cpp/factor_cache/tick_ring.cpp
++++ b/src/gambit/cpp/factor_cache/tick_ring.cpp
+@@ -104,10 +104,14 @@ public:
+             maximum_latency_ns_ = latency;
+         }
+         const auto previous = last_prices_.find(record.instrument_id);
+-        if (previous != last_prices_.end() && previous->second != 0.0) {
+-            absolute_return_sum_ += std::abs(record.price / previous->second - 1.0);
++        if (previous != last_prices_.end()) {
++            if (previous->second != 0.0) {
++                absolute_return_sum_ += std::abs(record.price / previous->second - 1.0);
++            }
++            previous->second = record.price;
++        } else {
++            last_prices_.emplace(record.instrument_id, record.price);
+         }
+-        last_prices_[record.instrument_id] = record.price;
+     }
+ 
+     py::dict snapshot() const {

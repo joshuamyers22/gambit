@@ -2,12 +2,40 @@
 
 from importlib.metadata import PackageNotFoundError, version
 
+from gambit.quote_replay import (
+    QuoteTradeBatch,
+    QuoteTradeClock,
+    QuoteTradeCorpus,
+    QuoteTradeInstrument,
+    QuoteTradeLatency,
+    QuoteTradeLimits,
+    QuoteTradeManifest,
+    QuoteTradeRecord,
+    QuoteTradeReplay,
+    QuoteTradeReplayError,
+    QuoteTradeSource,
+    run_quote_trade_replay,
+)
+from gambit.quote_replay_io import write_quote_trade_corpus
+
 try:
     __version__ = version("gambit-markets")
 except PackageNotFoundError:  # pragma: no cover - source trees are normally installed
     __version__ = "0+unknown"
 
-from gambit._options import black_scholes_price, cdf, d1, d2, delta, gamma, implied_vol, rho, theta, vega
+from gambit._options import (
+    black_scholes_greeks,
+    black_scholes_price,
+    cdf,
+    d1,
+    d2,
+    delta,
+    gamma,
+    implied_vol,
+    rho,
+    theta,
+    vega,
+)
 from gambit.account import Account, ContractPNL, df_roundtrip_trade, roundtrip_trades
 from gambit.backtest_result import (
     BacktestBundleError,
@@ -30,6 +58,14 @@ from gambit.control_plane import (
     TradingOverrideBook,
     TradingOverridePolicy,
 )
+from gambit.cost_diagnostics import CostPeriod, CostTurnoverAnalyzer, CostTurnoverReport
+from gambit.cost_sensitivity import (
+    CostSensitivityCase,
+    CostSensitivityEvaluationError,
+    CostSensitivityResult,
+    CostSensitivityRunner,
+    CostSensitivityVariant,
+)
 from gambit.covariance_risk import (
     ComponentVolatilityMeasure,
     CovarianceEstimate,
@@ -42,6 +78,17 @@ from gambit.covariance_risk import (
 )
 from gambit.currency import FxRateSnapshot, translate_exposures
 from gambit.evaluator import Evaluator, compute_return_metrics, display_return_metrics, plot_return_metrics
+from gambit.event_bar_factors import event_bar_vwap_factor_node
+from gambit.event_bar_reference import build_event_bars
+from gambit.event_bars import (
+    EventBar,
+    EventBarBatchError,
+    EventBarCapacityError,
+    EventBarConfig,
+    EventBarTrade,
+    StreamingEventBarBuilder,
+    bars_to_frame,
+)
 from gambit.execution_costs import (
     BidAskSpreadSlippage,
     ChargeModel,
@@ -78,10 +125,59 @@ from gambit.factor_operations import (
     calibrate_factor_cache,
     inspect_factor_cache,
 )
+from gambit.family_randomization import (
+    FamilyCandidateOutcome,
+    FamilyRandomizationResult,
+    FamilyRandomizationTrial,
+    FamilyResearchContext,
+    StrategyFamilyCandidate,
+    StrategyFamilyRandomizationRunner,
+    holm_adjusted_pvalues,
+)
+from gambit.family_randomization_io import FamilyRandomizationResultError
+from gambit.forecast_io import ForecastCombinationResultError
+from gambit.forecasting import (
+    FittedForecastCombination,
+    FittedForecastScalars,
+    FixedForecastCombiner,
+    ForecastCombinationEstimator,
+    ForecastCombinationResult,
+    ForecastScalarEstimator,
+    ForecastScaleCap,
+    MissingForecastPolicy,
+)
 from gambit.holiday_calendars import Calendar, get_date_from_weekday
 from gambit.instruments import AssetClass, InstrumentSpec, Tradability
-from gambit.market_data import MarketDataValidationReport, ValidationFinding, ValidationSeverity, validate_market_data
-from gambit.optimize import Experiment, Optimizer, OptimizerWorkerError
+from gambit.market_data import (
+    MarketDataAvailabilityPolicy,
+    MarketDataValidationReport,
+    PointInTimeIndicator,
+    PointInTimeMarketData,
+    PointInTimeObservation,
+    PointInTimePriceFunction,
+    ValidationFinding,
+    ValidationSeverity,
+    validate_market_data,
+)
+from gambit.optimize import (
+    Experiment,
+    Optimizer,
+    OptimizerFailure,
+    OptimizerWorkerError,
+    WalkForwardConfig,
+    WalkForwardExperimentResult,
+    WalkForwardFold,
+    WalkForwardFoldResult,
+    WalkForwardHeldoutEvaluation,
+    WalkForwardInterval,
+    WalkForwardOptimizationFoldResult,
+    WalkForwardRunner,
+    WalkForwardSchedule,
+    WalkForwardTrainingSet,
+    WalkForwardTrialFailure,
+    WalkForwardTrialResult,
+    WalkForwardWindow,
+)
 from gambit.portfolio import Portfolio
 from gambit.position_sizing import (
     VaRTargetSizer,
@@ -93,6 +189,7 @@ from gambit.pq_io import df_to_hdf5, hdf5_to_df, hdf5_to_np_arrays, np_arrays_to
 from gambit.pq_types import (
     Contract,
     ContractGroup,
+    ExecutionPriceDiagnostic,
     LimitOrder,
     MarketOrder,
     Order,
@@ -116,9 +213,28 @@ from gambit.pq_utils import (
     np_find_closest,
     set_defaults,
 )
+from gambit.randomization import (
+    LaggedSignReturnStrategy,
+    RandomizationConfig,
+    RandomizationData,
+    RandomizationResult,
+    RandomizationTrial,
+    StrategyRandomizationRunner,
+)
+from gambit.randomization_io import RandomizationResultError
+from gambit.regression_diagnostics import (
+    RegressionDiagnosticConfig,
+    RegressionDiagnosticData,
+    RegressionDiagnosticResult,
+    RegressionDiagnosticRunner,
+    RegressionDiagnosticSchema,
+)
+from gambit.regression_diagnostics_io import RegressionDiagnosticResultError
+from gambit.research_workers import ResearchExecutionLimits
 from gambit.risk import (
     DecisionStatus,
     InstrumentTradabilityPolicy,
+    LongOnly,
     MaxOrderQuantity,
     MaxPositionQuantity,
     MaxVolumeParticipation,
@@ -179,6 +295,15 @@ from gambit.strategy_components import (
     get_contract_price_from_array_dict,
     get_contract_price_from_dict,
 )
+from gambit.target_positions import (
+    ExecutableTargetBuilder,
+    ExecutableTargetInputs,
+    ExecutableTargetResult,
+    ExecutableTargetRule,
+    TargetInputProvider,
+    TargetRounding,
+    TradableUnitRule,
+)
 from gambit.universe import ContractGroupSpec, ContractSpec, ContractUniverse, create_contract_groups
 from gambit.var_risk import (
     FittedTailRiskModel,
@@ -188,8 +313,53 @@ from gambit.var_risk import (
     TailRiskMethod,
     TailRiskModel,
 )
+from gambit.walk_forward_io import WalkForwardResultError
 
 __all__ = [
+    "QuoteTradeBatch",
+    "QuoteTradeClock",
+    "QuoteTradeCorpus",
+    "QuoteTradeInstrument",
+    "QuoteTradeLatency",
+    "QuoteTradeLimits",
+    "QuoteTradeManifest",
+    "QuoteTradeRecord",
+    "QuoteTradeReplay",
+    "QuoteTradeReplayError",
+    "QuoteTradeSource",
+    "run_quote_trade_replay",
+    "write_quote_trade_corpus",
+    "EventBar",
+    "EventBarBatchError",
+    "EventBarCapacityError",
+    "EventBarConfig",
+    "EventBarTrade",
+    "StreamingEventBarBuilder",
+    "bars_to_frame",
+    "build_event_bars",
+    "event_bar_vwap_factor_node",
+    "RegressionDiagnosticConfig",
+    "RegressionDiagnosticData",
+    "RegressionDiagnosticResult",
+    "RegressionDiagnosticResultError",
+    "RegressionDiagnosticRunner",
+    "RegressionDiagnosticSchema",
+    "FamilyCandidateOutcome",
+    "FamilyRandomizationResult",
+    "FamilyRandomizationResultError",
+    "FamilyRandomizationTrial",
+    "FamilyResearchContext",
+    "StrategyFamilyCandidate",
+    "StrategyFamilyRandomizationRunner",
+    "holm_adjusted_pvalues",
+    "LaggedSignReturnStrategy",
+    "RandomizationConfig",
+    "RandomizationData",
+    "RandomizationResult",
+    "RandomizationResultError",
+    "RandomizationTrial",
+    "ResearchExecutionLimits",
+    "StrategyRandomizationRunner",
     "__version__",
     "Account",
     "AccountingStage",
@@ -213,6 +383,14 @@ __all__ = [
     "ContractSpec",
     "ContractUniverse",
     "ControlLevel",
+    "CostPeriod",
+    "CostSensitivityCase",
+    "CostSensitivityEvaluationError",
+    "CostSensitivityResult",
+    "CostSensitivityRunner",
+    "CostSensitivityVariant",
+    "CostTurnoverAnalyzer",
+    "CostTurnoverReport",
     "ComponentVolatilityMeasure",
     "CovarianceEstimate",
     "CovarianceRiskModel",
@@ -223,11 +401,24 @@ __all__ = [
     "EminiOption",
     "Evaluator",
     "ExecutionStage",
+    "ExecutionPriceDiagnostic",
+    "ExecutableTargetBuilder",
+    "ExecutableTargetInputs",
+    "ExecutableTargetResult",
+    "ExecutableTargetRule",
     "Experiment",
     "ExposureLimit",
     "ExposureLimitResult",
     "FixedPercentageSlippage",
+    "FixedForecastCombiner",
+    "FittedForecastCombination",
+    "FittedForecastScalars",
+    "ForecastCombinationEstimator",
     "FittedTailRiskModel",
+    "ForecastCombinationResult",
+    "ForecastCombinationResultError",
+    "ForecastScalarEstimator",
+    "ForecastScaleCap",
     "FxRateSnapshot",
     "FactorColumnSchema",
     "FactorCacheAdmissionPolicy",
@@ -246,21 +437,29 @@ __all__ = [
     "InstrumentTradabilityPolicy",
     "InteractivePlot",
     "LimitOrder",
+    "LongOnly",
     "LineConfig",
     "LineGraphWithDetailDisplay",
     "MappedFloat64Column",
     "MarketDataPattern",
     "MarketDataShock",
+    "MarketDataAvailabilityPolicy",
     "MarketDataValidationReport",
+    "PointInTimeIndicator",
+    "PointInTimeMarketData",
+    "PointInTimeObservation",
+    "PointInTimePriceFunction",
     "MarketOrder",
     "MarketSimulatorType",
     "MaxOrderQuantity",
     "MaxPositionQuantity",
     "MaxVolumeParticipation",
     "MissingDataPolicy",
+    "MissingForecastPolicy",
     "NetExposureMeasure",
     "NotionalCharge",
     "Optimizer",
+    "OptimizerFailure",
     "OptimizerWorkerError",
     "Order",
     "OrderDecision",
@@ -320,11 +519,14 @@ __all__ = [
     "TailRiskEstimate",
     "TailRiskMethod",
     "TailRiskModel",
+    "TargetRounding",
+    "TargetInputProvider",
     "TickFactorProcessor",
     "TickBatchLease",
     "TickRing",
     "TimeInForce",
     "Tradability",
+    "TradableUnitRule",
     "Trade",
     "TradingMode",
     "TradingOverride",
@@ -342,10 +544,25 @@ __all__ = [
     "VectorSignal",
     "VolatilityTargetSizer",
     "VolatilityTargetSizingResult",
+    "WalkForwardConfig",
+    "WalkForwardExperimentResult",
+    "WalkForwardFold",
+    "WalkForwardFoldResult",
+    "WalkForwardHeldoutEvaluation",
+    "WalkForwardInterval",
+    "WalkForwardOptimizationFoldResult",
+    "WalkForwardResultError",
+    "WalkForwardRunner",
+    "WalkForwardSchedule",
+    "WalkForwardTrainingSet",
+    "WalkForwardTrialFailure",
+    "WalkForwardTrialResult",
+    "WalkForwardWindow",
     "account_exposures",
     "analyze_account_risk",
     "assert_",
     "attribute_exposure",
+    "black_scholes_greeks",
     "black_scholes_price",
     "calculate_risk",
     "calibrate_factor_cache",

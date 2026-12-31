@@ -1,0 +1,7 @@
+{"mode": "numpy1", "raw_stats": [2, 2, 0, 2], "numpy_stats": [2, 1, 1, 1], "memory_error": true}
+Traceback (most recent call last):
+  File "/Users/jkm0607/Projects/gambit/documentation/performance/fifo_index_2026-12-30/allocation_probe.py", line 61, in <module>
+    main()
+  File "/Users/jkm0607/Projects/gambit/documentation/performance/fifo_index_2026-12-30/allocation_probe.py", line 53, in main
+    assert stats[1] == stats[2] and stats[3] == 0, "raw P&L buffers retained after return/error"
+AssertionError: raw P&L buffers retained after return/error

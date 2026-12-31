@@ -1,0 +1,4249 @@
+{
+  "status": "completed",
+  "workers": 86,
+  "complete_frame_parity": true,
+  "sources_unchanged": true,
+  "elapsed_seconds": 38.05259554099757,
+  "summary": [
+    {
+      "mode": "stream",
+      "n": 125,
+      "before": {
+        "workers": 5,
+        "median_seconds": 0.020555000053718686,
+        "min_seconds": 0.020086208009161055,
+        "max_seconds": 0.02066729194484651,
+        "median_cpu_seconds": 0.02055800000000002,
+        "median_worker_peak_rss_bytes": 109133824,
+        "max_worker_peak_rss_bytes": 109412352,
+        "median_admission_high_water_rss_bytes": 88915968
+      },
+      "after": {
+        "workers": 5,
+        "median_seconds": 0.006322124972939491,
+        "min_seconds": 0.006087083020247519,
+        "max_seconds": 0.0064548340160399675,
+        "median_cpu_seconds": 0.006321999999999994,
+        "median_worker_peak_rss_bytes": 92651520,
+        "max_worker_peak_rss_bytes": 92815360,
+        "median_admission_high_water_rss_bytes": 72318976
+      },
+      "wall_reduction_percent": 69.24288515486658
+    },
+    {
+      "mode": "stream",
+      "n": 250,
+      "before": {
+        "workers": 5,
+        "median_seconds": 0.06688758300151676,
+        "min_seconds": 0.06649191596079618,
+        "max_seconds": 0.0680153330322355,
+        "median_cpu_seconds": 0.06689,
+        "median_worker_peak_rss_bytes": 159891456,
+        "max_worker_peak_rss_bytes": 160399360,
+        "median_admission_high_water_rss_bytes": 139264000
+      },
+      "after": {
+        "workers": 5,
+        "median_seconds": 0.01257016696035862,
+        "min_seconds": 0.01235712505877018,
+        "max_seconds": 0.01291562500409782,
+        "median_cpu_seconds": 0.012570999999999999,
+        "median_worker_peak_rss_bytes": 94093312,
+        "max_worker_peak_rss_bytes": 94371840,
+        "median_admission_high_water_rss_bytes": 73203712
+      },
+      "wall_reduction_percent": 81.20702468786534
+    },
+    {
+      "mode": "stream",
+      "n": 500,
+      "before": {
+        "workers": 10,
+        "median_seconds": 0.2361483540153131,
+        "min_seconds": 0.23224150005262345,
+        "max_seconds": 0.23941804189234972,
+        "median_cpu_seconds": 0.23614100000000002,
+        "median_worker_peak_rss_bytes": 362397696.0,
+        "max_worker_peak_rss_bytes": 363495424,
+        "median_admission_high_water_rss_bytes": 340533248.0
+      },
+      "after": {
+        "workers": 10,
+        "median_seconds": 0.02533620852045715,
+        "min_seconds": 0.02483020897489041,
+        "max_seconds": 0.026039790944196284,
+        "median_cpu_seconds": 0.025333499999999995,
+        "median_worker_peak_rss_bytes": 98091008.0,
+        "max_worker_peak_rss_bytes": 98844672,
+        "median_admission_high_water_rss_bytes": 76283904.0
+      },
+      "wall_reduction_percent": 89.27106283416474
+    },
+    {
+      "mode": "bulk",
+      "n": 128,
+      "before": {
+        "workers": 5,
+        "median_seconds": 0.003675833926536143,
+        "min_seconds": 0.003634291933849454,
+        "max_seconds": 0.003721541026607156,
+        "median_cpu_seconds": 0.003677999999999987,
+        "median_worker_peak_rss_bytes": 92176384,
+        "max_worker_peak_rss_bytes": 92454912,
+        "median_admission_high_water_rss_bytes": 71942144
+      },
+      "after": {
+        "workers": 5,
+        "median_seconds": 0.003737332997843623,
+        "min_seconds": 0.003690292011015117,
+        "max_seconds": 0.003845999948680401,
+        "median_cpu_seconds": 0.0037349999999999883,
+        "median_worker_peak_rss_bytes": 92209152,
+        "max_worker_peak_rss_bytes": 92946432,
+        "median_admission_high_water_rss_bytes": 72040448
+      },
+      "wall_reduction_percent": -1.6730644674535888
+    },
+    {
+      "mode": "bulk",
+      "n": 1024,
+      "before": {
+        "workers": 5,
+        "median_seconds": 0.029638375039212406,
+        "min_seconds": 0.029199999989941716,
+        "max_seconds": 0.030979083967395127,
+        "median_cpu_seconds": 0.029639,
+        "median_worker_peak_rss_bytes": 101990400,
+        "max_worker_peak_rss_bytes": 103038976,
+        "median_admission_high_water_rss_bytes": 77840384
+      },
+      "after": {
+        "workers": 5,
+        "median_seconds": 0.030251292046159506,
+        "min_seconds": 0.029509291984140873,
+        "max_seconds": 0.03226808295585215,
+        "median_cpu_seconds": 0.030254000000000003,
+        "median_worker_peak_rss_bytes": 102350848,
+        "max_worker_peak_rss_bytes": 104120320,
+        "median_admission_high_water_rss_bytes": 78430208
+      },
+      "wall_reduction_percent": -2.0679845171545086
+    },
+    {
+      "mode": "bulk-existing",
+      "n": 1024,
+      "before": {
+        "workers": 5,
+        "median_seconds": 0.030177374952472746,
+        "min_seconds": 0.02967133396305144,
+        "max_seconds": 0.0303445840254426,
+        "median_cpu_seconds": 0.03017900000000001,
+        "median_worker_peak_rss_bytes": 103415808,
+        "max_worker_peak_rss_bytes": 104022016,
+        "median_admission_high_water_rss_bytes": 79069184
+      },
+      "after": {
+        "workers": 5,
+        "median_seconds": 0.03200845897663385,
+        "min_seconds": 0.03173612500540912,
+        "max_seconds": 0.03259912505745888,
+        "median_cpu_seconds": 0.03200900000000001,
+        "median_worker_peak_rss_bytes": 103645184,
+        "max_worker_peak_rss_bytes": 103727104,
+        "median_admission_high_water_rss_bytes": 78970880
+      },
+      "wall_reduction_percent": -6.067737923013272
+    },
+    {
+      "mode": "growth",
+      "n": 1000,
+      "after": {
+        "workers": 3,
+        "median_seconds": 0.050645124982111156,
+        "min_seconds": 0.04939091601409018,
+        "max_seconds": 0.051396500086411834,
+        "median_cpu_seconds": 0.050647,
+        "median_worker_peak_rss_bytes": 105316352,
+        "max_worker_peak_rss_bytes": 105496576,
+        "median_admission_high_water_rss_bytes": 81313792
+      }
+    },
+    {
+      "mode": "growth",
+      "n": 2000,
+      "after": {
+        "workers": 3,
+        "median_seconds": 0.10362241696566343,
+        "min_seconds": 0.10234979202505201,
+        "max_seconds": 0.10427845804952085,
+        "median_cpu_seconds": 0.10362500000000002,
+        "median_worker_peak_rss_bytes": 118145024,
+        "max_worker_peak_rss_bytes": 118243328,
+        "median_admission_high_water_rss_bytes": 91553792
+      }
+    },
+    {
+      "mode": "growth",
+      "n": 4000,
+      "after": {
+        "workers": 3,
+        "median_seconds": 0.21316091693006456,
+        "min_seconds": 0.2120464170584455,
+        "max_seconds": 0.21700950001832098,
+        "median_cpu_seconds": 0.21315799999999996,
+        "median_worker_peak_rss_bytes": 143982592,
+        "max_worker_peak_rss_bytes": 144064512,
+        "median_admission_high_water_rss_bytes": 112754688
+      }
+    },
+    {
+      "mode": "growth",
+      "n": 8000,
+      "after": {
+        "workers": 3,
+        "median_seconds": 0.4537377079250291,
+        "min_seconds": 0.4521085829474032,
+        "max_seconds": 0.4555163749027997,
+        "median_cpu_seconds": 0.4537310000000001,
+        "median_worker_peak_rss_bytes": 194068480,
+        "max_worker_peak_rss_bytes": 194412544,
+        "median_admission_high_water_rss_bytes": 154271744
+      }
+    }
+  ],
+  "records": [
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 0,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.020555000053718686,
+          "cpu_seconds": 0.02055800000000002,
+          "admission_high_water_rss_bytes": 77348864,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.020396457985043526,
+          "cpu_seconds": 0.020399,
+          "admission_high_water_rss_bytes": 83165184,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.020578833995386958,
+          "cpu_seconds": 0.020580000000000015,
+          "admission_high_water_rss_bytes": 88915968,
+          "frames": {
+            "trades": "421d0c448b2658bcbf28da386de5e4f43372f56c045b25e56993cbbce52bd3e5",
+            "contract_pnl": "a0d9b3e3cb6f1216281bd8e74642a74110cf8894bb901c8850b5c767f1b2e2b4",
+            "detailed_pnl": "79394be00a2fa51348b87953f510337c0b7f287b302ccada97048912e894c99f",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          },
+          "total_trades": 125,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 109133824
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 0,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.006087582907639444,
+          "cpu_seconds": 0.006091999999999986,
+          "admission_high_water_rss_bytes": 71565312,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.006346416077576578,
+          "cpu_seconds": 0.006337000000000009,
+          "admission_high_water_rss_bytes": 71958528,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.006056457990780473,
+          "cpu_seconds": 0.006057000000000007,
+          "admission_high_water_rss_bytes": 72302592,
+          "frames": {
+            "trades": "421d0c448b2658bcbf28da386de5e4f43372f56c045b25e56993cbbce52bd3e5",
+            "contract_pnl": "a0d9b3e3cb6f1216281bd8e74642a74110cf8894bb901c8850b5c767f1b2e2b4",
+            "detailed_pnl": "79394be00a2fa51348b87953f510337c0b7f287b302ccada97048912e894c99f",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          },
+          "total_trades": 125,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92454912
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 1,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.006545500014908612,
+          "cpu_seconds": 0.006552000000000002,
+          "admission_high_water_rss_bytes": 72007680,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0064548340160399675,
+          "cpu_seconds": 0.006456000000000017,
+          "admission_high_water_rss_bytes": 72400896,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.006442166981287301,
+          "cpu_seconds": 0.006443000000000004,
+          "admission_high_water_rss_bytes": 72744960,
+          "frames": {
+            "trades": "421d0c448b2658bcbf28da386de5e4f43372f56c045b25e56993cbbce52bd3e5",
+            "contract_pnl": "a0d9b3e3cb6f1216281bd8e74642a74110cf8894bb901c8850b5c767f1b2e2b4",
+            "detailed_pnl": "79394be00a2fa51348b87953f510337c0b7f287b302ccada97048912e894c99f",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          },
+          "total_trades": 125,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92815360
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 1,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.020568500040099025,
+          "cpu_seconds": 0.020572000000000007,
+          "admission_high_water_rss_bytes": 76546048,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.020496833021752536,
+          "cpu_seconds": 0.02050100000000002,
+          "admission_high_water_rss_bytes": 82378752,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.02075841696932912,
+          "cpu_seconds": 0.020761,
+          "admission_high_water_rss_bytes": 88129536,
+          "frames": {
+            "trades": "421d0c448b2658bcbf28da386de5e4f43372f56c045b25e56993cbbce52bd3e5",
+            "contract_pnl": "a0d9b3e3cb6f1216281bd8e74642a74110cf8894bb901c8850b5c767f1b2e2b4",
+            "detailed_pnl": "79394be00a2fa51348b87953f510337c0b7f287b302ccada97048912e894c99f",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          },
+          "total_trades": 125,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 108331008
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 2,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.02048404107335955,
+          "cpu_seconds": 0.020488000000000006,
+          "admission_high_water_rss_bytes": 77578240,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0204774159938097,
+          "cpu_seconds": 0.020477999999999996,
+          "admission_high_water_rss_bytes": 83394560,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.020583292003721,
+          "cpu_seconds": 0.020585999999999993,
+          "admission_high_water_rss_bytes": 89145344,
+          "frames": {
+            "trades": "421d0c448b2658bcbf28da386de5e4f43372f56c045b25e56993cbbce52bd3e5",
+            "contract_pnl": "a0d9b3e3cb6f1216281bd8e74642a74110cf8894bb901c8850b5c767f1b2e2b4",
+            "detailed_pnl": "79394be00a2fa51348b87953f510337c0b7f287b302ccada97048912e894c99f",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          },
+          "total_trades": 125,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 109133824
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 2,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.0062192080076783895,
+          "cpu_seconds": 0.006222000000000005,
+          "admission_high_water_rss_bytes": 71483392,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.006070541916415095,
+          "cpu_seconds": 0.006070999999999993,
+          "admission_high_water_rss_bytes": 71892992,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.006087083020247519,
+          "cpu_seconds": 0.006089000000000011,
+          "admission_high_water_rss_bytes": 72220672,
+          "frames": {
+            "trades": "421d0c448b2658bcbf28da386de5e4f43372f56c045b25e56993cbbce52bd3e5",
+            "contract_pnl": "a0d9b3e3cb6f1216281bd8e74642a74110cf8894bb901c8850b5c767f1b2e2b4",
+            "detailed_pnl": "79394be00a2fa51348b87953f510337c0b7f287b302ccada97048912e894c99f",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          },
+          "total_trades": 125,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92340224
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 3,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.006570124998688698,
+          "cpu_seconds": 0.006572000000000022,
+          "admission_high_water_rss_bytes": 72007680,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.006430875044316053,
+          "cpu_seconds": 0.006430999999999992,
+          "admission_high_water_rss_bytes": 72417280,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.006373917101882398,
+          "cpu_seconds": 0.006374999999999992,
+          "admission_high_water_rss_bytes": 72744960,
+          "frames": {
+            "trades": "421d0c448b2658bcbf28da386de5e4f43372f56c045b25e56993cbbce52bd3e5",
+            "contract_pnl": "a0d9b3e3cb6f1216281bd8e74642a74110cf8894bb901c8850b5c767f1b2e2b4",
+            "detailed_pnl": "79394be00a2fa51348b87953f510337c0b7f287b302ccada97048912e894c99f",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          },
+          "total_trades": 125,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92651520
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 3,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.02010316599626094,
+          "cpu_seconds": 0.020106000000000013,
+          "admission_high_water_rss_bytes": 76955648,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.019884041976183653,
+          "cpu_seconds": 0.01988799999999999,
+          "admission_high_water_rss_bytes": 82771968,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.020086208009161055,
+          "cpu_seconds": 0.020087999999999995,
+          "admission_high_water_rss_bytes": 88522752,
+          "frames": {
+            "trades": "421d0c448b2658bcbf28da386de5e4f43372f56c045b25e56993cbbce52bd3e5",
+            "contract_pnl": "a0d9b3e3cb6f1216281bd8e74642a74110cf8894bb901c8850b5c767f1b2e2b4",
+            "detailed_pnl": "79394be00a2fa51348b87953f510337c0b7f287b302ccada97048912e894c99f",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          },
+          "total_trades": 125,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 108544000
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 125,
+      "pair": 4,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.02069854107685387,
+          "cpu_seconds": 0.020689000000000013,
+          "admission_high_water_rss_bytes": 77889536,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.02063462499063462,
+          "cpu_seconds": 0.020635000000000014,
+          "admission_high_water_rss_bytes": 83705856,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.02066729194484651,
+          "cpu_seconds": 0.020670999999999995,
+          "admission_high_water_rss_bytes": 89456640,
+          "frames": {
+            "trades": "421d0c448b2658bcbf28da386de5e4f43372f56c045b25e56993cbbce52bd3e5",
+            "contract_pnl": "a0d9b3e3cb6f1216281bd8e74642a74110cf8894bb901c8850b5c767f1b2e2b4",
+            "detailed_pnl": "79394be00a2fa51348b87953f510337c0b7f287b302ccada97048912e894c99f",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          },
+          "total_trades": 125,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 109412352
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 125,
+      "pair": 4,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.006410499918274581,
+          "cpu_seconds": 0.006414000000000003,
+          "admission_high_water_rss_bytes": 71581696,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.006314708036370575,
+          "cpu_seconds": 0.00631799999999999,
+          "admission_high_water_rss_bytes": 71991296,
+          "frames": {},
+          "total_trades": 125,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.006322124972939491,
+          "cpu_seconds": 0.006321999999999994,
+          "admission_high_water_rss_bytes": 72318976,
+          "frames": {
+            "trades": "421d0c448b2658bcbf28da386de5e4f43372f56c045b25e56993cbbce52bd3e5",
+            "contract_pnl": "a0d9b3e3cb6f1216281bd8e74642a74110cf8894bb901c8850b5c767f1b2e2b4",
+            "detailed_pnl": "79394be00a2fa51348b87953f510337c0b7f287b302ccada97048912e894c99f",
+            "account_pnl": "c932b9e2b040f0a81b20be0d08e472e82187e8a5abd1adff40ac43fb2bba08e7"
+          },
+          "total_trades": 125,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92684288
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 0,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.06637516699265689,
+          "cpu_seconds": 0.06637599999999999,
+          "admission_high_water_rss_bytes": 93962240,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.06661304098088294,
+          "cpu_seconds": 0.066606,
+          "admission_high_water_rss_bytes": 116670464,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.06649191596079618,
+          "cpu_seconds": 0.06649,
+          "admission_high_water_rss_bytes": 139264000,
+          "frames": {
+            "trades": "516fb1969bad3bba03c420f88b2ba8957665c1efdde58a9acebe9be84bb267da",
+            "contract_pnl": "680f92de80ea0b7f1594e7d39f795964efde546b973d8d1ada408bc91760d716",
+            "detailed_pnl": "d64283b1467dba86b01920e3ca9d575e4b89b5bd6034b6aa8bc3635e92cf4129",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          },
+          "total_trades": 250,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 159809536
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 0,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.013151000021025538,
+          "cpu_seconds": 0.013152999999999998,
+          "admission_high_water_rss_bytes": 71663616,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.01291562500409782,
+          "cpu_seconds": 0.012918999999999986,
+          "admission_high_water_rss_bytes": 72466432,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.012022583046928048,
+          "cpu_seconds": 0.012024000000000007,
+          "admission_high_water_rss_bytes": 73203712,
+          "frames": {
+            "trades": "516fb1969bad3bba03c420f88b2ba8957665c1efdde58a9acebe9be84bb267da",
+            "contract_pnl": "680f92de80ea0b7f1594e7d39f795964efde546b973d8d1ada408bc91760d716",
+            "detailed_pnl": "d64283b1467dba86b01920e3ca9d575e4b89b5bd6034b6aa8bc3635e92cf4129",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          },
+          "total_trades": 250,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 93552640
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 1,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.013052582973614335,
+          "cpu_seconds": 0.013055000000000011,
+          "admission_high_water_rss_bytes": 72089600,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.012807958060875535,
+          "cpu_seconds": 0.012809000000000015,
+          "admission_high_water_rss_bytes": 72925184,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.012462457991205156,
+          "cpu_seconds": 0.012463000000000002,
+          "admission_high_water_rss_bytes": 73580544,
+          "frames": {
+            "trades": "516fb1969bad3bba03c420f88b2ba8957665c1efdde58a9acebe9be84bb267da",
+            "contract_pnl": "680f92de80ea0b7f1594e7d39f795964efde546b973d8d1ada408bc91760d716",
+            "detailed_pnl": "d64283b1467dba86b01920e3ca9d575e4b89b5bd6034b6aa8bc3635e92cf4129",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          },
+          "total_trades": 250,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 94371840
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 1,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.06734591699205339,
+          "cpu_seconds": 0.06734900000000002,
+          "admission_high_water_rss_bytes": 94765056,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.06772887508850545,
+          "cpu_seconds": 0.06772700000000001,
+          "admission_high_water_rss_bytes": 117473280,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.06715716701000929,
+          "cpu_seconds": 0.06715800000000005,
+          "admission_high_water_rss_bytes": 140001280,
+          "frames": {
+            "trades": "516fb1969bad3bba03c420f88b2ba8957665c1efdde58a9acebe9be84bb267da",
+            "contract_pnl": "680f92de80ea0b7f1594e7d39f795964efde546b973d8d1ada408bc91760d716",
+            "detailed_pnl": "d64283b1467dba86b01920e3ca9d575e4b89b5bd6034b6aa8bc3635e92cf4129",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          },
+          "total_trades": 250,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 160399360
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 2,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.06652408395893872,
+          "cpu_seconds": 0.066527,
+          "admission_high_water_rss_bytes": 93962240,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.06659408309496939,
+          "cpu_seconds": 0.06659699999999999,
+          "admission_high_water_rss_bytes": 116670464,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.06612112501170486,
+          "cpu_seconds": 0.06611899999999998,
+          "admission_high_water_rss_bytes": 139198464,
+          "frames": {
+            "trades": "516fb1969bad3bba03c420f88b2ba8957665c1efdde58a9acebe9be84bb267da",
+            "contract_pnl": "680f92de80ea0b7f1594e7d39f795964efde546b973d8d1ada408bc91760d716",
+            "detailed_pnl": "d64283b1467dba86b01920e3ca9d575e4b89b5bd6034b6aa8bc3635e92cf4129",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          },
+          "total_trades": 250,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 159891456
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 2,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.012737791985273361,
+          "cpu_seconds": 0.012741000000000002,
+          "admission_high_water_rss_bytes": 72122368,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.01257016696035862,
+          "cpu_seconds": 0.012570999999999999,
+          "admission_high_water_rss_bytes": 72957952,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.012282083975151181,
+          "cpu_seconds": 0.012285999999999991,
+          "admission_high_water_rss_bytes": 73613312,
+          "frames": {
+            "trades": "516fb1969bad3bba03c420f88b2ba8957665c1efdde58a9acebe9be84bb267da",
+            "contract_pnl": "680f92de80ea0b7f1594e7d39f795964efde546b973d8d1ada408bc91760d716",
+            "detailed_pnl": "d64283b1467dba86b01920e3ca9d575e4b89b5bd6034b6aa8bc3635e92cf4129",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          },
+          "total_trades": 250,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 94093312
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 3,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.012484416016377509,
+          "cpu_seconds": 0.012486999999999998,
+          "admission_high_water_rss_bytes": 71712768,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.01235712505877018,
+          "cpu_seconds": 0.01235799999999998,
+          "admission_high_water_rss_bytes": 72531968,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.012074625003151596,
+          "cpu_seconds": 0.012077000000000004,
+          "admission_high_water_rss_bytes": 73203712,
+          "frames": {
+            "trades": "516fb1969bad3bba03c420f88b2ba8957665c1efdde58a9acebe9be84bb267da",
+            "contract_pnl": "680f92de80ea0b7f1594e7d39f795964efde546b973d8d1ada408bc91760d716",
+            "detailed_pnl": "d64283b1467dba86b01920e3ca9d575e4b89b5bd6034b6aa8bc3635e92cf4129",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          },
+          "total_trades": 250,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 94224384
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 3,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.0680153330322355,
+          "cpu_seconds": 0.068019,
+          "admission_high_water_rss_bytes": 93962240,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.06858975009527057,
+          "cpu_seconds": 0.06859100000000001,
+          "admission_high_water_rss_bytes": 116670464,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.06772979197558016,
+          "cpu_seconds": 0.067724,
+          "admission_high_water_rss_bytes": 139198464,
+          "frames": {
+            "trades": "516fb1969bad3bba03c420f88b2ba8957665c1efdde58a9acebe9be84bb267da",
+            "contract_pnl": "680f92de80ea0b7f1594e7d39f795964efde546b973d8d1ada408bc91760d716",
+            "detailed_pnl": "d64283b1467dba86b01920e3ca9d575e4b89b5bd6034b6aa8bc3635e92cf4129",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          },
+          "total_trades": 250,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 159842304
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 250,
+      "pair": 4,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.06688758300151676,
+          "cpu_seconds": 0.06689,
+          "admission_high_water_rss_bytes": 94289920,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.06700874993111938,
+          "cpu_seconds": 0.06700599999999998,
+          "admission_high_water_rss_bytes": 116998144,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.06665854109451175,
+          "cpu_seconds": 0.06665100000000002,
+          "admission_high_water_rss_bytes": 139526144,
+          "frames": {
+            "trades": "516fb1969bad3bba03c420f88b2ba8957665c1efdde58a9acebe9be84bb267da",
+            "contract_pnl": "680f92de80ea0b7f1594e7d39f795964efde546b973d8d1ada408bc91760d716",
+            "detailed_pnl": "d64283b1467dba86b01920e3ca9d575e4b89b5bd6034b6aa8bc3635e92cf4129",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          },
+          "total_trades": 250,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 160186368
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 250,
+      "pair": 4,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.012559708906337619,
+          "cpu_seconds": 0.01256199999999999,
+          "admission_high_water_rss_bytes": 71680000,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.01243879203684628,
+          "cpu_seconds": 0.012440000000000007,
+          "admission_high_water_rss_bytes": 72515584,
+          "frames": {},
+          "total_trades": 250,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.012160375015810132,
+          "cpu_seconds": 0.01216399999999998,
+          "admission_high_water_rss_bytes": 73187328,
+          "frames": {
+            "trades": "516fb1969bad3bba03c420f88b2ba8957665c1efdde58a9acebe9be84bb267da",
+            "contract_pnl": "680f92de80ea0b7f1594e7d39f795964efde546b973d8d1ada408bc91760d716",
+            "detailed_pnl": "d64283b1467dba86b01920e3ca9d575e4b89b5bd6034b6aa8bc3635e92cf4129",
+            "account_pnl": "38f78264f13cd9a2ea561bacc023f0bfd99da01bae01933003f18ad178f7403e"
+          },
+          "total_trades": 250,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 93716480
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 0,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.23420958302449435,
+          "cpu_seconds": 0.234203,
+          "admission_high_water_rss_bytes": 161529856,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23477066704072058,
+          "cpu_seconds": 0.23476900000000006,
+          "admission_high_water_rss_bytes": 251248640,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.2367562500294298,
+          "cpu_seconds": 0.23675000000000002,
+          "admission_high_water_rss_bytes": 340738048,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 362102784
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 0,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.02558225009124726,
+          "cpu_seconds": 0.025585000000000024,
+          "admission_high_water_rss_bytes": 73318400,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.02483020897489041,
+          "cpu_seconds": 0.024833999999999995,
+          "admission_high_water_rss_bytes": 74940416,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.024307291954755783,
+          "cpu_seconds": 0.024304999999999993,
+          "admission_high_water_rss_bytes": 76267520,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 98189312
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 1,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.026700999937020242,
+          "cpu_seconds": 0.02668899999999999,
+          "admission_high_water_rss_bytes": 73318400,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.02539229206740856,
+          "cpu_seconds": 0.025385999999999992,
+          "admission_high_water_rss_bytes": 74907648,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0241663750493899,
+          "cpu_seconds": 0.024169999999999997,
+          "admission_high_water_rss_bytes": 76333056,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 97992704
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 1,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.23941804189234972,
+          "cpu_seconds": 0.23941800000000002,
+          "admission_high_water_rss_bytes": 161398784,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.2404372920282185,
+          "cpu_seconds": 0.23918499999999998,
+          "admission_high_water_rss_bytes": 251412480,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.2350056660361588,
+          "cpu_seconds": 0.23492199999999996,
+          "admission_high_water_rss_bytes": 340901888,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 362643456
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 2,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.23257870902307332,
+          "cpu_seconds": 0.232574,
+          "admission_high_water_rss_bytes": 161153024,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.2316225420217961,
+          "cpu_seconds": 0.23161900000000002,
+          "admission_high_water_rss_bytes": 250773504,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23334483290091157,
+          "cpu_seconds": 0.233336,
+          "admission_high_water_rss_bytes": 340377600,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 362168320
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 2,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.026697249966673553,
+          "cpu_seconds": 0.0267,
+          "admission_high_water_rss_bytes": 73285632,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.025981040904298425,
+          "cpu_seconds": 0.025984000000000007,
+          "admission_high_water_rss_bytes": 74891264,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.025184042053297162,
+          "cpu_seconds": 0.025187999999999988,
+          "admission_high_water_rss_bytes": 76251136,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 97927168
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 3,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.025754875037819147,
+          "cpu_seconds": 0.025746999999999992,
+          "admission_high_water_rss_bytes": 73793536,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.024998958921059966,
+          "cpu_seconds": 0.025001000000000023,
+          "admission_high_water_rss_bytes": 75448320,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.024340375093743205,
+          "cpu_seconds": 0.024343000000000004,
+          "admission_high_water_rss_bytes": 76791808,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 98844672
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 3,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.2372258750256151,
+          "cpu_seconds": 0.23722800000000002,
+          "admission_high_water_rss_bytes": 161316864,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23487679194658995,
+          "cpu_seconds": 0.23486300000000004,
+          "admission_high_water_rss_bytes": 251002880,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23567558301147074,
+          "cpu_seconds": 0.235668,
+          "admission_high_water_rss_bytes": 340459520,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 362807296
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 4,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.2342183330329135,
+          "cpu_seconds": 0.234225,
+          "admission_high_water_rss_bytes": 161300480,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23224150005262345,
+          "cpu_seconds": 0.232236,
+          "admission_high_water_rss_bytes": 250970112,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.2322278340579942,
+          "cpu_seconds": 0.232221,
+          "admission_high_water_rss_bytes": 340410368,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 361971712
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 4,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.026806125068105757,
+          "cpu_seconds": 0.026809,
+          "admission_high_water_rss_bytes": 73302016,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.026039790944196284,
+          "cpu_seconds": 0.02604300000000001,
+          "admission_high_water_rss_bytes": 74907648,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.025078500038944185,
+          "cpu_seconds": 0.025074000000000013,
+          "admission_high_water_rss_bytes": 76234752,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 97714176
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 5,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.026359334005974233,
+          "cpu_seconds": 0.026364,
+          "admission_high_water_rss_bytes": 73334784,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.025585917057469487,
+          "cpu_seconds": 0.025587,
+          "admission_high_water_rss_bytes": 74940416,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.024782125023193657,
+          "cpu_seconds": 0.024785,
+          "admission_high_water_rss_bytes": 76300288,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 97878016
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 5,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.23535983299370855,
+          "cpu_seconds": 0.23533800000000002,
+          "admission_high_water_rss_bytes": 161398784,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23766591702587903,
+          "cpu_seconds": 0.23765799999999998,
+          "admission_high_water_rss_bytes": 251035648,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23696749994996935,
+          "cpu_seconds": 0.23696000000000006,
+          "admission_high_water_rss_bytes": 340492288,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 362692608
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 6,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.243083041976206,
+          "cpu_seconds": 0.242778,
+          "admission_high_water_rss_bytes": 161284096,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23662112501915544,
+          "cpu_seconds": 0.23661400000000005,
+          "admission_high_water_rss_bytes": 250937344,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.2345893339952454,
+          "cpu_seconds": 0.23457700000000004,
+          "admission_high_water_rss_bytes": 340377600,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 362332160
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 6,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.02585325005929917,
+          "cpu_seconds": 0.02585699999999999,
+          "admission_high_water_rss_bytes": 73596928,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.024871750036254525,
+          "cpu_seconds": 0.024872000000000005,
+          "admission_high_water_rss_bytes": 75218944,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.024207583046518266,
+          "cpu_seconds": 0.02420899999999998,
+          "admission_high_water_rss_bytes": 76562432,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 98189312
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 7,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.026742208981886506,
+          "cpu_seconds": 0.02674499999999999,
+          "admission_high_water_rss_bytes": 73629696,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.026024291990324855,
+          "cpu_seconds": 0.026027000000000022,
+          "admission_high_water_rss_bytes": 75235328,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.02527791599277407,
+          "cpu_seconds": 0.025282,
+          "admission_high_water_rss_bytes": 76562432,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 98287616
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 7,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.23932041705120355,
+          "cpu_seconds": 0.239312,
+          "admission_high_water_rss_bytes": 162676736,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23827550001442432,
+          "cpu_seconds": 0.23826999999999993,
+          "admission_high_water_rss_bytes": 252297216,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23674545797985047,
+          "cpu_seconds": 0.23673699999999998,
+          "admission_high_water_rss_bytes": 341737472,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 363495424
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 8,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.23637204198166728,
+          "cpu_seconds": 0.23637599999999998,
+          "admission_high_water_rss_bytes": 161628160,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23801958304829895,
+          "cpu_seconds": 0.238018,
+          "admission_high_water_rss_bytes": 251297792,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23670141701586545,
+          "cpu_seconds": 0.23669400000000007,
+          "admission_high_water_rss_bytes": 340705280,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 362315776
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 8,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.025884374976158142,
+          "cpu_seconds": 0.025888999999999995,
+          "admission_high_water_rss_bytes": 72826880,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.025280124973505735,
+          "cpu_seconds": 0.025280999999999998,
+          "admission_high_water_rss_bytes": 74432512,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.024439833010546863,
+          "cpu_seconds": 0.024444999999999995,
+          "admission_high_water_rss_bytes": 75776000,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 98304000
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 9,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.025321541936136782,
+          "cpu_seconds": 0.02532000000000001,
+          "admission_high_water_rss_bytes": 73236480,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0248835840029642,
+          "cpu_seconds": 0.024886999999999992,
+          "admission_high_water_rss_bytes": 74874880,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.024288375047035515,
+          "cpu_seconds": 0.024290000000000006,
+          "admission_high_water_rss_bytes": 76218368,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 97861632
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 9,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.23706904193386436,
+          "cpu_seconds": 0.23706299999999997,
+          "admission_high_water_rss_bytes": 161316864,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23518483294174075,
+          "cpu_seconds": 0.23518499999999998,
+          "admission_high_water_rss_bytes": 250953728,
+          "frames": {},
+          "total_trades": 500,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.23391683294903487,
+          "cpu_seconds": 0.23388700000000007,
+          "admission_high_water_rss_bytes": 340574208,
+          "frames": {
+            "trades": "d48e1d1931140433b857db22e5d4dac58cd79dbe73f0b96e32497ad007c1a03c",
+            "contract_pnl": "b52f7b43c4e3aa29096a9bb2160fe103719d3f83382b60f9169a3836fa659423",
+            "detailed_pnl": "ade47d3de0f2f145a39490b487643f2734c194f7831cc1594d03c4284641ab99",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 362463232
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 0,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.003832582966424525,
+          "cpu_seconds": 0.003835000000000005,
+          "admission_high_water_rss_bytes": 72105984,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0036936659598723054,
+          "cpu_seconds": 0.003697000000000006,
+          "admission_high_water_rss_bytes": 72368128,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.003599249990656972,
+          "cpu_seconds": 0.003598999999999991,
+          "admission_high_water_rss_bytes": 72548352,
+          "frames": {
+            "trades": "785054d31f07b95432a902c296504645c9be24555fe68775717dc13595ecfcd8",
+            "contract_pnl": "400c65b45c5ad5e06ebeac7dee49e0d696f0efe6a0d6a32cb2a96c3c78126cd5",
+            "detailed_pnl": "62f3fccda65a1301a7d95d0a3f33c8c40823dcdc066c0acf0aeb55a34af2bd3a",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          },
+          "total_trades": 128,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92454912
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 0,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.00385729200206697,
+          "cpu_seconds": 0.0038610000000000033,
+          "admission_high_water_rss_bytes": 72597504,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0037322500720620155,
+          "cpu_seconds": 0.0037349999999999883,
+          "admission_high_water_rss_bytes": 72859648,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.00363837496843189,
+          "cpu_seconds": 0.0036390000000000033,
+          "admission_high_water_rss_bytes": 73056256,
+          "frames": {
+            "trades": "785054d31f07b95432a902c296504645c9be24555fe68775717dc13595ecfcd8",
+            "contract_pnl": "400c65b45c5ad5e06ebeac7dee49e0d696f0efe6a0d6a32cb2a96c3c78126cd5",
+            "detailed_pnl": "62f3fccda65a1301a7d95d0a3f33c8c40823dcdc066c0acf0aeb55a34af2bd3a",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          },
+          "total_trades": 128,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92946432
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 1,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.003811666974797845,
+          "cpu_seconds": 0.003815000000000013,
+          "admission_high_water_rss_bytes": 70893568,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.003690292011015117,
+          "cpu_seconds": 0.003694000000000003,
+          "admission_high_water_rss_bytes": 71139328,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.003681708942167461,
+          "cpu_seconds": 0.003681999999999991,
+          "admission_high_water_rss_bytes": 71368704,
+          "frames": {
+            "trades": "785054d31f07b95432a902c296504645c9be24555fe68775717dc13595ecfcd8",
+            "contract_pnl": "400c65b45c5ad5e06ebeac7dee49e0d696f0efe6a0d6a32cb2a96c3c78126cd5",
+            "detailed_pnl": "62f3fccda65a1301a7d95d0a3f33c8c40823dcdc066c0acf0aeb55a34af2bd3a",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          },
+          "total_trades": 128,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 91635712
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 1,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.003744542016647756,
+          "cpu_seconds": 0.0037459999999999993,
+          "admission_high_water_rss_bytes": 71483392,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.003721541026607156,
+          "cpu_seconds": 0.003722000000000003,
+          "admission_high_water_rss_bytes": 71745536,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0035956670762971044,
+          "cpu_seconds": 0.003596999999999989,
+          "admission_high_water_rss_bytes": 71925760,
+          "frames": {
+            "trades": "785054d31f07b95432a902c296504645c9be24555fe68775717dc13595ecfcd8",
+            "contract_pnl": "400c65b45c5ad5e06ebeac7dee49e0d696f0efe6a0d6a32cb2a96c3c78126cd5",
+            "detailed_pnl": "62f3fccda65a1301a7d95d0a3f33c8c40823dcdc066c0acf0aeb55a34af2bd3a",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          },
+          "total_trades": 128,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 91963392
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 2,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.0038063330575823784,
+          "cpu_seconds": 0.003810000000000008,
+          "admission_high_water_rss_bytes": 71385088,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0036702079232782125,
+          "cpu_seconds": 0.003672999999999982,
+          "admission_high_water_rss_bytes": 71647232,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.003675833926536143,
+          "cpu_seconds": 0.003677999999999987,
+          "admission_high_water_rss_bytes": 71827456,
+          "frames": {
+            "trades": "785054d31f07b95432a902c296504645c9be24555fe68775717dc13595ecfcd8",
+            "contract_pnl": "400c65b45c5ad5e06ebeac7dee49e0d696f0efe6a0d6a32cb2a96c3c78126cd5",
+            "detailed_pnl": "62f3fccda65a1301a7d95d0a3f33c8c40823dcdc066c0acf0aeb55a34af2bd3a",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          },
+          "total_trades": 128,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92061696
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 2,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.0038897499907761812,
+          "cpu_seconds": 0.0038930000000000076,
+          "admission_high_water_rss_bytes": 71565312,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0037885409547016025,
+          "cpu_seconds": 0.0037890000000000146,
+          "admission_high_water_rss_bytes": 71811072,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.003685249947011471,
+          "cpu_seconds": 0.003685999999999995,
+          "admission_high_water_rss_bytes": 72040448,
+          "frames": {
+            "trades": "785054d31f07b95432a902c296504645c9be24555fe68775717dc13595ecfcd8",
+            "contract_pnl": "400c65b45c5ad5e06ebeac7dee49e0d696f0efe6a0d6a32cb2a96c3c78126cd5",
+            "detailed_pnl": "62f3fccda65a1301a7d95d0a3f33c8c40823dcdc066c0acf0aeb55a34af2bd3a",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          },
+          "total_trades": 128,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92209152
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 3,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.003774208016693592,
+          "cpu_seconds": 0.0037770000000000026,
+          "admission_high_water_rss_bytes": 71467008,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.003737332997843623,
+          "cpu_seconds": 0.0037339999999999873,
+          "admission_high_water_rss_bytes": 71712768,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.003583415993489325,
+          "cpu_seconds": 0.003577999999999998,
+          "admission_high_water_rss_bytes": 72056832,
+          "frames": {
+            "trades": "785054d31f07b95432a902c296504645c9be24555fe68775717dc13595ecfcd8",
+            "contract_pnl": "400c65b45c5ad5e06ebeac7dee49e0d696f0efe6a0d6a32cb2a96c3c78126cd5",
+            "detailed_pnl": "62f3fccda65a1301a7d95d0a3f33c8c40823dcdc066c0acf0aeb55a34af2bd3a",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          },
+          "total_trades": 128,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92127232
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 3,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.0036705000093206763,
+          "cpu_seconds": 0.003672999999999982,
+          "admission_high_water_rss_bytes": 71499776,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.003634291933849454,
+          "cpu_seconds": 0.0036349999999999993,
+          "admission_high_water_rss_bytes": 71761920,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0035328749800100923,
+          "cpu_seconds": 0.0035340000000000094,
+          "admission_high_water_rss_bytes": 71942144,
+          "frames": {
+            "trades": "785054d31f07b95432a902c296504645c9be24555fe68775717dc13595ecfcd8",
+            "contract_pnl": "400c65b45c5ad5e06ebeac7dee49e0d696f0efe6a0d6a32cb2a96c3c78126cd5",
+            "detailed_pnl": "62f3fccda65a1301a7d95d0a3f33c8c40823dcdc066c0acf0aeb55a34af2bd3a",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          },
+          "total_trades": 128,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92176384
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 4,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.0037424589972943068,
+          "cpu_seconds": 0.0037459999999999993,
+          "admission_high_water_rss_bytes": 71532544,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0036479999544098973,
+          "cpu_seconds": 0.0036509999999999876,
+          "admission_high_water_rss_bytes": 71794688,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0036580420564860106,
+          "cpu_seconds": 0.0036609999999999976,
+          "admission_high_water_rss_bytes": 71991296,
+          "frames": {
+            "trades": "785054d31f07b95432a902c296504645c9be24555fe68775717dc13595ecfcd8",
+            "contract_pnl": "400c65b45c5ad5e06ebeac7dee49e0d696f0efe6a0d6a32cb2a96c3c78126cd5",
+            "detailed_pnl": "62f3fccda65a1301a7d95d0a3f33c8c40823dcdc066c0acf0aeb55a34af2bd3a",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          },
+          "total_trades": 128,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92192768
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 128,
+      "pair": 4,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.003896291949786246,
+          "cpu_seconds": 0.003898999999999986,
+          "admission_high_water_rss_bytes": 71335936,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.003845999948680401,
+          "cpu_seconds": 0.0038479999999999903,
+          "admission_high_water_rss_bytes": 71581696,
+          "frames": {},
+          "total_trades": 128,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.003783749998547137,
+          "cpu_seconds": 0.0037840000000000096,
+          "admission_high_water_rss_bytes": 71794688,
+          "frames": {
+            "trades": "785054d31f07b95432a902c296504645c9be24555fe68775717dc13595ecfcd8",
+            "contract_pnl": "400c65b45c5ad5e06ebeac7dee49e0d696f0efe6a0d6a32cb2a96c3c78126cd5",
+            "detailed_pnl": "62f3fccda65a1301a7d95d0a3f33c8c40823dcdc066c0acf0aeb55a34af2bd3a",
+            "account_pnl": "9d048a3b24177444838d96a56094a26efac28e9f40dc61bc5cb7312ad8c4b316"
+          },
+          "total_trades": 128,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 92291072
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 0,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.029844417003914714,
+          "cpu_seconds": 0.029848000000000013,
+          "admission_high_water_rss_bytes": 74350592,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.029638375039212406,
+          "cpu_seconds": 0.029639,
+          "admission_high_water_rss_bytes": 76300288,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.029229875071905553,
+          "cpu_seconds": 0.029231000000000007,
+          "admission_high_water_rss_bytes": 77774848,
+          "frames": {
+            "trades": "86b7c4e97458261c327afc264063d2d4b8aa825950ebec1912f373ec50eb4b97",
+            "contract_pnl": "a256ea3a59a58a479b6656bc01ec48e91dee9175b5ae9c9359b58d960b6da549",
+            "detailed_pnl": "a78a6a7d33432e3a94d345e5bb029e8977a2b3f770ab0ecc44c58123f482df41",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          },
+          "total_trades": 1024,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 101679104
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 0,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.030683874967508018,
+          "cpu_seconds": 0.03068600000000002,
+          "admission_high_water_rss_bytes": 74448896,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.029509291984140873,
+          "cpu_seconds": 0.02951100000000001,
+          "admission_high_water_rss_bytes": 76759040,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.029439416015520692,
+          "cpu_seconds": 0.029439999999999994,
+          "admission_high_water_rss_bytes": 78528512,
+          "frames": {
+            "trades": "86b7c4e97458261c327afc264063d2d4b8aa825950ebec1912f373ec50eb4b97",
+            "contract_pnl": "a256ea3a59a58a479b6656bc01ec48e91dee9175b5ae9c9359b58d960b6da549",
+            "detailed_pnl": "a78a6a7d33432e3a94d345e5bb029e8977a2b3f770ab0ecc44c58123f482df41",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          },
+          "total_trades": 1024,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 102187008
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 1,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.031121833017095923,
+          "cpu_seconds": 0.031123999999999985,
+          "admission_high_water_rss_bytes": 74432512,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.030251292046159506,
+          "cpu_seconds": 0.030254000000000003,
+          "admission_high_water_rss_bytes": 76595200,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.029753249953500926,
+          "cpu_seconds": 0.029754000000000003,
+          "admission_high_water_rss_bytes": 78249984,
+          "frames": {
+            "trades": "86b7c4e97458261c327afc264063d2d4b8aa825950ebec1912f373ec50eb4b97",
+            "contract_pnl": "a256ea3a59a58a479b6656bc01ec48e91dee9175b5ae9c9359b58d960b6da549",
+            "detailed_pnl": "a78a6a7d33432e3a94d345e5bb029e8977a2b3f770ab0ecc44c58123f482df41",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          },
+          "total_trades": 1024,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 102400000
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 1,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.029446625034324825,
+          "cpu_seconds": 0.02943699999999999,
+          "admission_high_water_rss_bytes": 74170368,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.029010458034463227,
+          "cpu_seconds": 0.029009000000000007,
+          "admission_high_water_rss_bytes": 76103680,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.029199999989941716,
+          "cpu_seconds": 0.029203000000000007,
+          "admission_high_water_rss_bytes": 77692928,
+          "frames": {
+            "trades": "86b7c4e97458261c327afc264063d2d4b8aa825950ebec1912f373ec50eb4b97",
+            "contract_pnl": "a256ea3a59a58a479b6656bc01ec48e91dee9175b5ae9c9359b58d960b6da549",
+            "detailed_pnl": "a78a6a7d33432e3a94d345e5bb029e8977a2b3f770ab0ecc44c58123f482df41",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          },
+          "total_trades": 1024,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 101662720
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 2,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.029851165949366987,
+          "cpu_seconds": 0.029839000000000004,
+          "admission_high_water_rss_bytes": 74448896,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.028738916967995465,
+          "cpu_seconds": 0.028731000000000007,
+          "admission_high_water_rss_bytes": 76316672,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.030393667053431273,
+          "cpu_seconds": 0.030395000000000005,
+          "admission_high_water_rss_bytes": 77840384,
+          "frames": {
+            "trades": "86b7c4e97458261c327afc264063d2d4b8aa825950ebec1912f373ec50eb4b97",
+            "contract_pnl": "a256ea3a59a58a479b6656bc01ec48e91dee9175b5ae9c9359b58d960b6da549",
+            "detailed_pnl": "a78a6a7d33432e3a94d345e5bb029e8977a2b3f770ab0ecc44c58123f482df41",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          },
+          "total_trades": 1024,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 101990400
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 2,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.0324016249505803,
+          "cpu_seconds": 0.03238100000000002,
+          "admission_high_water_rss_bytes": 74383360,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03128866699989885,
+          "cpu_seconds": 0.031284000000000006,
+          "admission_high_water_rss_bytes": 76562432,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03168487502261996,
+          "cpu_seconds": 0.031651999999999986,
+          "admission_high_water_rss_bytes": 78217216,
+          "frames": {
+            "trades": "86b7c4e97458261c327afc264063d2d4b8aa825950ebec1912f373ec50eb4b97",
+            "contract_pnl": "a256ea3a59a58a479b6656bc01ec48e91dee9175b5ae9c9359b58d960b6da549",
+            "detailed_pnl": "a78a6a7d33432e3a94d345e5bb029e8977a2b3f770ab0ecc44c58123f482df41",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          },
+          "total_trades": 1024,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 102350848
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 3,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.03303237503860146,
+          "cpu_seconds": 0.033026,
+          "admission_high_water_rss_bytes": 76087296,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03155275003518909,
+          "cpu_seconds": 0.031505000000000005,
+          "admission_high_water_rss_bytes": 78299136,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03226808295585215,
+          "cpu_seconds": 0.03224000000000002,
+          "admission_high_water_rss_bytes": 80084992,
+          "frames": {
+            "trades": "86b7c4e97458261c327afc264063d2d4b8aa825950ebec1912f373ec50eb4b97",
+            "contract_pnl": "a256ea3a59a58a479b6656bc01ec48e91dee9175b5ae9c9359b58d960b6da549",
+            "detailed_pnl": "a78a6a7d33432e3a94d345e5bb029e8977a2b3f770ab0ecc44c58123f482df41",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          },
+          "total_trades": 1024,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 104120320
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 3,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.030979083967395127,
+          "cpu_seconds": 0.030983999999999984,
+          "admission_high_water_rss_bytes": 75218944,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03082037507556379,
+          "cpu_seconds": 0.03082500000000002,
+          "admission_high_water_rss_bytes": 77201408,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0312787079019472,
+          "cpu_seconds": 0.03126999999999999,
+          "admission_high_water_rss_bytes": 78708736,
+          "frames": {
+            "trades": "86b7c4e97458261c327afc264063d2d4b8aa825950ebec1912f373ec50eb4b97",
+            "contract_pnl": "a256ea3a59a58a479b6656bc01ec48e91dee9175b5ae9c9359b58d960b6da549",
+            "detailed_pnl": "a78a6a7d33432e3a94d345e5bb029e8977a2b3f770ab0ecc44c58123f482df41",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          },
+          "total_trades": 1024,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 102875136
+    },
+    {
+      "variant": "before",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 4,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.03166566602885723,
+          "cpu_seconds": 0.031605999999999995,
+          "admission_high_water_rss_bytes": 75857920,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.029312166036106646,
+          "cpu_seconds": 0.029316999999999982,
+          "admission_high_water_rss_bytes": 77774848,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.02874137496110052,
+          "cpu_seconds": 0.02874600000000005,
+          "admission_high_water_rss_bytes": 79298560,
+          "frames": {
+            "trades": "86b7c4e97458261c327afc264063d2d4b8aa825950ebec1912f373ec50eb4b97",
+            "contract_pnl": "a256ea3a59a58a479b6656bc01ec48e91dee9175b5ae9c9359b58d960b6da549",
+            "detailed_pnl": "a78a6a7d33432e3a94d345e5bb029e8977a2b3f770ab0ecc44c58123f482df41",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          },
+          "total_trades": 1024,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 103038976
+    },
+    {
+      "variant": "after",
+      "mode": "bulk",
+      "n": 1024,
+      "pair": 4,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.030217999941669405,
+          "cpu_seconds": 0.03020500000000001,
+          "admission_high_water_rss_bytes": 74596352,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.02986975002568215,
+          "cpu_seconds": 0.02987200000000001,
+          "admission_high_water_rss_bytes": 76791808,
+          "frames": {},
+          "total_trades": 1024,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.029819792020134628,
+          "cpu_seconds": 0.02982299999999999,
+          "admission_high_water_rss_bytes": 78430208,
+          "frames": {
+            "trades": "86b7c4e97458261c327afc264063d2d4b8aa825950ebec1912f373ec50eb4b97",
+            "contract_pnl": "a256ea3a59a58a479b6656bc01ec48e91dee9175b5ae9c9359b58d960b6da549",
+            "detailed_pnl": "a78a6a7d33432e3a94d345e5bb029e8977a2b3f770ab0ecc44c58123f482df41",
+            "account_pnl": "f53692830bd012011a980747df3b8d8713f1bffd70b32873002483cdb0f12fb2"
+          },
+          "total_trades": 1024,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 101826560
+    },
+    {
+      "variant": "before",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 0,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.030629000044427812,
+          "cpu_seconds": 0.03061999999999998,
+          "admission_high_water_rss_bytes": 74645504,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.030177374952472746,
+          "cpu_seconds": 0.03017900000000001,
+          "admission_high_water_rss_bytes": 76972032,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.029498624964617193,
+          "cpu_seconds": 0.029497000000000023,
+          "admission_high_water_rss_bytes": 79069184,
+          "frames": {
+            "trades": "5c122ab15c07bab6e23b366672c2d9c0813130545f5bb1f3a8a4396ce529c782",
+            "contract_pnl": "e09bd0d4a663395dfc7b751d4e59d1c866d750c7fef7c22b1099edb9bbbed043",
+            "detailed_pnl": "dd1e3ec8cbdb24ed3dbd4bceb15fd08af5e7044f667de1bafe562941f2a033b4",
+            "account_pnl": "e6a480b214e10e99353617a075c8cf8cce961ca6b8aa4c82fbbd57f48c7427eb"
+          },
+          "total_trades": 1152,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 103301120
+    },
+    {
+      "variant": "after",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 0,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.03259912505745888,
+          "cpu_seconds": 0.03260200000000002,
+          "admission_high_water_rss_bytes": 74825728,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03328083292581141,
+          "cpu_seconds": 0.03325900000000001,
+          "admission_high_water_rss_bytes": 77201408,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03244324994739145,
+          "cpu_seconds": 0.032445,
+          "admission_high_water_rss_bytes": 79069184,
+          "frames": {
+            "trades": "5c122ab15c07bab6e23b366672c2d9c0813130545f5bb1f3a8a4396ce529c782",
+            "contract_pnl": "e09bd0d4a663395dfc7b751d4e59d1c866d750c7fef7c22b1099edb9bbbed043",
+            "detailed_pnl": "dd1e3ec8cbdb24ed3dbd4bceb15fd08af5e7044f667de1bafe562941f2a033b4",
+            "account_pnl": "e6a480b214e10e99353617a075c8cf8cce961ca6b8aa4c82fbbd57f48c7427eb"
+          },
+          "total_trades": 1152,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 103350272
+    },
+    {
+      "variant": "after",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 1,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.03196129098068923,
+          "cpu_seconds": 0.03196399999999999,
+          "admission_high_water_rss_bytes": 74530816,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03212945896666497,
+          "cpu_seconds": 0.03213099999999999,
+          "admission_high_water_rss_bytes": 76955648,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03200845897663385,
+          "cpu_seconds": 0.03200900000000001,
+          "admission_high_water_rss_bytes": 78807040,
+          "frames": {
+            "trades": "5c122ab15c07bab6e23b366672c2d9c0813130545f5bb1f3a8a4396ce529c782",
+            "contract_pnl": "e09bd0d4a663395dfc7b751d4e59d1c866d750c7fef7c22b1099edb9bbbed043",
+            "detailed_pnl": "dd1e3ec8cbdb24ed3dbd4bceb15fd08af5e7044f667de1bafe562941f2a033b4",
+            "account_pnl": "e6a480b214e10e99353617a075c8cf8cce961ca6b8aa4c82fbbd57f48c7427eb"
+          },
+          "total_trades": 1152,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 103186432
+    },
+    {
+      "variant": "before",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 1,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.030312333954498172,
+          "cpu_seconds": 0.03031500000000001,
+          "admission_high_water_rss_bytes": 74661888,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.029913082951679826,
+          "cpu_seconds": 0.029917,
+          "admission_high_water_rss_bytes": 76988416,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.02982041600625962,
+          "cpu_seconds": 0.029821000000000014,
+          "admission_high_water_rss_bytes": 78725120,
+          "frames": {
+            "trades": "5c122ab15c07bab6e23b366672c2d9c0813130545f5bb1f3a8a4396ce529c782",
+            "contract_pnl": "e09bd0d4a663395dfc7b751d4e59d1c866d750c7fef7c22b1099edb9bbbed043",
+            "detailed_pnl": "dd1e3ec8cbdb24ed3dbd4bceb15fd08af5e7044f667de1bafe562941f2a033b4",
+            "account_pnl": "e6a480b214e10e99353617a075c8cf8cce961ca6b8aa4c82fbbd57f48c7427eb"
+          },
+          "total_trades": 1152,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 103415808
+    },
+    {
+      "variant": "before",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 2,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.030702332966029644,
+          "cpu_seconds": 0.030707999999999985,
+          "admission_high_water_rss_bytes": 74170368,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03023970895446837,
+          "cpu_seconds": 0.03024400000000002,
+          "admission_high_water_rss_bytes": 76382208,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.030014583957381546,
+          "cpu_seconds": 0.030018000000000017,
+          "admission_high_water_rss_bytes": 78118912,
+          "frames": {
+            "trades": "5c122ab15c07bab6e23b366672c2d9c0813130545f5bb1f3a8a4396ce529c782",
+            "contract_pnl": "e09bd0d4a663395dfc7b751d4e59d1c866d750c7fef7c22b1099edb9bbbed043",
+            "detailed_pnl": "dd1e3ec8cbdb24ed3dbd4bceb15fd08af5e7044f667de1bafe562941f2a033b4",
+            "account_pnl": "e6a480b214e10e99353617a075c8cf8cce961ca6b8aa4c82fbbd57f48c7427eb"
+          },
+          "total_trades": 1152,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 102907904
+    },
+    {
+      "variant": "after",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 2,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.031845750054344535,
+          "cpu_seconds": 0.031846999999999986,
+          "admission_high_water_rss_bytes": 74711040,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03173612500540912,
+          "cpu_seconds": 0.03174000000000002,
+          "admission_high_water_rss_bytes": 77119488,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.031469999928958714,
+          "cpu_seconds": 0.03147300000000003,
+          "admission_high_water_rss_bytes": 78970880,
+          "frames": {
+            "trades": "5c122ab15c07bab6e23b366672c2d9c0813130545f5bb1f3a8a4396ce529c782",
+            "contract_pnl": "e09bd0d4a663395dfc7b751d4e59d1c866d750c7fef7c22b1099edb9bbbed043",
+            "detailed_pnl": "dd1e3ec8cbdb24ed3dbd4bceb15fd08af5e7044f667de1bafe562941f2a033b4",
+            "account_pnl": "e6a480b214e10e99353617a075c8cf8cce961ca6b8aa4c82fbbd57f48c7427eb"
+          },
+          "total_trades": 1152,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 103727104
+    },
+    {
+      "variant": "after",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 3,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.0318942500744015,
+          "cpu_seconds": 0.031899999999999984,
+          "admission_high_water_rss_bytes": 74858496,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03187733399681747,
+          "cpu_seconds": 0.03187800000000002,
+          "admission_high_water_rss_bytes": 77463552,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.031734292046166956,
+          "cpu_seconds": 0.031737000000000015,
+          "admission_high_water_rss_bytes": 79478784,
+          "frames": {
+            "trades": "5c122ab15c07bab6e23b366672c2d9c0813130545f5bb1f3a8a4396ce529c782",
+            "contract_pnl": "e09bd0d4a663395dfc7b751d4e59d1c866d750c7fef7c22b1099edb9bbbed043",
+            "detailed_pnl": "dd1e3ec8cbdb24ed3dbd4bceb15fd08af5e7044f667de1bafe562941f2a033b4",
+            "account_pnl": "e6a480b214e10e99353617a075c8cf8cce961ca6b8aa4c82fbbd57f48c7427eb"
+          },
+          "total_trades": 1152,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 103661568
+    },
+    {
+      "variant": "before",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 3,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.03064420900773257,
+          "cpu_seconds": 0.030647000000000008,
+          "admission_high_water_rss_bytes": 75087872,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.0303445840254426,
+          "cpu_seconds": 0.030348000000000014,
+          "admission_high_water_rss_bytes": 77414400,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.030121457995846868,
+          "cpu_seconds": 0.030124000000000012,
+          "admission_high_water_rss_bytes": 79167488,
+          "frames": {
+            "trades": "5c122ab15c07bab6e23b366672c2d9c0813130545f5bb1f3a8a4396ce529c782",
+            "contract_pnl": "e09bd0d4a663395dfc7b751d4e59d1c866d750c7fef7c22b1099edb9bbbed043",
+            "detailed_pnl": "dd1e3ec8cbdb24ed3dbd4bceb15fd08af5e7044f667de1bafe562941f2a033b4",
+            "account_pnl": "e6a480b214e10e99353617a075c8cf8cce961ca6b8aa4c82fbbd57f48c7427eb"
+          },
+          "total_trades": 1152,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 104022016
+    },
+    {
+      "variant": "before",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 4,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.030157667002640665,
+          "cpu_seconds": 0.030144000000000004,
+          "admission_high_water_rss_bytes": 75104256,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.02967133396305144,
+          "cpu_seconds": 0.029671999999999976,
+          "admission_high_water_rss_bytes": 77447168,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.029509708983823657,
+          "cpu_seconds": 0.02951300000000001,
+          "admission_high_water_rss_bytes": 79200256,
+          "frames": {
+            "trades": "5c122ab15c07bab6e23b366672c2d9c0813130545f5bb1f3a8a4396ce529c782",
+            "contract_pnl": "e09bd0d4a663395dfc7b751d4e59d1c866d750c7fef7c22b1099edb9bbbed043",
+            "detailed_pnl": "dd1e3ec8cbdb24ed3dbd4bceb15fd08af5e7044f667de1bafe562941f2a033b4",
+            "account_pnl": "e6a480b214e10e99353617a075c8cf8cce961ca6b8aa4c82fbbd57f48c7427eb"
+          },
+          "total_trades": 1152,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 103612416
+    },
+    {
+      "variant": "after",
+      "mode": "bulk-existing",
+      "n": 1024,
+      "pair": 4,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.032416208065114915,
+          "cpu_seconds": 0.03242400000000001,
+          "admission_high_water_rss_bytes": 74645504,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03223937493748963,
+          "cpu_seconds": 0.03224200000000002,
+          "admission_high_water_rss_bytes": 77053952,
+          "frames": {},
+          "total_trades": 1152,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.03198545903433114,
+          "cpu_seconds": 0.03198899999999999,
+          "admission_high_water_rss_bytes": 78905344,
+          "frames": {
+            "trades": "5c122ab15c07bab6e23b366672c2d9c0813130545f5bb1f3a8a4396ce529c782",
+            "contract_pnl": "e09bd0d4a663395dfc7b751d4e59d1c866d750c7fef7c22b1099edb9bbbed043",
+            "detailed_pnl": "dd1e3ec8cbdb24ed3dbd4bceb15fd08af5e7044f667de1bafe562941f2a033b4",
+            "account_pnl": "e6a480b214e10e99353617a075c8cf8cce961ca6b8aa4c82fbbd57f48c7427eb"
+          },
+          "total_trades": 1152,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 103645184
+    },
+    {
+      "variant": "after",
+      "mode": "growth",
+      "n": 1000,
+      "pair": 0,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.05323804193176329,
+          "cpu_seconds": 0.05324200000000001,
+          "admission_high_water_rss_bytes": 75431936,
+          "frames": {},
+          "total_trades": 1000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.051396500086411834,
+          "cpu_seconds": 0.051397,
+          "admission_high_water_rss_bytes": 78643200,
+          "frames": {},
+          "total_trades": 1000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.05138933309353888,
+          "cpu_seconds": 0.05139199999999999,
+          "admission_high_water_rss_bytes": 81313792,
+          "frames": {
+            "trades": "ecc66b5d194346f1cee2c002a807337749d73aaf9559122cbd94a3c1115c3871",
+            "contract_pnl": "d9d3fb48136ce684cbc579ecc4c8fe3dbef4e98c9f16e8db30f55aecbc602445",
+            "detailed_pnl": "88bce46cc04499f37fa74b7a790524c03d80d9a2401fc154713baea9d2510548",
+            "account_pnl": "acccd53b4ff05c7ebbf35eec769b25c690f18108e809a1f0545f584d9bebd293"
+          },
+          "total_trades": 1000,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 105316352
+    },
+    {
+      "variant": "after",
+      "mode": "growth",
+      "n": 1000,
+      "pair": 1,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.05136549996677786,
+          "cpu_seconds": 0.051368,
+          "admission_high_water_rss_bytes": 75481088,
+          "frames": {},
+          "total_trades": 1000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.050133374985307455,
+          "cpu_seconds": 0.05012900000000001,
+          "admission_high_water_rss_bytes": 78823424,
+          "frames": {},
+          "total_trades": 1000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.050645124982111156,
+          "cpu_seconds": 0.050647,
+          "admission_high_water_rss_bytes": 81690624,
+          "frames": {
+            "trades": "ecc66b5d194346f1cee2c002a807337749d73aaf9559122cbd94a3c1115c3871",
+            "contract_pnl": "d9d3fb48136ce684cbc579ecc4c8fe3dbef4e98c9f16e8db30f55aecbc602445",
+            "detailed_pnl": "88bce46cc04499f37fa74b7a790524c03d80d9a2401fc154713baea9d2510548",
+            "account_pnl": "acccd53b4ff05c7ebbf35eec769b25c690f18108e809a1f0545f584d9bebd293"
+          },
+          "total_trades": 1000,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 105299968
+    },
+    {
+      "variant": "after",
+      "mode": "growth",
+      "n": 1000,
+      "pair": 2,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.05148837505839765,
+          "cpu_seconds": 0.05149300000000001,
+          "admission_high_water_rss_bytes": 75513856,
+          "frames": {},
+          "total_trades": 1000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.04939091601409018,
+          "cpu_seconds": 0.04939300000000002,
+          "admission_high_water_rss_bytes": 78659584,
+          "frames": {},
+          "total_trades": 1000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.04931212496012449,
+          "cpu_seconds": 0.049316000000000026,
+          "admission_high_water_rss_bytes": 81313792,
+          "frames": {
+            "trades": "ecc66b5d194346f1cee2c002a807337749d73aaf9559122cbd94a3c1115c3871",
+            "contract_pnl": "d9d3fb48136ce684cbc579ecc4c8fe3dbef4e98c9f16e8db30f55aecbc602445",
+            "detailed_pnl": "88bce46cc04499f37fa74b7a790524c03d80d9a2401fc154713baea9d2510548",
+            "account_pnl": "acccd53b4ff05c7ebbf35eec769b25c690f18108e809a1f0545f584d9bebd293"
+          },
+          "total_trades": 1000,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 105496576
+    },
+    {
+      "variant": "after",
+      "mode": "growth",
+      "n": 2000,
+      "pair": 0,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.10186479205731302,
+          "cpu_seconds": 0.10186799999999999,
+          "admission_high_water_rss_bytes": 79953920,
+          "frames": {},
+          "total_trades": 2000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.10234979202505201,
+          "cpu_seconds": 0.10234199999999999,
+          "admission_high_water_rss_bytes": 86261760,
+          "frames": {},
+          "total_trades": 2000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.10403641604352742,
+          "cpu_seconds": 0.10403899999999999,
+          "admission_high_water_rss_bytes": 91815936,
+          "frames": {
+            "trades": "b2f1c9a5251c2d11493307062e3ad0b5e963439bbed7eaaeca8213f24a4224d9",
+            "contract_pnl": "b5fe9e20f9de45cef765e85f20b01516dc2d502a4203537de1e024976fa9e808",
+            "detailed_pnl": "18214a125665a86648b79ec58c7919f8f700678fed35ac13396c95b44c75636d",
+            "account_pnl": "8100228ef5ed8883a1c767c0c24c7d93ed613d94454b1468efdf99efc8d21b8d"
+          },
+          "total_trades": 2000,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 118243328
+    },
+    {
+      "variant": "after",
+      "mode": "growth",
+      "n": 2000,
+      "pair": 1,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.10740024992264807,
+          "cpu_seconds": 0.10547599999999999,
+          "admission_high_water_rss_bytes": 80035840,
+          "frames": {},
+          "total_trades": 2000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.10362241696566343,
+          "cpu_seconds": 0.10362500000000002,
+          "admission_high_water_rss_bytes": 86163456,
+          "frames": {},
+          "total_trades": 2000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.10265783395152539,
+          "cpu_seconds": 0.10265200000000002,
+          "admission_high_water_rss_bytes": 91553792,
+          "frames": {
+            "trades": "b2f1c9a5251c2d11493307062e3ad0b5e963439bbed7eaaeca8213f24a4224d9",
+            "contract_pnl": "b5fe9e20f9de45cef765e85f20b01516dc2d502a4203537de1e024976fa9e808",
+            "detailed_pnl": "18214a125665a86648b79ec58c7919f8f700678fed35ac13396c95b44c75636d",
+            "account_pnl": "8100228ef5ed8883a1c767c0c24c7d93ed613d94454b1468efdf99efc8d21b8d"
+          },
+          "total_trades": 2000,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 118063104
+    },
+    {
+      "variant": "after",
+      "mode": "growth",
+      "n": 2000,
+      "pair": 2,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.10715787496883422,
+          "cpu_seconds": 0.107157,
+          "admission_high_water_rss_bytes": 79888384,
+          "frames": {},
+          "total_trades": 2000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.10427845804952085,
+          "cpu_seconds": 0.10428199999999999,
+          "admission_high_water_rss_bytes": 86016000,
+          "frames": {},
+          "total_trades": 2000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.09937845799140632,
+          "cpu_seconds": 0.09938000000000002,
+          "admission_high_water_rss_bytes": 91504640,
+          "frames": {
+            "trades": "b2f1c9a5251c2d11493307062e3ad0b5e963439bbed7eaaeca8213f24a4224d9",
+            "contract_pnl": "b5fe9e20f9de45cef765e85f20b01516dc2d502a4203537de1e024976fa9e808",
+            "detailed_pnl": "18214a125665a86648b79ec58c7919f8f700678fed35ac13396c95b44c75636d",
+            "account_pnl": "8100228ef5ed8883a1c767c0c24c7d93ed613d94454b1468efdf99efc8d21b8d"
+          },
+          "total_trades": 2000,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 118145024
+    },
+    {
+      "variant": "after",
+      "mode": "growth",
+      "n": 4000,
+      "pair": 0,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.2120464170584455,
+          "cpu_seconds": 0.21205099999999996,
+          "admission_high_water_rss_bytes": 88326144,
+          "frames": {},
+          "total_trades": 4000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.2148665830027312,
+          "cpu_seconds": 0.21486099999999997,
+          "admission_high_water_rss_bytes": 100990976,
+          "frames": {},
+          "total_trades": 4000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.211472624912858,
+          "cpu_seconds": 0.21146600000000004,
+          "admission_high_water_rss_bytes": 112263168,
+          "frames": {
+            "trades": "448ae3d7f312ca6607d6dfd197f290fbae2916774d2bd015dd96a4bc14512299",
+            "contract_pnl": "da7ec949b32966bb43c5585583de78c1bc9c4b467ea6ce396b24f11d355d519e",
+            "detailed_pnl": "f8510bc0bb9c82711abf3335357a398f275070a509faf21bddb20174b54b5f2c",
+            "account_pnl": "b847cddce80f7827c713ac048006e269f00ecc9962d6f06a43ae8f5baed47aec"
+          },
+          "total_trades": 4000,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 143982592
+    },
+    {
+      "variant": "after",
+      "mode": "growth",
+      "n": 4000,
+      "pair": 1,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.21862170798704028,
+          "cpu_seconds": 0.218614,
+          "admission_high_water_rss_bytes": 88899584,
+          "frames": {},
+          "total_trades": 4000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.20911241602152586,
+          "cpu_seconds": 0.20911600000000002,
+          "admission_high_water_rss_bytes": 101613568,
+          "frames": {},
+          "total_trades": 4000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.21316091693006456,
+          "cpu_seconds": 0.21315799999999996,
+          "admission_high_water_rss_bytes": 112754688,
+          "frames": {
+            "trades": "448ae3d7f312ca6607d6dfd197f290fbae2916774d2bd015dd96a4bc14512299",
+            "contract_pnl": "da7ec949b32966bb43c5585583de78c1bc9c4b467ea6ce396b24f11d355d519e",
+            "detailed_pnl": "f8510bc0bb9c82711abf3335357a398f275070a509faf21bddb20174b54b5f2c",
+            "account_pnl": "b847cddce80f7827c713ac048006e269f00ecc9962d6f06a43ae8f5baed47aec"
+          },
+          "total_trades": 4000,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 143556608
+    },
+    {
+      "variant": "after",
+      "mode": "growth",
+      "n": 4000,
+      "pair": 2,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.21807691711001098,
+          "cpu_seconds": 0.218082,
+          "admission_high_water_rss_bytes": 89407488,
+          "frames": {},
+          "total_trades": 4000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.21677483397070318,
+          "cpu_seconds": 0.216769,
+          "admission_high_water_rss_bytes": 102105088,
+          "frames": {},
+          "total_trades": 4000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.21700950001832098,
+          "cpu_seconds": 0.21701000000000004,
+          "admission_high_water_rss_bytes": 113508352,
+          "frames": {
+            "trades": "448ae3d7f312ca6607d6dfd197f290fbae2916774d2bd015dd96a4bc14512299",
+            "contract_pnl": "da7ec949b32966bb43c5585583de78c1bc9c4b467ea6ce396b24f11d355d519e",
+            "detailed_pnl": "f8510bc0bb9c82711abf3335357a398f275070a509faf21bddb20174b54b5f2c",
+            "account_pnl": "b847cddce80f7827c713ac048006e269f00ecc9962d6f06a43ae8f5baed47aec"
+          },
+          "total_trades": 4000,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 144064512
+    },
+    {
+      "variant": "after",
+      "mode": "growth",
+      "n": 8000,
+      "pair": 0,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.4488144170027226,
+          "cpu_seconds": 0.44880999999999993,
+          "admission_high_water_rss_bytes": 106594304,
+          "frames": {},
+          "total_trades": 8000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.45850595796946436,
+          "cpu_seconds": 0.45845500000000006,
+          "admission_high_water_rss_bytes": 131710976,
+          "frames": {},
+          "total_trades": 8000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.4537377079250291,
+          "cpu_seconds": 0.4537310000000001,
+          "admission_high_water_rss_bytes": 154173440,
+          "frames": {
+            "trades": "a5b0f710ac6a2d0f13e0f0cf90ef60eeb29780c92ccc2759a2714be8664e17bc",
+            "contract_pnl": "e1c8f5d430ae1d55020a0f7dac37374d0ea90c8a3be14bd5ab6eeae186ad5f92",
+            "detailed_pnl": "643d3b8ab04ded9dbdd84dd86596ba3742f0bf0ee7d32970b5056ff09d988ae9",
+            "account_pnl": "c3cdec06a6627d4735a1c4d76c9943e0ef7a0c6e4a6e1102b0de48fcbebb5f61"
+          },
+          "total_trades": 8000,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 193413120
+    },
+    {
+      "variant": "after",
+      "mode": "growth",
+      "n": 8000,
+      "pair": 1,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.46393454202916473,
+          "cpu_seconds": 0.46392900000000004,
+          "admission_high_water_rss_bytes": 107216896,
+          "frames": {},
+          "total_trades": 8000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.45048191701062024,
+          "cpu_seconds": 0.45045599999999986,
+          "admission_high_water_rss_bytes": 133005312,
+          "frames": {},
+          "total_trades": 8000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.4555163749027997,
+          "cpu_seconds": 0.4555070000000001,
+          "admission_high_water_rss_bytes": 154517504,
+          "frames": {
+            "trades": "a5b0f710ac6a2d0f13e0f0cf90ef60eeb29780c92ccc2759a2714be8664e17bc",
+            "contract_pnl": "e1c8f5d430ae1d55020a0f7dac37374d0ea90c8a3be14bd5ab6eeae186ad5f92",
+            "detailed_pnl": "643d3b8ab04ded9dbdd84dd86596ba3742f0bf0ee7d32970b5056ff09d988ae9",
+            "account_pnl": "c3cdec06a6627d4735a1c4d76c9943e0ef7a0c6e4a6e1102b0de48fcbebb5f61"
+          },
+          "total_trades": 8000,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 194412544
+    },
+    {
+      "variant": "after",
+      "mode": "growth",
+      "n": 8000,
+      "pair": 2,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.4471709590870887,
+          "cpu_seconds": 0.447163,
+          "admission_high_water_rss_bytes": 106364928,
+          "frames": {},
+          "total_trades": 8000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.45998083299491554,
+          "cpu_seconds": 0.45994800000000013,
+          "admission_high_water_rss_bytes": 132186112,
+          "frames": {},
+          "total_trades": 8000,
+          "equity": 1000000.0
+        },
+        {
+          "seconds": 0.4521085829474032,
+          "cpu_seconds": 0.45209900000000003,
+          "admission_high_water_rss_bytes": 154271744,
+          "frames": {
+            "trades": "a5b0f710ac6a2d0f13e0f0cf90ef60eeb29780c92ccc2759a2714be8664e17bc",
+            "contract_pnl": "e1c8f5d430ae1d55020a0f7dac37374d0ea90c8a3be14bd5ab6eeae186ad5f92",
+            "detailed_pnl": "643d3b8ab04ded9dbdd84dd86596ba3742f0bf0ee7d32970b5056ff09d988ae9",
+            "account_pnl": "c3cdec06a6627d4735a1c4d76c9943e0ef7a0c6e4a6e1102b0de48fcbebb5f61"
+          },
+          "total_trades": 8000,
+          "equity": 1000000.0
+        }
+      ],
+      "worker_peak_rss_bytes": 194068480
+    },
+    {
+      "variant": "before",
+      "mode": "profile",
+      "n": 500,
+      "pair": 0,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.27596345904748887,
+          "cpu_seconds": 0.27592000000000005,
+          "admission_high_water_rss_bytes": 161349632,
+          "frames": {
+            "trades": "91af8a17e39d089f6d00442faa3ac3edf84a4815bbcc8b7ca7a8e39a88dc0d4c",
+            "contract_pnl": "062e25c74ee5a340a2075da018f823956f0ea1320a8d9c6389f5be2e19813a26",
+            "detailed_pnl": "5ef57ce32d78deff9e93e62f5da48161f464821f3c05d487bbaa84615626f13b",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "profile": [
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/account_before.py",
+          "line": 211,
+          "function": "add_trades",
+          "calls": 500,
+          "self_seconds": 0.00302204,
+          "cumulative_seconds": 0.27473541900000004
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/account_before.py",
+          "line": 182,
+          "function": "_snapshot_trade_state",
+          "calls": 500,
+          "self_seconds": 0.0008833010000000001,
+          "cumulative_seconds": 0.17090771300000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sorteddict.py",
+          "line": 324,
+          "function": "copy",
+          "calls": 1498,
+          "self_seconds": 0.0005692840000000001,
+          "cumulative_seconds": 0.168098191
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sorteddict.py",
+          "line": 113,
+          "function": "__init__",
+          "calls": 1500,
+          "self_seconds": 0.0018140340000000002,
+          "cumulative_seconds": 0.16714156000000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/account_before.py",
+          "line": 184,
+          "function": "<dictcomp>",
+          "calls": 500,
+          "self_seconds": 0.00017843200000000002,
+          "cumulative_seconds": 0.16649892500000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_before.py",
+          "line": 123,
+          "function": "_snapshot_state",
+          "calls": 499,
+          "self_seconds": 0.0005730900000000001,
+          "cumulative_seconds": 0.166320493
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sorteddict.py",
+          "line": 545,
+          "function": "update",
+          "calls": 1500,
+          "self_seconds": 0.0009250870000000001,
+          "cumulative_seconds": 0.164624981
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sorted>",
+          "calls": 2000,
+          "self_seconds": 0.10524105700000001,
+          "cumulative_seconds": 0.113078936
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sortedlist.py",
+          "line": 323,
+          "function": "update",
+          "calls": 1500,
+          "self_seconds": 0.001688763,
+          "cumulative_seconds": 0.10797237100000001
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_before.py",
+          "line": 155,
+          "function": "_add_trades",
+          "calls": 500,
+          "self_seconds": 0.061516101000000004,
+          "cumulative_seconds": 0.083280211
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'update' of 'dict' objects>",
+          "calls": 3500,
+          "self_seconds": 0.027509438,
+          "cumulative_seconds": 0.055894722
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/_collections_abc.py",
+          "line": 909,
+          "function": "__iter__",
+          "calls": 250998,
+          "self_seconds": 0.027818651000000003,
+          "cumulative_seconds": 0.028385284
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_before.py",
+          "line": 249,
+          "function": "calc_net_pnl",
+          "calls": 500,
+          "self_seconds": 0.001586598,
+          "cumulative_seconds": 0.008239239
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/account_before.py",
+          "line": 227,
+          "function": "<genexpr>",
+          "calls": 1000,
+          "self_seconds": 0.000138903,
+          "cumulative_seconds": 0.007797819
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/execution_snapshots.py",
+          "line": 17,
+          "function": "snapshot_trade",
+          "calls": 500,
+          "self_seconds": 0.00032034100000000003,
+          "cumulative_seconds": 0.007658916000000001
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_before.py",
+          "line": 143,
+          "function": "_validate_trade_chronology",
+          "calls": 999,
+          "self_seconds": 0.001728183,
+          "cumulative_seconds": 0.006668687
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/lib/_arraysetops_impl.py",
+          "line": 145,
+          "function": "unique",
+          "calls": 1499,
+          "self_seconds": 0.00081081,
+          "cumulative_seconds": 0.005631669000000001
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+          "line": 128,
+          "function": "deepcopy",
+          "calls": 2000,
+          "self_seconds": 0.0019042380000000002,
+          "cumulative_seconds": 0.004374308
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_before.py",
+          "line": 53,
+          "function": "find_index_before",
+          "calls": 1000,
+          "self_seconds": 0.0007366870000000001,
+          "cumulative_seconds": 0.004105088000000001
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/lib/_arraysetops_impl.py",
+          "line": 339,
+          "function": "_unique1d",
+          "calls": 1499,
+          "self_seconds": 0.003452735,
+          "cumulative_seconds": 0.004083776
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/execution_snapshots.py",
+          "line": 10,
+          "function": "snapshot_order",
+          "calls": 500,
+          "self_seconds": 0.000229053,
+          "cumulative_seconds": 0.0037644090000000002
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+          "line": 259,
+          "function": "_reconstruct",
+          "calls": 2000,
+          "self_seconds": 0.0013288,
+          "cumulative_seconds": 0.003408865
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/_collections_abc.py",
+          "line": 885,
+          "function": "__iter__",
+          "calls": 125750,
+          "self_seconds": 0.0026506290000000003,
+          "cumulative_seconds": 0.00301964
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sortedlist.py",
+          "line": 1166,
+          "function": "bisect_left",
+          "calls": 999,
+          "self_seconds": 0.00041276100000000004,
+          "cumulative_seconds": 0.002864001
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+          "line": 66,
+          "function": "copy",
+          "calls": 1000,
+          "self_seconds": 0.00103413,
+          "cumulative_seconds": 0.002735214
+        }
+      ],
+      "worker_peak_rss_bytes": 183631872
+    },
+    {
+      "variant": "after",
+      "mode": "profile",
+      "n": 500,
+      "pair": 0,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "runs": [
+        {
+          "seconds": 0.0453293330501765,
+          "cpu_seconds": 0.04533199999999998,
+          "admission_high_water_rss_bytes": 72843264,
+          "frames": {
+            "trades": "91af8a17e39d089f6d00442faa3ac3edf84a4815bbcc8b7ca7a8e39a88dc0d4c",
+            "contract_pnl": "062e25c74ee5a340a2075da018f823956f0ea1320a8d9c6389f5be2e19813a26",
+            "detailed_pnl": "5ef57ce32d78deff9e93e62f5da48161f464821f3c05d487bbaa84615626f13b",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          },
+          "total_trades": 500,
+          "equity": 1000000.0
+        }
+      ],
+      "profile": [
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/account_after.py",
+          "line": 223,
+          "function": "add_trades",
+          "calls": 500,
+          "self_seconds": 0.002852411,
+          "cumulative_seconds": 0.045122618
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_after.py",
+          "line": 190,
+          "function": "_add_trades",
+          "calls": 500,
+          "self_seconds": 0.003299235,
+          "cumulative_seconds": 0.022509953000000003
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_after.py",
+          "line": 285,
+          "function": "calc_net_pnl",
+          "calls": 500,
+          "self_seconds": 0.0016191620000000002,
+          "cumulative_seconds": 0.008300002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sorted>",
+          "calls": 502,
+          "self_seconds": 0.00018672600000000001,
+          "cumulative_seconds": 0.007573088
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/account_after.py",
+          "line": 252,
+          "function": "<genexpr>",
+          "calls": 1000,
+          "self_seconds": 0.00013077,
+          "cumulative_seconds": 0.007351819000000001
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/execution_snapshots.py",
+          "line": 17,
+          "function": "snapshot_trade",
+          "calls": 500,
+          "self_seconds": 0.000297868,
+          "cumulative_seconds": 0.007221049
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_after.py",
+          "line": 178,
+          "function": "_validate_trade_chronology",
+          "calls": 999,
+          "self_seconds": 0.001652274,
+          "cumulative_seconds": 0.006184821
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/lib/_arraysetops_impl.py",
+          "line": 145,
+          "function": "unique",
+          "calls": 1499,
+          "self_seconds": 0.0007453570000000001,
+          "cumulative_seconds": 0.005238764
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+          "line": 128,
+          "function": "deepcopy",
+          "calls": 2000,
+          "self_seconds": 0.001799625,
+          "cumulative_seconds": 0.004137677
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_after.py",
+          "line": 65,
+          "function": "find_index_before",
+          "calls": 1000,
+          "self_seconds": 0.000695793,
+          "cumulative_seconds": 0.0038989460000000004
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/lib/_arraysetops_impl.py",
+          "line": 339,
+          "function": "_unique1d",
+          "calls": 1499,
+          "self_seconds": 0.0032500800000000002,
+          "cumulative_seconds": 0.0038384450000000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/account_after.py",
+          "line": 288,
+          "function": "_prepare_trade_journal",
+          "calls": 500,
+          "self_seconds": 0.000813991,
+          "cumulative_seconds": 0.0035555570000000004
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/execution_snapshots.py",
+          "line": 10,
+          "function": "snapshot_order",
+          "calls": 500,
+          "self_seconds": 0.00020287900000000002,
+          "cumulative_seconds": 0.003516209
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+          "line": 259,
+          "function": "_reconstruct",
+          "calls": 2000,
+          "self_seconds": 0.001235839,
+          "cumulative_seconds": 0.003206322
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sortedlist.py",
+          "line": 1166,
+          "function": "bisect_left",
+          "calls": 1999,
+          "self_seconds": 0.000539967,
+          "cumulative_seconds": 0.00318972
+        },
+        {
+          "file": "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/copy.py",
+          "line": 66,
+          "function": "copy",
+          "calls": 1000,
+          "self_seconds": 0.0009716820000000001,
+          "cumulative_seconds": 0.0025826250000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _bisect.bisect_left>",
+          "calls": 1998,
+          "self_seconds": 0.0025691340000000003,
+          "cumulative_seconds": 0.0025691340000000003
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/boundaries.py",
+          "line": 87,
+          "function": "timestamp_index",
+          "calls": 1000,
+          "self_seconds": 0.00121024,
+          "cumulative_seconds": 0.00247224
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/pq_types.py",
+          "line": 703,
+          "function": "_validated_trade_numbers",
+          "calls": 500,
+          "self_seconds": 0.000261523,
+          "cumulative_seconds": 0.002209046
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sorteddict.py",
+          "line": 280,
+          "function": "__setitem__",
+          "calls": 1000,
+          "self_seconds": 0.00045352900000000004,
+          "cumulative_seconds": 0.002054994
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/src/gambit/boundaries.py",
+          "line": 27,
+          "function": "checked_fsum",
+          "calls": 3247,
+          "self_seconds": 0.000706075,
+          "cumulative_seconds": 0.0018827370000000002
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/account_after.py",
+          "line": 291,
+          "function": "<dictcomp>",
+          "calls": 500,
+          "self_seconds": 0.00016333500000000002,
+          "cumulative_seconds": 0.001715582
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sorteddict.py",
+          "line": 483,
+          "function": "peekitem",
+          "calls": 2995,
+          "self_seconds": 0.0007998450000000001,
+          "cumulative_seconds": 0.0016690750000000001
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/sortedcontainers/sortedlist.py",
+          "line": 253,
+          "function": "add",
+          "calls": 1000,
+          "self_seconds": 0.0006058880000000001,
+          "cumulative_seconds": 0.001601465
+        },
+        {
+          "file": "/Users/jkm0607/Projects/gambit-evidence/sp02-rollback-journal-2026-12-30/contract_pnl_after.py",
+          "line": 136,
+          "function": "_prepare_trade_journal",
+          "calls": 499,
+          "self_seconds": 0.00048302200000000005,
+          "cumulative_seconds": 0.001552247
+        }
+      ],
+      "worker_peak_rss_bytes": 95141888
+    },
+    {
+      "variant": "before",
+      "mode": "example",
+      "n": 0,
+      "pair": 0,
+      "sources": {
+        "account_before.py": "a3ece2af3409429f47b5db1bf3cc193af543b20de3cf46c5270abde8b7dccb47",
+        "contract_pnl_before.py": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "frames": {
+        "trades": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a",
+        "orders": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae",
+        "decisions": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef",
+        "pnl": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781",
+        "risk_measures": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240",
+        "risk_exposures": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d",
+        "risk_attribution": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d",
+        "stress_results": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d",
+        "validation_findings": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+      },
+      "trades": 20,
+      "worker_peak_rss_bytes": 106938368
+    },
+    {
+      "variant": "after",
+      "mode": "example",
+      "n": 0,
+      "pair": 0,
+      "sources": {
+        "account_after.py": "20b96fca9238b579c4670154f727e402c7486232a39b9549b1046ce8fa3c72d6",
+        "contract_pnl_after.py": "83bc85a474d6c609efc24c3eec3150bccca1b615e80e7989093167656f3be563",
+        "account_rollback_after.py": "217b34d45e690727995c6a137a236fa7314db9dbf9eef3db9c2bbcb56115ba75"
+      },
+      "frames": {
+        "trades": "65150cf8c0c75d29e889c30405a48b1e4b40a1a7040d211343c735d7de6c642a",
+        "orders": "e80d4c27935917279a4aee74be4e7eafdc71517b404ae5a9f97e3fca3f199fae",
+        "decisions": "c0a9d2f8902931d36571bee5f8aab90946c9e5187def6a010ac9eb3d2e36ddef",
+        "pnl": "907a45538b7bfba7318f18396d8067551123334546d482186ed4f941b0b95781",
+        "risk_measures": "cc475117fa495d682dc932adf1b3c76005d9a72d78c71148f99a5ddb961f4240",
+        "risk_exposures": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d",
+        "risk_attribution": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d",
+        "stress_results": "76adf417544652a6798d8554e7037b85ac0c43fdd019b288cde1fd62a7fc899d",
+        "validation_findings": "f6ba4cfcebbbb2ec50ca7dea8b1b8c7c96f1bddc41e8a999f8ee9d05559218de"
+      },
+      "trades": 20,
+      "worker_peak_rss_bytes": 109281280
+    }
+  ]
+}

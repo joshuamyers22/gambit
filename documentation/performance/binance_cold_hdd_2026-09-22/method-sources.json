@@ -1,0 +1,6 @@
+{
+  "msync": "https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man2/msync.2.html",
+  "mincore": "https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man2/mincore.2.html",
+  "local_sdk": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/mman.h",
+  "system_purge": "sudo -n purge unavailable: administrator password required; not used"
+}

@@ -1,0 +1,7 @@
+[1/1] Cythonizing /Users/jkm0607/Projects/gambit-evidence/sp06-point-in-time-2026-12-30/clean-ci-allocation-check/probe/src/gambit/compute_pnl.pyx
+/Users/jkm0607/Projects/gambit-evidence/sp06-point-in-time-2026-12-30/clean-ci-allocation-check/probe/src/gambit/compute_pnl.cpp:31112:50: warning: code will never be executed [-Wunreachable-code]
+ 31112 |     if (unlikely(__Pyx_PyUnicode_READY(s1) < 0)) goto bad;
+       |                                                  ^~~~~~~~
+1 warning generated.
+ld: warning: search path 'Modules/_hacl' not found
+/Users/jkm0607/Projects/gambit-evidence/sp06-point-in-time-2026-12-30/clean-ci-allocation-check/probe/python

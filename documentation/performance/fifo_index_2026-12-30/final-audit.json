@@ -1,0 +1,11 @@
+{
+  "patches_reconstruct_final_source": true,
+  "only_timed_source_difference": "gambit/compute_pnl.pyx; one index declaration",
+  "worker_count": 160,
+  "all_output_hashes_match": true,
+  "all_peak_rss_below_ceiling": true,
+  "maximum_worker_peak_rss_bytes": 114769920,
+  "retained_binary_hashes_verified": true,
+  "report_plan_changelog_links_exist": true,
+  "ci_command_local_smoke": "10/10 sanitizer cases passed"
+}

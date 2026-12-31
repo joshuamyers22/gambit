@@ -1,0 +1,12 @@
+{
+  "wheel": "gambit_markets-1.1.0-cp310-cp310-macosx_11_0_arm64.whl",
+  "wheel_sha256": "4780b8a99b27b7ef95df604f0fc76b860ac78fbe89d1200c6cfc3ec7869ac7c0",
+  "sdist": "gambit_markets-1.1.0.tar.gz",
+  "sdist_sha256": "3c077b7e18dd79ffecdd4c60f62c9679fa9272af6878b4f7fe8b0ceed2ec8874",
+  "source_sha256": "29062c0b36cfd7cb15d79ee4c49c07664e0e50e68e280d3e8a17e42493f35d17",
+  "wheel_and_sdist_source_match": true,
+  "causal_tests": 33,
+  "strategy_case": "strategy_10000",
+  "strategy_outputs_match_campaign": true,
+  "strategy_output_sha256": "54f98065004df7934abe44060a50b1d7a1eb6d98160c18d1a231231a45355d36"
+}

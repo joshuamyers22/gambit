@@ -1,0 +1,33 @@
+{
+  "format": "gambit.event-bar-pipeline-inputs",
+  "version": 1,
+  "datasets": {
+    "synthetic": {
+      "file": "synthetic.parquet",
+      "sha256": "223c14aef19889c80692e182c14636865acd8f8dd5e4de82f7ebe0ffe1e4f2ec",
+      "rows": 200000,
+      "price_scale": 100,
+      "quantity_scale": 10,
+      "source_id": "qp04-owned-interleaved-fixedpoint-v1",
+      "finish_as_of_ns": 1767225600000201000,
+      "provenance": {}
+    },
+    "btc_sample": {
+      "file": "btc_sample.parquet",
+      "sha256": "c86f707dddabf4be3e81033225656376847ac2ce439def3d32435b6649e91c5f",
+      "rows": 200000,
+      "price_scale": 100,
+      "quantity_scale": 100000000,
+      "source_id": "BTCUSDT-2025-09-first-200000-analytic-publication",
+      "finish_as_of_ns": 1756688024441437001,
+      "provenance": {
+        "raw_parquet_sha256": "17bcd58a46ee3936ba65249221563e8e7b37ab12c32ca97415dd781658835058",
+        "receipt_sha256": "661ec2ef92e69f8f171e3761ccf735eeabbe00914f4f9c26ea5fefa471502cdf",
+        "raw_total_rows": 64657874,
+        "raw_preparation_seconds": 12.804106499999762,
+        "publication": "event-time zero-delay analytic convention; observed receive/publication unavailable",
+        "scope": "authorized local sample, not full-month/QP-05/FIFO or live-feed qualification"
+      }
+    }
+  }
+}

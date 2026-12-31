@@ -1,0 +1,46 @@
+static void __pyx_f_6gambit_11compute_pnl_push_back(struct __pyx_t_6gambit_11compute_pnl_TradeVec &__pyx_v_self, struct __pyx_t_6gambit_11compute_pnl_Trade const &__pyx_v_trade) {
+  Py_ssize_t __pyx_v_idx;
+  struct __pyx_t_6gambit_11compute_pnl_Trade __pyx_t_1;
+
+  /* "gambit/compute_pnl.pyx":40
+ * 
+ * cdef void push_back(TradeVec& self, const Trade& trade) except *:
+ *     self.size += 1             # <<<<<<<<<<<<<<
+ *     cdef Py_ssize_t idx = self._start_idx + self.size - 1
+ *     # if idx < 0:
+*/
+  __pyx_v_self.size = (__pyx_v_self.size + 1);
+
+  /* "gambit/compute_pnl.pyx":41
+ * cdef void push_back(TradeVec& self, const Trade& trade) except *:
+ *     self.size += 1
+ *     cdef Py_ssize_t idx = self._start_idx + self.size - 1             # <<<<<<<<<<<<<<
+ *     # if idx < 0:
+ *     #    raise RuntimeError(f'invalid idx: {idx}')
+*/
+  __pyx_v_idx = ((__pyx_v_self._start_idx + __pyx_v_self.size) - 1);
+
+  /* "gambit/compute_pnl.pyx":44
+ *     # if idx < 0:
+ *     #    raise RuntimeError(f'invalid idx: {idx}')
+ *     self._trades[idx] = Trade(trade.qty, trade.price)             # <<<<<<<<<<<<<<
+ * 
+ * cdef void pop_front(TradeVec& self) except *:
+*/
+  __pyx_t_1.qty = __pyx_v_trade.qty;
+  __pyx_t_1.price = __pyx_v_trade.price;
+  (__pyx_v_self._trades[__pyx_v_idx]) = __pyx_t_1;
+
+
+  /* "gambit/compute_pnl.pyx":39
+ * 
+ * 
+ * cdef void push_back(TradeVec& self, const Trade& trade) except *:             # <<<<<<<<<<<<<<
+ *     self.size += 1
+ *     cdef Py_ssize_t idx = self._start_idx + self.size - 1
+*/
+
+  /* function exit code */
+
+
+}

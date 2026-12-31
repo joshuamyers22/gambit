@@ -1,0 +1,12 @@
+{
+  "analysis_reproduced": true,
+  "latency_document_contract_tests": 3,
+  "local_links_verified": 57,
+  "native_source_and_binary_unchanged": true,
+  "raw_archive_files_verified": 38,
+  "report_sha256": "6df05959a83515e01498f4e8c994ce69b81327496b8e8a7a7cc6f49647a40217",
+  "ruff": "passed",
+  "sampled_driver_unchanged": true,
+  "status": "passed",
+  "whitespace": "passed"
+}

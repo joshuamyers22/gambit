@@ -1,0 +1,696 @@
+{
+  "status": "completed",
+  "workers": 20,
+  "complete_frame_parity": true,
+  "sources_unchanged": true,
+  "elapsed_seconds": 18.210887500084937,
+  "summary": [
+    {
+      "mode": "stream",
+      "n": 500,
+      "before": {
+        "workers": 10,
+        "median_seconds": 0.23653672897489741,
+        "min_seconds": 0.23390975000802428,
+        "max_seconds": 0.23781245795544237,
+        "median_cpu_seconds": 0.236524,
+        "median_worker_peak_rss_bytes": 361955328.0,
+        "max_worker_peak_rss_bytes": 362807296,
+        "median_admission_high_water_rss_bytes": 340230144.0
+      },
+      "after": {
+        "workers": 10,
+        "median_seconds": 0.23763333348324522,
+        "min_seconds": 0.23525041702669114,
+        "max_seconds": 0.23800604196731,
+        "median_cpu_seconds": 0.23751650000000002,
+        "median_worker_peak_rss_bytes": 361922560.0,
+        "max_worker_peak_rss_bytes": 362840064,
+        "median_admission_high_water_rss_bytes": 340197376.0
+      },
+      "wall_reduction_percent": -0.4636085537752521
+    }
+  ],
+  "records": [
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 0,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.2357159579405561,
+          "cpu_seconds": 0.235708,
+          "admission_high_water_rss_bytes": 161923072,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23233516700565815,
+          "cpu_seconds": 0.23233199999999998,
+          "admission_high_water_rss_bytes": 251494400,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23390975000802428,
+          "cpu_seconds": 0.23309099999999994,
+          "admission_high_water_rss_bytes": 340885504,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 362807296
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 0,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.24363325000740588,
+          "cpu_seconds": 0.243576,
+          "admission_high_water_rss_bytes": 161988608,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2321136249229312,
+          "cpu_seconds": 0.23209700000000005,
+          "admission_high_water_rss_bytes": 251445248,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2377242500660941,
+          "cpu_seconds": 0.23606100000000008,
+          "admission_high_water_rss_bytes": 340869120,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 362758144
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 1,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.23738758394028991,
+          "cpu_seconds": 0.237378,
+          "admission_high_water_rss_bytes": 161529856,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23525041702669114,
+          "cpu_seconds": 0.23524499999999998,
+          "admission_high_water_rss_bytes": 251002880,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23252370802219957,
+          "cpu_seconds": 0.232522,
+          "admission_high_water_rss_bytes": 340443136,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 362086400
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 1,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.23924479098059237,
+          "cpu_seconds": 0.23923100000000003,
+          "admission_high_water_rss_bytes": 161251328,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23567316599655896,
+          "cpu_seconds": 0.23567199999999994,
+          "admission_high_water_rss_bytes": 250806272,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2361143339658156,
+          "cpu_seconds": 0.236105,
+          "admission_high_water_rss_bytes": 340246528,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361922560
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 2,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.23597358400002122,
+          "cpu_seconds": 0.235975,
+          "admission_high_water_rss_bytes": 161071104,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23919870797544718,
+          "cpu_seconds": 0.23918699999999998,
+          "admission_high_water_rss_bytes": 250724352,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23704208398703486,
+          "cpu_seconds": 0.23703699999999994,
+          "admission_high_water_rss_bytes": 340197376,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361988096
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 2,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.23750925005879253,
+          "cpu_seconds": 0.23751600000000003,
+          "admission_high_water_rss_bytes": 160677888,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2374321250244975,
+          "cpu_seconds": 0.23741600000000007,
+          "admission_high_water_rss_bytes": 250380288,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23684324999339879,
+          "cpu_seconds": 0.236842,
+          "admission_high_water_rss_bytes": 339886080,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361512960
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 3,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.23762233299203217,
+          "cpu_seconds": 0.23761699999999997,
+          "admission_high_water_rss_bytes": 162365440,
+          "frames": {}
+        },
+        {
+          "seconds": 0.24121762497816235,
+          "cpu_seconds": 0.24120799999999992,
+          "admission_high_water_rss_bytes": 251871232,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23507816705387086,
+          "cpu_seconds": 0.23507999999999996,
+          "admission_high_water_rss_bytes": 341344256,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 362840064
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 3,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.23844708304386586,
+          "cpu_seconds": 0.238452,
+          "admission_high_water_rss_bytes": 161185792,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2359541670884937,
+          "cpu_seconds": 0.23594700000000002,
+          "admission_high_water_rss_bytes": 250707968,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23573341697920114,
+          "cpu_seconds": 0.23571200000000003,
+          "admission_high_water_rss_bytes": 340213760,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361873408
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 4,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.23599700001068413,
+          "cpu_seconds": 0.235988,
+          "admission_high_water_rss_bytes": 161824768,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23690812510903925,
+          "cpu_seconds": 0.23689699999999997,
+          "admission_high_water_rss_bytes": 251265024,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23697508301120251,
+          "cpu_seconds": 0.23696499999999998,
+          "admission_high_water_rss_bytes": 340639744,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 362577920
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 4,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.24135795899201185,
+          "cpu_seconds": 0.24135700000000002,
+          "admission_high_water_rss_bytes": 161136640,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23794433393049985,
+          "cpu_seconds": 0.23794500000000002,
+          "admission_high_water_rss_bytes": 250560512,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23640462500043213,
+          "cpu_seconds": 0.23638599999999999,
+          "admission_high_water_rss_bytes": 340180992,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 362151936
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 5,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.23902154190000147,
+          "cpu_seconds": 0.23898699999999998,
+          "admission_high_water_rss_bytes": 160956416,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2350711670005694,
+          "cpu_seconds": 0.23507000000000006,
+          "admission_high_water_rss_bytes": 250445824,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23764433397445828,
+          "cpu_seconds": 0.237645,
+          "admission_high_water_rss_bytes": 339869696,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361840640
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 5,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.2403587920125574,
+          "cpu_seconds": 0.240353,
+          "admission_high_water_rss_bytes": 161677312,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23667562496848404,
+          "cpu_seconds": 0.23667500000000002,
+          "admission_high_water_rss_bytes": 251166720,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23664829193148762,
+          "cpu_seconds": 0.23664400000000008,
+          "admission_high_water_rss_bytes": 340574208,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 362315776
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 6,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.23520133399870247,
+          "cpu_seconds": 0.235201,
+          "admission_high_water_rss_bytes": 160595968,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23554220900405198,
+          "cpu_seconds": 0.235541,
+          "admission_high_water_rss_bytes": 250019840,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2366755420807749,
+          "cpu_seconds": 0.23667700000000003,
+          "admission_high_water_rss_bytes": 339460096,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361857024
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 6,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.23683254094794393,
+          "cpu_seconds": 0.23682999999999998,
+          "admission_high_water_rss_bytes": 160694272,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23569054098334163,
+          "cpu_seconds": 0.23568,
+          "admission_high_water_rss_bytes": 250118144,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23794358305167407,
+          "cpu_seconds": 0.23793299999999995,
+          "admission_high_water_rss_bytes": 339771392,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361283584
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 7,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.23687737493310124,
+          "cpu_seconds": 0.236869,
+          "admission_high_water_rss_bytes": 161349632,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23361908306833357,
+          "cpu_seconds": 0.233614,
+          "admission_high_water_rss_bytes": 250806272,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23559233301784843,
+          "cpu_seconds": 0.235591,
+          "admission_high_water_rss_bytes": 340213760,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361824256
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 7,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.23781245795544237,
+          "cpu_seconds": 0.23781300000000002,
+          "admission_high_water_rss_bytes": 160743424,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23638791707344353,
+          "cpu_seconds": 0.23638299999999995,
+          "admission_high_water_rss_bytes": 250347520,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23812470794655383,
+          "cpu_seconds": 0.23811300000000002,
+          "admission_high_water_rss_bytes": 339804160,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361660416
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 8,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.2384749159682542,
+          "cpu_seconds": 0.238462,
+          "admission_high_water_rss_bytes": 161202176,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23652587493415922,
+          "cpu_seconds": 0.23650700000000002,
+          "admission_high_water_rss_bytes": 250822656,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2350985830416903,
+          "cpu_seconds": 0.23510200000000003,
+          "admission_high_water_rss_bytes": 340246528,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361988096
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 8,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.2417005409952253,
+          "cpu_seconds": 0.24170300000000003,
+          "admission_high_water_rss_bytes": 160612352,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23771699995268136,
+          "cpu_seconds": 0.23770200000000002,
+          "admission_high_water_rss_bytes": 250396672,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23800604196731,
+          "cpu_seconds": 0.23799400000000004,
+          "admission_high_water_rss_bytes": 339787776,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361463808
+    },
+    {
+      "variant": "after",
+      "mode": "stream",
+      "n": 500,
+      "pair": 9,
+      "source_sha256": "a0c91603e980540fe1d52422823eee158442ceb8dd976029bce57f5579d7af9f",
+      "runs": [
+        {
+          "seconds": 0.23734500003047287,
+          "cpu_seconds": 0.23733699999999996,
+          "admission_high_water_rss_bytes": 161382400,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23772270896006376,
+          "cpu_seconds": 0.23772800000000005,
+          "admission_high_water_rss_bytes": 250888192,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23834504198748618,
+          "cpu_seconds": 0.238325,
+          "admission_high_water_rss_bytes": 340377600,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 362004480
+    },
+    {
+      "variant": "before",
+      "mode": "stream",
+      "n": 500,
+      "pair": 9,
+      "source_sha256": "5b89e858863fa27dd5e73f22d23793cf75172c312ac7719859300d2bcd72c58b",
+      "runs": [
+        {
+          "seconds": 0.2365475830156356,
+          "cpu_seconds": 0.23654100000000003,
+          "admission_high_water_rss_bytes": 160628736,
+          "frames": {}
+        },
+        {
+          "seconds": 0.23456920799799263,
+          "cpu_seconds": 0.23457300000000003,
+          "admission_high_water_rss_bytes": 250085376,
+          "frames": {}
+        },
+        {
+          "seconds": 0.2370292500127107,
+          "cpu_seconds": 0.23702100000000004,
+          "admission_high_water_rss_bytes": 339640320,
+          "frames": {
+            "trades": "adf0fcd354a098fb3378621879747f45d40edab65aa49c4615cb01400c290526",
+            "contract_pnl": "979aa56d4d512844e9c9530ff8996fa9f657f0a6808dd14c8bc2602f0b274398",
+            "detailed_pnl": "4a49e49d8bf55e44553b802a858b890a40147898c3dcc7c1e7b6bce11e95ddcb",
+            "account_pnl": "fb3c6dbef1b849e61365941968e7524943bbccb64f7f66b543acccc7deef453d"
+          }
+        }
+      ],
+      "worker_peak_rss_bytes": 361381888
+    }
+  ]
+}

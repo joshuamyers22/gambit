@@ -166,6 +166,63 @@ def test_bad_trade_records_fail_closed(field, value):
         engine.process_queue_batch(events[:0])
 
 
+@pytest.mark.parametrize("failure", ["sequence", "receive_time"])
+def test_cross_batch_state_survives_empty_batch_and_snapshot(failure):
+    events = make_events(4)
+    events["book"]["event_time_ns"] = 10
+    events["book"]["receive_time_ns"] = [20, 21, 22, 23]
+    engine = TopOfBookBacktester(1, 1000, 3, 100, execution_model="fifo")
+    assert engine.process_queue_batch(events[:0]) == 0
+    assert engine.process_queue_batch(events[:2]) == 2
+    assert engine.result()["processed"] == 2
+    assert engine.process_queue_batch(events[:0]) == 0
+    if failure == "sequence":
+        events["book"]["sequence"][2] = 0
+    else:
+        # Valid event/receive ordering within this record, but earlier than
+        # the previous batch's last receive time.
+        events["book"]["receive_time_ns"][2] = 20
+    with pytest.raises(ValueError, match="book event"):
+        engine.process_queue_batch(events[2:])
+    with pytest.raises(RuntimeError, match="failed"):
+        engine.result()
+    with pytest.raises(RuntimeError, match="failed"):
+        engine.process_queue_batch(events[:0])
+
+
+@pytest.mark.parametrize("chunk", [1, 2, 8])
+def test_traversal_preserves_first_failing_event(chunk):
+    # Capacity fails at event 2, before a malformed later record. Batch-wide
+    # prevalidation would change the observed failure and must not replace traversal.
+    events = make_events(8)
+    events["reserved"][3] = 1
+    engine = TopOfBookBacktester(1, 1000, 3, 1, audit_capacity=1, execution_model="fifo")
+    with pytest.raises(RuntimeError, match="order audit capacity exhausted"):
+        for offset in range(0, len(events), chunk):
+            engine.process_queue_batch(events[offset:offset + chunk])
+    with pytest.raises(RuntimeError, match="failed"):
+        engine.result()
+    with pytest.raises(RuntimeError, match="failed"):
+        engine.process_queue_batch(events[:0])
+
+
+@pytest.mark.parametrize("chunk", [1, 2, 8])
+def test_trade_validation_still_precedes_book_validation_and_rebalance(chunk):
+    events = make_events(8)
+    # The same event could fail trade validation, book validation, or order
+    # capacity. Preserve the original trade-first failure priority and poisoning.
+    events["reserved"][2] = 1
+    events["book"]["flags"][2] = 1
+    engine = TopOfBookBacktester(1, 1000, 3, 1, audit_capacity=1, execution_model="fifo")
+    with pytest.raises(ValueError, match="invalid queue trade event"):
+        for offset in range(0, len(events), chunk):
+            engine.process_queue_batch(events[offset:offset + chunk])
+    with pytest.raises(RuntimeError, match="failed"):
+        engine.result()
+    with pytest.raises(RuntimeError, match="failed"):
+        engine.process_queue_batch(events[:0])
+
+
 def test_api_mode_layout_and_snapshot_isolation():
     with pytest.raises(ValueError):
         TopOfBookBacktester(1, 1000, 3, 2, execution_model="unknown")
@@ -207,6 +264,32 @@ def test_queue_capacity_and_notional_overflow_fail_closed():
         engine.process_queue_batch(events)
     with pytest.raises(RuntimeError, match="failed"):
         engine.result()
+
+
+@pytest.mark.parametrize("quantity", [2, 3, 3037000500])
+@pytest.mark.parametrize("overflow", [False, True])
+def test_fifo_notional_at_signed_integer_boundary(quantity, overflow):
+    maximum = 2**63 - 1
+    price = maximum // quantity + int(overflow)
+    events = make_events(4)
+    events["book"]["bid"], events["book"]["ask"] = price, price + 1
+    events["book"]["bid_size"] = 0
+    events["trade_price"], events["trade_size"], events["aggressor"] = price, quantity, -1
+    engine = TopOfBookBacktester(1, maximum, quantity, 2, execution_model="fifo")
+    if overflow:
+        with pytest.raises(OverflowError, match="monetary multiplication overflow"):
+            engine.process_queue_batch(events)
+        with pytest.raises(RuntimeError, match="failed"):
+            engine.result()
+        with pytest.raises(RuntimeError, match="failed"):
+            engine.process_queue_batch(events[:0])
+    else:
+        assert engine.process_queue_batch(events) == 4
+        result = engine.result()
+        assert result["fills"]["quantity"].tolist() == [quantity]
+        assert result["cash"] == maximum - quantity * price
+        assert result["equity"] == maximum
+        assert result["total_fees"] == result["net_pnl"] == 0
 
 
 @pytest.mark.parametrize("interval", [16, 10000])
@@ -274,7 +357,8 @@ def test_fill_capacity_exhaustion_is_not_silent_truncation():
         engine.result()
 
 
-@pytest.mark.parametrize("price,side", [(0, 1), (99, 0), (99, 2)])
+@pytest.mark.parametrize("price,side", [(0, 1), *[(99, side) for side in
+                                               (-2**31, -2**31 + 1, -3, -2, 0, 2, 3, 2**31 - 2, 2**31 - 1)]])
 def test_positive_trade_requires_valid_price_and_aggressor(price, side):
     events = make_events(1)
     events["trade_size"], events["trade_price"], events["aggressor"] = 1, price, side

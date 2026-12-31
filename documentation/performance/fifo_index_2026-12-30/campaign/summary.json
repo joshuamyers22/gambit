@@ -1,0 +1,166 @@
+{
+  "elapsed_seconds": 38.60383924993221,
+  "workers": 160,
+  "cases": {
+    "native_append32": {
+      "medians": {
+        "before": {
+          "wall_seconds": 8.043958029399316e-07,
+          "cpu_seconds": 8.046666666666665e-07,
+          "peak_rss_bytes": 70918144.0
+        },
+        "after": {
+          "wall_seconds": 7.406458607874811e-07,
+          "cpu_seconds": 7.404999999999957e-07,
+          "peak_rss_bytes": 70746112.0
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": 7.925195770472094,
+        "cpu_seconds": 7.974316487158761,
+        "peak_rss_bytes": 0.2425782603673321
+      },
+      "output_sha256": "d433714f8150123fab5c0771bd9285ac71bf6a599dbaca48caf7b76934f6a66b"
+    },
+    "native_append4096": {
+      "medians": {
+        "before": {
+          "wall_seconds": 3.929421532666311e-05,
+          "cpu_seconds": 3.929366666666666e-05,
+          "peak_rss_bytes": 71073792.0
+        },
+        "after": {
+          "wall_seconds": 1.7582590323096763e-05,
+          "cpu_seconds": 1.755783333333333e-05,
+          "peak_rss_bytes": 71114752.0
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": 55.25399813451399,
+        "cpu_seconds": 55.31637838158821,
+        "peak_rss_bytes": -0.05763024435223585
+      },
+      "output_sha256": "42bbd70c18b6eb84df6ffc00461efe1228aaeadbe11e6ec92ce0de77c2d483cf"
+    },
+    "native_offset4096": {
+      "medians": {
+        "before": {
+          "wall_seconds": 2.0046965316093218e-05,
+          "cpu_seconds": 2.0047333333333334e-05,
+          "peak_rss_bytes": 71114752.0
+        },
+        "after": {
+          "wall_seconds": 2.0667236162504802e-05,
+          "cpu_seconds": 2.06675e-05,
+          "peak_rss_bytes": 71114752.0
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": -3.0940884898605914,
+        "cpu_seconds": -3.0935120215490164,
+        "peak_rss_bytes": 0.0
+      },
+      "output_sha256": "99c1e863cb5873998da2c2d917d942b33533a88e3e37551e798f30b7b5b16e6a"
+    },
+    "native_large_open_one": {
+      "medians": {
+        "before": {
+          "wall_seconds": 2.6331596503344675e-06,
+          "cpu_seconds": 2.633166666666668e-06,
+          "peak_rss_bytes": 70918144.0
+        },
+        "after": {
+          "wall_seconds": 2.6591666586076223e-06,
+          "cpu_seconds": 2.6589999999999994e-06,
+          "peak_rss_bytes": 70844416.0
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": -0.9876730516454435,
+        "cpu_seconds": -0.9810747515664797,
+        "peak_rss_bytes": 0.10396211158599789
+      },
+      "output_sha256": "4f2ca172550b0ef17e257b06f07f0282663bb783e9896bbfce2b59ccfaaeca34"
+    },
+    "account_append32": {
+      "medians": {
+        "before": {
+          "wall_seconds": 0.0004504164680838585,
+          "cpu_seconds": 0.00045000000000000595,
+          "peak_rss_bytes": 79093760.0
+        },
+        "after": {
+          "wall_seconds": 0.0004583125119097531,
+          "cpu_seconds": 0.00045800000000001395,
+          "peak_rss_bytes": 79052800.0
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": -1.753053981237751,
+        "cpu_seconds": -1.7777777777795212,
+        "peak_rss_bytes": 0.05178663904712444
+      },
+      "output_sha256": "f3927629c4e94a19864f54e0ce19fb37af8a6bec0f990af06d0f1f0052248c22"
+    },
+    "account_append4096": {
+      "medians": {
+        "before": {
+          "wall_seconds": 0.048602082941215485,
+          "cpu_seconds": 0.04860099999999999,
+          "peak_rss_bytes": 113926144.0
+        },
+        "after": {
+          "wall_seconds": 0.048587749944999814,
+          "cpu_seconds": 0.0485825,
+          "peak_rss_bytes": 114212864.0
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": 0.02949049783114166,
+        "cpu_seconds": 0.03806506038968038,
+        "peak_rss_bytes": -0.251671819946786
+      },
+      "output_sha256": "b5fc3b11dbdcd1f343353568ceca30c291515b4f727cc26b402591935215288e"
+    },
+    "account_sparse128": {
+      "medians": {
+        "before": {
+          "wall_seconds": 0.00636568758636713,
+          "cpu_seconds": 0.0063660000000000105,
+          "peak_rss_bytes": 80764928.0
+        },
+        "after": {
+          "wall_seconds": 0.006507000012788922,
+          "cpu_seconds": 0.006506999999999999,
+          "peak_rss_bytes": 80838656.0
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": -2.219908289631256,
+        "cpu_seconds": -2.214891611686909,
+        "peak_rss_bytes": -0.09128714879804711
+      },
+      "output_sha256": "133a99c235a169020d9c97b18cb90890120865c7a1fc443e1b88c1ef231a25cf"
+    },
+    "account_large_open_one": {
+      "medians": {
+        "before": {
+          "wall_seconds": 0.0003272914909757674,
+          "cpu_seconds": 0.00032649999999999346,
+          "peak_rss_bytes": 94912512.0
+        },
+        "after": {
+          "wall_seconds": 0.00032722949981689453,
+          "cpu_seconds": 0.0003265000000000212,
+          "peak_rss_bytes": 94576640.0
+        }
+      },
+      "improvement_percent": {
+        "wall_seconds": 0.01894065705405623,
+        "cpu_seconds": -8.504308368628699e-12,
+        "peak_rss_bytes": 0.3538753668220318
+      },
+      "output_sha256": "b4cbf79cf0b0db3ccb127416734a64579b4b2bf3d7b4b503152cbc332cfa9ea8"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "reproduced_clean_python": "3.12",
+  "before_missing_modules": [
+    "Cython",
+    "setuptools"
+  ],
+  "before_error": "ModuleNotFoundError: No module named Cython",
+  "added_locked_development_tools": [
+    [
+      "cython",
+      "3.3.2"
+    ],
+    [
+      "setuptools",
+      "84.2.1"
+    ]
+  ],
+  "all_preexisting_locked_package_versions_unchanged": true,
+  "sanitized_allocation_check_cases": 10,
+  "local_status": "passed",
+  "hosted_retest": "pending next push",
+  "prior_run": "https://github.com/joshuamyers22/gambit/actions/runs/52904600099",
+  "dependency_audit": "pre-existing failure: 12 reported advisories across bleach 6.4.0, soupsieve 2.9.2, tornado 6.5.8; no audit suppression or runtime upgrade in SP-06"
+}

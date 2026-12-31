@@ -1,0 +1,76 @@
+{
+  "decision": "retain after local screen; no LAT-09 promotion",
+  "files": {
+    "README.txt": {
+      "sha256": "5abd9645d479d53ba192c4dbe22b19e3713fa35832b3e95bb74bb202511e6d42",
+      "bytes": 1189
+    },
+    "analysis.json": {
+      "sha256": "aad46dfde6154611b50008bd72f044387058fd325fab59f7e6a03701935b4906",
+      "bytes": 4307
+    },
+    "analyze.py": {
+      "sha256": "a0dc167117d84d6cf684c9d529573ff31e6a6888467f353823c0793d67bde729",
+      "bytes": 4631
+    },
+    "change.patch": {
+      "sha256": "a972aca5b8f45bdb8b8d7896bb2d5e37c66c5ff30fa40ac38cc00b126ac05291",
+      "bytes": 10010
+    },
+    "checks.json": {
+      "sha256": "02bf1fb9c60173b57563bd554a7348cf85866cf47d3c43a95c9a98568e179f41",
+      "bytes": 586
+    },
+    "conditions-after.json": {
+      "sha256": "8dadc60a98e3f4baa629144dcf94c36f89d85a8d9cd56efe87667f011c073f7f",
+      "bytes": 228
+    },
+    "conditions-before.json": {
+      "sha256": "1a5c264038350bd5b33b843b412e9754c9b32aa324843d9d3e36117560179c01",
+      "bytes": 184
+    },
+    "identity-after.json": {
+      "sha256": "3a665a21e21003ea69900b35c564166e8f0143770c70c288b4ec266a19a06f22",
+      "bytes": 6585
+    },
+    "identity-before.json": {
+      "sha256": "3773b8b4d4787437c10364fbe5227b595a22435473be3ba3f43cd8399d12e56c",
+      "bytes": 6585
+    },
+    "inspect_sources.py": {
+      "sha256": "61f4b90bfef16e58f2106de924895d3e3490a34528378be0f2e9fba3f8785946",
+      "bytes": 1348
+    },
+    "make-build.log": {
+      "sha256": "058a6b168ceea3beafbdb96bf4746a95519acd2682f47e603a76a6a3a2143679",
+      "bytes": 43889
+    },
+    "make-check.log": {
+      "sha256": "b5e37753b1f8ff3853730f47ab7d1996c1831695fd0c7dc522d2c36ca4042cb2",
+      "bytes": 26631
+    },
+    "plan.json": {
+      "sha256": "6671e0c10ebb118fe2a9f80064013d46069d018885d352948811f029388fe49e",
+      "bytes": 769
+    },
+    "raw-evidence.tar.gz": {
+      "sha256": "c24c74ddd966419a124690d8b418bae2f0b1ea8e2eafa384e379ca77c449cf13",
+      "bytes": 1318391
+    },
+    "screen.py": {
+      "sha256": "34aa33f7bce80343270746f1b49599f8fe029ffcab546599ad9e4b3e857d18e5",
+      "bytes": 4256
+    },
+    "source-inspection-baseline.json": {
+      "sha256": "7406715a0948ae29fe68785f26f5346a00fe7d373c0474543517916005fa99da",
+      "bytes": 9499
+    },
+    "source-inspection-candidate.json": {
+      "sha256": "6b1984524f765d49338813967cfbeed4df34512277df122243111bf24cf4540a",
+      "bytes": 9500
+    }
+  },
+  "external_evidence": "/Users/jkm0607/Projects/gambit-evidence/provenance_dedup_2026-09-26",
+  "binary_and_input_identity": "identity-before.json",
+  "all_make_check_targets_passed": true
+}

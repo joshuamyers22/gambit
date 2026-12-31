@@ -1,0 +1,146 @@
+--- baseline/binance_trade_replay.py
++++ candidate/binance_trade_replay.py
+@@ -25,6 +25,33 @@
+ 
+ COLUMNS = ["trade_id", "timestamp", "price", "quantity", "is_buyer_maker", "is_best_match"]
+ UNAVAILABLE = ["mean_spread", "mean_mid", "maximum_latency_ns"]
++PREPARATIONS = ("baseline", "dictionary", "reuse", "optimized")
++
++
++class RecordWorkspace:
++    """Producer-owned scratch; returned records are valid until the next call."""
++
++    def __init__(self, capacity):
++        if type(capacity) is not int or not 0 < capacity <= 1048576:
++            raise ValueError("invalid workspace capacity")
++        self.records = np.empty(capacity, dtype=TICK_DTYPE)
++        self.ordinals = np.arange(capacity, dtype=np.uint64)
++        self.flags = np.empty(capacity, dtype=np.uint32)
++
++
++def cast_prices(values, dictionary_prices):
++    """Reuse Arrow's exact cast for repeated prices; never approximate decimals."""
++    import pyarrow as pa
++    import pyarrow.compute as pc
++
++    if dictionary_prices and values.type == pa.decimal128(38, 18) and len(values) >= 4096:
++        # A cheap guard avoids hashing every price in obviously high-cardinality
++        # batches. It is a heuristic, not a throughput guarantee for other feeds.
++        sample = values.slice(0, 1024).dictionary_encode()
++        if len(sample.dictionary) <= 512:
++            encoded = values.dictionary_encode()
++            return pc.take(encoded.dictionary.cast(pa.float64()), encoded.indices)
++    return values.cast(pa.float64())
+ 
+ 
+ def sha256(path):
+@@ -35,7 +62,8 @@
+     return digest.hexdigest()
+ 
+ 
+-def normalize(batch, offset, previous_id=None, previous_time=None):
++def normalize(batch, offset, previous_id=None, previous_time=None, *,
++              workspace=None, dictionary_prices=False):
+     """Validate source order and convert one bounded batch to the public tick ABI.
+ 
+     Decimal price/quantity become float64, as required by the existing factor ABI.
+@@ -57,18 +85,34 @@
+             np.any(stamps[1:] < stamps[:-1]) or
+             previous_time is not None and stamps[0] < previous_time):
+         raise ValueError("invalid or decreasing timestamps")
+-    records = np.zeros(len(batch), dtype=TICK_DTYPE)
+-    records["sequence"] = np.arange(offset, offset + len(batch), dtype=np.uint64)
+-    records["event_time_ns"] = stamps * 1000
++    if workspace is None:
++        records = np.zeros(len(batch), dtype=TICK_DTYPE)
++        records["sequence"] = np.arange(offset, offset + len(batch), dtype=np.uint64)
++        records["event_time_ns"] = stamps * 1000
++    else:
++        if len(batch) > len(workspace.records):
++            raise ValueError("batch exceeds workspace capacity")
++        records = workspace.records[:len(batch)]
++        np.add(workspace.ordinals[:len(batch)], np.uint64(offset), out=records["sequence"])
++        np.multiply(stamps, 1000, out=records["event_time_ns"])
++        records["bid"] = records["ask"] = 0.
+     records["receive_time_ns"] = records["event_time_ns"]
+     for name in ("price", "quantity"):
+-        values = batch.column(name).cast(pa.float64()).to_numpy()
++        column = batch.column(name)
++        values = (cast_prices(column, dictionary_prices) if name == "price"
++                  else column.cast(pa.float64())).to_numpy()
+         if not np.all(np.isfinite(values) & (values > 0)):
+             raise ValueError(f"invalid {name}")
+         records[name] = values
+     records["instrument_id"] = 1  # one symbol per replay
+     records["flags"] = batch.column("is_buyer_maker").to_numpy(zero_copy_only=False)
+-    records["flags"] |= batch.column("is_best_match").to_numpy(zero_copy_only=False).astype(np.uint32) << 1
++    best = batch.column("is_best_match").to_numpy(zero_copy_only=False)
++    if workspace is None:
++        records["flags"] |= best.astype(np.uint32) << 1
++    else:
++        flags = workspace.flags[:len(batch)]
++        np.left_shift(best, 1, out=flags, casting="unsafe")
++        np.bitwise_or(records["flags"], flags, out=records["flags"])
+     gaps = int(ids[-1]) - int(ids[0]) + 1 - len(ids)
+     if previous_id is not None:
+         gaps += int(ids[0]) - previous_id - 1
+@@ -78,13 +122,14 @@
+ 
+ 
+ def run(root, receipt_path, *, path="direct", decode_batch=65536, batch=4096,
+-        capacity=65536, timeout=600, pre_buffer=False):
++        capacity=65536, timeout=600, pre_buffer=False, preparation="optimized"):
+     import pyarrow as pa
+     import pyarrow.parquet as pq
+ 
+     if (path not in ("direct", "in_place") or not 0 < batch <= capacity <= 1048576 or
+             capacity < 2 or capacity & (capacity - 1) or not 0 < decode_batch <= 1048576 or
+-            not 0 < timeout <= 3600 or type(pre_buffer) is not bool):
++            not 0 < timeout <= 3600 or type(pre_buffer) is not bool or
++            preparation not in PREPARATIONS):
+         raise ValueError("invalid replay bounds")
+     receipt_bytes = Path(receipt_path).read_bytes()
+     receipt = json.loads(receipt_bytes)
+@@ -130,6 +175,9 @@
+         thread.start()
+     try:
+         before = time.perf_counter()
++        workspace = RecordWorkspace(decode_batch) if preparation in ("reuse", "optimized") else None
++        stages["normalize_validate_seconds"] += time.perf_counter() - before
++        before = time.perf_counter()
+         # Arrow 25 defaults to read-ahead that retains compressed column chunks
+         # across this iterator. Explicitly disable it for bounded local replay;
+         # retain the old mode only for reproducible benchmark comparisons.
+@@ -149,7 +197,8 @@
+             if raw is None:
+                 break
+             before = time.perf_counter()
+-            records, control = normalize(raw, count, previous_id, previous_time)
++            records, control = normalize(raw, count, previous_id, previous_time, workspace=workspace,
++                                         dictionary_prices=preparation in ("dictionary", "optimized"))
+             if first is None:
+                 first = control
+             previous_id, previous_time = control["last_trade_id"], control["last_timestamp_us"]
+@@ -206,7 +255,7 @@
+     return dict(status="ok", source=str(source), symbol=receipt["symbol"], month=receipt["month"],
+                 source_sha256=digest, receipt_sha256=hashlib.sha256(receipt_bytes).hexdigest(),
+                 source_bytes=stat.st_size, controls=controls, path=path, decode_batch=decode_batch,
+-                batch=batch, capacity=capacity, pre_buffer=pre_buffer,
++                batch=batch, capacity=capacity, pre_buffer=pre_buffer, preparation=preparation,
+                 wall_seconds=elapsed, cpu_seconds=cpu_seconds,
+                 records_per_second=count / elapsed, stages=stages, admission_waits=waits,
+                 peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss *
+@@ -225,9 +274,12 @@
+     parser.add_argument("--path", choices=("direct", "in_place"), default="direct")
+     parser.add_argument("--pre-buffer", action="store_true",
+                         help="comparison only: restore Arrow compressed-column read-ahead")
++    parser.add_argument("--preparation", choices=PREPARATIONS, default="optimized",
++                        help="baseline, individual optimizations, or both (default)")
+     parser.add_argument("--output", type=Path, required=True)
+     args = parser.parse_args()
+-    result = run(args.root, args.receipt, path=args.path, pre_buffer=args.pre_buffer)
++    result = run(args.root, args.receipt, path=args.path, pre_buffer=args.pre_buffer,
++                 preparation=args.preparation)
+     args.output.write_text(json.dumps(result, indent=2) + "\n")
+     print(json.dumps(dict(status=result["status"], symbol=result["symbol"], path=result["path"],
+                           seconds=result["wall_seconds"], ticks_per_second=result["records_per_second"])))

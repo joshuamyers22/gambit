@@ -1,0 +1,53 @@
+--- baseline/binance_trade_replay.py
++++ candidate/binance_trade_replay.py
+@@ -78,13 +78,13 @@
+ 
+ 
+ def run(root, receipt_path, *, path="direct", decode_batch=65536, batch=4096,
+-        capacity=65536, timeout=600):
++        capacity=65536, timeout=600, pre_buffer=False):
+     import pyarrow as pa
+     import pyarrow.parquet as pq
+ 
+     if (path not in ("direct", "in_place") or not 0 < batch <= capacity <= 1048576 or
+             capacity < 2 or capacity & (capacity - 1) or not 0 < decode_batch <= 1048576 or
+-            not 0 < timeout <= 3600):
++            not 0 < timeout <= 3600 or type(pre_buffer) is not bool):
+         raise ValueError("invalid replay bounds")
+     receipt_bytes = Path(receipt_path).read_bytes()
+     receipt = json.loads(receipt_bytes)
+@@ -130,7 +130,10 @@
+         thread.start()
+     try:
+         before = time.perf_counter()
+-        parquet = pq.ParquetFile(source, page_checksum_verification=True)
++        # Arrow 25 defaults to read-ahead that retains compressed column chunks
++        # across this iterator. Explicitly disable it for bounded local replay;
++        # retain the old mode only for reproducible benchmark comparisons.
++        parquet = pq.ParquetFile(source, page_checksum_verification=True, pre_buffer=pre_buffer)
+         metadata = parquet.schema_arrow.metadata or {}
+         if (metadata.get(b"symbol", b"").decode() != receipt["symbol"] or
+                 metadata.get(b"archive_sha256", b"").decode() != receipt["archive_sha256"] or
+@@ -203,7 +206,8 @@
+     return dict(status="ok", source=str(source), symbol=receipt["symbol"], month=receipt["month"],
+                 source_sha256=digest, receipt_sha256=hashlib.sha256(receipt_bytes).hexdigest(),
+                 source_bytes=stat.st_size, controls=controls, path=path, decode_batch=decode_batch,
+-                batch=batch, capacity=capacity, wall_seconds=elapsed, cpu_seconds=cpu_seconds,
++                batch=batch, capacity=capacity, pre_buffer=pre_buffer,
++                wall_seconds=elapsed, cpu_seconds=cpu_seconds,
+                 records_per_second=count / elapsed, stages=stages, admission_waits=waits,
+                 peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss *
+                 (1 if sys.platform == "darwin" else 1024), ring_metrics=metrics,
+@@ -219,9 +223,11 @@
+     parser.add_argument("--root", type=Path, required=True)
+     parser.add_argument("--receipt", type=Path, required=True)
+     parser.add_argument("--path", choices=("direct", "in_place"), default="direct")
++    parser.add_argument("--pre-buffer", action="store_true",
++                        help="comparison only: restore Arrow compressed-column read-ahead")
+     parser.add_argument("--output", type=Path, required=True)
+     args = parser.parse_args()
+-    result = run(args.root, args.receipt, path=args.path)
++    result = run(args.root, args.receipt, path=args.path, pre_buffer=args.pre_buffer)
+     args.output.write_text(json.dumps(result, indent=2) + "\n")
+     print(json.dumps(dict(status=result["status"], symbol=result["symbol"], path=result["path"],
+                           seconds=result["wall_seconds"], ticks_per_second=result["records_per_second"])))

@@ -1,0 +1,7 @@
+{
+  "decision": "reject: same native instructions as baseline; no new performance candidate",
+  "matching_functions": {
+    "__ZN12_GLOBAL__N_119TopOfBookBacktester19process_queue_batch": true,
+    "__ZN12_GLOBAL__N_119TopOfBookBacktester4fill": true
+  }
+}

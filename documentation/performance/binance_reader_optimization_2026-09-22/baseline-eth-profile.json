@@ -1,0 +1,169 @@
+{
+  "result": {
+    "status": "ok",
+    "source": "/Volumes/HBK_ARCHIVE/singapore_swindler/binance_spot_ticks/top50_2025-09_2026-08/parquet/symbol=ETHUSDT/month=2025-09/trades.parquet",
+    "symbol": "ETHUSDT",
+    "month": "2025-09",
+    "source_sha256": "9440ec1f41b400026480250f25230d66b781e7b3a6ff53df72519c517aeca374",
+    "receipt_sha256": "efe4623fc2fa5b951f565b61f284c47bfb920654a309b516d52ea755d90c91b4",
+    "source_bytes": 735355465,
+    "controls": {
+      "rows": 99519717,
+      "first_trade_id": 2803461704,
+      "first_timestamp_us": 1756684800316508,
+      "last_trade_id": 2902981420,
+      "last_timestamp_us": 1759276799321346,
+      "missing_trade_ids_within_archive": 0
+    },
+    "path": "direct",
+    "decode_batch": 65536,
+    "batch": 4096,
+    "capacity": 65536,
+    "wall_seconds": 7.765540875028819,
+    "cpu_seconds": 7.6717059999999995,
+    "records_per_second": 12815555.104476953,
+    "stages": {
+      "read_decode_seconds": 4.086190961301327,
+      "normalize_validate_seconds": 3.1986098028719425,
+      "submit_or_native_seconds": 0.4793903350364417,
+      "drain_seconds": 2.591591328382492e-05
+    },
+    "admission_waits": 0,
+    "peak_rss_bytes": 654557184,
+    "ring_metrics": null,
+    "factors": {
+      "processed": 99519717,
+      "sequence_errors": 0,
+      "instrument_count": 1,
+      "total_quantity": 12044996.29862202,
+      "total_notional": 52054900454.187355,
+      "mean_absolute_return": 1.0487838947908643e-06
+    },
+    "unavailable_factors": [
+      "mean_spread",
+      "mean_mid",
+      "maximum_latency_ns"
+    ],
+    "shutdown": "no_worker",
+    "cache_state": "SHA256 pre-read; OS cache uncontrolled; not cold-storage evidence",
+    "native_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39",
+    "python": "3.10.20 (main, Aug  7 2026, 02:15:13) [Clang 22.1.3 ]",
+    "numpy": "2.2.6",
+    "pyarrow": "25.0.1",
+    "platform": "macOS-15.5-arm64-arm-64bit"
+  },
+  "memory": [
+    {
+      "label": "before",
+      "offset": 0,
+      "rss": 88129536,
+      "arrow_live": 0,
+      "arrow_peak": 0,
+      "time": 1110340.315807083
+    },
+    {
+      "label": "batch",
+      "offset": 0,
+      "rss": 125435904,
+      "arrow_live": 7547840,
+      "arrow_peak": 7804864,
+      "time": 1110340.617191083
+    },
+    {
+      "label": "batch",
+      "offset": 8388608,
+      "rss": 258932736,
+      "arrow_live": 42886848,
+      "arrow_peak": 47113920,
+      "time": 1110341.502786916
+    },
+    {
+      "label": "batch",
+      "offset": 16777216,
+      "rss": 298565632,
+      "arrow_live": 75443968,
+      "arrow_peak": 79671040,
+      "time": 1110342.131619083
+    },
+    {
+      "label": "batch",
+      "offset": 25165824,
+      "rss": 335806464,
+      "arrow_live": 108181120,
+      "arrow_peak": 112408192,
+      "time": 1110342.769272083
+    },
+    {
+      "label": "batch",
+      "offset": 33554432,
+      "rss": 373227520,
+      "arrow_live": 141020416,
+      "arrow_peak": 145247488,
+      "time": 1110343.40042975
+    },
+    {
+      "label": "batch",
+      "offset": 41943040,
+      "rss": 411779072,
+      "arrow_live": 172957824,
+      "arrow_peak": 177184896,
+      "time": 1110344.037668375
+    },
+    {
+      "label": "batch",
+      "offset": 50331648,
+      "rss": 444760064,
+      "arrow_live": 203242368,
+      "arrow_peak": 207469440,
+      "time": 1110344.664415958
+    },
+    {
+      "label": "batch",
+      "offset": 58720256,
+      "rss": 483082240,
+      "arrow_live": 235843904,
+      "arrow_peak": 240054592,
+      "time": 1110345.288651958
+    },
+    {
+      "label": "batch",
+      "offset": 67108864,
+      "rss": 520552448,
+      "arrow_live": 271268224,
+      "arrow_peak": 275495296,
+      "time": 1110345.936683791
+    },
+    {
+      "label": "batch",
+      "offset": 75497472,
+      "rss": 554893312,
+      "arrow_live": 302835328,
+      "arrow_peak": 307062400,
+      "time": 1110346.562092208
+    },
+    {
+      "label": "batch",
+      "offset": 83886080,
+      "rss": 588890112,
+      "arrow_live": 333965824,
+      "arrow_peak": 338192896,
+      "time": 1110347.190551208
+    },
+    {
+      "label": "batch",
+      "offset": 92274688,
+      "rss": 622395392,
+      "arrow_live": 365275904,
+      "arrow_peak": 369502976,
+      "time": 1110347.821174083
+    },
+    {
+      "label": "after",
+      "offset": 99519717,
+      "rss": 654983168,
+      "arrow_live": 0,
+      "arrow_peak": 394194304,
+      "time": 1110348.378767916
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+[
+  {
+    "chunk": 17,
+    "cpu_seconds": 2.303805,
+    "effective_manifest": {
+      "clock": "comparable-UTC-int64-nanoseconds",
+      "clock_provenance": "fabricated UTC nanoseconds; not observed capture",
+      "compression": "unsupported",
+      "data_origin": "synthetic",
+      "instruments": [
+        {
+          "instrument_id": 0,
+          "price_scale": 100,
+          "quantity_scale": 1,
+          "quote_currency": "USD",
+          "sequence_domain": "a-book",
+          "symbol": "SYNTH_A"
+        },
+        {
+          "instrument_id": 1,
+          "price_scale": 100,
+          "quantity_scale": 1,
+          "quote_currency": "USD",
+          "sequence_domain": "b-book",
+          "symbol": "SYNTH_B"
+        }
+      ],
+      "latency": {
+        "cancel_ns": 0,
+        "order_entry_ns": 50,
+        "private_event_ns": 0,
+        "response_ns": 0
+      },
+      "license_id": "project-test-fixture",
+      "limits": {
+        "batch_rows": 17,
+        "max_instruments": 64,
+        "max_levels": 32,
+        "max_native_audit": 100000,
+        "max_record_bytes": 65536,
+        "max_records": 1000000,
+        "max_source_bytes": 67108864,
+        "max_sources": 16,
+        "max_total_bytes": 268435456,
+        "maximum_feed_age_ns": 1000000000
+      },
+      "merge_order": [
+        "receive_time_ns",
+        "source_priority",
+        "source_ordinal"
+      ],
+      "quality_policy": "reject-any-nonzero-quality-flags",
+      "record_schema": "atomic-quote-or-trade-post-book-v1",
+      "retention_policy": "test fixture",
+      "rights_owner": "Gambit synthetic fixture",
+      "sources": [
+        {
+          "bytes": 15161096,
+          "file": "a.jsonl",
+          "priority": 0,
+          "rows": 50000,
+          "sha256": "e799eb0d1ad69e27b45a0a47dc64d1581fc25cb0368fc916b8cf4bdec141d887",
+          "source_id": "a"
+        },
+        {
+          "bytes": 15261095,
+          "file": "b.jsonl",
+          "priority": 1,
+          "rows": 50000,
+          "sha256": "a9295fe3760909223ab82755cde4c4aef3f07c4e2b2c5b408cecb920288bcc96",
+          "source_id": "b"
+        }
+      ]
+    },
+    "engine_config": {
+      "audit_capacity": 10000,
+      "cash": 1000000,
+      "execution_model": "fifo",
+      "fee_ppm": 0,
+      "instruments": 2,
+      "latency_ns": 50,
+      "maximum_feed_age_ns": 1000000000,
+      "rebalance_events": 1000,
+      "target_lots": 3
+    },
+    "native_result_sha256": "a1b326ebd67c8b0a9d652f00e9bb9d6fccbfc2ef045de551d107d7c6090aa83c",
+    "original_manifest_sha256": "62104363f58aa5cfc70ac09adba1dfcbae2c6c6bc00bd80302468c8d62ac6a89",
+    "pair": 0,
+    "receipt": {
+      "book_states": 2,
+      "clock": {
+        "book_sequence": 49999,
+        "event_time_ns": 499990000,
+        "exchange_watermark_ns": 499990000,
+        "instrument_id": 1,
+        "native_sequence": 99999,
+        "receive_time_ns": 499990100,
+        "source_id": "b",
+        "source_ordinal": 49999,
+        "source_priority": 1
+      },
+      "data_origin": "synthetic",
+      "error": null,
+      "expected_records": 100000,
+      "format": "gambit.quote-trade-replay",
+      "heap_high_water": 2,
+      "levels_per_side_high_water": 2,
+      "manifest_sha256": "1e58574922ba5e2c6593fdf0ab42e113d8b11192b1992e13246c929e64511e25",
+      "origins_sha256": "5eef76d19c89fab7d6054dfe24a877300b1b13d854a7848dbae3f4e4a1315c3d",
+      "processed": 100000,
+      "projection": "queue",
+      "projection_high_water": 17,
+      "projection_sha256": "9fc1a568dba50a4fbd0d3485cd8129309e5054fab1f04c2856f75799125ee1a1",
+      "qualification": "schema/continuity experiment only; no venue/LAT-09/production approval",
+      "status": "complete",
+      "version": 1
+    },
+    "rows_per_second": 43405.5212359946,
+    "rss_bytes": 71630848,
+    "wall_seconds": 2.303854375029914
+  },
+  {
+    "chunk": 1024,
+    "cpu_seconds": 2.2931250000000003,
+    "effective_manifest": {
+      "clock": "comparable-UTC-int64-nanoseconds",
+      "clock_provenance": "fabricated UTC nanoseconds; not observed capture",
+      "compression": "unsupported",
+      "data_origin": "synthetic",
+      "instruments": [
+        {
+          "instrument_id": 0,
+          "price_scale": 100,
+          "quantity_scale": 1,
+          "quote_currency": "USD",
+          "sequence_domain": "a-book",
+          "symbol": "SYNTH_A"
+        },
+        {
+          "instrument_id": 1,
+          "price_scale": 100,
+          "quantity_scale": 1,
+          "quote_currency": "USD",
+          "sequence_domain": "b-book",
+          "symbol": "SYNTH_B"
+        }
+      ],
+      "latency": {
+        "cancel_ns": 0,
+        "order_entry_ns": 50,
+        "private_event_ns": 0,
+        "response_ns": 0
+      },
+      "license_id": "project-test-fixture",
+      "limits": {
+        "batch_rows": 1024,
+        "max_instruments": 64,
+        "max_levels": 32,
+        "max_native_audit": 100000,
+        "max_record_bytes": 65536,
+        "max_records": 1000000,
+        "max_source_bytes": 67108864,
+        "max_sources": 16,
+        "max_total_bytes": 268435456,
+        "maximum_feed_age_ns": 1000000000
+      },
+      "merge_order": [
+        "receive_time_ns",
+        "source_priority",
+        "source_ordinal"
+      ],
+      "quality_policy": "reject-any-nonzero-quality-flags",
+      "record_schema": "atomic-quote-or-trade-post-book-v1",
+      "retention_policy": "test fixture",
+      "rights_owner": "Gambit synthetic fixture",
+      "sources": [
+        {
+          "bytes": 15161096,
+          "file": "a.jsonl",
+          "priority": 0,
+          "rows": 50000,
+          "sha256": "e799eb0d1ad69e27b45a0a47dc64d1581fc25cb0368fc916b8cf4bdec141d887",
+          "source_id": "a"
+        },
+        {
+          "bytes": 15261095,
+          "file": "b.jsonl",
+          "priority": 1,
+          "rows": 50000,
+          "sha256": "a9295fe3760909223ab82755cde4c4aef3f07c4e2b2c5b408cecb920288bcc96",
+          "source_id": "b"
+        }
+      ]
+    },
+    "engine_config": {
+      "audit_capacity": 10000,
+      "cash": 1000000,
+      "execution_model": "fifo",
+      "fee_ppm": 0,
+      "instruments": 2,
+      "latency_ns": 50,
+      "maximum_feed_age_ns": 1000000000,
+      "rebalance_events": 1000,
+      "target_lots": 3
+    },
+    "native_result_sha256": "a1b326ebd67c8b0a9d652f00e9bb9d6fccbfc2ef045de551d107d7c6090aa83c",
+    "original_manifest_sha256": "62104363f58aa5cfc70ac09adba1dfcbae2c6c6bc00bd80302468c8d62ac6a89",
+    "pair": 0,
+    "receipt": {
+      "book_states": 2,
+      "clock": {
+        "book_sequence": 49999,
+        "event_time_ns": 499990000,
+        "exchange_watermark_ns": 499990000,
+        "instrument_id": 1,
+        "native_sequence": 99999,
+        "receive_time_ns": 499990100,
+        "source_id": "b",
+        "source_ordinal": 49999,
+        "source_priority": 1
+      },
+      "data_origin": "synthetic",
+      "error": null,
+      "expected_records": 100000,
+      "format": "gambit.quote-trade-replay",
+      "heap_high_water": 2,
+      "levels_per_side_high_water": 2,
+      "manifest_sha256": "2aae59569f2a69c9ddffe6e8656839fddf880e326ac83c41ef0c8224ef82a3c5",
+      "origins_sha256": "5eef76d19c89fab7d6054dfe24a877300b1b13d854a7848dbae3f4e4a1315c3d",
+      "processed": 100000,
+      "projection": "queue",
+      "projection_high_water": 1024,
+      "projection_sha256": "9fc1a568dba50a4fbd0d3485cd8129309e5054fab1f04c2856f75799125ee1a1",
+      "qualification": "schema/continuity experiment only; no venue/LAT-09/production approval",
+      "status": "complete",
+      "version": 1
+    },
+    "rows_per_second": 43606.12080422958,
+    "rss_bytes": 72941568,
+    "wall_seconds": 2.2932560419430956
+  },
+  {
+    "chunk": 1024,
+    "cpu_seconds": 2.308263,
+    "effective_manifest": {
+      "clock": "comparable-UTC-int64-nanoseconds",
+      "clock_provenance": "fabricated UTC nanoseconds; not observed capture",
+      "compression": "unsupported",
+      "data_origin": "synthetic",
+      "instruments": [
+        {
+          "instrument_id": 0,
+          "price_scale": 100,
+          "quantity_scale": 1,
+          "quote_currency": "USD",
+          "sequence_domain": "a-book",
+          "symbol": "SYNTH_A"
+        },
+        {
+          "instrument_id": 1,
+          "price_scale": 100,
+          "quantity_scale": 1,
+          "quote_currency": "USD",
+          "sequence_domain": "b-book",
+          "symbol": "SYNTH_B"
+        }
+      ],
+      "latency": {
+        "cancel_ns": 0,
+        "order_entry_ns": 50,
+        "private_event_ns": 0,
+        "response_ns": 0
+      },
+      "license_id": "project-test-fixture",
+      "limits": {
+        "batch_rows": 1024,
+        "max_instruments": 64,
+        "max_levels": 32,
+        "max_native_audit": 100000,
+        "max_record_bytes": 65536,
+        "max_records": 1000000,
+        "max_source_bytes": 67108864,
+        "max_sources": 16,
+        "max_total_bytes": 268435456,
+        "maximum_feed_age_ns": 1000000000
+      },
+      "merge_order": [
+        "receive_time_ns",
+        "source_priority",
+        "source_ordinal"
+      ],
+      "quality_policy": "reject-any-nonzero-quality-flags",
+      "record_schema": "atomic-quote-or-trade-post-book-v1",
+      "retention_policy": "test fixture",
+      "rights_owner": "Gambit synthetic fixture",
+      "sources": [
+        {
+          "bytes": 15161096,
+          "file": "a.jsonl",
+          "priority": 0,
+          "rows": 50000,
+          "sha256": "e799eb0d1ad69e27b45a0a47dc64d1581fc25cb0368fc916b8cf4bdec141d887",
+          "source_id": "a"
+        },
+        {
+          "bytes": 15261095,
+          "file": "b.jsonl",
+          "priority": 1,
+          "rows": 50000,
+          "sha256": "a9295fe3760909223ab82755cde4c4aef3f07c4e2b2c5b408cecb920288bcc96",
+          "source_id": "b"
+        }
+      ]
+    },
+    "engine_config": {
+      "audit_capacity": 10000,
+      "cash": 1000000,
+      "execution_model": "fifo",
+      "fee_ppm": 0,
+      "instruments": 2,
+      "latency_ns": 50,
+      "maximum_feed_age_ns": 1000000000,
+      "rebalance_events": 1000,
+      "target_lots": 3
+    },
+    "native_result_sha256": "a1b326ebd67c8b0a9d652f00e9bb9d6fccbfc2ef045de551d107d7c6090aa83c",
+    "original_manifest_sha256": "62104363f58aa5cfc70ac09adba1dfcbae2c6c6bc00bd80302468c8d62ac6a89",
+    "pair": 1,
+    "receipt": {
+      "book_states": 2,
+      "clock": {
+        "book_sequence": 49999,
+        "event_time_ns": 499990000,
+        "exchange_watermark_ns": 499990000,
+        "instrument_id": 1,
+        "native_sequence": 99999,
+        "receive_time_ns": 499990100,
+        "source_id": "b",
+        "source_ordinal": 49999,
+        "source_priority": 1
+      },
+      "data_origin": "synthetic",
+      "error": null,
+      "expected_records": 100000,
+      "format": "gambit.quote-trade-replay",
+      "heap_high_water": 2,
+      "levels_per_side_high_water": 2,
+      "manifest_sha256": "2aae59569f2a69c9ddffe6e8656839fddf880e326ac83c41ef0c8224ef82a3c5",
+      "origins_sha256": "5eef76d19c89fab7d6054dfe24a877300b1b13d854a7848dbae3f4e4a1315c3d",
+      "processed": 100000,
+      "projection": "queue",
+      "projection_high_water": 1024,
+      "projection_sha256": "9fc1a568dba50a4fbd0d3485cd8129309e5054fab1f04c2856f75799125ee1a1",
+      "qualification": "schema/continuity experiment only; no venue/LAT-09/production approval",
+      "status": "complete",
+      "version": 1
+    },
+    "rows_per_second": 43249.99024192987,
+    "rss_bytes": 73023488,
+    "wall_seconds": 2.3121392499888316
+  },
+  {
+    "chunk": 17,
+    "cpu_seconds": 2.319868,
+    "effective_manifest": {
+      "clock": "comparable-UTC-int64-nanoseconds",
+      "clock_provenance": "fabricated UTC nanoseconds; not observed capture",
+      "compression": "unsupported",
+      "data_origin": "synthetic",
+      "instruments": [
+        {
+          "instrument_id": 0,
+          "price_scale": 100,
+          "quantity_scale": 1,
+          "quote_currency": "USD",
+          "sequence_domain": "a-book",
+          "symbol": "SYNTH_A"
+        },
+        {
+          "instrument_id": 1,
+          "price_scale": 100,
+          "quantity_scale": 1,
+          "quote_currency": "USD",
+          "sequence_domain": "b-book",
+          "symbol": "SYNTH_B"
+        }
+      ],
+      "latency": {
+        "cancel_ns": 0,
+        "order_entry_ns": 50,
+        "private_event_ns": 0,
+        "response_ns": 0
+      },
+      "license_id": "project-test-fixture",
+      "limits": {
+        "batch_rows": 17,
+        "max_instruments": 64,
+        "max_levels": 32,
+        "max_native_audit": 100000,
+        "max_record_bytes": 65536,
+        "max_records": 1000000,
+        "max_source_bytes": 67108864,
+        "max_sources": 16,
+        "max_total_bytes": 268435456,
+        "maximum_feed_age_ns": 1000000000
+      },
+      "merge_order": [
+        "receive_time_ns",
+        "source_priority",
+        "source_ordinal"
+      ],
+      "quality_policy": "reject-any-nonzero-quality-flags",
+      "record_schema": "atomic-quote-or-trade-post-book-v1",
+      "retention_policy": "test fixture",
+      "rights_owner": "Gambit synthetic fixture",
+      "sources": [
+        {
+          "bytes": 15161096,
+          "file": "a.jsonl",
+          "priority": 0,
+          "rows": 50000,
+          "sha256": "e799eb0d1ad69e27b45a0a47dc64d1581fc25cb0368fc916b8cf4bdec141d887",
+          "source_id": "a"
+        },
+        {
+          "bytes": 15261095,
+          "file": "b.jsonl",
+          "priority": 1,
+          "rows": 50000,
+          "sha256": "a9295fe3760909223ab82755cde4c4aef3f07c4e2b2c5b408cecb920288bcc96",
+          "source_id": "b"
+        }
+      ]
+    },
+    "engine_config": {
+      "audit_capacity": 10000,
+      "cash": 1000000,
+      "execution_model": "fifo",
+      "fee_ppm": 0,
+      "instruments": 2,
+      "latency_ns": 50,
+      "maximum_feed_age_ns": 1000000000,
+      "rebalance_events": 1000,
+      "target_lots": 3
+    },
+    "native_result_sha256": "a1b326ebd67c8b0a9d652f00e9bb9d6fccbfc2ef045de551d107d7c6090aa83c",
+    "original_manifest_sha256": "62104363f58aa5cfc70ac09adba1dfcbae2c6c6bc00bd80302468c8d62ac6a89",
+    "pair": 1,
+    "receipt": {
+      "book_states": 2,
+      "clock": {
+        "book_sequence": 49999,
+        "event_time_ns": 499990000,
+        "exchange_watermark_ns": 499990000,
+        "instrument_id": 1,
+        "native_sequence": 99999,
+        "receive_time_ns": 499990100,
+        "source_id": "b",
+        "source_ordinal": 49999,
+        "source_priority": 1
+      },
+      "data_origin": "synthetic",
+      "error": null,
+      "expected_records": 100000,
+      "format": "gambit.quote-trade-replay",
+      "heap_high_water": 2,
+      "levels_per_side_high_water": 2,
+      "manifest_sha256": "1e58574922ba5e2c6593fdf0ab42e113d8b11192b1992e13246c929e64511e25",
+      "origins_sha256": "5eef76d19c89fab7d6054dfe24a877300b1b13d854a7848dbae3f4e4a1315c3d",
+      "processed": 100000,
+      "projection": "queue",
+      "projection_high_water": 17,
+      "projection_sha256": "9fc1a568dba50a4fbd0d3485cd8129309e5054fab1f04c2856f75799125ee1a1",
+      "qualification": "schema/continuity experiment only; no venue/LAT-09/production approval",
+      "status": "complete",
+      "version": 1
+    },
+    "rows_per_second": 43104.74420405616,
+    "rss_bytes": 71237632,
+    "wall_seconds": 2.3199302500579506
+  },
+  {
+    "chunk": 17,
+    "cpu_seconds": 2.329712,
+    "effective_manifest": {
+      "clock": "comparable-UTC-int64-nanoseconds",
+      "clock_provenance": "fabricated UTC nanoseconds; not observed capture",
+      "compression": "unsupported",
+      "data_origin": "synthetic",
+      "instruments": [
+        {
+          "instrument_id": 0,
+          "price_scale": 100,
+          "quantity_scale": 1,
+          "quote_currency": "USD",
+          "sequence_domain": "a-book",
+          "symbol": "SYNTH_A"
+        },
+        {
+          "instrument_id": 1,
+          "price_scale": 100,
+          "quantity_scale": 1,
+          "quote_currency": "USD",
+          "sequence_domain": "b-book",
+          "symbol": "SYNTH_B"
+        }
+      ],
+      "latency": {
+        "cancel_ns": 0,
+        "order_entry_ns": 50,
+        "private_event_ns": 0,
+        "response_ns": 0
+      },
+      "license_id": "project-test-fixture",
+      "limits": {
+        "batch_rows": 17,
+        "max_instruments": 64,
+        "max_levels": 32,
+        "max_native_audit": 100000,
+        "max_record_bytes": 65536,
+        "max_records": 1000000,
+        "max_source_bytes": 67108864,
+        "max_sources": 16,
+        "max_total_bytes": 268435456,
+        "maximum_feed_age_ns": 1000000000
+      },
+      "merge_order": [
+        "receive_time_ns",
+        "source_priority",
+        "source_ordinal"
+      ],
+      "quality_policy": "reject-any-nonzero-quality-flags",
+      "record_schema": "atomic-quote-or-trade-post-book-v1",
+      "retention_policy": "test fixture",
+      "rights_owner": "Gambit synthetic fixture",
+      "sources": [
+        {
+          "bytes": 15161096,
+          "file": "a.jsonl",
+          "priority": 0,
+          "rows": 50000,
+          "sha256": "e799eb0d1ad69e27b45a0a47dc64d1581fc25cb0368fc916b8cf4bdec141d887",
+          "source_id": "a"
+        },
+        {
+          "bytes": 15261095,
+          "file": "b.jsonl",
+          "priority": 1,
+          "rows": 50000,
+          "sha256": "a9295fe3760909223ab82755cde4c4aef3f07c4e2b2c5b408cecb920288bcc96",
+          "source_id": "b"
+        }
+      ]
+    },
+    "engine_config": {
+      "audit_capacity": 10000,
+      "cash": 1000000,
+      "execution_model": "fifo",
+      "fee_ppm": 0,
+      "instruments": 2,
+      "latency_ns": 50,
+      "maximum_feed_age_ns": 1000000000,
+      "rebalance_events": 1000,
+      "target_lots": 3
+    },
+    "native_result_sha256": "a1b326ebd67c8b0a9d652f00e9bb9d6fccbfc2ef045de551d107d7c6090aa83c",
+    "original_manifest_sha256": "62104363f58aa5cfc70ac09adba1dfcbae2c6c6bc00bd80302468c8d62ac6a89",
+    "pair": 2,
+    "receipt": {
+      "book_states": 2,
+      "clock": {
+        "book_sequence": 49999,
+        "event_time_ns": 499990000,
+        "exchange_watermark_ns": 499990000,
+        "instrument_id": 1,
+        "native_sequence": 99999,
+        "receive_time_ns": 499990100,
+        "source_id": "b",
+        "source_ordinal": 49999,
+        "source_priority": 1
+      },
+      "data_origin": "synthetic",
+      "error": null,
+      "expected_records": 100000,
+      "format": "gambit.quote-trade-replay",
+      "heap_high_water": 2,
+      "levels_per_side_high_water": 2,
+      "manifest_sha256": "1e58574922ba5e2c6593fdf0ab42e113d8b11192b1992e13246c929e64511e25",
+      "origins_sha256": "5eef76d19c89fab7d6054dfe24a877300b1b13d854a7848dbae3f4e4a1315c3d",
+      "processed": 100000,
+      "projection": "queue",
+      "projection_high_water": 17,
+      "projection_sha256": "9fc1a568dba50a4fbd0d3485cd8129309e5054fab1f04c2856f75799125ee1a1",
+      "qualification": "schema/continuity experiment only; no venue/LAT-09/production approval",
+      "status": "complete",
+      "version": 1
+    },
+    "rows_per_second": 42922.841632012634,
+    "rss_bytes": 71188480,
+    "wall_seconds": 2.3297618749784306
+  },
+  {
+    "chunk": 1024,
+    "cpu_seconds": 2.336359,
+    "effective_manifest": {
+      "clock": "comparable-UTC-int64-nanoseconds",
+      "clock_provenance": "fabricated UTC nanoseconds; not observed capture",
+      "compression": "unsupported",
+      "data_origin": "synthetic",
+      "instruments": [
+        {
+          "instrument_id": 0,
+          "price_scale": 100,
+          "quantity_scale": 1,
+          "quote_currency": "USD",
+          "sequence_domain": "a-book",
+          "symbol": "SYNTH_A"
+        },
+        {
+          "instrument_id": 1,
+          "price_scale": 100,
+          "quantity_scale": 1,
+          "quote_currency": "USD",
+          "sequence_domain": "b-book",
+          "symbol": "SYNTH_B"
+        }
+      ],
+      "latency": {
+        "cancel_ns": 0,
+        "order_entry_ns": 50,
+        "private_event_ns": 0,
+        "response_ns": 0
+      },
+      "license_id": "project-test-fixture",
+      "limits": {
+        "batch_rows": 1024,
+        "max_instruments": 64,
+        "max_levels": 32,
+        "max_native_audit": 100000,
+        "max_record_bytes": 65536,
+        "max_records": 1000000,
+        "max_source_bytes": 67108864,
+        "max_sources": 16,
+        "max_total_bytes": 268435456,
+        "maximum_feed_age_ns": 1000000000
+      },
+      "merge_order": [
+        "receive_time_ns",
+        "source_priority",
+        "source_ordinal"
+      ],
+      "quality_policy": "reject-any-nonzero-quality-flags",
+      "record_schema": "atomic-quote-or-trade-post-book-v1",
+      "retention_policy": "test fixture",
+      "rights_owner": "Gambit synthetic fixture",
+      "sources": [
+        {
+          "bytes": 15161096,
+          "file": "a.jsonl",
+          "priority": 0,
+          "rows": 50000,
+          "sha256": "e799eb0d1ad69e27b45a0a47dc64d1581fc25cb0368fc916b8cf4bdec141d887",
+          "source_id": "a"
+        },
+        {
+          "bytes": 15261095,
+          "file": "b.jsonl",
+          "priority": 1,
+          "rows": 50000,
+          "sha256": "a9295fe3760909223ab82755cde4c4aef3f07c4e2b2c5b408cecb920288bcc96",
+          "source_id": "b"
+        }
+      ]
+    },
+    "engine_config": {
+      "audit_capacity": 10000,
+      "cash": 1000000,
+      "execution_model": "fifo",
+      "fee_ppm": 0,
+      "instruments": 2,
+      "latency_ns": 50,
+      "maximum_feed_age_ns": 1000000000,
+      "rebalance_events": 1000,
+      "target_lots": 3
+    },
+    "native_result_sha256": "a1b326ebd67c8b0a9d652f00e9bb9d6fccbfc2ef045de551d107d7c6090aa83c",
+    "original_manifest_sha256": "62104363f58aa5cfc70ac09adba1dfcbae2c6c6bc00bd80302468c8d62ac6a89",
+    "pair": 2,
+    "receipt": {
+      "book_states": 2,
+      "clock": {
+        "book_sequence": 49999,
+        "event_time_ns": 499990000,
+        "exchange_watermark_ns": 499990000,
+        "instrument_id": 1,
+        "native_sequence": 99999,
+        "receive_time_ns": 499990100,
+        "source_id": "b",
+        "source_ordinal": 49999,
+        "source_priority": 1
+      },
+      "data_origin": "synthetic",
+      "error": null,
+      "expected_records": 100000,
+      "format": "gambit.quote-trade-replay",
+      "heap_high_water": 2,
+      "levels_per_side_high_water": 2,
+      "manifest_sha256": "2aae59569f2a69c9ddffe6e8656839fddf880e326ac83c41ef0c8224ef82a3c5",
+      "origins_sha256": "5eef76d19c89fab7d6054dfe24a877300b1b13d854a7848dbae3f4e4a1315c3d",
+      "processed": 100000,
+      "projection": "queue",
+      "projection_high_water": 1024,
+      "projection_sha256": "9fc1a568dba50a4fbd0d3485cd8129309e5054fab1f04c2856f75799125ee1a1",
+      "qualification": "schema/continuity experiment only; no venue/LAT-09/production approval",
+      "status": "complete",
+      "version": 1
+    },
+    "rows_per_second": 42798.997369241886,
+    "rss_bytes": 72744960,
+    "wall_seconds": 2.3365033329464495
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "benchmark.py": "bc2340a44bd87bee43308b18c8c33eaabba42870aa4491d49c3dcb9990af103a",
+  "control-plan.json": "39b7c4e15c1dc164d20a4e3d069ab0af9975e64cc0d5b1535903d0389d48904b",
+  "control-results.json": "03c3f7569cd86168919ddf8f541fca2dad73e2d57d5baba288f76762630a71f6",
+  "implementation.patch": "97c8b73a5cc3a774377482b0b0b0ea0ddef2f7b8be246b77738f4eac25ea0ee8",
+  "make-build.log": "a96ea7fae60d15632394a425b215297d81225def94eaf975f985d44f92f95957",
+  "make-check.log": "48b890241dc74e85a986922ba544a7959372282acc0816c1602ca35c518d2cb8",
+  "plan.json": "5bb30e3eca01c99be7d7c2ea3ccf5394a524352d2e2c67a0cd4e7854c7b71a15",
+  "results.json": "596ff7a7a0fa183cdb351e9f67d5533ebe16f5d63549523fbba3914c61f986a5",
+  "verification.md": "46b75b1a52166e669c8b2a66bc27b14944e16702c5bfabef16b74cb1c773ed02"
+}

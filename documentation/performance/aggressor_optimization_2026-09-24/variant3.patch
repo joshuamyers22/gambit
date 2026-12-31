@@ -1,0 +1,15 @@
+--- baseline/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp
++++ variant3/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp
+@@ -127,10 +127,11 @@
+         try {
+             for (std::uint64_t index = 0; index < count; ++index) {
+                 const auto& event = input[index];
++                // Every int32 square fits int64; only -1 and +1 square to one.
+                 if (event.reserved || event.trade_size < 0 ||
+                     (event.trade_size == 0 && (event.aggressor || event.trade_price)) ||
+                     (event.trade_size > 0 && (event.trade_price <= 0 ||
+-                     (event.aggressor != -1 && event.aggressor != 1)))) {
++                     (static_cast<std::int64_t>(event.aggressor) * event.aggressor != 1)))) {
+                     throw std::invalid_argument("invalid queue trade event");
+                 }
+                 process<true>(event.book, &event);

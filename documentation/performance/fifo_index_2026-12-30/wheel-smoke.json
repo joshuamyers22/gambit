@@ -1,0 +1,12 @@
+{
+  "wheel": "gambit_markets-1.1.0-cp310-cp310-macosx_11_0_arm64.whl",
+  "wheel_sha256": "774b656deedda29ed682e0424e211d76194fdf515043d58f878cf2a67f0c72b0",
+  "sdist": "gambit_markets-1.1.0.tar.gz",
+  "sdist_sha256": "737be51c0ce4fc392846706e04c02120cb40d1ce1055e06dd260f3447efb8627",
+  "native_sha256": "869e6d42dd9b8cae77466fa43849191cd093a700b74f1cecabdec8e8654404ac",
+  "source_sha256": "cfe2e1847877804c4040ec6fc2880f37d8120b794ca433a1be59fa26adb5df16",
+  "sdist_source_matches": true,
+  "no_product_allocator_hooks": true,
+  "imported": "/Users/jkm0607/Projects/gambit-evidence/sp04-fifo-index-2026-12-30/wheel/gambit/compute_pnl.cpython-310-darwin.so",
+  "test_output": ".............................                                            [100%]\n29 passed in 0.28s\n"
+}

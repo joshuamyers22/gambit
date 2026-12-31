@@ -1,0 +1,6 @@
+[1/1] Cythonizing /Users/jkm0607/Projects/gambit-evidence/sp04-fifo-index-2026-12-30/before/src/gambit/compute_pnl.pyx
+/Users/jkm0607/Projects/gambit-evidence/sp04-fifo-index-2026-12-30/before/src/gambit/compute_pnl.cpp:20800:33: warning: comparison of integers of different signs: 'Py_ssize_t' (aka 'long') and 'unsigned long' [-Wsign-compare]
+ 20800 |   __pyx_t_2 = (__pyx_v_capacity > (SIZE_MAX / __pyx_t_1));
+       |                ~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~
+1 warning generated.
+/Users/jkm0607/Projects/gambit-evidence/sp04-fifo-index-2026-12-30/before/python

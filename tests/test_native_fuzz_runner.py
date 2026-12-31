@@ -54,7 +54,7 @@ def test_campaign_records_bounds_seed_and_diagnostics(monkeypatch, tmp_path, cap
     assert record["replay_only"] is False
     assert record["compiler_command"] == calls[0] and record["run_command"] == calls[1]
     assert (destination / "fuzz.log").read_text() == "synthetic diagnostic\n"
-    assert len(list((destination / "corpus").iterdir())) == 12
+    assert len(list((destination / "corpus").iterdir())) == 14
     stdout = capsys.readouterr().out
     assert "synthetic diagnostic" in stdout
     assert ("Passed zip libFuzzer campaign" in stdout) == (outcome == "success")

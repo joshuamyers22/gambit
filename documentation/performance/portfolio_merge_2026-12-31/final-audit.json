@@ -1,0 +1,29 @@
+{
+  "starting_revision": "3de98630fb3cd876d81ebba4384d204137cf75e5",
+  "source_patch_reconstructs_candidate": true,
+  "only_timed_package_difference": [
+    "gambit/portfolio.py"
+  ],
+  "native_binaries_identical_between_timed_variants": true,
+  "notebook_markers_preserved": true,
+  "measurement_lock_matches_starting_revision": true,
+  "worker_count": 120,
+  "campaign_seconds": 90.85618208302185,
+  "all_decoded_output_hashes_and_traces_match": true,
+  "all_resource_adoption_and_control_thresholds_pass": true,
+  "maximum_sampled_aggregate_rss_bytes": 170590208,
+  "final_frozen_tests_passed": 2448,
+  "optional_replay_tests_passed": 26,
+  "wheel_tests_passed": 57,
+  "strict_audit_counts": {
+    "3.10": 8,
+    "3.11": 1,
+    "3.12": 1
+  },
+  "audit_failure_aggregation_verified": true,
+  "remaining_release_blockers": [
+    "dependency advisories",
+    "starting-revision Linux native/integration tick-processing SIGSEGVs",
+    "supported-platform retest and independent financial/release review"
+  ]
+}

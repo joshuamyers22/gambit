@@ -1,0 +1,510 @@
+{
+  "baseline_factory_plus_run_seconds": {
+    "count": 5,
+    "maximum": 0.4380414579063654,
+    "median": 0.1472667488269508,
+    "minimum": 0.1464648749679327
+  },
+  "baseline_factory_seconds": {
+    "count": 5,
+    "maximum": 0.3721101249102503,
+    "median": 0.08077854104340076,
+    "minimum": 0.07946629193611443
+  },
+  "baseline_peak_rss_bytes": {
+    "count": 5,
+    "maximum": 107692032,
+    "median": 106774528,
+    "minimum": 105119744
+  },
+  "baseline_run_seconds": {
+    "count": 5,
+    "maximum": 0.07295933412387967,
+    "median": 0.06699858303181827,
+    "minimum": 0.06593133299611509
+  },
+  "baseline_stages": {
+    "_backtest_result": {
+      "count": 5,
+      "maximum": 0.0021244999952614307,
+      "median": 0.0018952919635921717,
+      "minimum": 0.001696959137916565
+    },
+    "capture_execution_provenance": {
+      "count": 5,
+      "maximum": 0.037324750097468495,
+      "median": 0.03566808393225074,
+      "minimum": 0.0349615840241313
+    },
+    "indicators": {
+      "count": 5,
+      "maximum": 3.38749960064888e-05,
+      "median": 1.8167076632380486e-05,
+      "minimum": 1.6666017472743988e-05
+    },
+    "rules_execution_accounting": {
+      "count": 5,
+      "maximum": 0.0334026669152081,
+      "median": 0.02958387485705316,
+      "minimum": 0.028726583812385798
+    },
+    "signals": {
+      "count": 5,
+      "maximum": 4.700012505054474e-05,
+      "median": 3.900006413459778e-05,
+      "minimum": 3.520888276398182e-05
+    },
+    "validation": {
+      "count": 5,
+      "maximum": 3.491691313683987e-05,
+      "median": 2.6790890842676163e-05,
+      "minimum": 2.437504008412361e-05
+    }
+  },
+  "diagnostic_only": true,
+  "final_pnl": [
+    {
+      "commission": 0.0,
+      "equity": 1002833.1859999999,
+      "fee": 0.0,
+      "net_pnl": 2833.1859999998906,
+      "position": 0.0,
+      "realized": 2833.1859999998906,
+      "timestamp": "2023-01-30 16:00:00",
+      "unrealized": 0.0
+    }
+  ],
+  "limitations": "Profile cumulative times overlap; never sum them. Factory work includes indicator/signal preparation. Coarse timings use two wrappers; standard stage telemetry retained in all modes. Result hashing/IPC writes excluded from run timer. No speedup measured.",
+  "profiled_functions": {
+    "Account.add_trades": {
+      "calls": {
+        "count": 3,
+        "maximum": 20,
+        "median": 20,
+        "minimum": 20
+      },
+      "cumulative_seconds": {
+        "count": 3,
+        "maximum": 0.004496459,
+        "median": 0.003966750000000001,
+        "minimum": 0.003537248
+      },
+      "self_seconds": {
+        "count": 3,
+        "maximum": 0.00037246400000000003,
+        "median": 0.00031613100000000004,
+        "minimum": 0.000291064
+      }
+    },
+    "Account.calc": {
+      "calls": {
+        "count": 3,
+        "maximum": 11,
+        "median": 11,
+        "minimum": 11
+      },
+      "cumulative_seconds": {
+        "count": 3,
+        "maximum": 0.000803833,
+        "median": 0.0007789580000000001,
+        "minimum": 0.000638626
+      },
+      "self_seconds": {
+        "count": 3,
+        "maximum": 0.000152743,
+        "median": 0.000139362,
+        "minimum": 9.230000000000001e-05
+      }
+    },
+    "Account.position": {
+      "calls": {
+        "count": 3,
+        "maximum": 2005,
+        "median": 2005,
+        "minimum": 2005
+      },
+      "cumulative_seconds": {
+        "count": 3,
+        "maximum": 0.0070227860000000005,
+        "median": 0.0060260240000000005,
+        "minimum": 0.005591373
+      },
+      "self_seconds": {
+        "count": 3,
+        "maximum": 0.0009815400000000001,
+        "median": 0.000844724,
+        "minimum": 0.00077222
+      }
+    },
+    "PriceFuncDict.__call__": {
+      "calls": {
+        "count": 3,
+        "maximum": 40,
+        "median": 40,
+        "minimum": 40
+      },
+      "cumulative_seconds": {
+        "count": 3,
+        "maximum": 0.000159623,
+        "median": 0.000140833,
+        "minimum": 0.000102831
+      },
+      "self_seconds": {
+        "count": 3,
+        "maximum": 2.6788000000000002e-05,
+        "median": 2.5157000000000003e-05,
+        "minimum": 2.1489e-05
+      }
+    },
+    "SimpleMarketSimulator.__call__": {
+      "calls": {
+        "count": 3,
+        "maximum": 7410,
+        "median": 7410,
+        "minimum": 7410
+      },
+      "cumulative_seconds": {
+        "count": 3,
+        "maximum": 0.006169063000000001,
+        "median": 0.004996301000000001,
+        "minimum": 0.004626532
+      },
+      "self_seconds": {
+        "count": 3,
+        "maximum": 0.003513865,
+        "median": 0.0027241870000000003,
+        "minimum": 0.0025561750000000004
+      }
+    },
+    "Strategy._backtest_result": {
+      "calls": {
+        "count": 3,
+        "maximum": 1,
+        "median": 1,
+        "minimum": 1
+      },
+      "cumulative_seconds": {
+        "count": 3,
+        "maximum": 0.003937042,
+        "median": 0.003247334,
+        "minimum": 0.00295925
+      },
+      "self_seconds": {
+        "count": 3,
+        "maximum": 3.7873e-05,
+        "median": 2.9039e-05,
+        "minimum": 2.6418e-05
+      }
+    },
+    "Strategy._generate_order_iterations": {
+      "calls": {
+        "count": 3,
+        "maximum": 1,
+        "median": 1,
+        "minimum": 1
+      },
+      "cumulative_seconds": {
+        "count": 3,
+        "maximum": 0.001597333,
+        "median": 0.001434375,
+        "minimum": 0.0012290830000000002
+      },
+      "self_seconds": {
+        "count": 3,
+        "maximum": 0.00029907400000000003,
+        "median": 0.000275656,
+        "minimum": 0.000226159
+      }
+    },
+    "Strategy._get_orders": {
+      "calls": {
+        "count": 3,
+        "maximum": 2005,
+        "median": 2005,
+        "minimum": 2005
+      },
+      "cumulative_seconds": {
+        "count": 3,
+        "maximum": 0.010173832,
+        "median": 0.008939484000000001,
+        "minimum": 0.007956947
+      },
+      "self_seconds": {
+        "count": 3,
+        "maximum": 0.001413257,
+        "median": 0.0012052900000000001,
+        "minimum": 0.001060133
+      }
+    },
+    "Strategy._sim_market": {
+      "calls": {
+        "count": 3,
+        "maximum": 7410,
+        "median": 7410,
+        "minimum": 7410
+      },
+      "cumulative_seconds": {
+        "count": 3,
+        "maximum": 0.042344181,
+        "median": 0.037061826,
+        "minimum": 0.033027709
+      },
+      "self_seconds": {
+        "count": 3,
+        "maximum": 0.012731857000000001,
+        "median": 0.010687482,
+        "minimum": 0.009971492
+      }
+    },
+    "Strategy._update_current_orders": {
+      "calls": {
+        "count": 3,
+        "maximum": 16825,
+        "median": 16825,
+        "minimum": 16825
+      },
+      "cumulative_seconds": {
+        "count": 3,
+        "maximum": 0.0050548680000000006,
+        "median": 0.004241128,
+        "minimum": 0.0040227480000000005
+      },
+      "self_seconds": {
+        "count": 3,
+        "maximum": 0.003629291,
+        "median": 0.003059557,
+        "minimum": 0.0028847010000000004
+      }
+    },
+    "Strategy.capture_execution_provenance": {
+      "calls": {
+        "count": 3,
+        "maximum": 1,
+        "median": 1,
+        "minimum": 1
+      },
+      "cumulative_seconds": {
+        "count": 3,
+        "maximum": 0.075357958,
+        "median": 0.06785220900000001,
+        "minimum": 0.058916667000000006
+      },
+      "self_seconds": {
+        "count": 3,
+        "maximum": 2.2749000000000002e-05,
+        "median": 2.0835000000000003e-05,
+        "minimum": 1.4040000000000001e-05
+      }
+    },
+    "Strategy.run_rules": {
+      "calls": {
+        "count": 3,
+        "maximum": 1,
+        "median": 1,
+        "minimum": 1
+      },
+      "cumulative_seconds": {
+        "count": 3,
+        "maximum": 0.07013625000000001,
+        "median": 0.060997125000000006,
+        "minimum": 0.054596833000000004
+      },
+      "self_seconds": {
+        "count": 3,
+        "maximum": 0.0066031020000000005,
+        "median": 0.005493073,
+        "minimum": 0.005139129
+      }
+    }
+  },
+  "profiled_run_seconds": {
+    "count": 3,
+    "maximum": 0.1497466249857098,
+    "median": 0.13238679198548198,
+    "minimum": 0.11668587499298155
+  },
+  "source_inspection": {
+    "by_target": {
+      "builtins.dict": 5,
+      "builtins.float": 2,
+      "gambit.execution_costs.FixedPercentageSlippage": 1,
+      "gambit.execution_costs.PerUnitCharge": 2,
+      "gambit.strategy_components.BracketOrderEntryRule": 1,
+      "gambit.strategy_components.ClosePositionExitRule": 2,
+      "gambit.strategy_components.SimpleMarketSimulator": 1,
+      "gambit.strategy_inputs.PriceFuncArrays": 1,
+      "gambit.strategy_inputs.PriceFuncDict": 5,
+      "gambit.strategy_inputs.VectorIndicator": 1,
+      "gambit.strategy_inputs.VectorSignal": 3,
+      "numpy.ndarray": 6
+    },
+    "calls": [
+      {
+        "object_id": 5316530720,
+        "source_sha256": "a5357c3ec4007d139d9a12be89a137eec2edf6707749d75293ed5292f063c838",
+        "target": "gambit.strategy_inputs.PriceFuncDict"
+      },
+      {
+        "error": "TypeError",
+        "object_id": 4318472952,
+        "target": "builtins.dict"
+      },
+      {
+        "object_id": 5316525936,
+        "source_sha256": "4c14c55d5ac7ef97d49a446b1a3015d1cbc104809a2b622003239662e99081de",
+        "target": "gambit.strategy_inputs.VectorIndicator"
+      },
+      {
+        "error": "OSError",
+        "object_id": 4332487120,
+        "target": "numpy.ndarray"
+      },
+      {
+        "object_id": 5316526880,
+        "source_sha256": "c1368b7e354c22cc9fc4585c77a0d0b85742f56730c1bfbaa14bf3e0a4d08d07",
+        "target": "gambit.strategy_inputs.VectorSignal"
+      },
+      {
+        "error": "OSError",
+        "object_id": 4332487120,
+        "target": "numpy.ndarray"
+      },
+      {
+        "object_id": 5316526880,
+        "source_sha256": "c1368b7e354c22cc9fc4585c77a0d0b85742f56730c1bfbaa14bf3e0a4d08d07",
+        "target": "gambit.strategy_inputs.VectorSignal"
+      },
+      {
+        "error": "OSError",
+        "object_id": 4332487120,
+        "target": "numpy.ndarray"
+      },
+      {
+        "object_id": 5316526880,
+        "source_sha256": "c1368b7e354c22cc9fc4585c77a0d0b85742f56730c1bfbaa14bf3e0a4d08d07",
+        "target": "gambit.strategy_inputs.VectorSignal"
+      },
+      {
+        "error": "OSError",
+        "object_id": 4332487120,
+        "target": "numpy.ndarray"
+      },
+      {
+        "object_id": 5316545472,
+        "source_sha256": "378e673b4ded4540240a31227d1bd29536652dfca725b7febfa5788130dede44",
+        "target": "gambit.strategy_components.BracketOrderEntryRule"
+      },
+      {
+        "object_id": 5316530720,
+        "source_sha256": "a5357c3ec4007d139d9a12be89a137eec2edf6707749d75293ed5292f063c838",
+        "target": "gambit.strategy_inputs.PriceFuncDict"
+      },
+      {
+        "error": "TypeError",
+        "object_id": 4318472952,
+        "target": "builtins.dict"
+      },
+      {
+        "object_id": 5316527824,
+        "source_sha256": "552bdc3c75f79fbeb96e860c88ca927cd82f559d3aaa6cfd13f9baac08b4a9b3",
+        "target": "gambit.strategy_inputs.PriceFuncArrays"
+      },
+      {
+        "error": "OSError",
+        "object_id": 4332487120,
+        "target": "numpy.ndarray"
+      },
+      {
+        "error": "OSError",
+        "object_id": 4332487120,
+        "target": "numpy.ndarray"
+      },
+      {
+        "object_id": 5316547520,
+        "source_sha256": "d07df971858cf135f130068f8971a5438a59cbf53cc9ed351dc85c15008e4e6a",
+        "target": "gambit.strategy_components.ClosePositionExitRule"
+      },
+      {
+        "object_id": 5316530720,
+        "source_sha256": "a5357c3ec4007d139d9a12be89a137eec2edf6707749d75293ed5292f063c838",
+        "target": "gambit.strategy_inputs.PriceFuncDict"
+      },
+      {
+        "error": "TypeError",
+        "object_id": 4318472952,
+        "target": "builtins.dict"
+      },
+      {
+        "error": "TypeError",
+        "object_id": 4318459152,
+        "target": "builtins.float"
+      },
+      {
+        "object_id": 5316547520,
+        "source_sha256": "d07df971858cf135f130068f8971a5438a59cbf53cc9ed351dc85c15008e4e6a",
+        "target": "gambit.strategy_components.ClosePositionExitRule"
+      },
+      {
+        "object_id": 5316530720,
+        "source_sha256": "a5357c3ec4007d139d9a12be89a137eec2edf6707749d75293ed5292f063c838",
+        "target": "gambit.strategy_inputs.PriceFuncDict"
+      },
+      {
+        "error": "TypeError",
+        "object_id": 4318472952,
+        "target": "builtins.dict"
+      },
+      {
+        "error": "TypeError",
+        "object_id": 4318459152,
+        "target": "builtins.float"
+      },
+      {
+        "object_id": 5316532768,
+        "source_sha256": "b0c74b8b578b38bf16f9f67202e7ff49cbf28f7cab32ec98298e9a7a314f9c51",
+        "target": "gambit.strategy_components.SimpleMarketSimulator"
+      },
+      {
+        "object_id": 5316530720,
+        "source_sha256": "a5357c3ec4007d139d9a12be89a137eec2edf6707749d75293ed5292f063c838",
+        "target": "gambit.strategy_inputs.PriceFuncDict"
+      },
+      {
+        "error": "TypeError",
+        "object_id": 4318472952,
+        "target": "builtins.dict"
+      },
+      {
+        "object_id": 5049420448,
+        "source_sha256": "caf40e0ebf09735d6c682bf91c8d7c8aa401b0b866d453d8771388c3953ddc17",
+        "target": "gambit.execution_costs.FixedPercentageSlippage"
+      },
+      {
+        "object_id": 5049425648,
+        "source_sha256": "5773f08d4e09c3561af0f0063d91c5895280ca620b5f4bdb4f425e0089431f5f",
+        "target": "gambit.execution_costs.PerUnitCharge"
+      },
+      {
+        "object_id": 5049425648,
+        "source_sha256": "5773f08d4e09c3561af0f0063d91c5895280ca620b5f4bdb4f425e0089431f5f",
+        "target": "gambit.execution_costs.PerUnitCharge"
+      }
+    ],
+    "diagnostic_only": true,
+    "manifest_unchanged": true,
+    "recommendation": "Consider source-only deduplication within a single provenance capture; continue describing current parameters and registrations.",
+    "total_calls": 30,
+    "unique_target_objects": 12
+  },
+  "telemetry": {
+    "orders_accepted": 20,
+    "orders_cancelled": 0,
+    "orders_filled": 20,
+    "orders_open": 0,
+    "orders_proposed": 20,
+    "orders_rejected": 0,
+    "timestamps_processed": 7410,
+    "trades_executed": 20
+  },
+  "workload": "bundled AAPL example; 7410 bars, 20 trades; not production qualification"
+}

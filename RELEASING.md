@@ -64,9 +64,12 @@ separately. Fully pinned native build provenance remains a follow-up.
 PyPI files are immutable. If a release is wrong, increment the version and
 publish a corrective release; never attempt to replace an uploaded file.
 
-Option pricing and implied-volatility reference validation is intentionally
-deferred. Do not expand the release scope to include those features without a
-separate reviewed validation plan.
+Independent option pricing/Greek/IV numerical engineering evidence is retained
+in `documentation/performance/options_batch_2026-12-31.md`. Options remain
+experimental: settlement/lifecycle policy, independent financial review and
+supported-platform/release qualification remain open. Do not expand the release
+scope to include those features without the required reviewed validation and
+approvals; local numerical tests alone do not authorize promotion.
 
 ## Post-release verification
 

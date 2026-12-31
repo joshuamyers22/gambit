@@ -18,9 +18,21 @@ _Result = TypeVar("_Result")
 def exercise(tracked_call: Callable, iterations: int = 2_000) -> None:
     """Return from the workload before asking LSan to inspect released results."""
     import numpy as np
+    from gambit.compute_pnl import calc_trade_pnl
 
     from gambit import _io
     from gambit.factor_cache import TICK_DTYPE, MappedFloat64Column, TickFactorProcessor, TickRing
+
+    empty_qty, empty_price = np.empty(0, dtype=int), np.empty(0)
+    open_qty, open_price = np.ones(32, dtype=int), np.full(32, 100.)
+    close_qty, close_price = -open_qty, np.full(32, 101.)
+    for index in range(iterations):
+        args = ((empty_qty, empty_price, open_qty, open_price, 1.) if index % 2 == 0
+                else (open_qty, open_price, close_qty, close_price, 1.))
+        result = tracked_call(calc_trade_pnl, *args)
+        assert result[0].size == (32 if index % 2 == 0 else 0)
+        assert result[2] == (0. if index % 2 == 0 else 32.)
+        del result
 
     with tempfile.TemporaryDirectory() as directory:
         root = Path(directory)

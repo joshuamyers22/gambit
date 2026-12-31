@@ -1,0 +1,28 @@
+{
+  "source_commit": "3ac11aecbb3d155e352af63fd44a526328b910aa",
+  "original_files": {
+    "original-csv_reader.cpp": "945ad4ef5ecb85170a6b498bb254c753617633a037e65f7fbbf7cb2bc1ebb0ae",
+    "original-read_file.cpp": "97a705a4c3b2b29c6c069b31e9c0806f5d501eb31f71d32ba50aa0d8384ad7f0",
+    "original-csv_reader.hpp": "87b8fe50f9ee6ee9c555cc44e58a3b18acb9a696c9e2b337f2e4bfc2b7b48a8e"
+  },
+  "dataset": {
+    "spx_options": {
+      "path": "examples/notebooks/data/spx_options.csv.gz",
+      "gzip_sha256": "c83f82ca773ef2250b98ed98e2f245676bd591bed2f02e868b08a9692ef1edc3",
+      "csv_sha256": "44e80f8208b12b6caac6ffd0959331924cfea86bb4c34bd9a44efe70ee25f8f8",
+      "csv_bytes": 4418065,
+      "rows": 47931
+    },
+    "AAPL": {
+      "path": "examples/notebooks/data/AAPL.csv.gz",
+      "gzip_sha256": "1df918ee9249a368cbe9efee095c114d0c6af31959e7e646094001ea3a870c54",
+      "csv_sha256": "7629db69314214d01aebd8b5c0c5f5019bac7b1ca262031d04303bbb1c2b2263",
+      "csv_bytes": 437368,
+      "rows": 7410
+    }
+  },
+  "candidate_cpp_sha256": "ffe5018479a53a27bf3db8625227a663e9ac918c8cfff14275381954bcfcd432",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "processor": "arm64",
+  "libzip": "1.11.4"
+}

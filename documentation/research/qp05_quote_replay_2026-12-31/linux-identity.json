@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-7.0.12-linuxkit-x86_64-with-glibc2.43",
+  "source_sha256": {
+    "quote_replay.py": "3218396da848b245c01904fdbfc1ff183894020ffaa8c30a3127351b047e58c1",
+    "quote_replay_io.py": "25ea52a92222f355853903788f43ea9038aa2fbea8a421fd5082ace51696afcc"
+  },
+  "source_linux_results": "exactly equal including manifest/projection/origin/native hashes and all results"
+}

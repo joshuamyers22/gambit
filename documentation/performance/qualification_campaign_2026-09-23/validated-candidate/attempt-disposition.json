@@ -1,0 +1,17 @@
+{
+  "candidate": "4e3282a2d34a878bed83a4b5c38e448f017ec971",
+  "status": "stopped_pending_background_workload_disposition",
+  "attempted": 112,
+  "completed": 111,
+  "interrupted": 1,
+  "qualified": false,
+  "reason": "Active Docker services observed; independent sessions not established. Full attempt retained without selective exclusions.",
+  "execution_misses": 0,
+  "harness_misses": 0,
+  "max_execution": 4.110055157,
+  "max_harness": 56.514403625,
+  "max_rss_mib": 224.6875,
+  "independent_reviewer": "Joshua Myers",
+  "review_status": "pending",
+  "next": "Resolve Docker isolation, then run a separately retained complete 4x50 campaign."
+}

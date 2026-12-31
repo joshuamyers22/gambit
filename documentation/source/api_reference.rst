@@ -43,6 +43,15 @@ Execution and risk
 .. automodule:: gambit.execution_costs
    :members:
 
+.. automodule:: gambit.cost_diagnostics
+   :members:
+
+.. automodule:: gambit.cost_sensitivity
+   :members:
+
+.. automodule:: gambit.target_positions
+   :members:
+
 .. automodule:: gambit.risk
    :members:
 
@@ -88,6 +97,65 @@ Results, evaluation, and optimization
 .. automodule:: gambit.optimize
    :members:
 
+Experimental strategy randomization
+------------------------------------
+
+See :doc:`strategy_randomization` for the declared strategy/null, assumptions,
+execution limits and evidence format.
+
+.. automodule:: gambit.randomization
+   :members: RandomizationData, LaggedSignReturnStrategy, RandomizationConfig, RandomizationTrial, RandomizationResult, StrategyRandomizationRunner
+
+.. autoclass:: gambit.ResearchExecutionLimits
+   :members:
+
+.. autoclass:: gambit.RandomizationResultError
+
+Experimental strategy-family correction
+----------------------------------------
+
+See :doc:`strategy_family_randomization` for family declaration, selection,
+exchangeability, Holm correction, held-out and evidence requirements.
+
+.. automodule:: gambit.family_randomization
+   :members: StrategyFamilyCandidate, FamilyResearchContext, FamilyCandidateOutcome, FamilyRandomizationTrial, FamilyRandomizationResult, StrategyFamilyRandomizationRunner, holm_adjusted_pvalues
+
+.. autoclass:: gambit.FamilyRandomizationResultError
+
+Experimental regression diagnostics
+------------------------------------
+
+See :doc:`regression_diagnostics` for the Statsmodels-only inference engine,
+feature/label clocks, training boundary, covariance assumptions and evidence.
+
+.. automodule:: gambit.regression_diagnostics
+   :members: RegressionDiagnosticSchema, RegressionDiagnosticData, RegressionDiagnosticConfig, RegressionDiagnosticRunner, RegressionDiagnosticResult
+
+.. autoclass:: gambit.RegressionDiagnosticResultError
+
+Experimental streaming event bars
+----------------------------------
+
+See :doc:`event_bars` for fixed-point input, threshold/tail/order policies,
+availability, bounded backpressure and factor-cache integration.
+
+.. automodule:: gambit.event_bars
+   :members: EventBarConfig, EventBarTrade, EventBar, StreamingEventBarBuilder, EventBarCapacityError, EventBarBatchError, bars_to_frame
+
+.. autofunction:: gambit.build_event_bars
+
+Offline quote/trade replay (experimental)
+-----------------------------------------
+
+See :doc:`quote_replay` for journal, clock, continuity, completion and bounds.
+
+.. automodule:: gambit.quote_replay
+   :members:
+
+.. autofunction:: gambit.write_quote_trade_corpus
+
+.. autofunction:: gambit.event_bar_vwap_factor_node
+
 Configuration and stages
 ------------------------
 
@@ -111,3 +179,10 @@ Factor research
 
 .. automodule:: gambit.factor_operations
    :members:
+
+Experimental option pricing
+---------------------------
+
+See :doc:`options_pricing` for domain, units and numerical qualification.
+
+.. autofunction:: gambit.black_scholes_greeks

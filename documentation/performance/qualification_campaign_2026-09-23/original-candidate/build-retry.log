@@ -1,0 +1,435 @@
+Building source distribution...
+[1/1] Cythonizing src/gambit/compute_pnl.pyx
+running egg_info
+creating src/gambit_markets.egg-info
+writing src/gambit_markets.egg-info/PKG-INFO
+writing dependency_links to src/gambit_markets.egg-info/dependency_links.txt
+writing entry points to src/gambit_markets.egg-info/entry_points.txt
+writing requirements to src/gambit_markets.egg-info/requires.txt
+writing top-level names to src/gambit_markets.egg-info/top_level.txt
+writing manifest file 'src/gambit_markets.egg-info/SOURCES.txt'
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmpRfggVE/lib/python3.10/site-packages/numpy/_core/include/numpy/arrayobject.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmpRfggVE/lib/python3.10/site-packages/numpy/_core/include/numpy/arrayscalars.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmpRfggVE/lib/python3.10/site-packages/numpy/_core/include/numpy/ndarrayobject.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmpRfggVE/lib/python3.10/site-packages/numpy/_core/include/numpy/ndarraytypes.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmpRfggVE/lib/python3.10/site-packages/numpy/_core/include/numpy/ufuncobject.h won't be automatically included in the manifest: the path must be relative
+reading manifest file 'src/gambit_markets.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*.py[cod]' found anywhere in distribution
+warning: no previously-included files matching '.DS_Store' found anywhere in distribution
+no previously-included directories found matching 'documentation/generated'
+no previously-included directories found matching 'examples'
+adding license file 'LICENSE.txt'
+adding license file 'THIRD_PARTY_NOTICES.md'
+writing manifest file 'src/gambit_markets.egg-info/SOURCES.txt'
+[1/1] Cythonizing src/gambit/compute_pnl.pyx
+running sdist
+running egg_info
+writing src/gambit_markets.egg-info/PKG-INFO
+writing dependency_links to src/gambit_markets.egg-info/dependency_links.txt
+writing entry points to src/gambit_markets.egg-info/entry_points.txt
+writing requirements to src/gambit_markets.egg-info/requires.txt
+writing top-level names to src/gambit_markets.egg-info/top_level.txt
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmpRfggVE/lib/python3.10/site-packages/numpy/_core/include/numpy/arrayobject.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmpRfggVE/lib/python3.10/site-packages/numpy/_core/include/numpy/arrayscalars.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmpRfggVE/lib/python3.10/site-packages/numpy/_core/include/numpy/ndarrayobject.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmpRfggVE/lib/python3.10/site-packages/numpy/_core/include/numpy/ndarraytypes.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmpRfggVE/lib/python3.10/site-packages/numpy/_core/include/numpy/ufuncobject.h won't be automatically included in the manifest: the path must be relative
+reading manifest file 'src/gambit_markets.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*.py[cod]' found anywhere in distribution
+warning: no previously-included files matching '.DS_Store' found anywhere in distribution
+no previously-included directories found matching 'documentation/generated'
+no previously-included directories found matching 'examples'
+adding license file 'LICENSE.txt'
+adding license file 'THIRD_PARTY_NOTICES.md'
+writing manifest file 'src/gambit_markets.egg-info/SOURCES.txt'
+running check
+creating gambit_markets-1.1.0
+creating gambit_markets-1.1.0/src/gambit
+creating gambit_markets-1.1.0/src/gambit/cpp/factor_cache
+creating gambit_markets-1.1.0/src/gambit/cpp/io
+creating gambit_markets-1.1.0/src/gambit/cpp/lets_be_rational
+creating gambit_markets-1.1.0/src/gambit/cpp/options
+creating gambit_markets-1.1.0/src/gambit_markets.egg-info
+copying files to gambit_markets-1.1.0...
+copying LICENSE.txt -> gambit_markets-1.1.0
+copying MANIFEST.in -> gambit_markets-1.1.0
+copying README.rst -> gambit_markets-1.1.0
+copying THIRD_PARTY_NOTICES.md -> gambit_markets-1.1.0
+copying pyproject.toml -> gambit_markets-1.1.0
+copying setup.py -> gambit_markets-1.1.0
+copying src/gambit/__init__.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/account.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/backtest_result.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/boundaries.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/bundle_limits.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/calculation.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/callback_contracts.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/compute_pnl.cpp -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/compute_pnl.pyx -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/configuration.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/contract_pnl.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/control_plane.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/cost_diagnostics.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/cost_sensitivity.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/covariance_risk.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/currency.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/evaluator.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/execution_costs.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/execution_identity.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/execution_snapshots.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/factor_admission.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/factor_cache.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/factor_cli.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/factor_dag.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/factor_device.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/factor_identity.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/factor_metrics.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/factor_operations.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/factor_store.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/forecast_io.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/forecasting.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/holiday_calendars.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/instruments.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/interactive_plot.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/ipc_validation.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/market_data.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/markets.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/optimize.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/order_callback_state.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/pnl_calculation.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/portfolio.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/position_sizing.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/pq_io.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/pq_types.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/pq_utils.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/return_reporting.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/risk.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/risk_measures.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/risk_reporting.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/sparse_iterations.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/stages.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/strategy.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/strategy_builder.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/strategy_components.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/strategy_contracts.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/strategy_inputs.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/strategy_validation.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/target_positions.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/tick_backtest.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/trade_reconciliation.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/universe.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/var_risk.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/walk_forward_io.py -> gambit_markets-1.1.0/src/gambit
+copying src/gambit/cpp/factor_cache/mapped_column.cpp -> gambit_markets-1.1.0/src/gambit/cpp/factor_cache
+copying src/gambit/cpp/factor_cache/spsc_ring.hpp -> gambit_markets-1.1.0/src/gambit/cpp/factor_cache
+copying src/gambit/cpp/factor_cache/tick_ring.cpp -> gambit_markets-1.1.0/src/gambit/cpp/factor_cache
+copying src/gambit/cpp/factor_cache/top_of_book_backtest.cpp -> gambit_markets-1.1.0/src/gambit/cpp/factor_cache
+copying src/gambit/cpp/io/csv_reader.cpp -> gambit_markets-1.1.0/src/gambit/cpp/io
+copying src/gambit/cpp/io/csv_reader.hpp -> gambit_markets-1.1.0/src/gambit/cpp/io
+copying src/gambit/cpp/io/main.cpp -> gambit_markets-1.1.0/src/gambit/cpp/io
+copying src/gambit/cpp/io/read_file.cpp -> gambit_markets-1.1.0/src/gambit/cpp/io
+copying src/gambit/cpp/io/utils.hpp -> gambit_markets-1.1.0/src/gambit/cpp/io
+copying src/gambit/cpp/lets_be_rational/erf_cody.cpp -> gambit_markets-1.1.0/src/gambit/cpp/lets_be_rational
+copying src/gambit/cpp/lets_be_rational/importexport.h -> gambit_markets-1.1.0/src/gambit/cpp/lets_be_rational
+copying src/gambit/cpp/lets_be_rational/lets_be_rational.cpp -> gambit_markets-1.1.0/src/gambit/cpp/lets_be_rational
+copying src/gambit/cpp/lets_be_rational/normaldistribution.cpp -> gambit_markets-1.1.0/src/gambit/cpp/lets_be_rational
+copying src/gambit/cpp/lets_be_rational/normaldistribution.h -> gambit_markets-1.1.0/src/gambit/cpp/lets_be_rational
+copying src/gambit/cpp/lets_be_rational/rationalcubic.cpp -> gambit_markets-1.1.0/src/gambit/cpp/lets_be_rational
+copying src/gambit/cpp/lets_be_rational/rationalcubic.h -> gambit_markets-1.1.0/src/gambit/cpp/lets_be_rational
+copying src/gambit/cpp/options/options.cpp -> gambit_markets-1.1.0/src/gambit/cpp/options
+copying src/gambit/cpp/options/options.hpp -> gambit_markets-1.1.0/src/gambit/cpp/options
+copying src/gambit/cpp/options/pybind.cpp -> gambit_markets-1.1.0/src/gambit/cpp/options
+copying src/gambit/cpp/options/pybind_options.cpp -> gambit_markets-1.1.0/src/gambit/cpp/options
+copying src/gambit_markets.egg-info/PKG-INFO -> gambit_markets-1.1.0/src/gambit_markets.egg-info
+copying src/gambit_markets.egg-info/SOURCES.txt -> gambit_markets-1.1.0/src/gambit_markets.egg-info
+copying src/gambit_markets.egg-info/dependency_links.txt -> gambit_markets-1.1.0/src/gambit_markets.egg-info
+copying src/gambit_markets.egg-info/entry_points.txt -> gambit_markets-1.1.0/src/gambit_markets.egg-info
+copying src/gambit_markets.egg-info/requires.txt -> gambit_markets-1.1.0/src/gambit_markets.egg-info
+copying src/gambit_markets.egg-info/top_level.txt -> gambit_markets-1.1.0/src/gambit_markets.egg-info
+Writing gambit_markets-1.1.0/setup.cfg
+Creating tar archive
+removing 'gambit_markets-1.1.0' (and everything under it)
+Building wheel from source distribution...
+[1/1] Cythonizing src/gambit/compute_pnl.pyx
+running egg_info
+writing src/gambit_markets.egg-info/PKG-INFO
+writing dependency_links to src/gambit_markets.egg-info/dependency_links.txt
+writing entry points to src/gambit_markets.egg-info/entry_points.txt
+writing requirements to src/gambit_markets.egg-info/requires.txt
+writing top-level names to src/gambit_markets.egg-info/top_level.txt
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include/numpy/arrayobject.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include/numpy/arrayscalars.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include/numpy/ndarrayobject.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include/numpy/ndarraytypes.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include/numpy/ufuncobject.h won't be automatically included in the manifest: the path must be relative
+reading manifest file 'src/gambit_markets.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*.py[cod]' found anywhere in distribution
+warning: no previously-included files matching '.DS_Store' found anywhere in distribution
+no previously-included directories found matching 'documentation/generated'
+no previously-included directories found matching 'examples'
+no previously-included directories found matching 'tests'
+adding license file 'LICENSE.txt'
+adding license file 'THIRD_PARTY_NOTICES.md'
+writing manifest file 'src/gambit_markets.egg-info/SOURCES.txt'
+[1/1] Cythonizing src/gambit/compute_pnl.pyx
+running bdist_wheel
+running build
+running build_py
+creating build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/optimize.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/interactive_plot.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/factor_store.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/configuration.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/trade_reconciliation.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/factor_operations.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/target_positions.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/factor_cli.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/order_callback_state.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/pq_types.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/pq_io.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/boundaries.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/return_reporting.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/factor_admission.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/bundle_limits.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/forecast_io.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/position_sizing.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/risk_measures.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/sparse_iterations.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/strategy_contracts.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/risk_reporting.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/execution_snapshots.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/calculation.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/factor_cache.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/__init__.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/strategy.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/control_plane.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/backtest_result.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/strategy_inputs.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/stages.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/strategy_validation.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/instruments.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/markets.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/universe.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/cost_sensitivity.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/holiday_calendars.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/callback_contracts.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/factor_metrics.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/cost_diagnostics.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/walk_forward_io.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/market_data.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/pnl_calculation.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/strategy_builder.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/strategy_components.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/tick_backtest.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/risk.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/pq_utils.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/currency.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/factor_device.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/factor_identity.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/execution_costs.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/execution_identity.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/portfolio.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/var_risk.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/evaluator.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/covariance_risk.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/factor_dag.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/ipc_validation.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/account.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/contract_pnl.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+copying src/gambit/forecasting.py -> build/lib.macosx-11.0-arm64-cpython-310/gambit
+running build_ext
+building 'gambit._io' extension
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/opt/homebrew/opt/libzip/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/cpp/io/csv_reader.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/io/csv_reader.o -std=c++11 -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/opt/homebrew/opt/libzip/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/cpp/io/read_file.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/io/read_file.o -std=c++11 -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -bundle -undefined dynamic_lookup build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/io/csv_reader.o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/io/read_file.o -L/opt/homebrew/opt/libzip/lib -L/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/lib -lzip -o build/lib.macosx-11.0-arm64-cpython-310/gambit/_io.cpython-310-darwin.so
+building 'gambit._options' extension
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/pybind11/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/cpp/lets_be_rational/erf_cody.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/lets_be_rational/erf_cody.o -std=c++11 -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/pybind11/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/cpp/lets_be_rational/lets_be_rational.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/lets_be_rational/lets_be_rational.o -std=c++11 -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/pybind11/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/cpp/lets_be_rational/normaldistribution.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/lets_be_rational/normaldistribution.o -std=c++11 -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/pybind11/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/cpp/lets_be_rational/rationalcubic.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/lets_be_rational/rationalcubic.o -std=c++11 -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/pybind11/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/cpp/options/options.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/options/options.o -std=c++11 -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/pybind11/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/cpp/options/pybind.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/options/pybind.o -std=c++11 -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/pybind11/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/cpp/options/pybind_options.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/options/pybind_options.o -std=c++11 -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -bundle -undefined dynamic_lookup build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/lets_be_rational/erf_cody.o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/lets_be_rational/lets_be_rational.o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/lets_be_rational/normaldistribution.o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/lets_be_rational/rationalcubic.o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/options/options.o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/options/pybind.o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/options/pybind_options.o -L/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/lib -o build/lib.macosx-11.0-arm64-cpython-310/gambit/_options.cpython-310-darwin.so
+building 'gambit._factor_cache' extension
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/pybind11/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/cpp/factor_cache/mapped_column.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/factor_cache/mapped_column.o -std=c++11 -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/pybind11/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/cpp/factor_cache/tick_ring.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/factor_cache/tick_ring.o -std=c++11 -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/pybind11/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/cpp/factor_cache/top_of_book_backtest.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/factor_cache/top_of_book_backtest.o -std=c++11 -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -bundle -undefined dynamic_lookup build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/factor_cache/mapped_column.o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/factor_cache/tick_ring.o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/cpp/factor_cache/top_of_book_backtest.o -L/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/lib -o build/lib.macosx-11.0-arm64-cpython-310/gambit/_factor_cache.cpython-310-darwin.so
+building 'gambit.compute_pnl' extension
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -DNPY_NO_DEPRECATED_API=NPY_1_7_API_VERSION -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include -I/Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/include -I/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/include/python3.10 -c src/gambit/compute_pnl.cpp -o build/temp.macosx-11.0-arm64-cpython-310/src/gambit/compute_pnl.o -Wno-parentheses-equality -Wno-unreachable-code-fallthrough -O3
+c++ -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -arch arm64 -mmacosx-version-min=11.0 -Wno-nullability-completeness -Wno-expansion-to-defined -Wno-undef-prefix -fPIC -bundle -undefined dynamic_lookup build/temp.macosx-11.0-arm64-cpython-310/src/gambit/compute_pnl.o -L/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/lib -o build/lib.macosx-11.0-arm64-cpython-310/gambit/compute_pnl.cpython-310-darwin.so
+installing to build/bdist.macosx-11.0-arm64/wheel
+running install
+running install_lib
+creating build/bdist.macosx-11.0-arm64/wheel
+creating build/bdist.macosx-11.0-arm64/wheel/gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/optimize.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/interactive_plot.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/factor_store.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/configuration.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/trade_reconciliation.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/factor_operations.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/target_positions.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/factor_cli.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/order_callback_state.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/_io.cpython-310-darwin.so -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/pq_types.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/pq_io.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/boundaries.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/return_reporting.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/factor_admission.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/bundle_limits.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/forecast_io.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/position_sizing.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/_factor_cache.cpython-310-darwin.so -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/risk_measures.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/sparse_iterations.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/strategy_contracts.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/risk_reporting.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/execution_snapshots.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/calculation.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/_options.cpython-310-darwin.so -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/factor_cache.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/__init__.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/strategy.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/control_plane.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/backtest_result.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/strategy_inputs.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/stages.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/strategy_validation.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/instruments.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/markets.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/universe.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/cost_sensitivity.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/holiday_calendars.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/callback_contracts.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/factor_metrics.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/compute_pnl.cpython-310-darwin.so -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/cost_diagnostics.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/walk_forward_io.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/market_data.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/pnl_calculation.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/strategy_builder.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/strategy_components.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/tick_backtest.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/risk.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/pq_utils.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/currency.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/factor_device.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/factor_identity.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/execution_costs.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/execution_identity.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/portfolio.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/var_risk.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/evaluator.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/covariance_risk.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/factor_dag.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/ipc_validation.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/account.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/contract_pnl.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+copying build/lib.macosx-11.0-arm64-cpython-310/gambit/forecasting.py -> build/bdist.macosx-11.0-arm64/wheel/./gambit
+running install_egg_info
+running egg_info
+writing src/gambit_markets.egg-info/PKG-INFO
+writing dependency_links to src/gambit_markets.egg-info/dependency_links.txt
+writing entry points to src/gambit_markets.egg-info/entry_points.txt
+writing requirements to src/gambit_markets.egg-info/requires.txt
+writing top-level names to src/gambit_markets.egg-info/top_level.txt
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include/numpy/arrayobject.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include/numpy/arrayscalars.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include/numpy/ndarrayobject.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include/numpy/ndarraytypes.h won't be automatically included in the manifest: the path must be relative
+dependency /Users/jkm0607/.cache/uv/builds-v0/.tmprBugVH/lib/python3.10/site-packages/numpy/_core/include/numpy/ufuncobject.h won't be automatically included in the manifest: the path must be relative
+reading manifest file 'src/gambit_markets.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*.py[cod]' found anywhere in distribution
+warning: no previously-included files matching '.DS_Store' found anywhere in distribution
+no previously-included directories found matching 'documentation/generated'
+no previously-included directories found matching 'examples'
+no previously-included directories found matching 'tests'
+adding license file 'LICENSE.txt'
+adding license file 'THIRD_PARTY_NOTICES.md'
+writing manifest file 'src/gambit_markets.egg-info/SOURCES.txt'
+Copying src/gambit_markets.egg-info to build/bdist.macosx-11.0-arm64/wheel/./gambit_markets-1.1.0-py3.10.egg-info
+running install_scripts
+creating build/bdist.macosx-11.0-arm64/wheel/gambit_markets-1.1.0.dist-info/WHEEL
+creating '/Users/jkm0607/Projects/gambit-lat09-acceptance-probes/dist/.tmp-2yyzpe0i/gambit_markets-1.1.0-cp310-cp310-macosx_11_0_arm64.whl' and adding 'build/bdist.macosx-11.0-arm64/wheel' to it
+adding 'gambit/__init__.py'
+adding 'gambit/_factor_cache.cpython-310-darwin.so'
+adding 'gambit/_io.cpython-310-darwin.so'
+adding 'gambit/_options.cpython-310-darwin.so'
+adding 'gambit/account.py'
+adding 'gambit/backtest_result.py'
+adding 'gambit/boundaries.py'
+adding 'gambit/bundle_limits.py'
+adding 'gambit/calculation.py'
+adding 'gambit/callback_contracts.py'
+adding 'gambit/compute_pnl.cpython-310-darwin.so'
+adding 'gambit/configuration.py'
+adding 'gambit/contract_pnl.py'
+adding 'gambit/control_plane.py'
+adding 'gambit/cost_diagnostics.py'
+adding 'gambit/cost_sensitivity.py'
+adding 'gambit/covariance_risk.py'
+adding 'gambit/currency.py'
+adding 'gambit/evaluator.py'
+adding 'gambit/execution_costs.py'
+adding 'gambit/execution_identity.py'
+adding 'gambit/execution_snapshots.py'
+adding 'gambit/factor_admission.py'
+adding 'gambit/factor_cache.py'
+adding 'gambit/factor_cli.py'
+adding 'gambit/factor_dag.py'
+adding 'gambit/factor_device.py'
+adding 'gambit/factor_identity.py'
+adding 'gambit/factor_metrics.py'
+adding 'gambit/factor_operations.py'
+adding 'gambit/factor_store.py'
+adding 'gambit/forecast_io.py'
+adding 'gambit/forecasting.py'
+adding 'gambit/holiday_calendars.py'
+adding 'gambit/instruments.py'
+adding 'gambit/interactive_plot.py'
+adding 'gambit/ipc_validation.py'
+adding 'gambit/market_data.py'
+adding 'gambit/markets.py'
+adding 'gambit/optimize.py'
+adding 'gambit/order_callback_state.py'
+adding 'gambit/pnl_calculation.py'
+adding 'gambit/portfolio.py'
+adding 'gambit/position_sizing.py'
+adding 'gambit/pq_io.py'
+adding 'gambit/pq_types.py'
+adding 'gambit/pq_utils.py'
+adding 'gambit/return_reporting.py'
+adding 'gambit/risk.py'
+adding 'gambit/risk_measures.py'
+adding 'gambit/risk_reporting.py'
+adding 'gambit/sparse_iterations.py'
+adding 'gambit/stages.py'
+adding 'gambit/strategy.py'
+adding 'gambit/strategy_builder.py'
+adding 'gambit/strategy_components.py'
+adding 'gambit/strategy_contracts.py'
+adding 'gambit/strategy_inputs.py'
+adding 'gambit/strategy_validation.py'
+adding 'gambit/target_positions.py'
+adding 'gambit/tick_backtest.py'
+adding 'gambit/trade_reconciliation.py'
+adding 'gambit/universe.py'
+adding 'gambit/var_risk.py'
+adding 'gambit/walk_forward_io.py'
+adding 'gambit_markets-1.1.0.dist-info/licenses/LICENSE.txt'
+adding 'gambit_markets-1.1.0.dist-info/licenses/THIRD_PARTY_NOTICES.md'
+adding 'gambit_markets-1.1.0.dist-info/METADATA'
+adding 'gambit_markets-1.1.0.dist-info/WHEEL'
+adding 'gambit_markets-1.1.0.dist-info/entry_points.txt'
+adding 'gambit_markets-1.1.0.dist-info/top_level.txt'
+adding 'gambit_markets-1.1.0.dist-info/RECORD'
+removing build/bdist.macosx-11.0-arm64/wheel
+Successfully built dist/gambit_markets-1.1.0.tar.gz
+Successfully built dist/gambit_markets-1.1.0-cp310-cp310-macosx_11_0_arm64.whl

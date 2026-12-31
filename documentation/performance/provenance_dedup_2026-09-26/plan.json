@@ -1,0 +1,21 @@
+{
+  "pairs": 30,
+  "sequence": "baseline/candidate on even pairs; candidate/baseline on odd pairs",
+  "timeout_seconds": 90,
+  "workload": "unchanged bundled AAPL factory defaults; 7410 bars",
+  "primary": "complete Strategy.run() elapsed wall time",
+  "secondary": "factory plus run elapsed wall time",
+  "acceptance": {
+    "paired_median_run_improvement_minimum_pct": 10,
+    "paired_bootstrap_95_ci_excludes_zero": true,
+    "combined_median_improvement_positive": true,
+    "p95_regression_maximum_pct": 5,
+    "peak_rss_regression_maximum_pct": 5,
+    "all_frames_and_provenance_equal": true
+  },
+  "bootstrap": {
+    "seed": 260926,
+    "resamples": 20000
+  },
+  "scope": "Short local screening, not production qualification; no cProfile during timed trials."
+}

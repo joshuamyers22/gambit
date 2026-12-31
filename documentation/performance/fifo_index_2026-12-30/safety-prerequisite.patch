@@ -1,0 +1,137 @@
+--- a/src/gambit/compute_pnl.pyx
++++ b/src/gambit/compute_pnl.pyx
+@@ -16,6 +16,9 @@
+ cimport cython
+ cimport numpy as np
+ from libc.stdlib cimport malloc, free
++from libc.stddef cimport size_t
++from libc.limits cimport INT_MAX, LONG_MIN
++from libc.stdint cimport SIZE_MAX
+ from cython.operator cimport dereference as deref
+ import numpy as np
+ import math
+@@ -50,14 +53,27 @@
+     return &self._trades[self._start_idx + i]
+ 
+ cdef TradeVec create(const long[::1]& qtys, const double[::1]& prices, int extra_capacity) except *:
+-    cdef Trade* trades = <Trade *>malloc((qtys.shape[0] + extra_capacity) * sizeof(Trade))
++    cdef Py_ssize_t capacity = qtys.shape[0] + extra_capacity
++    if <size_t>capacity > SIZE_MAX // sizeof(Trade):
++        raise OverflowError("FIFO buffer capacity exceeds addressable storage")
++    cdef Trade* trades = NULL
++    if capacity:
++        trades = <Trade *>malloc(capacity * sizeof(Trade))
++        if trades == NULL:
++            raise MemoryError("could not allocate FIFO trade buffer")
+     cdef Py_ssize_t i
+     cdef Py_ssize_t size = 0
+-    for i in range(qtys.shape[0]):
+-        if qtys[i] != 0:
+-            trades[size] = Trade(qtys[i], prices[i])
+-            size += 1
+-    return TradeVec(_start_idx=0, size=size, _trades=trades)
++    try:
++        for i in range(qtys.shape[0]):
++            if qtys[i] == LONG_MIN:
++                raise OverflowError("minimum signed native quantity cannot be negated")
++            if qtys[i] != 0:
++                trades[size] = Trade(qtys[i], prices[i])
++                size += 1
++        return TradeVec(_start_idx=0, size=size, _trades=trades)
++    except BaseException:
++        free(trades)
++        raise
+ 
+ cdef dealloc(TradeVec& self):
+     free(self._trades)
+@@ -92,8 +108,11 @@
+     if new_qtys.shape[0] != new_prices.shape[0]:
+         raise ValueError("new quantities and prices must have the same length")
+ 
+-    cdef TradeVec trades = create(new_qtys, new_prices, 0)
+-    cdef TradeVec positions = create(open_qtys, open_prices, new_qtys.shape[0])
++    if new_qtys.shape[0] > INT_MAX or open_qtys.shape[0] > INT_MAX - new_qtys.shape[0]:
++        raise OverflowError("FIFO capacity exceeds native index range")
++
++    cdef TradeVec trades = TradeVec(_start_idx=0, size=0, _trades=NULL)
++    cdef TradeVec positions = TradeVec(_start_idx=0, size=0, _trades=NULL)
+ 
+     cdef Trade* trade
+     cdef Trade* position
+@@ -101,38 +120,44 @@
+     cdef long pos_qty
+ 
+     cdef double realized = 0
+-    while True:
+-        if not trades.size: break
+-        trade = at(trades, 0)
+-        trade_qty = deref(trade).qty
+-
+-        if not positions.size:  # no positions, so add the trade
+-            push_back(positions, deref(trade))
+-            pop_front(trades)
+-            continue
+-
+-        position = at(positions, 0)
+-        pos_qty = deref(position).qty
+-
+-        if sign(trade_qty) == sign(pos_qty):
+-            push_back(positions, deref(trade))
+-            pop_front(trades)
+-            continue
+-
+-        realized += net_trade(deref(position), deref(trade))
+-        if deref(position).qty == 0:
+-            pop_front(positions)
+-        if deref(trade).qty == 0:
+-            pop_front(trades)
+-    cdef np.ndarray[long, ndim=1] _open_qtys = np.empty(positions.size, dtype=int)
+-    cdef np.ndarray[double, ndim=1] _open_prices = np.empty(positions.size, dtype=float)
+-    for i in range(positions.size):
+-        _trade = at(positions, i)
+-        _open_qtys[i] = deref(_trade).qty
+-        _open_prices[i] = deref(_trade).price
+-    dealloc(positions)
+-    dealloc(trades)
+-    return _open_qtys, _open_prices, realized * multiplier
++    cdef np.ndarray[long, ndim=1] _open_qtys
++    cdef np.ndarray[double, ndim=1] _open_prices
++    try:
++        trades = create(new_qtys, new_prices, 0)
++        positions = create(open_qtys, open_prices, new_qtys.shape[0])
++        while True:
++            if not trades.size: break
++            trade = at(trades, 0)
++            trade_qty = deref(trade).qty
++
++            if not positions.size:  # no positions, so add the trade
++                push_back(positions, deref(trade))
++                pop_front(trades)
++                continue
++
++            position = at(positions, 0)
++            pos_qty = deref(position).qty
++
++            if sign(trade_qty) == sign(pos_qty):
++                push_back(positions, deref(trade))
++                pop_front(trades)
++                continue
++
++            realized += net_trade(deref(position), deref(trade))
++            if deref(position).qty == 0:
++                pop_front(positions)
++            if deref(trade).qty == 0:
++                pop_front(trades)
++        _open_qtys = np.empty(positions.size, dtype=int)
++        _open_prices = np.empty(positions.size, dtype=float)
++        for i in range(positions.size):
++            _trade = at(positions, i)
++            _open_qtys[i] = deref(_trade).qty
++            _open_prices[i] = deref(_trade).price
++        return _open_qtys, _open_prices, realized * multiplier
++    finally:
++        dealloc(positions)
++        dealloc(trades)
+ 
+ 
+ def calc_trade_pnl_old(open_qtys: np.ndarray,

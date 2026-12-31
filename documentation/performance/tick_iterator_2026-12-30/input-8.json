@@ -1,0 +1,19 @@
+{
+  "events": 1048576,
+  "bytes": 67108864,
+  "instruments": 8,
+  "instrument_ids_sha256": "8095ea11499120df222e5d7306fad20fe52c498448ec321ab3585c405e82f200",
+  "sha256": "62c0497212a2285f2d0843deaa279b3673f02ba99277951bf4ad5dcc7aa95faf",
+  "expected": {
+    "processed": 1048576,
+    "sequence_errors": 0,
+    "instrument_count": 8,
+    "maximum_latency_ns": 170,
+    "total_quantity": 1966078.125,
+    "total_notional": 212285402.6796875,
+    "mean_spread": 0.5,
+    "mean_mid": 107.9734148979187,
+    "mean_absolute_return": 0.00892774703527279
+  },
+  "oracle_source_sha256": "217fce15b291360f3ff109e5c90911e2d5d06deba5aa1be2ad66d216c49b9fbd"
+}

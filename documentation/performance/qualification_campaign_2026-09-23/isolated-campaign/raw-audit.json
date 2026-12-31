@@ -1,0 +1,1667 @@
+{
+  "candidate": "4e3282a2d34a878bed83a4b5c38e448f017ec971",
+  "trials": 200,
+  "total_records": 189388800000,
+  "raw_observations_verified": true,
+  "docker_checks": 422,
+  "containers_restored": true,
+  "timing_gate": "pass",
+  "metrics": {
+    "execution_seconds": {
+      "count": 200,
+      "p50": 3.95998565,
+      "p95": 3.996866595,
+      "p99": 4.004624932,
+      "maximum": 4.006699098,
+      "above_primary_ceiling": 0,
+      "above_maximum": 0,
+      "binomial_lower_tail_at_95pct_success": 3.50526662488287e-05
+    },
+    "harness_seconds": {
+      "count": 200,
+      "p50": 54.196403708,
+      "p95": 54.484634916,
+      "p99": 54.521962209,
+      "maximum": 54.669773708,
+      "above_primary_ceiling": 0,
+      "above_maximum": 0,
+      "binomial_lower_tail_at_95pct_success": 3.50526662488287e-05
+    },
+    "peak_rss_bytes": {
+      "count": 200,
+      "p50": 191873024,
+      "p95": 197214208,
+      "p99": 203194368,
+      "maximum": 208175104,
+      "above_primary_ceiling": 0,
+      "above_maximum": 0
+    }
+  },
+  "sessions": [
+    {
+      "session": 1,
+      "quiet_seconds": 300.791139,
+      "quiet_activity": [
+        {
+          "at": "2026-09-24T00:22:32.668986+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.584532992001186,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.6541424639999605,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.5013288959999613,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.351726592000091,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 2.1134049279989995,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.7157365759999834,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.5178137600014452,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 0.9604956160183065,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.6991052799967292,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.2191523839974252,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.15951462399993943,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.13130137600001035,
+              "name": "Dropbox",
+              "pid": "98662"
+            },
+            {
+              "cpu_seconds": 0.1268449280000823,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.09430630400015616,
+              "name": "WallpaperVideoExtension",
+              "pid": "736"
+            },
+            {
+              "cpu_seconds": 0.08664929000000002,
+              "name": "python3.10",
+              "pid": "60466"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T00:23:32.819577+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.606028800000786,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.727280640000572,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.566283264000049,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.0127416320010525,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.6259481599998935,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 1.581981696000014,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 0.8074035199824721,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.7163412480003899,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.2553282560002117,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.20619304000000005,
+              "name": "Python",
+              "pid": "60501"
+            },
+            {
+              "cpu_seconds": 0.16311910400008856,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.14522777599995607,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 0.13624934400002076,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.0894730239999717,
+              "name": "Dropbox",
+              "pid": "98662"
+            },
+            {
+              "cpu_seconds": 0.08848392399999999,
+              "name": "python3.10",
+              "pid": "60466"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T00:24:32.973728+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.599999488000321,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.700935167999887,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.5500221439999677,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.013528063999729,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.570902015999991,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.5621488640000507,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 1.3400801280513406,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.743505919999734,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.22334668800249347,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.16465919999996004,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.13919846399949165,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 0.13303807999989203,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.08876269599999997,
+              "name": "python3.10",
+              "pid": "60466"
+            },
+            {
+              "cpu_seconds": 0.08693350399994415,
+              "name": "searchpartyuseragent",
+              "pid": "682"
+            },
+            {
+              "cpu_seconds": 0.08541798400000289,
+              "name": "com.apple.WebKit.WebContent",
+              "pid": "53860"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T00:25:33.126645+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.626476032000937,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.733309952000127,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.553307136000001,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 1.9770900480007185,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.5908167679999963,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.3705543680000574,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.8032092159264721,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.7019560959997762,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.2537553919974016,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.20593192,
+              "name": "Python",
+              "pid": "60544"
+            },
+            {
+              "cpu_seconds": 0.16341401599993333,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.1552138239999863,
+              "name": "dataaccessd",
+              "pid": "1323"
+            },
+            {
+              "cpu_seconds": 0.13910015999999814,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.11824742399994648,
+              "name": "trustd",
+              "pid": "47212"
+            },
+            {
+              "cpu_seconds": 0.11744051200003014,
+              "name": "IPNExtension",
+              "pid": "892"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T00:26:33.275624+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.675759104000463,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.7418951680001555,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.539208703999975,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.0072366079994026,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.576288255999998,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.3450608639999473,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.9080668160459027,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.8417443840007763,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.28063692800000695,
+              "name": "WeatherWidget",
+              "pid": "96222"
+            },
+            {
+              "cpu_seconds": 0.26158848000000035,
+              "name": "NewsToday2",
+              "pid": "6974"
+            },
+            {
+              "cpu_seconds": 0.2123366400010127,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.16547840000021097,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.15843327999982648,
+              "name": "com.apple.WebKit.Networking",
+              "pid": "785"
+            },
+            {
+              "cpu_seconds": 0.15073279999887745,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 0.13756006399989928,
+              "name": "com.apple.WebKit.WebContent",
+              "pid": "2182"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session": 2,
+      "quiet_seconds": 300.820512,
+      "quiet_activity": [
+        {
+          "at": "2026-09-24T01:12:54.115392+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.826229760001297,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.7908505599998534,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.6128793599999653,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.12703641600001,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.9140689920000113,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.8562416639997537,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.320550400000002,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.8651079679984832,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.8011120640439913,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.2579496959988319,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.2557957119999976,
+              "name": "NewsToday2",
+              "pid": "6974"
+            },
+            {
+              "cpu_seconds": 0.20809412800000002,
+              "name": "Python",
+              "pid": "61948"
+            },
+            {
+              "cpu_seconds": 0.15961292800011506,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.12599296000018967,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.107298816000025,
+              "name": "Dropbox",
+              "pid": "98662"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T01:13:54.281985+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.801850367999577,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.791899136000211,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.591096832000005,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.1097349120000217,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.911177216000027,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.6861102080001729,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.3068206079999527,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.9017753599910066,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.7062487040020642,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.20866662399930647,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.15938355200000842,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.1293025279999256,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.08643379200000001,
+              "name": "python3.10",
+              "pid": "60466"
+            },
+            {
+              "cpu_seconds": 0.06620774399993934,
+              "name": "Dropbox",
+              "pid": "98662"
+            },
+            {
+              "cpu_seconds": 0.06566297599999871,
+              "name": "trustd",
+              "pid": "47212"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T01:14:54.442957+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.751780864000466,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.7745976319993133,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.60322099199999,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.1390950400000293,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.8961203199999659,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.8072207359982713,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.3092290559999356,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.796917760046199,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.7216168960003415,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.24484249600209296,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.24414771200000018,
+              "name": "WeatherWidget",
+              "pid": "96222"
+            },
+            {
+              "cpu_seconds": 0.20842949800000002,
+              "name": "Python",
+              "pid": "61982"
+            },
+            {
+              "cpu_seconds": 0.15790899199987507,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.15128985599994849,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.08608270399999984,
+              "name": "python3.10",
+              "pid": "60466"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T01:15:54.601897+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.8464148480015865,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.7882946560002893,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.601353216000007,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.154823679999936,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.8965872640000043,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.7812684800010175,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.346043904000112,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.903872511931695,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.8531476479984121,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.20814233599958243,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.206383804,
+              "name": "Python",
+              "pid": "61982"
+            },
+            {
+              "cpu_seconds": 0.1625620480001544,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.12455116800003907,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.09612492800010841,
+              "name": "com.apple.WebKit.Networking",
+              "pid": "785"
+            },
+            {
+              "cpu_seconds": 0.08677158400000007,
+              "name": "python3.10",
+              "pid": "60466"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T01:16:54.766064+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.763839487997757,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.7594588160000058,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.6091519999999946,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.135425024000142,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.8699468800000147,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.7770741759995872,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.3266288639999857,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.8325693440274335,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.7225016320007853,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.538247167999998,
+              "name": "contactsd",
+              "pid": "1271"
+            },
+            {
+              "cpu_seconds": 0.4490936319999719,
+              "name": "UsageTrackingAgent",
+              "pid": "1043"
+            },
+            {
+              "cpu_seconds": 0.2542796800007636,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.19863961600003677,
+              "name": "cloudd",
+              "pid": "617"
+            },
+            {
+              "cpu_seconds": 0.18309120000003531,
+              "name": "routined",
+              "pid": "649"
+            },
+            {
+              "cpu_seconds": 0.16134963199988306,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session": 3,
+      "quiet_seconds": 300.814714,
+      "quiet_activity": [
+        {
+          "at": "2026-09-24T02:03:26.714192+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.792413184000907,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.781478912000239,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.599305215999948,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.138570752000305,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.9015679999999975,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.7694719999999506,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.3230243839999503,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.8325693439692259,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.7238778879982419,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.2123366400010127,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.205709916,
+              "name": "Python",
+              "pid": "63390"
+            },
+            {
+              "cpu_seconds": 0.15502540800002862,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.115310591999787,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.08536591999999987,
+              "name": "python3.10",
+              "pid": "60466"
+            },
+            {
+              "cpu_seconds": 0.06869811199999276,
+              "name": "Dropbox",
+              "pid": "98662"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T02:04:26.878353+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.840647680000984,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.7879014399995867,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.604531712000039,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.1259878399996524,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.906155520000027,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.7623941120000381,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.3189775359999203,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 1.2918456320185214,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.7203717119991779,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.26214400000026217,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.1581383679999817,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.15030681600012485,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.11476582400001689,
+              "name": "knowledge-agent",
+              "pid": "601"
+            },
+            {
+              "cpu_seconds": 0.08642857600000009,
+              "name": "python3.10",
+              "pid": "60466"
+            },
+            {
+              "cpu_seconds": 0.0752680960000589,
+              "name": "Dropbox",
+              "pid": "98662"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T02:05:27.039238+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.815481855999678,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.7820032000008723,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.6242252800000188,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.15272652800013,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.8934415359999548,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.7519083520001004,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.308196864000024,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 1.035993087978568,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.8618639360029192,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.2406481919970247,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.20564259199999996,
+              "name": "Python",
+              "pid": "63427"
+            },
+            {
+              "cpu_seconds": 0.1563688960000036,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.1353646080000317,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.08547123199991802,
+              "name": "trustd",
+              "pid": "47212"
+            },
+            {
+              "cpu_seconds": 0.084843008,
+              "name": "python3.10",
+              "pid": "60466"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T02:06:27.197356+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.825181183998211,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.755723264000153,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.6323845119999305,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.167144447999817,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.860993024000038,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.7977835519996006,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.3802209280000852,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.8703180800075643,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.7894548479999912,
+              "name": "com.apple.Safari.SafeBrowsing.Service",
+              "pid": "942"
+            },
+            {
+              "cpu_seconds": 0.6974668799994106,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.25480396800048766,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.2434119680000002,
+              "name": "NewsToday2",
+              "pid": "6974"
+            },
+            {
+              "cpu_seconds": 0.22367436800004725,
+              "name": "trustd",
+              "pid": "47212"
+            },
+            {
+              "cpu_seconds": 0.2160803840000085,
+              "name": "UsageTrackingAgent",
+              "pid": "1043"
+            },
+            {
+              "cpu_seconds": 0.15862988799995037,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T02:07:27.353504+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.748110848002398,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.7380940799994278,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.615083008000056,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.1425029120000545,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.8929909759999646,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.7545297920005396,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.3118341119999286,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.8304721920285374,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.7020871679997072,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.20552089600096224,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.205285008,
+              "name": "Python",
+              "pid": "63461"
+            },
+            {
+              "cpu_seconds": 0.15915417600012915,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.13202227200008565,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.08625568000000028,
+              "name": "python3.10",
+              "pid": "60466"
+            },
+            {
+              "cpu_seconds": 0.07438335999995616,
+              "name": "Dropbox",
+              "pid": "98662"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session": 4,
+      "quiet_seconds": 300.812147,
+      "quiet_activity": [
+        {
+          "at": "2026-09-24T02:53:56.822044+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.8026367999991635,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.750480384000184,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.6082181120000314,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.1451243520004937,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.8896158720000358,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.7983078400011436,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.3221888000001627,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.9122611199854873,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.7009730560057505,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.25742540799910785,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.1570897919998515,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.13834649600005378,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.09655091199999788,
+              "name": "com.apple.WebKit.Networking",
+              "pid": "785"
+            },
+            {
+              "cpu_seconds": 0.0840919040000001,
+              "name": "python3.10",
+              "pid": "60466"
+            },
+            {
+              "cpu_seconds": 0.0692060159999528,
+              "name": "Dropbox",
+              "pid": "98662"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T02:54:56.983981+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.798966784001095,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.741764095999315,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.624372736000055,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.162950144000206,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.892671488000019,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.8420858879981097,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.3133905919999052,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.8640266240108758,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.8538030079944292,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.20709376000013435,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.20454853599999998,
+              "name": "Python",
+              "pid": "64838"
+            },
+            {
+              "cpu_seconds": 0.18287820799992005,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.15784345600013694,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.08715801599999962,
+              "name": "python3.10",
+              "pid": "60466"
+            },
+            {
+              "cpu_seconds": 0.06778060800002095,
+              "name": "Dropbox",
+              "pid": "98662"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T02:55:57.139810+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.86555135999879,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.7657502719994227,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.623062015999949,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.171338752000338,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.8881413119999593,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.8800967680017493,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.3337722879999774,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.8724152319482528,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.7217807360029838,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.25304268800000784,
+              "name": "WeatherWidget",
+              "pid": "96222"
+            },
+            {
+              "cpu_seconds": 0.2521825279982295,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.15862988800017774,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.12343705600005705,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.09026764800012188,
+              "name": "com.apple.Safari.SafeBrowsing.Service",
+              "pid": "942"
+            },
+            {
+              "cpu_seconds": 0.08744140800001787,
+              "name": "trustd",
+              "pid": "47212"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T02:56:57.295020+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.8464148480015865,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.7445821439996507,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.6339737600000035,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.171863040000062,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.8868879360000506,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.875640320000457,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.241989119999971,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.8640266240690835,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.7265976320013579,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.2091909119990305,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.20474373399999996,
+              "name": "Python",
+              "pid": "64867"
+            },
+            {
+              "cpu_seconds": 0.16174284799990346,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.1345781759999909,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.08706457599998885,
+              "name": "Dropbox",
+              "pid": "98662"
+            },
+            {
+              "cpu_seconds": 0.08595993600000007,
+              "name": "python3.10",
+              "pid": "60466"
+            }
+          ]
+        },
+        {
+          "at": "2026-09-24T02:57:57.454840+00:00",
+          "top_cpu_deltas": [
+            {
+              "cpu_seconds": 6.833831936000934,
+              "name": "Terminal",
+              "pid": "611"
+            },
+            {
+              "cpu_seconds": 2.7886223360019358,
+              "name": "WindowManager",
+              "pid": "597"
+            },
+            {
+              "cpu_seconds": 2.6165411839999706,
+              "name": "SSMenuAgent",
+              "pid": "48792"
+            },
+            {
+              "cpu_seconds": 2.144075776000136,
+              "name": "replayd",
+              "pid": "728"
+            },
+            {
+              "cpu_seconds": 1.9107758079999257,
+              "name": "ScreensharingAgent",
+              "pid": "48790"
+            },
+            {
+              "cpu_seconds": 1.8245222399982595,
+              "name": "IPNExtension",
+              "pid": "892"
+            },
+            {
+              "cpu_seconds": 1.2809338880000496,
+              "name": "codex",
+              "pid": "23424"
+            },
+            {
+              "cpu_seconds": 0.8661237759515643,
+              "name": "com.apple.Virtualization.VirtualMachine",
+              "pid": "936"
+            },
+            {
+              "cpu_seconds": 0.8440709119968233,
+              "name": "Docker Desktop Helper (Renderer)",
+              "pid": "955"
+            },
+            {
+              "cpu_seconds": 0.24851251200016122,
+              "name": "com.docker.backend",
+              "pid": "894"
+            },
+            {
+              "cpu_seconds": 0.20589610400000002,
+              "name": "Python",
+              "pid": "64867"
+            },
+            {
+              "cpu_seconds": 0.160464895999894,
+              "name": "com.apple.WebKit.GPU",
+              "pid": "1159"
+            },
+            {
+              "cpu_seconds": 0.12464947200010101,
+              "name": "DropboxFileProvider",
+              "pid": "98678"
+            },
+            {
+              "cpu_seconds": 0.10620108800003436,
+              "name": "Dropbox",
+              "pid": "98662"
+            },
+            {
+              "cpu_seconds": 0.08736019199999978,
+              "name": "python3.10",
+              "pid": "60466"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "interpretation": "Arithmetic and provenance audit, not independent human signoff. Confidence interpretation requires credible independence; review correlation separately."
+}

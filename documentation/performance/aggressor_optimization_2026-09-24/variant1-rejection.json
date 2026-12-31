@@ -1,0 +1,6 @@
+{
+  "decision": "reject variant 1; original native implementation restored",
+  "reason": "Dense-2m p95 execution +9.53%; primary peak RSS +14.62%; no tradeoff accepted.",
+  "screen_end": "Runner exited after baseline largest-chunk RSS watchdog failure; supervisor recorded worker terminated and process group reaped.",
+  "remaining_screens": "Not completed or pooled; all partial/failed evidence retained."
+}

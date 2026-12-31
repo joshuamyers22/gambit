@@ -1,0 +1,35 @@
+{
+  "trials": 200,
+  "timing_gate": "pass",
+  "metrics": {
+    "execution_seconds": {
+      "count": 200,
+      "p50": 3.95998565,
+      "p95": 3.996866595,
+      "p99": 4.004624932,
+      "maximum": 4.006699098,
+      "above_primary_ceiling": 0,
+      "above_maximum": 0,
+      "binomial_lower_tail_at_95pct_success": 3.50526662488287e-05
+    },
+    "harness_seconds": {
+      "count": 200,
+      "p50": 54.196403708,
+      "p95": 54.484634916,
+      "p99": 54.521962209,
+      "maximum": 54.669773708,
+      "above_primary_ceiling": 0,
+      "above_maximum": 0,
+      "binomial_lower_tail_at_95pct_success": 3.50526662488287e-05
+    },
+    "peak_rss_bytes": {
+      "count": 200,
+      "p50": 191873024,
+      "p95": 197214208,
+      "p99": 203194368,
+      "maximum": 208175104,
+      "above_primary_ceiling": 0,
+      "above_maximum": 0
+    }
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "rows": 65536,
+    "errors": {
+      "total_quantity": 0.0,
+      "total_notional": 0.0,
+      "mean_spread": 0.0,
+      "mean_mid": 0.0,
+      "mean_absolute_return": 0.0
+    },
+    "normalized_sha256": "74f27303064c3bf75ec032e29b849d379e032542f1e7a47e63ed34228726a6f2",
+    "factors": {
+      "processed": 65536,
+      "sequence_errors": 0,
+      "instrument_count": 1,
+      "total_quantity": 492.5694999995732,
+      "total_notional": 53230979.503865235,
+      "mean_absolute_return": 4.380541983873263e-07
+    }
+  },
+  {
+    "symbol": "ETHUSDT",
+    "rows": 65536,
+    "errors": {
+      "total_quantity": 0.0,
+      "total_notional": 0.0,
+      "mean_spread": 0.0,
+      "mean_mid": 0.0,
+      "mean_absolute_return": 0.0
+    },
+    "normalized_sha256": "e89c6d2182d737df66e95a37835e4e4ca4d807f1fa30818b42f84a99e73e0e6a",
+    "factors": {
+      "processed": 65536,
+      "sequence_errors": 0,
+      "instrument_count": 1,
+      "total_quantity": 6447.065999995771,
+      "total_notional": 28279252.13078065,
+      "mean_absolute_return": 1.1243554301474702e-06
+    }
+  }
+]

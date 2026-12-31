@@ -1,0 +1,12 @@
+{
+  "source_and_input_identities_unchanged": true,
+  "identity_file_count": 66,
+  "exact_frame_comparisons": 72,
+  "workers": 8,
+  "trades": 20,
+  "terminal_position": 0,
+  "reconciled_net_cash": 2833.18600000022,
+  "reported_net_pnl": 2833.1859999998906,
+  "absolute_tolerance": 1e-08,
+  "scope": "Profiler transparency and flat-position cash reconciliation; not an independent strategy oracle or performance qualification."
+}

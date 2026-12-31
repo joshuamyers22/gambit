@@ -1,0 +1,21 @@
+2026-12-31T05:14:15.2112982Z Installed 28 packages in 41ms
+2026-12-31T05:14:15.9897463Z WARNING:pip_audit._cli:--no-deps is supported, but users are encouraged to fully hash their pinned dependencies
+2026-12-31T05:14:15.9898584Z WARNING:pip_audit._cli:Consider using a tool like `pip-compile`: https://pip-tools.readthedocs.io/en/latest/#using-hashes
+2026-12-31T05:14:17.0573836Z Found 12 known vulnerabilities in 3 packages
+2026-12-31T05:14:17.0574484Z Name      Version ID                  Fix Versions
+2026-12-31T05:14:17.0574740Z --------- ------- ------------------- ------------
+2026-12-31T05:14:17.0574972Z bleach    6.4.0   GHSA-g75f-g53v-794x
+2026-12-31T05:14:17.0575272Z soupsieve 2.9.2   CVE-2026-126192     2.10.0
+2026-12-31T05:14:17.0575535Z soupsieve 2.9.2   CVE-2026-126190     4.0.0
+2026-12-31T05:14:17.0575776Z soupsieve 2.9.2   CVE-2026-126193     3.0.2
+2026-12-31T05:14:17.0576049Z soupsieve 2.9.2   CVE-2026-126191     3.0.2
+2026-12-31T05:14:17.0576329Z tornado   6.5.8   GHSA-chx6-46f5-w4vp 6.5.9
+2026-12-31T05:14:17.0576586Z tornado   6.5.8   GHSA-c2m8-h5v5-343r 6.5.9
+2026-12-31T05:14:17.0576955Z tornado   6.5.8   GHSA-3hv7-mjh2-fv65 6.5.9
+2026-12-31T05:14:17.0577187Z tornado   6.5.8   CVE-2026-116577     6.6
+2026-12-31T05:14:17.0577392Z tornado   6.5.8   CVE-2026-115927     6.6
+2026-12-31T05:14:17.0577582Z tornado   6.5.8   CVE-2026-116578     6.6
+2026-12-31T05:14:17.0577774Z tornado   6.5.8   CVE-2026-126347     6.6.1
+2026-12-31T05:14:17.1152594Z make: *** [Makefile:10: audit] Error 1
+2026-12-31T05:14:17.1166096Z ##[error]Process completed with exit code 2.
+2026-12-31T05:14:17.1266682Z Post job cleanup.

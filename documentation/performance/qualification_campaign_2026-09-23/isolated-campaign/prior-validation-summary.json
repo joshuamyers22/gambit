@@ -1,0 +1,61 @@
+{
+  "all_optional_batch_stage_times_null": true,
+  "canonical_parity": true,
+  "ordinary_acceptance_profile": true,
+  "qualification_summary": {
+    "contract": "gambit-fifo-latency-v1",
+    "execution_seconds": {
+      "count": 3,
+      "jitter": 4.015166196,
+      "maximum": 4.032953824,
+      "p50": 0.017787628000000003,
+      "p95": 4.032953824,
+      "p99": 4.032953824,
+      "p99_9": null
+    },
+    "failed_trials": 0,
+    "harness_seconds": {
+      "count": 3,
+      "jitter": 54.818409083,
+      "maximum": 55.385863666,
+      "p50": 0.567454583,
+      "p95": 55.385863666,
+      "p99": 55.385863666,
+      "p99_9": null
+    },
+    "ineligibility_reasons": [
+      "mixed workload, source, host, build or variant identities",
+      "requires exactly four distinct sessions of 50 trials",
+      "not the primary synthetic/default-chunk workload",
+      "session conditions not supplied",
+      "input/result controls differ between trials",
+      "primary canonical controls not verified"
+    ],
+    "p99_9_qualified": false,
+    "p99_descriptive_only": true,
+    "peak_rss_bytes": {
+      "count": 3,
+      "jitter": 80920576,
+      "maximum": 212680704,
+      "p50": 131760128,
+      "p95": 212680704,
+      "p99": 212680704,
+      "p99_9": null
+    },
+    "qualification": "pending_independent_evidence",
+    "remaining_evidence": [
+      "independent full-volume trace parity",
+      "same-commit platform/sanitizer gates",
+      "acceptance-profile and session independence review",
+      "owner disposition"
+    ],
+    "schema": "gambit-controlled-replay-v1",
+    "sessions": {
+      "acceptance-profile-validation": 3
+    },
+    "successful_trials": 3,
+    "timing_gate": "ineligible",
+    "trials": 3
+  },
+  "thresholds_unchanged": true
+}

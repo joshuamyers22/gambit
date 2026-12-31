@@ -3,8 +3,9 @@
 # $$_ %%checkall
 from __future__ import annotations
 
-from collections.abc import Sequence
+from collections.abc import Iterator, Sequence
 from functools import reduce
+from heapq import heapify, heappop, heapreplace
 from typing import Any
 
 import numpy as np
@@ -85,44 +86,63 @@ class Portfolio:
         strategies: Sequence[Strategy] | None,
         start_date: np.datetime64 = NAT,
         end_date: np.datetime64 = NAT,
-    ) -> tuple[np.ndarray, Sequence[tuple[Strategy, np.ndarray]]]:
-        """
-        >>> class Strategy:
-        ...    def __init__(self, num):
-        ...        self.timestamps = [
-        ...            np.array(['2018-01-01', '2018-01-02', '2018-01-03'], dtype='M8[D]'),
-        ...            np.array(['2018-01-02', '2018-01-03', '2018-01-04'], dtype='M8[D]')][num]
-        ...        self.num = num
-        ...    def _generate_order_iterations(self, start_date, end_date):
-        ...        pass
-        ...    def __repr__(self):
-        ...        return f'{self.num}'
-        >>> all_timestamps, orders_iter = Portfolio._generate_order_iterations(None, [Strategy(0), Strategy(1)])
-        >>> assert(all(all_timestamps == np.array(['2018-01-01', '2018-01-02', '2018-01-03','2018-01-04'], dtype = 'M8[D]')))
-        >>> assert(all(orders_iter[0][1] == np.array([0, 1, 2, 3])))
-        >>> assert(all(orders_iter[1][1] == np.array([0, 0, 1, 2])))
+    ) -> Iterator[tuple[Strategy, int]]:
+        """Prepare all strategies, then stream every bounded heartbeat in order.
+
+        Equal timestamps use selected-strategy order. Identical grids need only
+        a shared index loop; other grids retain one heap entry per strategy.
+
+        >>> class Grid:
+        ...     def __init__(self, dates):
+        ...         self.timestamps = np.array(dates, dtype="datetime64[D]")
+        ...     def _generate_order_iterations(self, **kwargs):
+        ...         pass
+        >>> first = Grid(['2018-01-01', '2018-01-02'])
+        >>> second = Grid(['2018-01-02', '2018-01-03'])
+        >>> list(Portfolio._generate_order_iterations(None, [first, second])) == [
+        ...     (first, 0), (first, 1), (second, 0), (second, 1)]
+        True
         """
         start_date, end_date = validate_date_range(start_date, end_date, owner="portfolio rule execution")
-        if strategies is None:
-            strategies = tuple(self.strategies.values())
-
-        timestamps_list = [strategy.timestamps for strategy in strategies]
-
-        all_timestamps = np.array(reduce(np.union1d, timestamps_list))
-
-        if not np.isnat(start_date):
-            all_timestamps = all_timestamps[(all_timestamps >= start_date)]
-        if not np.isnat(end_date):
-            all_timestamps = all_timestamps[(all_timestamps <= end_date)]
-
-        iterations: list[tuple[Strategy, np.ndarray]] = []
-
-        for strategy in strategies:
-            indices = np.asarray(np.searchsorted(strategy.timestamps, all_timestamps))
-            iterations.append((strategy, indices))
+        selected = tuple(self.strategies.values()) if strategies is None else tuple(strategies)
+        for strategy in selected:
             strategy._generate_order_iterations(start_date=start_date, end_date=end_date)
+        if not selected:
+            return iter(())
 
-        return all_timestamps, iterations
+        grids = [strategy.timestamps for strategy in selected]
+
+        def bounds(grid: np.ndarray) -> tuple[int, int]:
+            start = 0 if np.isnat(start_date) else int(np.searchsorted(grid, start_date, side="left"))
+            stop = len(grid) if np.isnat(end_date) else int(np.searchsorted(grid, end_date, side="right"))
+            return start, stop
+
+        if all(np.array_equal(grids[0], grid) for grid in grids[1:]):
+            start, stop = bounds(grids[0])
+            return ((strategy, index) for index in range(start, stop) for strategy in selected)
+
+        # Match NumPy union's common datetime unit. Same-unit grids use views;
+        # mixed-unit conversion is bounded by input size, never strategies × union.
+        common_dtype = np.result_type(*(grid.dtype for grid in grids))
+        times: list[np.ndarray] = [grid.astype(common_dtype, copy=False).view(np.int64) for grid in grids]
+        heap: list[tuple[int, int, int, int]] = []
+        for rank, grid in enumerate(grids):
+            start, stop = bounds(grid)
+            if start < stop:
+                heap.append((int(times[rank][start]), rank, start, stop))
+        heapify(heap)
+
+        def events() -> Iterator[tuple[Strategy, int]]:
+            while heap:
+                _timestamp, rank, index, stop = heap[0]
+                yield selected[rank], index
+                index += 1
+                if index < stop:
+                    heapreplace(heap, (int(times[rank][index]), rank, index, stop))
+                else:
+                    heappop(heap)
+
+        return events()
 
     def run_rules(
         self,
@@ -141,14 +161,8 @@ class Portfolio:
 
         _logger.info(f"generating order iterations: {start_date} {end_date}")
 
-        all_timestamps, iterations = self._generate_order_iterations(strategies, start_date, end_date)
-
-        for i, timestamp in enumerate(all_timestamps):
-            for strategy, indices in iterations:
-                # index into strategy timestamps
-                idx = indices[i]
-                if idx != len(strategy.timestamps) and strategy.timestamps[idx] == timestamp:
-                    strategy._run_iteration(int(idx))
+        for strategy, index in self._generate_order_iterations(strategies, start_date, end_date):
+            strategy._run_iteration(index)
 
         # Make sure we calc to the end for each strategy
         for strategy in strategies:

@@ -1,0 +1,11 @@
+--- a/src/gambit/compute_pnl.pyx
++++ b/src/gambit/compute_pnl.pyx
+@@ -38,7 +38,7 @@
+ 
+ cdef void push_back(TradeVec& self, const Trade& trade) except *:
+     self.size += 1
+-    cdef idx = self._start_idx + self.size - 1
++    cdef Py_ssize_t idx = self._start_idx + self.size - 1
+     # if idx < 0:
+     #    raise RuntimeError(f'invalid idx: {idx}')
+     self._trades[idx] = Trade(trade.qty, trade.price)

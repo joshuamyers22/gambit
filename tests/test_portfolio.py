@@ -16,12 +16,9 @@ def test_portfolio_generates_iterations_from_registered_strategies_by_default() 
     portfolio = Portfolio()
     portfolio.add_strategy("alpha", strategy)
 
-    combined, iterations = portfolio._generate_order_iterations(None)
+    iterations = list(portfolio._generate_order_iterations(None))
 
-    assert np.array_equal(combined, timestamps)
-    assert len(iterations) == 1
-    assert iterations[0][0] is strategy
-    assert np.array_equal(iterations[0][1], np.array([0, 1]))
+    assert iterations == [(strategy, 0), (strategy, 1)]
 
 
 def test_portfolio_rejects_duplicate_strategy_registration_atomically() -> None:

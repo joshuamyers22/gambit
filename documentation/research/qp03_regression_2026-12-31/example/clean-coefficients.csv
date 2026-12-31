@@ -1,0 +1,4 @@
+term,estimate,standard_error,statistic,p_value,ci_lower,ci_upper
+intercept,1.0,,,,,
+x1,2.0000000000000018,,,,,
+x2,-0.5,,,,,

@@ -1,0 +1,12 @@
+{
+  "timing_trials": 64,
+  "cold_trials": 32,
+  "warm_trials": 32,
+  "cold_byte_parity_workers": 4,
+  "frozen_source_hashes": "matched",
+  "source_and_native_identities": "matched",
+  "storage_gates": "passed",
+  "summary_recomputed": "matched",
+  "tests": 61,
+  "lint": "passed"
+}

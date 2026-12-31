@@ -1,0 +1,184 @@
+{
+  "disposition": "reject both variants; original source and active native retained",
+  "limitations": "Unreserved development screening; sample tails and RSS do not prove causal regressions. No unexplained regression tradeoff accepted.",
+  "native_extension_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39",
+  "native_source_sha256": "f105edf624b52419ce35d1951f3554842b9f0168eb83cbb0c857812f1eeaca37",
+  "not_run": [
+    "1m dense",
+    "sparse pilot/full screen",
+    "chunk controls",
+    "independent full-volume oracle",
+    "sanitizers",
+    "candidate release CI"
+  ],
+  "performance_qualification": false,
+  "reason": "Both variants fail first dense p95 guard and neither has a conclusive median benefit. Stop without using the optional third variant or expanding an ineligible campaign.",
+  "results": {
+    "counter-and-time": {
+      "comparison": {
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260920,
+        "comparisons": {
+          "execution_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.005605418999999997,
+              "maximum": 0.023284838999999998,
+              "p50": 0.01767942,
+              "p95": 0.020092002999999997,
+              "p99": 0.023284838999999998,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.005282745999999998,
+              "maximum": 0.022488123,
+              "p50": 0.017205377,
+              "p95": 0.021854370999999997,
+              "p99": 0.022488123,
+              "p99_9": null
+            },
+            "p95_ratio": 1.087714898310537
+          },
+          "harness_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.0990830840000001,
+              "maximum": 0.671456334,
+              "p50": 0.57237325,
+              "p95": 0.650749084,
+              "p99": 0.671456334,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.07365483400000006,
+              "maximum": 0.641926917,
+              "p50": 0.568272083,
+              "p95": 0.632833542,
+              "p99": 0.641926917,
+              "p99_9": null
+            },
+            "p95_ratio": 0.972469355024094
+          },
+          "peak_rss_bytes": {
+            "baseline": {
+              "count": 30,
+              "jitter": 27852800,
+              "maximum": 147324928,
+              "p50": 119472128,
+              "p95": 143360000,
+              "p99": 147324928,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 25591808,
+              "maximum": 156729344,
+              "p50": 131137536,
+              "p95": 150781952,
+              "p99": 156729344,
+              "p99_9": null
+            },
+            "p95_ratio": 1.0517714285714286
+          }
+        },
+        "interpretation": "screening only; requires session, instrumentation and correctness review",
+        "median_execution_reduction": 0.005859166952180472,
+        "paired_bootstrap_95_interval": [
+          -0.03574333334484736,
+          0.03434073554508038
+        ],
+        "status": "no_retention_signal"
+      },
+      "maximum_rss_ratio": 1.0638345195729537,
+      "paired_controls_and_identities_matched": true,
+      "retained": false,
+      "trials": 60
+    },
+    "counter-only": {
+      "comparison": {
+        "bootstrap_resamples": 10000,
+        "bootstrap_seed": 20260920,
+        "comparisons": {
+          "execution_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.002964293,
+              "maximum": 0.020486418,
+              "p50": 0.017522125,
+              "p95": 0.018959416,
+              "p99": 0.020486418,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.006627707999999996,
+              "maximum": 0.023832001,
+              "p50": 0.017204293000000002,
+              "p95": 0.02228008,
+              "p99": 0.023832001,
+              "p99_9": null
+            },
+            "p95_ratio": 1.1751459011184733
+          },
+          "harness_seconds": {
+            "baseline": {
+              "count": 30,
+              "jitter": 0.10635516600000006,
+              "maximum": 0.683606208,
+              "p50": 0.577251042,
+              "p95": 0.672965041,
+              "p99": 0.683606208,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 0.09179237499999993,
+              "maximum": 0.662311291,
+              "p50": 0.570518916,
+              "p95": 0.647608417,
+              "p99": 0.662311291,
+              "p99_9": null
+            },
+            "p95_ratio": 0.9623210383078429
+          },
+          "peak_rss_bytes": {
+            "baseline": {
+              "count": 30,
+              "jitter": 28737536,
+              "maximum": 148668416,
+              "p50": 119930880,
+              "p95": 139526144,
+              "p99": 148668416,
+              "p99_9": null
+            },
+            "candidate": {
+              "count": 30,
+              "jitter": 18481152,
+              "maximum": 146325504,
+              "p50": 127844352,
+              "p95": 142458880,
+              "p99": 146325504,
+              "p99_9": null
+            },
+            "p95_ratio": 1.0210192578675434
+          }
+        },
+        "interpretation": "screening only; requires session, instrumentation and correctness review",
+        "median_execution_reduction": 0.014749151009612216,
+        "paired_bootstrap_95_interval": [
+          -0.0184078970920869,
+          0.035392240436997235
+        ],
+        "status": "no_retention_signal"
+      },
+      "maximum_rss_ratio": 0.9842406876790831,
+      "paired_controls_and_identities_matched": true,
+      "retained": false,
+      "trials": 60
+    }
+  },
+  "source_variants": 2,
+  "total_trials": 120
+}

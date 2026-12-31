@@ -1,0 +1,15 @@
+{
+  "source_review": "FIFO traverses with local processed and last receive state under existing mutex. Values commit on success and in catch before failed flag. Helpers do not inspect them; market process uses member references. Validation remains interleaved with each event.",
+  "assembly": {
+    "counter_register": "x28 (next count in x20)",
+    "receive_register": "x23, reused for instrument pointer after validation",
+    "per_event_exception_spill": "str x23,[sp,#0x60] at 0x37b64",
+    "counter_and_receive_commits": [
+      "0x37ffc/0x38000 normal exit",
+      "0x382fc/0x38300 exception"
+    ],
+    "aggressor_predicate": "unchanged two branches",
+    "bounds_computation": "still in loop"
+  },
+  "decision": "performance screening required; no measured benefit yet"
+}

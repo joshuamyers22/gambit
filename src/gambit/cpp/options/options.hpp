@@ -16,6 +16,15 @@ double vega(double S, double K, double t, double r, double sigma, double q = 0);
 double rho(bool call, double S, double K, double t, double r, double sigma, double q = 0);
 double implied_vol(bool call, double price, double S, double K, double t, double r, double q = 0);
 
+struct BlackScholesGreeks {
+    double price, delta, gamma, theta, vega, rho;
+};
+
+// Positive finite S/K/t/sigma and finite r/q are preconditions. The batch
+// boundary validates owned input snapshots and checks representable outputs.
+BlackScholesGreeks black_scholes_greeks(bool call, double S, double K, double t,
+                                       double r, double sigma, double q = 0);
+
 // From lets be rational
 
 #include "../lets_be_rational/importexport.h"

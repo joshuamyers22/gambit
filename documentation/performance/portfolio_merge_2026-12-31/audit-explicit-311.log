@@ -1,0 +1,10 @@
+uv export --frozen --all-extras --no-extra dev --no-extra docs --no-dev --no-emit-project | \
+		uv tool run --python "3.11" pip-audit==2.10.1 --strict --disable-pip --no-deps -r /dev/stdin
+Installed 29 packages in 43ms
+WARNING:pip_audit._cli:--no-deps is supported, but users are encouraged to fully hash their pinned dependencies
+WARNING:pip_audit._cli:Consider using a tool like `pip-compile`: https://pip-tools.readthedocs.io/en/latest/#using-hashes
+Found 1 known vulnerability in 1 package
+Name   Version ID                  Fix Versions
+------ ------- ------------------- ------------
+bleach 6.4.0   GHSA-g75f-g53v-794x
+make: *** [audit] Error 1

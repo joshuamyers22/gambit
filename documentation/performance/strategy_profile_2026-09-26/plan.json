@@ -1,0 +1,28 @@
+{
+  "workload": "Existing notebook AAPL overnight-entry, stop and EOD-exit example; bundled January 2023 minute bars",
+  "parameters": {
+    "stop_pct": -0.002,
+    "ret_threshold": 0.002
+  },
+  "rows": 7410,
+  "sequence": [
+    "baseline",
+    "profile",
+    "baseline",
+    "profile",
+    "baseline",
+    "profile",
+    "baseline",
+    "baseline"
+  ],
+  "fresh_process": true,
+  "timeout_seconds_per_worker": 180,
+  "measurement": "Separately time factory load/preparation, Strategy.run, existing stages, provenance and result construction; cProfile only around Strategy.run in separate workers",
+  "controls": "Exact hashes of all nine result frames, schemas/shapes, non-timing telemetry; compare across modes",
+  "limitations": [
+    "example workload; not production qualification",
+    "no cold-cache or quiet interval assertion",
+    "cProfile distorts execution times; use baseline wall-clock measurements",
+    "no code optimization or safety-check removal"
+  ]
+}

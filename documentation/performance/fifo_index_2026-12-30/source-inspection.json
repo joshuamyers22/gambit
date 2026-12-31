@@ -1,0 +1,10 @@
+{
+  "starting_revision": "8e90430dec539f63899b049df8fe7aa40038482b",
+  "original_sha256": "e3f8f2f90e89dd3313cda6e10bb1d932399d52562df6b464bc06410696ec8e10",
+  "safe_baseline_sha256": "172635f9237532175b84fe0ab1ed1dbc2c6ea8efa0ef3e2b012fae7a6ea7052f",
+  "candidate_sha256": "cfe2e1847877804c4040ec6fc2880f37d8120b794ca433a1be59fa26adb5df16",
+  "typed_delta_one_declaration": true,
+  "before_boxing_and_index_conversion": true,
+  "after_native_index_no_boxing": true,
+  "notebook_markers_preserved": true
+}

@@ -1,0 +1,55 @@
+{
+  "iterations": 100000,
+  "repeats": 9,
+  "ns_per_message": [
+    {
+      "general": 1737.91542,
+      "fixed": 644.87084
+    },
+    {
+      "fixed": 613.4775,
+      "general": 1731.075
+    },
+    {
+      "general": 1742.885,
+      "fixed": 591.77125
+    },
+    {
+      "fixed": 595.17417,
+      "general": 1736.32875
+    },
+    {
+      "general": 1754.65459,
+      "fixed": 603.08292
+    },
+    {
+      "fixed": 612.22042,
+      "general": 1767.12083
+    },
+    {
+      "general": 1761.49208,
+      "fixed": 583.48083
+    },
+    {
+      "fixed": 585.03875,
+      "general": 1720.46833
+    },
+    {
+      "general": 1717.3325,
+      "fixed": 594.36958
+    }
+  ],
+  "median_reduction_percent": 65.62953623824048,
+  "scope": "format/write/flush to /dev/null; excludes parent pipe handling and is not the execution-overhead gate",
+  "conditions": {
+    "observed_at": "2026-09-23T01:41:00.899107+00:00",
+    "load_average": [
+      2.4248046875,
+      2.3583984375,
+      1.986328125
+    ],
+    "power": "Now drawing from 'AC Power'",
+    "thermal": "Error:Failed to get thermal warning level with error code 0xe00002bc\nError: Failed to get performance warning level with error code 0xe00002bc\nError: No CPU power status with error code 0xe00002bc",
+    "power_settings": "AC Power:\n Sleep On Power Button 1\n lowpowermode         0\n standby              0\n powernap             1\n ttyskeepawake        1\n womp                 1\n displaysleep         10\n networkoversleep     0\n sleep                1\n autorestart          0\n tcpkeepalive         1\n disksleep            10"
+  }
+}

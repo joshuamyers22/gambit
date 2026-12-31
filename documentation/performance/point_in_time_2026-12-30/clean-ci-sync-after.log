@@ -1,0 +1,6 @@
+Downloading cython (3.0MiB)
+ Downloaded cython
+Prepared 1 package in 195ms
+Installed 2 packages in 5ms
+ + cython==3.3.2
+ + setuptools==84.2.1

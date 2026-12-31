@@ -1,0 +1,53 @@
+{
+  "summary": {
+    "evaluation": 19,
+    "excluded": 0,
+    "purged": 1,
+    "rows": 60,
+    "training": 40,
+    "unseen": 0
+  },
+  "influential_row": "synthetic-17",
+  "maximum_cooks_distance": 81.16876344740237,
+  "coefficients": [
+    {
+      "term": "intercept",
+      "estimate": 1.9921041307730059,
+      "standard_error": 1.0036176072436545,
+      "statistic": 1.984923457295793,
+      "p_value": 0.04715298813002974,
+      "ci_lower": 0.025049766325177858,
+      "ci_upper": 3.9591584952208336
+    },
+    {
+      "term": "x1",
+      "estimate": 3.3578736909759113,
+      "standard_error": 1.3586504643843662,
+      "statistic": 2.4714772334747894,
+      "p_value": 0.013455611861560808,
+      "ci_lower": 0.6949677132039342,
+      "ci_upper": 6.020779668747888
+    },
+    {
+      "term": "x2",
+      "estimate": -0.5786053778655723,
+      "standard_error": 0.2707631647774813,
+      "statistic": -2.136942734958361,
+      "p_value": 0.032602649571192084,
+      "ci_lower": -1.1092914291695197,
+      "ci_upper": -0.0479193265616249
+    }
+  ],
+  "identities": {
+    "clean": {
+      "input": "c535073040c456280a92cf611f1a9d77aec695de0d76f5f5eb389e537c13fc2e",
+      "fit": "02dd537d29b934104619d35bb8695fc36a755c7f88ccf4455dea13c83374885e",
+      "results": "ab50bcf2292b5b6979dcf8978e94efdbdad3d1d80a1cc405b5c9ed06d0406ccf"
+    },
+    "influential": {
+      "input": "186675e03789e9f1eedf30bab598b77753c592ec5f34a9cf186ed664f4e8a675",
+      "fit": "e9ba4c3f3028e315ac3fa22ae49def3e441ed32a653883e2d1f20ebd1b7cbb28",
+      "results": "877c54fa541df5356b5a053e9063108ce8497c94b44dd6e41c7530d5e40f678c"
+    }
+  }
+}

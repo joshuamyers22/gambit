@@ -1,0 +1,123 @@
+--- baseline/binance_trade_replay.py
++++ candidate/binance_trade_replay.py
+@@ -123,14 +123,16 @@
+ 
+ def run(root, receipt_path, *, path="direct", decode_batch=65536, batch=4096,
+         capacity=65536, timeout=600, pre_buffer=False, preparation="optimized",
+-        decode_parallel=True):
++        decode_parallel=True, cache_mode="prewarm", disk_entry_id=None, hash_records=False):
+     import pyarrow as pa
+     import pyarrow.parquet as pq
+ 
+     if (path not in ("direct", "in_place") or not 0 < batch <= capacity <= 1048576 or
+             capacity < 2 or capacity & (capacity - 1) or not 0 < decode_batch <= 1048576 or
+             not 0 < timeout <= 3600 or type(pre_buffer) is not bool or
+-            preparation not in PREPARATIONS or type(decode_parallel) is not bool):
++            preparation not in PREPARATIONS or type(decode_parallel) is not bool or
++            cache_mode not in ("prewarm", "warm", "cold") or type(hash_records) is not bool or
++            cache_mode != "prewarm" and (type(disk_entry_id) is not int or disk_entry_id <= 0)):
+         raise ValueError("invalid replay bounds")
+     receipt_bytes = Path(receipt_path).read_bytes()
+     receipt = json.loads(receipt_bytes)
+@@ -138,9 +140,19 @@
+         raise ValueError("source receipt is not complete")
+     source = Path(root) / receipt["parquet_path"]
+     stat = source.stat()
+-    digest = sha256(source)  # outside timing; explicitly warms the file cache
++    verification_started = time.perf_counter()
++    digest = sha256(source)  # outside timing; cold mode invalidates these pages below
++    verification_seconds = time.perf_counter() - verification_started
+     if digest != receipt["parquet_sha256"] or stat.st_size != receipt["parquet_bytes"]:
+         raise ValueError("source does not match receipt")
++    storage_probe = None
++    if cache_mode != "prewarm":
++        try:
++            from .cold_file_cache import StorageProbe
++        except ImportError:
++            from cold_file_cache import StorageProbe
++        storage_probe = StorageProbe(source, cache_mode, disk_entry_id)
++    record_digest = hashlib.sha256() if hash_records else None
+     processor = TickFactorProcessor()
+     ring = TickRing(capacity)
+     stop = threading.Event()
+@@ -188,6 +200,13 @@
+                 metadata.get(b"archive_sha256", b"").decode() != receipt["archive_sha256"] or
+                 parquet.metadata.num_rows != receipt["rows"]):
+             raise ValueError("Parquet metadata differs from source receipt")
++        projected_bytes = 0
++        if storage_probe:
++            for group in range(parquet.num_row_groups):
++                row_group = parquet.metadata.row_group(group)
++                projected_bytes += sum(row_group.column(index).total_compressed_size
++                                       for index in range(row_group.num_columns)
++                                       if row_group.column(index).path_in_schema in COLUMNS)
+         # The CLI configures the Arrow pool once in its isolated worker. Library
+         # callers retain control of their process-wide Arrow pool configuration.
+         batches = iter(parquet.iter_batches(batch_size=decode_batch, columns=COLUMNS,
+@@ -203,6 +222,8 @@
+             before = time.perf_counter()
+             records, control = normalize(raw, count, previous_id, previous_time, workspace=workspace,
+                                          dictionary_prices=preparation in ("dictionary", "optimized"))
++            if record_digest:
++                record_digest.update(memoryview(records).cast("B"))
+             if first is None:
+                 first = control
+             previous_id, previous_time = control["last_trade_id"], control["last_timestamp_us"]
+@@ -240,6 +261,7 @@
+         ring.close()
+         if thread:
+             thread.join(.25)
++    storage = storage_probe.finish(projected_bytes, elapsed) if storage_probe else None
+     snapshot = processor.snapshot
+     controls = dict(rows=count, first_trade_id=first["first_trade_id"] if first else None,
+                     first_timestamp_us=first["first_timestamp_us"] if first else None,
+@@ -256,18 +278,22 @@
+     after = source.stat()
+     if (stat.st_size, stat.st_mtime_ns) != (after.st_size, after.st_mtime_ns):
+         raise AssertionError("source changed during replay")
+-    return dict(status="ok", source=str(source), symbol=receipt["symbol"], month=receipt["month"],
++    return dict(status="ok" if storage is None or storage["cache_and_io_gate"] else "storage_validation_failed",
++                source=str(source), symbol=receipt["symbol"], month=receipt["month"],
+                 source_sha256=digest, receipt_sha256=hashlib.sha256(receipt_bytes).hexdigest(),
+                 source_bytes=stat.st_size, controls=controls, path=path, decode_batch=decode_batch,
+                 batch=batch, capacity=capacity, pre_buffer=pre_buffer, preparation=preparation,
+                 decode_parallel=decode_parallel, arrow_cpu_threads=pa.cpu_count(),
++                storage=storage, source_verification_seconds=verification_seconds,
++                normalized_sha256=record_digest.hexdigest() if record_digest else None,
+                 wall_seconds=elapsed, cpu_seconds=cpu_seconds,
+                 records_per_second=count / elapsed, stages=stages, admission_waits=waits,
+                 peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss *
+                 (1 if sys.platform == "darwin" else 1024), ring_metrics=metrics,
+                 factors={k: v for k, v in snapshot.items() if k not in UNAVAILABLE},
+                 unavailable_factors=UNAVAILABLE, shutdown="joined" if thread else "no_worker",
+-                cache_state="SHA256 pre-read; OS cache uncontrolled; not cold-storage evidence",
++                cache_state="SHA256 pre-read; OS cache uncontrolled; not cold-storage evidence"
++                if storage is None else f"verified {cache_mode} file pages; inspect storage.cache_and_io_gate",
+                 native_sha256=sha256(_factor_cache.__file__), python=sys.version,
+                 numpy=np.__version__, pyarrow=pa.__version__, platform=platform.platform())
+ 
+@@ -283,6 +309,9 @@
+                         help="baseline, individual optimizations, or both (default)")
+     parser.add_argument("--decode-threads", type=int, choices=(1, 2, 4, 6), default=4,
+                         help="Arrow worker CPU pool limit; 1 restores serial column decode")
++    parser.add_argument("--cache-mode", choices=("prewarm", "warm", "cold"), default="prewarm")
++    parser.add_argument("--disk-entry-id", type=int, help="verified physical HDD IORegistry entry ID")
++    parser.add_argument("--hash-records", action="store_true", help="diagnostic full-byte parity; adds timed work")
+     parser.add_argument("--output", type=Path, required=True)
+     args = parser.parse_args()
+     import pyarrow as pa
+@@ -291,10 +320,13 @@
+     # global Arrow pool inside run(). Serial mode also disables column threading.
+     pa.set_cpu_count(args.decode_threads)
+     result = run(args.root, args.receipt, path=args.path, pre_buffer=args.pre_buffer,
+-                 preparation=args.preparation, decode_parallel=args.decode_threads > 1)
++                 preparation=args.preparation, decode_parallel=args.decode_threads > 1,
++                 cache_mode=args.cache_mode, disk_entry_id=args.disk_entry_id, hash_records=args.hash_records)
+     args.output.write_text(json.dumps(result, indent=2) + "\n")
+     print(json.dumps(dict(status=result["status"], symbol=result["symbol"], path=result["path"],
+                           seconds=result["wall_seconds"], ticks_per_second=result["records_per_second"])))
++    if result["storage"] is not None and not result["storage"]["cache_and_io_gate"]:
++        raise SystemExit("trial retained but cold/warm physical-I/O validation failed")
+ 
+ 
+ if __name__ == "__main__":

@@ -1,0 +1,2107 @@
+{
+  "captures": {
+    "dense-raw": {
+      "collapsed_table_entries_verified": 118,
+      "instructions": [
+        {
+          "address": "0x37bb4",
+          "instruction": "ldr\tx8, [x21]",
+          "offset": 320,
+          "region": "sequence_and_counter_validation",
+          "samples": 1438
+        },
+        {
+          "address": "0x37b90",
+          "instruction": "cmp\tw9, #0x1",
+          "offset": 284,
+          "region": "trade_validation",
+          "samples": 1386
+        },
+        {
+          "address": "0x37b34",
+          "instruction": "ldr\tx8, [x23, #0x10]",
+          "offset": 192,
+          "region": "countdown",
+          "samples": 1027
+        },
+        {
+          "address": "0x37bb8",
+          "instruction": "ldr\tx10, [x19, #0xd8]",
+          "offset": 324,
+          "region": "sequence_and_counter_validation",
+          "samples": 320
+        },
+        {
+          "address": "0x37b3c",
+          "instruction": "str\tx8, [x23, #0x10]",
+          "offset": 200,
+          "region": "countdown",
+          "samples": 292
+        },
+        {
+          "address": "0x37c7c",
+          "instruction": "ldur\tx8, [x11, #-0x28]",
+          "offset": 520,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 240
+        },
+        {
+          "address": "0x37b54",
+          "instruction": "str\tx8, [x19, #0xd8]",
+          "offset": 224,
+          "region": "receive_and_processed_updates",
+          "samples": 232
+        },
+        {
+          "address": "0x37bdc",
+          "instruction": "ldp\tw12, w13, [x21, #0x38]",
+          "offset": 360,
+          "region": "instrument_bounds_and_flags",
+          "samples": 229
+        },
+        {
+          "address": "0x37bf4",
+          "instruction": "ldr\tx10, [x21, #0x10]",
+          "offset": 384,
+          "region": "event_time_and_feed_age",
+          "samples": 204
+        },
+        {
+          "address": "0x37c0c",
+          "instruction": "cbz\tx8, 0x37c1c",
+          "offset": 408,
+          "region": "receive_time_ordering",
+          "samples": 203
+        },
+        {
+          "address": "0x37c3c",
+          "instruction": "fmov\tw13, s1",
+          "offset": 456,
+          "region": "book_price_and_size_validation",
+          "samples": 200
+        },
+        {
+          "address": "0x37b6c",
+          "instruction": "ldr\tx8, [x21, #0x48]",
+          "offset": 248,
+          "region": "trade_validation",
+          "samples": 188
+        },
+        {
+          "address": "0x37b78",
+          "instruction": "ldr\tx5, [x21, #0x40]",
+          "offset": 260,
+          "region": "trade_validation",
+          "samples": 182
+        },
+        {
+          "address": "0x37c74",
+          "instruction": "ldur\tx14, [x11, #-0x8]",
+          "offset": 512,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 182
+        },
+        {
+          "address": "0x37b64",
+          "instruction": "ldr\tw8, [x21, #0x54]",
+          "offset": 240,
+          "region": "trade_validation",
+          "samples": 165
+        },
+        {
+          "address": "0x37b74",
+          "instruction": "cbz\tx8, 0x37b9c",
+          "offset": 256,
+          "region": "trade_validation",
+          "samples": 145
+        },
+        {
+          "address": "0x37b84",
+          "instruction": "ldr\tw9, [x21, #0x50]",
+          "offset": 272,
+          "region": "trade_validation",
+          "samples": 140
+        },
+        {
+          "address": "0x37c10",
+          "instruction": "ldr\tx13, [x19, #0xf0]",
+          "offset": 412,
+          "region": "receive_time_ordering",
+          "samples": 138
+        },
+        {
+          "address": "0x37c00",
+          "instruction": "ldr\tx14, [x19, #0xe0]",
+          "offset": 396,
+          "region": "event_time_and_feed_age",
+          "samples": 118
+        },
+        {
+          "address": "0x37bc4",
+          "instruction": "cmn\tx10, #0x1",
+          "offset": 336,
+          "region": "sequence_and_counter_validation",
+          "samples": 113
+        },
+        {
+          "address": "0x37bec",
+          "instruction": "ldr\tx13, [x21, #0x8]",
+          "offset": 376,
+          "region": "event_time_and_feed_age",
+          "samples": 103
+        },
+        {
+          "address": "0x37c4c",
+          "instruction": "ldr\tx11, [x23, #0x18]",
+          "offset": 472,
+          "region": "instrument_address_mark_and_pending",
+          "samples": 102
+        },
+        {
+          "address": "0x37d24",
+          "instruction": "ldur\tx9, [x12, #-0x20]",
+          "offset": 688,
+          "region": "queue_arrival",
+          "samples": 98
+        },
+        {
+          "address": "0x37c98",
+          "instruction": "ldr\tx8, [x21, #0x48]",
+          "offset": 548,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 96
+        },
+        {
+          "address": "0x37c54",
+          "instruction": "ldr\tx12, [x19, #0x58]",
+          "offset": 480,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 77
+        },
+        {
+          "address": "0x37cd8",
+          "instruction": "ldr\tx8, [x19, #0xb8]",
+          "offset": 612,
+          "region": "rebalance",
+          "samples": 72
+        },
+        {
+          "address": "0x37c8c",
+          "instruction": "cmp\tx5, x8",
+          "offset": 536,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 63
+        },
+        {
+          "address": "0x37b44",
+          "instruction": "ldr\tx8, [x21, #0x10]",
+          "offset": 208,
+          "region": "receive_and_processed_updates",
+          "samples": 58
+        },
+        {
+          "address": "0x37dbc",
+          "instruction": "stp\tx14, x27, [x8, #0x10]",
+          "offset": 840,
+          "region": "rebalance",
+          "samples": 49
+        },
+        {
+          "address": "0x37ed4",
+          "instruction": "stp\tx26, xzr, [x8]",
+          "offset": 1120,
+          "region": "rebalance",
+          "samples": 46
+        },
+        {
+          "address": "0x37db8",
+          "instruction": "stp\tx12, x15, [x8]",
+          "offset": 836,
+          "region": "rebalance",
+          "samples": 39
+        },
+        {
+          "address": "0x37dc0",
+          "instruction": "str\tx27, [x8, #0x20]",
+          "offset": 844,
+          "region": "rebalance",
+          "samples": 37
+        },
+        {
+          "address": "0x37ee0",
+          "instruction": "stp\txzr, x9, [x8, #0x10]",
+          "offset": 1132,
+          "region": "rebalance",
+          "samples": 34
+        },
+        {
+          "address": "0x37ec8",
+          "instruction": "ldp\tx8, x9, [x19, #0x90]",
+          "offset": 1108,
+          "region": "rebalance",
+          "samples": 29
+        },
+        {
+          "address": "0x37d0c",
+          "instruction": "tbz\tw8, #0x0, 0x37d68",
+          "offset": 664,
+          "region": "rebalance",
+          "samples": 21
+        },
+        {
+          "address": "0x37ee4",
+          "instruction": "str\tx9, [x8, #0x20]",
+          "offset": 1136,
+          "region": "rebalance",
+          "samples": 18
+        },
+        {
+          "address": "0x37cec",
+          "instruction": "ldr\tx9, [x23, #0x18]",
+          "offset": 632,
+          "region": "rebalance",
+          "samples": 17
+        },
+        {
+          "address": "0x37d90",
+          "instruction": "ldr\tx9, [x19, #0xd0]",
+          "offset": 796,
+          "region": "rebalance",
+          "samples": 17
+        },
+        {
+          "address": "0x37d28",
+          "instruction": "ldr\tx14, [x19, #0xc8]",
+          "offset": 692,
+          "region": "queue_arrival",
+          "samples": 12
+        },
+        {
+          "address": "0x37dac",
+          "instruction": "ldr\tx9, [x19, #0x68]",
+          "offset": 824,
+          "region": "rebalance",
+          "samples": 12
+        },
+        {
+          "address": "0x37d50",
+          "instruction": "cmp\tx13, #0x1",
+          "offset": 732,
+          "region": "queue_arrival",
+          "samples": 10
+        },
+        {
+          "address": "0x37d08",
+          "instruction": "str\txzr, [x23, #0x18]",
+          "offset": 660,
+          "region": "rebalance",
+          "samples": 9
+        },
+        {
+          "address": "0x37d3c",
+          "instruction": "ldp\tx14, x15, [x21, #0x18]",
+          "offset": 712,
+          "region": "queue_arrival",
+          "samples": 9
+        },
+        {
+          "address": "0x37d68",
+          "instruction": "ldr\tx8, [x19, #0xb0]",
+          "offset": 756,
+          "region": "rebalance",
+          "samples": 9
+        },
+        {
+          "address": "0x37c64",
+          "instruction": "ldr\tx11, [x3, #-0x30]!",
+          "offset": 496,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 8
+        },
+        {
+          "address": "0x37d6c",
+          "instruction": "ldr\tx9, [x23]",
+          "offset": 760,
+          "region": "rebalance",
+          "samples": 8
+        },
+        {
+          "address": "0x37fd4",
+          "instruction": "cmp\tx9, x14",
+          "offset": 1376,
+          "region": "queue_arrival",
+          "samples": 8
+        },
+        {
+          "address": "0x37b4c",
+          "instruction": "ldr\tx8, [x19, #0xd8]",
+          "offset": 216,
+          "region": "receive_and_processed_updates",
+          "samples": 7
+        },
+        {
+          "address": "0x37d34",
+          "instruction": "b.lt\t0x37b34",
+          "offset": 704,
+          "region": "queue_arrival",
+          "samples": 7
+        },
+        {
+          "address": "0x37eb0",
+          "instruction": "str\tx22, [x19, #0x60]",
+          "offset": 1084,
+          "region": "rebalance",
+          "samples": 7
+        },
+        {
+          "address": "0x37c44",
+          "instruction": "umaddl\tx23, w12, w0, x11",
+          "offset": 464,
+          "region": "instrument_address_mark_and_pending",
+          "samples": 6
+        },
+        {
+          "address": "0x37c90",
+          "instruction": "ccmp\tw9, w10, #0x0, eq",
+          "offset": 540,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 5
+        },
+        {
+          "address": "0x37d14",
+          "instruction": "ldr\tx9, [x23]",
+          "offset": 672,
+          "region": "rebalance",
+          "samples": 5
+        },
+        {
+          "address": "0x37d58",
+          "instruction": "cmp\tx9, x15",
+          "offset": 740,
+          "region": "queue_arrival",
+          "samples": 5
+        },
+        {
+          "address": "0x37b40",
+          "instruction": "b.eq\t0x37cd8",
+          "offset": 204,
+          "region": "countdown",
+          "samples": 4
+        },
+        {
+          "address": "0x37b58",
+          "instruction": "add\tx21, x21, #0x58",
+          "offset": 228,
+          "region": "loop_advance",
+          "samples": 4
+        },
+        {
+          "address": "0x37b68",
+          "instruction": "cbnz\tw8, 0x3809c",
+          "offset": 244,
+          "region": "trade_validation",
+          "samples": 4
+        },
+        {
+          "address": "0x37bcc",
+          "instruction": "ldp\tx11, x10, [x19, #0x40]",
+          "offset": 344,
+          "region": "instrument_bounds_and_flags",
+          "samples": 4
+        },
+        {
+          "address": "0x37c14",
+          "instruction": "cmp\tx10, x13",
+          "offset": 416,
+          "region": "receive_time_ordering",
+          "samples": 4
+        },
+        {
+          "address": "0x37c70",
+          "instruction": "ldur\tx13, [x12, #-0x10]",
+          "offset": 508,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 4
+        },
+        {
+          "address": "0x37d10",
+          "instruction": "mov\tx8, #0x0",
+          "offset": 668,
+          "region": "rebalance",
+          "samples": 4
+        },
+        {
+          "address": "0x37d78",
+          "instruction": "ldp\tx24, x8, [x19, #0x58]",
+          "offset": 772,
+          "region": "rebalance",
+          "samples": 4
+        },
+        {
+          "address": "0x37b28",
+          "instruction": "mov\tw8, #0x4",
+          "offset": 180,
+          "region": "queue_arrival",
+          "samples": 3
+        },
+        {
+          "address": "0x37b60",
+          "instruction": "b.eq\t0x37ff0",
+          "offset": 236,
+          "region": "loop_advance",
+          "samples": 3
+        },
+        {
+          "address": "0x37c1c",
+          "instruction": "ldur\tq1, [x21, #0x28]",
+          "offset": 424,
+          "region": "book_price_and_size_validation",
+          "samples": 3
+        },
+        {
+          "address": "0x37c50",
+          "instruction": "cbz\tx11, 0x37b34",
+          "offset": 476,
+          "region": "instrument_address_mark_and_pending",
+          "samples": 3
+        },
+        {
+          "address": "0x37cac",
+          "instruction": "stur\tx9, [x11, #-0x20]",
+          "offset": 568,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 3
+        },
+        {
+          "address": "0x37cc4",
+          "instruction": "mov\tw0, #0x28",
+          "offset": 592,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 3
+        },
+        {
+          "address": "0x37b5c",
+          "instruction": "subs\tx20, x20, #0x1",
+          "offset": 232,
+          "region": "loop_advance",
+          "samples": 2
+        },
+        {
+          "address": "0x37b80",
+          "instruction": "b.lt\t0x3809c",
+          "offset": 268,
+          "region": "trade_validation",
+          "samples": 2
+        },
+        {
+          "address": "0x37b8c",
+          "instruction": "b.eq\t0x37bb4",
+          "offset": 280,
+          "region": "trade_validation",
+          "samples": 2
+        },
+        {
+          "address": "0x37bf8",
+          "instruction": "subs\tx13, x10, x13",
+          "offset": 388,
+          "region": "event_time_and_feed_age",
+          "samples": 2
+        },
+        {
+          "address": "0x37bfc",
+          "instruction": "b.lt\t0x38080",
+          "offset": 392,
+          "region": "event_time_and_feed_age",
+          "samples": 2
+        },
+        {
+          "address": "0x37c04",
+          "instruction": "cmp\tx13, x14",
+          "offset": 400,
+          "region": "event_time_and_feed_age",
+          "samples": 2
+        },
+        {
+          "address": "0x37dc8",
+          "instruction": "stp\tw13, wzr, [x8, #0x28]",
+          "offset": 852,
+          "region": "rebalance",
+          "samples": 2
+        },
+        {
+          "address": "0x37fc8",
+          "instruction": "str\tx22, [x19, #0x90]",
+          "offset": 1364,
+          "region": "rebalance",
+          "samples": 2
+        },
+        {
+          "address": "0x37b70",
+          "instruction": "tbnz\tx8, #0x3f, 0x3809c",
+          "offset": 252,
+          "region": "trade_validation",
+          "samples": 1
+        },
+        {
+          "address": "0x37be8",
+          "instruction": "b.ne\t0x38080",
+          "offset": 372,
+          "region": "instrument_bounds_and_flags",
+          "samples": 1
+        },
+        {
+          "address": "0x37bf0",
+          "instruction": "tbnz\tx13, #0x3f, 0x38080",
+          "offset": 380,
+          "region": "event_time_and_feed_age",
+          "samples": 1
+        },
+        {
+          "address": "0x37c40",
+          "instruction": "tbnz\tw13, #0x0, 0x38080",
+          "offset": 460,
+          "region": "book_price_and_size_validation",
+          "samples": 1
+        },
+        {
+          "address": "0x37c68",
+          "instruction": "ldr\tx13, [x19, #0x88]",
+          "offset": 500,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 1
+        },
+        {
+          "address": "0x37c80",
+          "instruction": "cmp\tx13, #0x0",
+          "offset": 524,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 1
+        },
+        {
+          "address": "0x37c84",
+          "instruction": "mov\tw10, #-0x1",
+          "offset": 528,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 1
+        },
+        {
+          "address": "0x37c94",
+          "instruction": "b.ne\t0x37b34",
+          "offset": 544,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 1
+        },
+        {
+          "address": "0x37c9c",
+          "instruction": "ldur\tx9, [x11, #-0x20]",
+          "offset": 552,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 1
+        },
+        {
+          "address": "0x37cf4",
+          "instruction": "ldr\tx10, [x19, #0x58]",
+          "offset": 640,
+          "region": "rebalance",
+          "samples": 1
+        },
+        {
+          "address": "0x37d20",
+          "instruction": "b\t0x37d78",
+          "offset": 684,
+          "region": "rebalance",
+          "samples": 1
+        },
+        {
+          "address": "0x37db4",
+          "instruction": "b.hs\t0x37dd0",
+          "offset": 832,
+          "region": "rebalance",
+          "samples": 1
+        },
+        {
+          "address": "0x37ecc",
+          "instruction": "cmp\tx8, x9",
+          "offset": 1112,
+          "region": "rebalance",
+          "samples": 1
+        },
+        {
+          "address": "0x37fcc",
+          "instruction": "str\tx12, [x23, #0x18]",
+          "offset": 1368,
+          "region": "rebalance",
+          "samples": 1
+        }
+      ],
+      "limitation": "Exclusive sampled IP shares; no cycle, branch-miss, causality, or speedup attribution.",
+      "main_thread_samples": 17133,
+      "native_exclusive_samples": 10496,
+      "native_fraction_of_main_thread_observations": 0.6126189225471312,
+      "native_frames": [
+        {
+          "exclusive": 907,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 56 [0x107139974]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139974]"
+        },
+        {
+          "exclusive": 240,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 708 [0x107139c00]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139c00]"
+        },
+        {
+          "exclusive": 158,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 32 [0x10713995c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x10713995c]"
+        },
+        {
+          "exclusive": 91,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 428 [0x107139ae8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139ae8]"
+        },
+        {
+          "exclusive": 90,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 460 [0x107139b08]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139b08]"
+        },
+        {
+          "exclusive": 78,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 436 [0x107139af0]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139af0]"
+        },
+        {
+          "exclusive": 68,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 432 [0x107139aec]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139aec]"
+        },
+        {
+          "exclusive": 46,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 156 [0x1071399d8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x1071399d8]"
+        },
+        {
+          "exclusive": 38,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 452 [0x107139b00]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139b00]"
+        },
+        {
+          "exclusive": 33,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 444 [0x107139af8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139af8]"
+        },
+        {
+          "exclusive": 28,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 68 [0x107139980]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139980]"
+        },
+        {
+          "exclusive": 19,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 404 [0x107139ad0]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139ad0]"
+        },
+        {
+          "exclusive": 17,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 292 [0x107139a60]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139a60]"
+        },
+        {
+          "exclusive": 17,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 336 [0x107139a8c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139a8c]"
+        },
+        {
+          "exclusive": 15,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 352 [0x107139a9c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139a9c]"
+        },
+        {
+          "exclusive": 13,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 180 [0x1071399f0]",
+          "raw_frame": "???  (in <unknown binary>)  [0x1071399f0]"
+        },
+        {
+          "exclusive": 12,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 324 [0x107139a80]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139a80]"
+        },
+        {
+          "exclusive": 12,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 408 [0x107139ad4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139ad4]"
+        },
+        {
+          "exclusive": 9,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 228 [0x107139a20]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139a20]"
+        },
+        {
+          "exclusive": 8,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 84 [0x107139990]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139990]"
+        },
+        {
+          "exclusive": 8,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 164 [0x1071399e0]",
+          "raw_frame": "???  (in <unknown binary>)  [0x1071399e0]"
+        },
+        {
+          "exclusive": 4,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 696 [0x107139bf4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139bf4]"
+        },
+        {
+          "exclusive": 3,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 64 [0x10713997c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x10713997c]"
+        },
+        {
+          "exclusive": 3,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 416 [0x107139adc]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139adc]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 52 [0x107139970]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139970]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 252 [0x107139a38]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139a38]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 348 [0x107139a98]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139a98]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 400 [0x107139acc]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139acc]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 40 [0x107139964]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139964]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 44 [0x107139968]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139968]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 60 [0x107139978]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139978]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 188 [0x1071399f8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x1071399f8]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 192 [0x1071399fc]",
+          "raw_frame": "???  (in <unknown binary>)  [0x1071399fc]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 296 [0x107139a64]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139a64]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 304 [0x107139a6c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139a6c]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 328 [0x107139a84]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139a84]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 332 [0x107139a88]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139a88]"
+        },
+        {
+          "exclusive": 1438,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 320 [0x107137bb4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137bb4]"
+        },
+        {
+          "exclusive": 1386,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 284 [0x107137b90]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b90]"
+        },
+        {
+          "exclusive": 1027,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 192 [0x107137b34]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b34]"
+        },
+        {
+          "exclusive": 320,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 324 [0x107137bb8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137bb8]"
+        },
+        {
+          "exclusive": 292,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 200 [0x107137b3c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b3c]"
+        },
+        {
+          "exclusive": 240,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 520 [0x107137c7c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c7c]"
+        },
+        {
+          "exclusive": 232,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 224 [0x107137b54]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b54]"
+        },
+        {
+          "exclusive": 229,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 360 [0x107137bdc]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137bdc]"
+        },
+        {
+          "exclusive": 204,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 384 [0x107137bf4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137bf4]"
+        },
+        {
+          "exclusive": 203,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 408 [0x107137c0c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c0c]"
+        },
+        {
+          "exclusive": 200,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 456 [0x107137c3c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c3c]"
+        },
+        {
+          "exclusive": 188,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 248 [0x107137b6c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b6c]"
+        },
+        {
+          "exclusive": 182,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 260 [0x107137b78]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b78]"
+        },
+        {
+          "exclusive": 182,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 512 [0x107137c74]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c74]"
+        },
+        {
+          "exclusive": 165,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 240 [0x107137b64]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b64]"
+        },
+        {
+          "exclusive": 145,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 256 [0x107137b74]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b74]"
+        },
+        {
+          "exclusive": 140,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 272 [0x107137b84]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b84]"
+        },
+        {
+          "exclusive": 138,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 412 [0x107137c10]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c10]"
+        },
+        {
+          "exclusive": 118,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 396 [0x107137c00]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c00]"
+        },
+        {
+          "exclusive": 113,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 336 [0x107137bc4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137bc4]"
+        },
+        {
+          "exclusive": 104,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 20 [0x107139950]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139950]"
+        },
+        {
+          "exclusive": 103,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 376 [0x107137bec]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137bec]"
+        },
+        {
+          "exclusive": 102,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 472 [0x107137c4c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c4c]"
+        },
+        {
+          "exclusive": 98,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 688 [0x107137d24]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d24]"
+        },
+        {
+          "exclusive": 96,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 548 [0x107137c98]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c98]"
+        },
+        {
+          "exclusive": 77,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 480 [0x107137c54]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c54]"
+        },
+        {
+          "exclusive": 72,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 612 [0x107137cd8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137cd8]"
+        },
+        {
+          "exclusive": 69,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 728 [0x107139c14]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139c14]"
+        },
+        {
+          "exclusive": 63,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 536 [0x107137c8c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c8c]"
+        },
+        {
+          "exclusive": 58,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 208 [0x107137b44]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b44]"
+        },
+        {
+          "exclusive": 49,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 840 [0x107137dbc]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137dbc]"
+        },
+        {
+          "exclusive": 46,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 1120 [0x107137ed4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137ed4]"
+        },
+        {
+          "exclusive": 39,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 836 [0x107137db8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137db8]"
+        },
+        {
+          "exclusive": 37,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 844 [0x107137dc0]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137dc0]"
+        },
+        {
+          "exclusive": 34,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 1132 [0x107137ee0]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137ee0]"
+        },
+        {
+          "exclusive": 29,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 1108 [0x107137ec8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137ec8]"
+        },
+        {
+          "exclusive": 22,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 732 [0x107139c18]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139c18]"
+        },
+        {
+          "exclusive": 21,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 664 [0x107137d0c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d0c]"
+        },
+        {
+          "exclusive": 18,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 1136 [0x107137ee4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137ee4]"
+        },
+        {
+          "exclusive": 18,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 16 [0x10713994c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x10713994c]"
+        },
+        {
+          "exclusive": 17,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 632 [0x107137cec]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137cec]"
+        },
+        {
+          "exclusive": 17,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 796 [0x107137d90]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d90]"
+        },
+        {
+          "exclusive": 12,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 692 [0x107137d28]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d28]"
+        },
+        {
+          "exclusive": 12,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 824 [0x107137dac]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137dac]"
+        },
+        {
+          "exclusive": 10,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 732 [0x107137d50]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d50]"
+        },
+        {
+          "exclusive": 9,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 660 [0x107137d08]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d08]"
+        },
+        {
+          "exclusive": 9,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 712 [0x107137d3c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d3c]"
+        },
+        {
+          "exclusive": 9,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 756 [0x107137d68]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d68]"
+        },
+        {
+          "exclusive": 8,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 496 [0x107137c64]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c64]"
+        },
+        {
+          "exclusive": 8,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 760 [0x107137d6c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d6c]"
+        },
+        {
+          "exclusive": 8,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 1376 [0x107137fd4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137fd4]"
+        },
+        {
+          "exclusive": 8,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 736 [0x107139c1c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139c1c]"
+        },
+        {
+          "exclusive": 7,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 216 [0x107137b4c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b4c]"
+        },
+        {
+          "exclusive": 7,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 704 [0x107137d34]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d34]"
+        },
+        {
+          "exclusive": 7,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 1084 [0x107137eb0]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137eb0]"
+        },
+        {
+          "exclusive": 7,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 724 [0x107139c10]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139c10]"
+        },
+        {
+          "exclusive": 6,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 464 [0x107137c44]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c44]"
+        },
+        {
+          "exclusive": 5,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 540 [0x107137c90]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c90]"
+        },
+        {
+          "exclusive": 5,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 672 [0x107137d14]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d14]"
+        },
+        {
+          "exclusive": 5,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 740 [0x107137d58]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d58]"
+        },
+        {
+          "exclusive": 5,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 720 [0x107139c0c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139c0c]"
+        },
+        {
+          "exclusive": 4,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 204 [0x107137b40]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b40]"
+        },
+        {
+          "exclusive": 4,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 228 [0x107137b58]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b58]"
+        },
+        {
+          "exclusive": 4,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 244 [0x107137b68]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b68]"
+        },
+        {
+          "exclusive": 4,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 344 [0x107137bcc]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137bcc]"
+        },
+        {
+          "exclusive": 4,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 416 [0x107137c14]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c14]"
+        },
+        {
+          "exclusive": 4,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 508 [0x107137c70]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c70]"
+        },
+        {
+          "exclusive": 4,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 668 [0x107137d10]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d10]"
+        },
+        {
+          "exclusive": 4,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 772 [0x107137d78]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d78]"
+        },
+        {
+          "exclusive": 3,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 180 [0x107137b28]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b28]"
+        },
+        {
+          "exclusive": 3,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 236 [0x107137b60]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b60]"
+        },
+        {
+          "exclusive": 3,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 424 [0x107137c1c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c1c]"
+        },
+        {
+          "exclusive": 3,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 476 [0x107137c50]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c50]"
+        },
+        {
+          "exclusive": 3,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 568 [0x107137cac]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137cac]"
+        },
+        {
+          "exclusive": 3,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 592 [0x107137cc4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137cc4]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 232 [0x107137b5c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b5c]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 268 [0x107137b80]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b80]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 280 [0x107137b8c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b8c]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 388 [0x107137bf8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137bf8]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 392 [0x107137bfc]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137bfc]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 400 [0x107137c04]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c04]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 852 [0x107137dc8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137dc8]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 1364 [0x107137fc8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137fc8]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 252 [0x107137b70]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137b70]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 372 [0x107137be8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137be8]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 380 [0x107137bf0]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137bf0]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 460 [0x107137c40]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c40]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 500 [0x107137c68]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c68]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 524 [0x107137c80]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c80]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 528 [0x107137c84]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c84]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 544 [0x107137c94]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c94]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 552 [0x107137c9c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137c9c]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 640 [0x107137cf4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137cf4]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 684 [0x107137d20]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137d20]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 832 [0x107137db4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137db4]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 1112 [0x107137ecc]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137ecc]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 1368 [0x107137fcc]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107137fcc]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 0 [0x10713993c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x10713993c]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 4 [0x107139940]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139940]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 24 [0x107139954]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139954]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 716 [0x107139c08]",
+          "raw_frame": "???  (in <unknown binary>)  [0x107139c08]"
+        }
+      ],
+      "native_image_base": "0x107100000",
+      "regions": {
+        "book_price_and_size_validation": {
+          "native_percent": 1.9435975609756098,
+          "samples": 204
+        },
+        "countdown": {
+          "native_percent": 12.604801829268293,
+          "samples": 1323
+        },
+        "event_time_and_feed_age": {
+          "native_percent": 4.115853658536586,
+          "samples": 432
+        },
+        "fill_accounting": {
+          "native_percent": 20.68407012195122,
+          "samples": 2171
+        },
+        "instrument_address_mark_and_pending": {
+          "native_percent": 1.0575457317073171,
+          "samples": 111
+        },
+        "instrument_bounds_and_flags": {
+          "native_percent": 2.229420731707317,
+          "samples": 234
+        },
+        "loop_advance": {
+          "native_percent": 0.0857469512195122,
+          "samples": 9
+        },
+        "pending_queue_matching_and_fill_call": {
+          "native_percent": 6.535823170731708,
+          "samples": 686
+        },
+        "queue_arrival": {
+          "native_percent": 1.4481707317073171,
+          "samples": 152
+        },
+        "rebalance": {
+          "native_percent": 4.249237804878049,
+          "samples": 446
+        },
+        "receive_and_processed_updates": {
+          "native_percent": 2.8296493902439024,
+          "samples": 297
+        },
+        "receive_time_ordering": {
+          "native_percent": 3.2869664634146343,
+          "samples": 345
+        },
+        "sequence_and_counter_validation": {
+          "native_percent": 17.825838414634145,
+          "samples": 1871
+        },
+        "trade_validation": {
+          "native_percent": 21.10327743902439,
+          "samples": 2215
+        }
+      },
+      "symbolized_method_ranges": [
+        {
+          "end_exclusive": "0x37a74",
+          "start": "0x3740c",
+          "symbol": "(anonymous namespace)::TopOfBookBacktester::process_batch(pybind11::array_t<(anonymous namespace)::BookEvent, 1>)"
+        },
+        {
+          "end_exclusive": "0x38310",
+          "start": "0x37a74",
+          "symbol": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)"
+        },
+        {
+          "end_exclusive": "0x393b4",
+          "start": "0x38310",
+          "symbol": "(anonymous namespace)::TopOfBookBacktester::result() const"
+        },
+        {
+          "end_exclusive": "0x39d10",
+          "start": "0x3993c",
+          "symbol": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)"
+        }
+      ],
+      "top_leaves": [
+        {
+          "samples": 16235,
+          "symbol": "semaphore_wait_trap  (in libsystem_kernel.dylib)"
+        },
+        {
+          "samples": 4083,
+          "symbol": "sha256_block_armv8  (in python3.10)"
+        },
+        {
+          "samples": 1438,
+          "symbol": "???  (in <unknown binary>)  [0x107137bb4]"
+        },
+        {
+          "samples": 1386,
+          "symbol": "???  (in <unknown binary>)  [0x107137b90]"
+        },
+        {
+          "samples": 1027,
+          "symbol": "???  (in <unknown binary>)  [0x107137b34]"
+        },
+        {
+          "samples": 907,
+          "symbol": "???  (in <unknown binary>)  [0x107139974]"
+        },
+        {
+          "samples": 802,
+          "symbol": "__select  (in libsystem_kernel.dylib)"
+        },
+        {
+          "samples": 574,
+          "symbol": "_platform_memmove  (in libsystem_platform.dylib)"
+        },
+        {
+          "samples": 320,
+          "symbol": "???  (in <unknown binary>)  [0x107137bb8]"
+        },
+        {
+          "samples": 292,
+          "symbol": "???  (in <unknown binary>)  [0x107137b3c]"
+        },
+        {
+          "samples": 276,
+          "symbol": "madvise  (in libsystem_kernel.dylib)"
+        },
+        {
+          "samples": 240,
+          "symbol": "???  (in <unknown binary>)  [0x107139c00]"
+        }
+      ]
+    },
+    "sparse-permitted": {
+      "collapsed_table_entries_verified": 56,
+      "instructions": [
+        {
+          "address": "0x37b90",
+          "instruction": "cmp\tw9, #0x1",
+          "offset": 284,
+          "region": "trade_validation",
+          "samples": 477
+        },
+        {
+          "address": "0x37bb4",
+          "instruction": "ldr\tx8, [x21]",
+          "offset": 320,
+          "region": "sequence_and_counter_validation",
+          "samples": 460
+        },
+        {
+          "address": "0x37bb8",
+          "instruction": "ldr\tx10, [x19, #0xd8]",
+          "offset": 324,
+          "region": "sequence_and_counter_validation",
+          "samples": 105
+        },
+        {
+          "address": "0x37bdc",
+          "instruction": "ldp\tw12, w13, [x21, #0x38]",
+          "offset": 360,
+          "region": "instrument_bounds_and_flags",
+          "samples": 83
+        },
+        {
+          "address": "0x37b74",
+          "instruction": "cbz\tx8, 0x37b9c",
+          "offset": 256,
+          "region": "trade_validation",
+          "samples": 81
+        },
+        {
+          "address": "0x37bf4",
+          "instruction": "ldr\tx10, [x21, #0x10]",
+          "offset": 384,
+          "region": "event_time_and_feed_age",
+          "samples": 75
+        },
+        {
+          "address": "0x37b3c",
+          "instruction": "str\tx8, [x23, #0x10]",
+          "offset": 200,
+          "region": "countdown",
+          "samples": 72
+        },
+        {
+          "address": "0x37c0c",
+          "instruction": "cbz\tx8, 0x37c1c",
+          "offset": 408,
+          "region": "receive_time_ordering",
+          "samples": 72
+        },
+        {
+          "address": "0x37b84",
+          "instruction": "ldr\tw9, [x21, #0x50]",
+          "offset": 272,
+          "region": "trade_validation",
+          "samples": 71
+        },
+        {
+          "address": "0x37c3c",
+          "instruction": "fmov\tw13, s1",
+          "offset": 456,
+          "region": "book_price_and_size_validation",
+          "samples": 70
+        },
+        {
+          "address": "0x37b64",
+          "instruction": "ldr\tw8, [x21, #0x54]",
+          "offset": 240,
+          "region": "trade_validation",
+          "samples": 66
+        },
+        {
+          "address": "0x37bec",
+          "instruction": "ldr\tx13, [x21, #0x8]",
+          "offset": 376,
+          "region": "event_time_and_feed_age",
+          "samples": 38
+        },
+        {
+          "address": "0x37b54",
+          "instruction": "str\tx8, [x19, #0xd8]",
+          "offset": 224,
+          "region": "receive_and_processed_updates",
+          "samples": 34
+        },
+        {
+          "address": "0x37b78",
+          "instruction": "ldr\tx5, [x21, #0x40]",
+          "offset": 260,
+          "region": "trade_validation",
+          "samples": 33
+        },
+        {
+          "address": "0x37c10",
+          "instruction": "ldr\tx13, [x19, #0xf0]",
+          "offset": 412,
+          "region": "receive_time_ordering",
+          "samples": 31
+        },
+        {
+          "address": "0x37b6c",
+          "instruction": "ldr\tx8, [x21, #0x48]",
+          "offset": 248,
+          "region": "trade_validation",
+          "samples": 27
+        },
+        {
+          "address": "0x37c4c",
+          "instruction": "ldr\tx11, [x23, #0x18]",
+          "offset": 472,
+          "region": "instrument_address_mark_and_pending",
+          "samples": 27
+        },
+        {
+          "address": "0x37c00",
+          "instruction": "ldr\tx14, [x19, #0xe0]",
+          "offset": 396,
+          "region": "event_time_and_feed_age",
+          "samples": 26
+        },
+        {
+          "address": "0x37bc4",
+          "instruction": "cmn\tx10, #0x1",
+          "offset": 336,
+          "region": "sequence_and_counter_validation",
+          "samples": 24
+        },
+        {
+          "address": "0x37b34",
+          "instruction": "ldr\tx8, [x23, #0x10]",
+          "offset": 192,
+          "region": "countdown",
+          "samples": 8
+        },
+        {
+          "address": "0x37c7c",
+          "instruction": "ldur\tx8, [x11, #-0x28]",
+          "offset": 520,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 7
+        },
+        {
+          "address": "0x37bcc",
+          "instruction": "ldp\tx11, x10, [x19, #0x40]",
+          "offset": 344,
+          "region": "instrument_bounds_and_flags",
+          "samples": 5
+        },
+        {
+          "address": "0x37c54",
+          "instruction": "ldr\tx12, [x19, #0x58]",
+          "offset": 480,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 5
+        },
+        {
+          "address": "0x37b40",
+          "instruction": "b.eq\t0x37cd8",
+          "offset": 204,
+          "region": "countdown",
+          "samples": 3
+        },
+        {
+          "address": "0x37c44",
+          "instruction": "umaddl\tx23, w12, w0, x11",
+          "offset": 464,
+          "region": "instrument_address_mark_and_pending",
+          "samples": 3
+        },
+        {
+          "address": "0x37c74",
+          "instruction": "ldur\tx14, [x11, #-0x8]",
+          "offset": 512,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 3
+        },
+        {
+          "address": "0x37c68",
+          "instruction": "ldr\tx13, [x19, #0x88]",
+          "offset": 500,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 2
+        },
+        {
+          "address": "0x37b44",
+          "instruction": "ldr\tx8, [x21, #0x10]",
+          "offset": 208,
+          "region": "receive_and_processed_updates",
+          "samples": 1
+        },
+        {
+          "address": "0x37b5c",
+          "instruction": "subs\tx20, x20, #0x1",
+          "offset": 232,
+          "region": "loop_advance",
+          "samples": 1
+        },
+        {
+          "address": "0x37b70",
+          "instruction": "tbnz\tx8, #0x3f, 0x3809c",
+          "offset": 252,
+          "region": "trade_validation",
+          "samples": 1
+        },
+        {
+          "address": "0x37b94",
+          "instruction": "b.eq\t0x37bb4",
+          "offset": 288,
+          "region": "trade_validation",
+          "samples": 1
+        },
+        {
+          "address": "0x37bf0",
+          "instruction": "tbnz\tx13, #0x3f, 0x38080",
+          "offset": 380,
+          "region": "event_time_and_feed_age",
+          "samples": 1
+        },
+        {
+          "address": "0x37c8c",
+          "instruction": "cmp\tx5, x8",
+          "offset": 536,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 1
+        },
+        {
+          "address": "0x37cc4",
+          "instruction": "mov\tw0, #0x28",
+          "offset": 592,
+          "region": "pending_queue_matching_and_fill_call",
+          "samples": 1
+        }
+      ],
+      "limitation": "Exclusive sampled IP shares; no cycle, branch-miss, causality, or speedup attribution.",
+      "main_thread_samples": 25749,
+      "native_exclusive_samples": 1920,
+      "native_fraction_of_main_thread_observations": 0.07456600256320634,
+      "native_frames": [
+        {
+          "exclusive": 477,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 284 [0x105727b90]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b90]"
+        },
+        {
+          "exclusive": 460,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 320 [0x105727bb4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727bb4]"
+        },
+        {
+          "exclusive": 105,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 324 [0x105727bb8]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727bb8]"
+        },
+        {
+          "exclusive": 83,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 360 [0x105727bdc]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727bdc]"
+        },
+        {
+          "exclusive": 81,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 256 [0x105727b74]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b74]"
+        },
+        {
+          "exclusive": 75,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 384 [0x105727bf4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727bf4]"
+        },
+        {
+          "exclusive": 72,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 200 [0x105727b3c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b3c]"
+        },
+        {
+          "exclusive": 72,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 408 [0x105727c0c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727c0c]"
+        },
+        {
+          "exclusive": 71,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 272 [0x105727b84]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b84]"
+        },
+        {
+          "exclusive": 70,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 456 [0x105727c3c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727c3c]"
+        },
+        {
+          "exclusive": 66,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 240 [0x105727b64]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b64]"
+        },
+        {
+          "exclusive": 38,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 376 [0x105727bec]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727bec]"
+        },
+        {
+          "exclusive": 34,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 224 [0x105727b54]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b54]"
+        },
+        {
+          "exclusive": 33,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 260 [0x105727b78]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b78]"
+        },
+        {
+          "exclusive": 31,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 412 [0x105727c10]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727c10]"
+        },
+        {
+          "exclusive": 27,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 248 [0x105727b6c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b6c]"
+        },
+        {
+          "exclusive": 27,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 472 [0x105727c4c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727c4c]"
+        },
+        {
+          "exclusive": 26,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 396 [0x105727c00]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727c00]"
+        },
+        {
+          "exclusive": 24,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 336 [0x105727bc4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727bc4]"
+        },
+        {
+          "exclusive": 8,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 192 [0x105727b34]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b34]"
+        },
+        {
+          "exclusive": 7,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 520 [0x105727c7c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727c7c]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 56 [0x105729974]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105729974]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 708 [0x105729c00]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105729c00]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long) + 432 [0x105729aec]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105729aec]"
+        },
+        {
+          "exclusive": 5,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 344 [0x105727bcc]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727bcc]"
+        },
+        {
+          "exclusive": 5,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 480 [0x105727c54]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727c54]"
+        },
+        {
+          "exclusive": 3,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 204 [0x105727b40]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b40]"
+        },
+        {
+          "exclusive": 3,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 464 [0x105727c44]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727c44]"
+        },
+        {
+          "exclusive": 3,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 512 [0x105727c74]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727c74]"
+        },
+        {
+          "exclusive": 2,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 500 [0x105727c68]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727c68]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 208 [0x105727b44]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b44]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 232 [0x105727b5c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b5c]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 252 [0x105727b70]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b70]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 288 [0x105727b94]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727b94]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 380 [0x105727bf0]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727bf0]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 536 [0x105727c8c]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727c8c]"
+        },
+        {
+          "exclusive": 1,
+          "frame": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>) + 592 [0x105727cc4]",
+          "raw_frame": "???  (in <unknown binary>)  [0x105727cc4]"
+        }
+      ],
+      "native_image_base": "0x1056f0000",
+      "regions": {
+        "book_price_and_size_validation": {
+          "native_percent": 3.6458333333333335,
+          "samples": 70
+        },
+        "countdown": {
+          "native_percent": 4.322916666666667,
+          "samples": 83
+        },
+        "event_time_and_feed_age": {
+          "native_percent": 7.291666666666667,
+          "samples": 140
+        },
+        "fill_accounting": {
+          "native_percent": 0.2604166666666667,
+          "samples": 5
+        },
+        "instrument_address_mark_and_pending": {
+          "native_percent": 1.5625,
+          "samples": 30
+        },
+        "instrument_bounds_and_flags": {
+          "native_percent": 4.583333333333333,
+          "samples": 88
+        },
+        "loop_advance": {
+          "native_percent": 0.052083333333333336,
+          "samples": 1
+        },
+        "pending_queue_matching_and_fill_call": {
+          "native_percent": 0.9895833333333334,
+          "samples": 19
+        },
+        "receive_and_processed_updates": {
+          "native_percent": 1.8229166666666667,
+          "samples": 35
+        },
+        "receive_time_ordering": {
+          "native_percent": 5.364583333333333,
+          "samples": 103
+        },
+        "sequence_and_counter_validation": {
+          "native_percent": 30.677083333333332,
+          "samples": 589
+        },
+        "trade_validation": {
+          "native_percent": 39.427083333333336,
+          "samples": 757
+        }
+      },
+      "symbolized_method_ranges": [
+        {
+          "end_exclusive": "0x37a74",
+          "start": "0x3740c",
+          "symbol": "(anonymous namespace)::TopOfBookBacktester::process_batch(pybind11::array_t<(anonymous namespace)::BookEvent, 1>)"
+        },
+        {
+          "end_exclusive": "0x38310",
+          "start": "0x37a74",
+          "symbol": "(anonymous namespace)::TopOfBookBacktester::process_queue_batch(pybind11::array_t<(anonymous namespace)::QueueEvent, 1>)"
+        },
+        {
+          "end_exclusive": "0x393b4",
+          "start": "0x38310",
+          "symbol": "(anonymous namespace)::TopOfBookBacktester::result() const"
+        },
+        {
+          "end_exclusive": "0x39d10",
+          "start": "0x3993c",
+          "symbol": "(anonymous namespace)::TopOfBookBacktester::fill((anonymous namespace)::BookEvent const&, (anonymous namespace)::InstrumentState&, (anonymous namespace)::ReplayOrder&, long long, long long)"
+        }
+      ],
+      "top_leaves": [
+        {
+          "samples": 25749,
+          "symbol": "semaphore_wait_trap  (in libsystem_kernel.dylib)"
+        },
+        {
+          "samples": 11551,
+          "symbol": "sha256_block_armv8  (in python3.10)"
+        },
+        {
+          "samples": 3634,
+          "symbol": "_aligned_contig_to_strided_size8  (in _multiarray_umath.cpython-310-darwin.so)"
+        },
+        {
+          "samples": 1531,
+          "symbol": "__bzero  (in libsystem_platform.dylib)"
+        },
+        {
+          "samples": 1355,
+          "symbol": "ULONG_remainder  (in _multiarray_umath.cpython-310-darwin.so)"
+        },
+        {
+          "samples": 783,
+          "symbol": "LONG_add  (in _multiarray_umath.cpython-310-darwin.so)"
+        },
+        {
+          "samples": 662,
+          "symbol": "ULONG_divide  (in _multiarray_umath.cpython-310-darwin.so)"
+        },
+        {
+          "samples": 540,
+          "symbol": "ULONG_bitwise_xor  (in _multiarray_umath.cpython-310-darwin.so)"
+        },
+        {
+          "samples": 529,
+          "symbol": "madvise  (in libsystem_kernel.dylib)"
+        },
+        {
+          "samples": 477,
+          "symbol": "???  (in <unknown binary>)  [0x105727b90]"
+        },
+        {
+          "samples": 460,
+          "symbol": "???  (in <unknown binary>)  [0x105727bb4]"
+        },
+        {
+          "samples": 400,
+          "symbol": "PyArray_Where  (in _multiarray_umath.cpython-310-darwin.so)"
+        }
+      ]
+    }
+  },
+  "diagnostic_only": true,
+  "regions": [
+    {
+      "end_exclusive": "0x37b44",
+      "name": "countdown",
+      "start": "0x37b34"
+    },
+    {
+      "end_exclusive": "0x37b58",
+      "name": "receive_and_processed_updates",
+      "start": "0x37b44"
+    },
+    {
+      "end_exclusive": "0x37b64",
+      "name": "loop_advance",
+      "start": "0x37b58"
+    },
+    {
+      "end_exclusive": "0x37bb4",
+      "name": "trade_validation",
+      "start": "0x37b64"
+    },
+    {
+      "end_exclusive": "0x37bcc",
+      "name": "sequence_and_counter_validation",
+      "start": "0x37bb4"
+    },
+    {
+      "end_exclusive": "0x37bec",
+      "name": "instrument_bounds_and_flags",
+      "start": "0x37bcc"
+    },
+    {
+      "end_exclusive": "0x37c0c",
+      "name": "event_time_and_feed_age",
+      "start": "0x37bec"
+    },
+    {
+      "end_exclusive": "0x37c1c",
+      "name": "receive_time_ordering",
+      "start": "0x37c0c"
+    },
+    {
+      "end_exclusive": "0x37c44",
+      "name": "book_price_and_size_validation",
+      "start": "0x37c1c"
+    },
+    {
+      "end_exclusive": "0x37c54",
+      "name": "instrument_address_mark_and_pending",
+      "start": "0x37c44"
+    },
+    {
+      "end_exclusive": "0x37cd8",
+      "name": "pending_queue_matching_and_fill_call",
+      "start": "0x37c54"
+    },
+    {
+      "end_exclusive": "0x37d24",
+      "name": "rebalance",
+      "start": "0x37cd8"
+    },
+    {
+      "end_exclusive": "0x37d68",
+      "name": "queue_arrival",
+      "start": "0x37d24"
+    },
+    {
+      "end_exclusive": "0x37fd4",
+      "name": "rebalance",
+      "start": "0x37d68"
+    },
+    {
+      "end_exclusive": "0x37ff0",
+      "name": "queue_arrival",
+      "start": "0x37fd4"
+    },
+    {
+      "end_exclusive": "0x37b34",
+      "name": "queue_arrival",
+      "start": "0x37b28"
+    }
+  ],
+  "source_and_binary_unchanged": true
+}

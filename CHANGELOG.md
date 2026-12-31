@@ -9,6 +9,143 @@ have not yet been released are collected below.
 
 ### Added
 
+- Experimental QP-05 offline quote/trade journals bind source identities,
+  timestamp provenance, units, quality and rights metadata. Bounded deterministic
+  merge, explicit receive/exchange clocks and strict snapshot/delta continuity
+  adapt atomic trade/post-book records to existing BOOK/QUEUE interfaces.
+  Complete receipts, native execution oracle parity and labeled synthetic
+  fixtures qualify this first slice; observed-corpus and venue approval stay open.
+
+- Experimental QP-04 tick-count and whole-trade volume bars define fixed-point
+  units, overshoot/no-split, zero quantity, terminal tails and strict source order.
+  Streaming has bounded symbol/output state, explicit backpressure and publication
+  nanoseconds; an independent batch reference agrees across chunks. Existing
+  factor-cache keys bind source/configuration and the exact availability axis for
+  VWAP reuse. Owned pipeline evidence shows lower peak RSS with higher wall time;
+  no throughput, observed-latency or production promotion claim is made.
+- Experimental QP-03 regression/feature diagnostics use Statsmodels as the sole
+  statistics package over an explicit Polars/NumPy boundary. Published training
+  rows fit pooled OLS, scaling and feature bins; retained evidence includes
+  original-unit uncertainty, rank/conditioning/VIF, classical influence, a mean
+  response baseline, predictions and all purge/missing decisions. Atomic versioned
+  bundles bind source/plan/input identities without model pickles; an owned
+  known-coefficient/influential-row example includes an offline plot. Actual-data
+  inference review and production approval remain separate.
+- Experimental QP-02 strategy-family randomization declares all lag/direction/cost
+  candidates, reruns them on shared seeded null paths, and applies Holm correction
+  to valid marginal permutation p-values. Complete rectangular evidence retains
+  selection, held-out references, failures and configuration; any incomplete
+  evaluation suppresses family inference. Atomic versioned bundles and an owned
+  offline example preserve replay. Real-family/null review remains separate.
+- Experimental QP-01 strategy randomization reruns one declared lagged-sign
+  return strategy and turnover costs on synchronized within-block permutations.
+  It includes deterministic trial seeds, exact/Monte Carlo inference, explicit
+  causal availability/eligibility, bounded workers and complete failure inventory.
+  Versioned atomic evidence retains input snapshots and configuration/source/
+  model identities; incomplete experiments never publish a p-value. The shared
+  bounded worker path is opt-in for finite non-adaptive Optimizer runs; existing
+  default optimizer behavior is unchanged. Real-strategy null interpretation
+  and QP-02 family correction remain separate.
+- Experimental `black_scholes_greeks` calculates European price, delta, gamma,
+  theta, vega and rho together with NumPy broadcasting, detached input snapshots,
+  NumPy-owned outputs and GIL-released numerical work. It preserves existing
+  Greek units and rejects degenerate/invalid/nonrepresentable batches atomically.
+  Existing individual option APIs remain unchanged. SP-09 includes independent
+  high-precision pricing/Greek/IV references and owned-chain profiling; lifecycle,
+  settlement and independent financial/release approval remain separate.
+- Experimental executable exposure targets convert base-currency sizing output
+  through point-in-time positive local prices, contract multipliers, FX, and
+  explicit whole-lot rounding. An inclusive per-instrument base-currency
+  no-trade band suppresses immaterial proposals against projected holdings.
+  Detached diagnostics retain raw/rounded targets, unbuffered and final order
+  quantities, the buffer decision, achieved exposure, tracking error, and
+  current/pending quantities while reserving cancellation-requested exposure.
+  Results expose the achieved standard exposure table and optionally calculate
+  existing point-in-time risk measures after rounding and buffering. Optional
+  policies use shared pre-trade admission; detached decisions retain rejected
+  proposals while returned orders and achieved risk include accepted quantities
+  only. A reusable long-only policy rejects independently reachable shorts.
+  Long-only and maximum-position policies override buffering for proposals that
+  reduce an existing breach, without bypassing ordinary admission.
+  A typed executable-target rule adapter obtains point-in-time inputs, reserves
+  Strategy's live pending orders, retains its latest diagnostic result, and
+  returns accepted orders through Strategy validation and final re-admission.
+- Experimental cost and turnover diagnostics for explicitly attributed
+  incremental P&L and trade rows. Daily, weekly, or monthly output preserves
+  instrument/rule identity, capital assumptions, gross/net P&L and returns,
+  signed fees/commission, explicit cost drag, traded notional, turnover, and
+  trade count while requiring ledger reconciliation and avoiding a second
+  slippage charge. Built-in simple-simulator fills now carry an immutable
+  pre-cost price reference plus modeled and rounding adjustments. Callback and
+  account boundaries revalidate the decomposition; trade exports and cost
+  reports expose signed monetary price effects, missing-attribution counts, and
+  model-separated effects without treating them as an additional charge.
+- Experimental deterministic cost-sensitivity cases and runners record canonical
+  JSON-scalar assumptions, seeds, input/strategy/case fingerprints, and uniform
+  finite long-form metrics. Buffered and unbuffered labels support observed
+  paired differences without assuming higher modeled costs monotonically reduce
+  P&L when execution or strategy paths change.
+- Experimental Polars forecast scaling, symmetric capping, and fixed/equal
+  combination stages. Long-form contribution output retains each rule's raw,
+  scaled, capped, weighted, and availability values, while combined
+  ``raw_forecast`` rows feed the existing portfolio volatility and VaR sizers.
+  Missing rules either fail explicitly or contribute zero without silently
+  renormalizing weights. A historical mean-absolute-forecast estimator enforces
+  minimum history and explicit zero-history rejection; its fitted scalar set can
+  be created directly through the walk-forward training-only boundary. A second
+  training-only estimator derives inverse-volatility weights, empirical rule
+  correlation, and a bounded diversification multiplier from complete rows.
+  Perfectly duplicated rules receive no diversification credit; zero-variance
+  history fails, and missing-rule renormalization requires an explicit policy.
+  Combined results can be atomically persisted as a versioned canonical manifest
+  plus separately checksummed Arrow forecast and contribution tables; loading
+  validates table schemas and reconciles every aggregate to its contribution
+  ledger.
+- An experimental owned walk-forward runner with deterministic rolling or
+  expanding split identities, separate warm-up/fit/validation/held-out frames,
+  two purge boundaries, a non-overlapping refit schedule, detached finite
+  metrics, explicit short/ambiguous-timeline rejection, and parameter selection
+  through the existing optimizer. Optimized fits use an exact column allowlist,
+  fold-derived seeds, deterministic tie-breaking, selected-parameter refitting,
+  and isolated held-out scoring. An owned training-set callback boundary returns
+  detached warm-up/fit frames and fits generic estimators plus Gambit's
+  covariance and tail-risk models only through the final fit timestamp.
+  Optimized experiment results also retain deterministic full-input and
+  caller-supplied selected-model SHA-256 identities, successful and failed
+  trials, and a detached chronological equity observation for every held-out
+  timestamp; sequential and process-pool failures share the same record shape.
+  The complete evidence record can be atomically saved and loaded through a
+  separate versioned manifest plus checksummed Arrow equity table.
+- Experimental immutable point-in-time market data with separate observation,
+  availability, row-revision, and dataset-revision identity; causal scalar and
+  window reads; explicit missing/stale policies; bounded last-known-value age;
+  strategy price and indicator-stage adapters; and automatic source fingerprint
+  provenance with conflicting identity rejection.
+- A versioned, human-reviewable financial acceptance corpus with manually
+  calculated FIFO/multiplier/cost ledgers, lagged end-to-end execution, partial
+  fills, unequal-multiplier rolls, causal VWAP, expiry cutoffs, position rejection, result
+  persistence, explicit NaN/Inf and finite-overflow boundaries, and
+  five NYSE holiday, observance, and year-transition calendar boundaries. Four
+  fixed state-machine seeds reconcile orders, partial fills, cancellations,
+  trades, two-contract FIFO ledgers, decision snapshots, group equity, and
+  telemetry across execution lags 0–2.
+- A deterministic financial mutation gate covering ten high-consequence risk
+  and P&L changes. It runs each mutant in an isolated package, rejects invalid
+  runner outcomes, and is required by the reusable CI workflow.
+- A machine-readable historical-output correction ledger and owner register
+  template covering risk admission, execution lag, sizing, VWAP causality and
+  inputs, callback/fill integrity, and numeric failures. The accompanying policy
+  defines conservative retain, rerun, and invalidate decisions.
+- A persisted-research lifecycle and recovery contract covering authority,
+  schema ownership, retention/deletion, result-bundle migration, verified
+  backup/restore, corruption and interrupted publication, and disposable factor
+  cache rebuilds. Cross-process and storage-failure acceptance exercises retain
+  the last complete artifact, reject repair-in-place, and cover injected
+  ``ENOSPC``/``EACCES`` failures.
+- Coverage-guided Python IPC preflight fuzzing with synthetic seeds, bounded
+  subprocess execution and a hash-pinned test-only engine. Native Arrow decoding
+  is excluded from this target; an explicit seed-replay mode supports other hosts.
+
 - Bounded weekly/manual CSV and ZIP fuzz campaigns with changing recorded seeds,
   compiler/run metadata and seven-day synthetic corpus/diagnostic retention.
   Per-change CI fuzz checks remain in place.
@@ -31,6 +168,10 @@ have not yet been released are collected below.
 - Opt-in conservative FIFO exchange-queue simulation for the native experimental
   backtester: resting best-price limits, trade-only volume-ahead depletion,
   explicit arrival audit, independent Python trace tests, and synthetic benchmarks.
+- A candidate native-replay latency and capacity budget separates the proposed
+  five-second FIFO objective from accepted performance, records stage/resource/
+  failure boundaries, links raw characterization evidence, and enumerates the
+  owner approvals and controlled measurements required before promotion.
 - Experimental native top-of-book backtest prototype with a deterministic
   long-only alternating-target strategy, shared cash, displayed-size partial
   fills, fees, latency and stale-feed checks, and exact integer accounting.
@@ -41,6 +182,68 @@ have not yet been released are collected below.
 
 ### Changed
 
+- Native CSV/ZIP parsing reuses selected-field scratch and known row lengths,
+  and resolves conversion callbacks once per schema. Bundled mixed-column
+  complete reads improve about 10% for CSV and 8% for ZIP, with unchanged
+  numeric behavior, limits, failure cleanup and NumPy-owned arrays. SP-08 retains
+  independent variants, exact output comparisons, allocation-failure tests and
+  bounded sanitizer/fuzz evidence; hosted CI stabilization remains separate.
+- Stream portfolio heartbeats with a stable heap merge and a direct loop for
+  aligned grids, removing dense cross-grid indexes and inactive-strategy scans.
+  Preserve callback/tie order, pending fills, date bounds and final accounting.
+  The private `_generate_order_iterations` helper now yields `(strategy, index)`
+  events. Complete sparse portfolio runs improve 79.39%/89.49% locally; full
+  CPU/RSS, controls and output/provenance evidence are in the
+  [SP-07 report](documentation/performance/portfolio_merge_2026-12-31.md).
+
+- Fuse point-in-time eligibility and revision selection into one lazy query and
+  omit the redundant final sort and repeated prior-read minimum query. Causal
+  exact/prior/window behavior and input fingerprints are preserved. Local
+  1k/10k-row prior reads improve 33.33%/36.22%; complete traded strategies improve
+  9.90%/12.76%, with full CPU/RSS and provenance evidence in the
+  [SP-06 report](documentation/performance/point_in_time_2026-12-31.md).
+
+- Type the Cython FIFO append index as `Py_ssize_t`, removing Python integer
+  boxing from each append. Full-extension append-heavy calls improve 55.25%
+  locally; complete accounting time remains essentially unchanged. Retained
+  sparse/open-lot controls and full time/CPU/RSS evidence are recorded in the
+  [SP-04 report](documentation/performance/fifo_index_2026-12-30.md).
+
+- Reuse the existing last-price map iterator in native tick-factor replay,
+  inserting only on a miss. Direct-array and original-ring behavior retain
+  sparse/zero IDs, zero-price transitions, arithmetic order and sequence state;
+  actual-extension pipeline and sanitizer evidence is retained for SP-05.
+- Resolve the bundled AAPL example input relative to the strategy helper module,
+  making setup independent of the working directory and avoiding recursive file
+  discovery. Missing input reports the intended bundled path without fallback.
+- Group sorted accounting fills in one pass by timestamp, preserving stable
+  FIFO order and mixed-unit timestamp normalization while avoiding a full-batch
+  scan for every timestamp. Public admission validation and rollback remain intact.
+- Journal affected accounting changes during admission instead of copying
+  retained histories. Rollback restores appended histories, registrations,
+  overwritten entries, valuation caches, FIFO lots and expiry state, including
+  recoverable partial sorted-index allocation failures and mixed datetime units.
+  Valuation reads through the account participate in rollback; nested admission
+  on the same account now raises `RuntimeError`.
+
+- Expiring contracts now reject executions after their inclusive expiry
+  timestamp and freeze P&L at the last account-grid mark at or before expiry,
+  without reading post-expiry prices. The core account still does not exercise,
+  assign, deliver, cash-settle, or liquidate the remaining position.
+- The distribution maturity classifier is now Beta while production-readiness
+  gates remain open. A canonical feature-status matrix and draft project brief
+  separate release-candidate, experimental, utility, and out-of-scope behavior;
+  delivery-policy tests keep package and release claims aligned.
+- Whole-unit order and trade quantities now fail admission when they exceed the
+  signed platform integer range required by the native FIFO kernel. Accounting
+  uses overflow-checked binary64 arithmetic for weighted prices, realized and
+  unrealized P&L, cumulative costs, contract aggregation, and equity; finite
+  inputs that would publish infinity raise ``OverflowError``, with account trade
+  batches rolled back atomically.
+- HDF5 array readers now require scalar text metadata, normalize malformed JSON
+  and excessive nesting to `ValueError`, and apply a combined 1 MiB manifest
+  parsing budget (`max_manifest_bytes`). Trusted larger manifests require an
+  explicit override; this does not bound h5py's initial attribute allocation.
 - Native leak-stress checks now release their final result arrays before invoking
   LeakSanitizer and require its runtime in CI. The independent NumPy leak check
   runs after a successful native build even if the preceding stress probe fails.
@@ -86,6 +289,22 @@ have not yet been released are collected below.
   ``ESZ16`` is December 2016).
 
 ### Fixed
+
+- Update locked Soup Sieve/Tornado dependencies to the newest compatible branches
+  and explicitly audit Python 3.10/3.11/3.12 in CI, retaining failures from every
+  interpreter. Remaining Bleach and older-branch advisories continue to fail the
+  strict audit; no suppression or supported-Python policy change is introduced.
+
+- Declare and lock Cython/setuptools in the development extra so the standalone
+  FIFO allocation-check builder works after a clean frozen install. Retain its
+  CI build/fault logs on failure and select the existing NumPy evidence artifact
+  by name in the delivery-policy check. Runtime package versions are unchanged.
+
+- Check native FIFO allocations and release both raw buffers on every exception,
+  including output-array allocation failure. Reject FIFO capacity beyond the
+  existing native index range and the minimum signed native quantity before
+  unsafe arithmetic; failures propagate through Account rollback and allow retry.
+  Disposable fault builds verify allocation balance without production test hooks.
 
 - Scope the dedicated NumPy leak probe before Python initialization so startup
   allocations do not contaminate native-call evidence. A mandatory deliberate

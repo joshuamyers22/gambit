@@ -1,0 +1,150 @@
+{
+  "candidate": "bb069b8c93bccd7e83d867bae9e2a65a827dfc89",
+  "checks": [
+    {
+      "name": "lock",
+      "command": [
+        "uv",
+        "lock",
+        "--check"
+      ],
+      "started_at": "2026-09-23T14:24:16.172375+00:00",
+      "returncode": 0
+    },
+    {
+      "name": "lint",
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "tests",
+        "tools",
+        "benchmarks/controlled_replay.py",
+        "benchmarks/replay_contract.py",
+        "benchmarks/profile_replay.py",
+        "benchmarks/fifo_parity.py",
+        "benchmarks/controlled_handoff.py",
+        "benchmarks/build_handoff_variant.py",
+        "benchmarks/replay_input.py",
+        "benchmarks/input_comparison.py",
+        "benchmarks/batch_metrics.py",
+        "benchmarks/batch_observability.py"
+      ],
+      "started_at": "2026-09-23T14:24:16.232355+00:00",
+      "returncode": 0
+    },
+    {
+      "name": "type",
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "-m",
+        "mypy"
+      ],
+      "started_at": "2026-09-23T14:24:16.265847+00:00",
+      "returncode": 0
+    },
+    {
+      "name": "tests",
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "-m",
+        "pytest",
+        "--cov=gambit",
+        "--cov-report=term-missing"
+      ],
+      "started_at": "2026-09-23T14:24:17.572724+00:00",
+      "returncode": 0
+    },
+    {
+      "name": "coverage-policy",
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "tools/check_coverage_policy.py"
+      ],
+      "started_at": "2026-09-23T14:24:56.603886+00:00",
+      "returncode": 0
+    },
+    {
+      "name": "mutation-financial",
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "tools/run_financial_mutations.py"
+      ],
+      "started_at": "2026-09-23T14:24:56.719602+00:00",
+      "returncode": 0
+    },
+    {
+      "name": "native-warnings",
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "tools/check_native_warnings.py"
+      ],
+      "started_at": "2026-09-23T14:25:05.150742+00:00",
+      "returncode": 0
+    },
+    {
+      "name": "docs",
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "-m",
+        "sphinx",
+        "-W",
+        "--keep-going",
+        "-b",
+        "html",
+        "documentation/source",
+        "documentation/generated"
+      ],
+      "started_at": "2026-09-23T14:25:11.524423+00:00",
+      "returncode": 0
+    },
+    {
+      "name": "docs-clean",
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "tools/check_clean_paths.py",
+        "documentation/source"
+      ],
+      "started_at": "2026-09-23T14:25:14.823008+00:00",
+      "returncode": 0
+    },
+    {
+      "name": "notebook-clean",
+      "command": [
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python",
+        "tools/check_notebook_cleanliness.py"
+      ],
+      "started_at": "2026-09-23T14:25:14.849513+00:00",
+      "returncode": 0
+    },
+    {
+      "name": "build",
+      "command": [
+        "uv",
+        "build",
+        "--python",
+        "/Users/jkm0607/Projects/gambit/.venv/bin/python"
+      ],
+      "started_at": "2026-09-23T14:25:14.951058+00:00",
+      "returncode": 2
+    }
+  ],
+  "candidate_unchanged": true,
+  "passed": false,
+  "packaging_retry": {
+    "build_returncode": 0,
+    "checks": [
+      {
+        "name": "twine",
+        "returncode": 1
+      },
+      {
+        "name": "artifacts",
+        "returncode": 0
+      }
+    ],
+    "reason": "sandbox DNS denied; isolated build succeeded outside sandbox"
+  }
+}

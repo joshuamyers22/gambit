@@ -1,0 +1,8 @@
+{
+  "negative_guard": "orr and sign-bit branch retained",
+  "overflow_guard": "mul x11,x9,x5; smulh x10,x9,x5; cmp x10,x11,asr #63; b.ne exception",
+  "variable_division_removed": true,
+  "fee_arithmetic": "unchanged source; constant division still lowered by compiler",
+  "scope": "shared checked_product: fill notional and result valuation; market/FIFO tests cover both",
+  "qualification": false
+}

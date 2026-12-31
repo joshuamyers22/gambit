@@ -1,0 +1,6 @@
+{
+  "active_native_sha256": "3297ff32d83dde072f3e8904bcb253888ff227bd6cf69c2cef537d601a137be3",
+  "active_native_path": "/Users/jkm0607/Projects/gambit/src/gambit/_factor_cache.cpython-310-darwin.so",
+  "candidate_cpp_sha256": "4842465d9ee1942202793b2cf896016aafa2869f5b247994f2cecdcdc2d84bd9",
+  "scope": "active editable/package binaries were rebuilt and tested separately; timing uses the explicitly identified isolated release binaries"
+}

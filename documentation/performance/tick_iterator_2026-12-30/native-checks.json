@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "asan_ubsan": {
+    "wall_seconds": 1.4242250000825152,
+    "sampled_peak_rss_bytes": 196820992,
+    "returncode": 0
+  },
+  "tests": [
+    "tests/test_tick_factor_iterator.py",
+    "tests/test_tick_ring.py",
+    "tests/test_native_reference.py",
+    "tests/test_factor_cache.py"
+  ],
+  "sanitizer_build_sha256": "d3dc78077ac3f204203e29f74950e5574e41b4f0739a7ca04463d3240096e5f9",
+  "native_sha256": "398abbd286d05bb8162b39ab5f506217f37f924ebc0fad22d6784de8e3fea6b6",
+  "runtime": "/Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.asan_osx_dynamic.dylib",
+  "asan_options": "detect_leaks=0:halt_on_error=1:quarantine_size_mb=16",
+  "ubsan_options": "halt_on_error=1:print_stacktrace=1",
+  "scope": "ASan/UBSan actual factor extension; leak detection disabled on macOS; other native dependencies remain release builds",
+  "tsan_compile_command": [
+    "c++",
+    "-std=c++11",
+    "-O1",
+    "-g",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Werror",
+    "-fsanitize=thread",
+    "-fno-omit-frame-pointer",
+    "-pthread",
+    "-I/Users/jkm0607/Projects/gambit/src/gambit/cpp/factor_cache",
+    "/Users/jkm0607/Projects/gambit/tests/cpp/tick_ring_tsan.cpp",
+    "-o",
+    "/Users/jkm0607/Projects/gambit-evidence/sp05-tick-iterator-2026-12-30/tick-ring-tsan"
+  ],
+  "tsan_compile": {
+    "wall_seconds": 0.3728234579320997,
+    "sampled_peak_rss_bytes": 143392768,
+    "returncode": 0
+  },
+  "tsan": {
+    "wall_seconds": 0.7574057910824195,
+    "sampled_peak_rss_bytes": 30654464,
+    "returncode": 0
+  },
+  "tsan_binary_sha256": "527e3a7412de6d44adb4805a677eba651dd902aef2b86fe62643e028cb8b3ac3",
+  "tsan_records": 1800000,
+  "tsan_source_sha256": "9955faaeafa97b88bb8d73219e703caa9324018b93b451d7169d21b46b0f1730",
+  "ring_header_sha256": "23a5a570b9c315ef18b4ce516532ca5cf3570779902128d19dd0b89e907494a2",
+  "tsan_scope": "unchanged standalone SPSC primitive across three capacities and consumption modes; not Python wrapper/map TSan"
+}

@@ -1,0 +1,18 @@
+{
+  "import_path": "/Users/jkm0607/Projects/gambit-evidence/qp02-family-2026-12-31/wheel/gambit/__init__.py",
+  "design_sha256": "2c9a8c7a15bbf529b1f21d6f8b06be707e89f49ba3ae063dfc01173047d0cefa",
+  "results_sha256": "cdb3c1ab75843f289867a68f81b8f4032ec2d3207b288cf6f996ed76e25589fc",
+  "environment": {
+    "numpy": "2.2.6",
+    "package": "1.1.0",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "python": "3.10.20",
+    "rng": "PCG64",
+    "source_sha256": {
+      "family_randomization.py": "7c24ae14d918a78e2ac3e3a53e4110de77314fa1db4cdbe235f165b1abaa8faa",
+      "randomization.py": "750f110b09126387d82b161db54c59b4981e7f9c14fb8b8e1d851f139d9f1b9e",
+      "research_workers.py": "4d3485040596b14cef3973ad7cc1cf91647c1a172d249a9c91811a7a47776711"
+    },
+    "start_method": "spawn"
+  }
+}

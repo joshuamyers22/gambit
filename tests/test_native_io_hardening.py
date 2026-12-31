@@ -391,3 +391,14 @@ def test_native_csv_allocation_failures_unwind_all_cpp_owners(tmp_path):
                                 capture_output=True, text=True, timeout=15)
         assert result.returncode == 0, result.stdout + result.stderr
         assert "allocation failures" in result.stdout
+    # More than sixteen selected columns, all converters, repeated vector growth,
+    # and interleaved unselected fields exercise the per-read schema/scratch owners.
+    wide = tmp_path / "wide.csv"
+    wide.write_text((",".join("1" for _ in range(48)) + "\n") * 129)
+    with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED) as output:
+        output.write(wide, "wide.csv")
+    for filename in [str(wide), f"{archive}:wide.csv"]:
+        result = subprocess.run([str(executable), filename, "wide"], env=environment,
+                                capture_output=True, text=True, timeout=15)
+        assert result.returncode == 0, result.stdout + result.stderr
+        assert "allocation failures" in result.stdout

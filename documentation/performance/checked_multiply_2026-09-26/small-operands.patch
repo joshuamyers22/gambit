@@ -1,0 +1,15 @@
+--- baseline/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp
++++ small-operands/src/gambit/cpp/factor_cache/top_of_book_backtest.cpp
+@@ -62,6 +62,12 @@
+     return a + b;
+ }
+ std::int64_t checked_product(std::int64_t a, std::int64_t b) {
++    // Nonnegative 31-bit operands have a product strictly below 2^62.
++    // Negative values become large unsigned values and take the checked path.
++    if ((static_cast<std::uint64_t>(a) | static_cast<std::uint64_t>(b)) <=
++        static_cast<std::uint64_t>(std::numeric_limits<std::int32_t>::max())) {
++        return a * b;
++    }
+     if (a < 0 || b < 0 || (b && a > std::numeric_limits<std::int64_t>::max() / b)) {
+         throw std::overflow_error("backtest monetary multiplication overflow");
+     }

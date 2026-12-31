@@ -1,0 +1,23 @@
+{
+  "dataset": "synthetic",
+  "mode": "tick_count",
+  "path": "batch",
+  "chunk_rows": 1024,
+  "rows": 200000,
+  "bars": 2000,
+  "input_sha256": "223c14aef19889c80692e182c14636865acd8f8dd5e4de82f7ebe0ffe1e4f2ec",
+  "configuration_sha256": "ecd30d1d2342e25729af24539f36dcb0d1e9f23a15b275b01fd439ab73bf41b9",
+  "bar_fingerprint": "5107593d25c23024f21ed7dbed27a670e63dc26cc4931b578135eee1e78d76e4",
+  "downstream_fingerprint": "f3e0fea6572ae3c2dac80c71378b82ca1b1213def6752e554941e888eceb80bf",
+  "wall_seconds": 0.3907860000617802,
+  "cpu_seconds": 0.39108,
+  "peak_rss_bytes": 192708608,
+  "starting_peak_rss_bytes": 70107136,
+  "metrics": {
+    "retained_input_rows": 200000,
+    "reference": "offline independent symbol partitions"
+  },
+  "python": "3.10.20",
+  "polars": "1.44.1",
+  "platform": "macOS-15.5-arm64-arm-64bit"
+}

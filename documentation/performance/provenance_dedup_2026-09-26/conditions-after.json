@@ -1,0 +1,12 @@
+{
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "python": "3.10.20",
+  "numpy": "2.2.6",
+  "polars": "1.44.1",
+  "loadavg": [
+    4.24169921875,
+    2.7802734375,
+    2.01953125
+  ],
+  "power": "Now drawing from 'AC Power'\n"
+}

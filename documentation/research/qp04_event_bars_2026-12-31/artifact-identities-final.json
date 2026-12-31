@@ -1,0 +1,12 @@
+{
+  "sources": {
+    "__init__.py": "ce2779dfe73d4a7cbd3b315118dfbdef359162fab497e96fe2989c073761c32d",
+    "event_bars.py": "bd947286bfc655fa22f57c0b85e2287f5e1238471f41dc9ecfbd92ef58bed262",
+    "event_bar_reference.py": "3507c888eaac34d694c7d2ab5ab0140acb8413881eab0b7d096c4e9985d741be",
+    "event_bar_factors.py": "4acf97f396486059c752ca65fb4258f4200b5c88ef908e1f806a47130c2a5389"
+  },
+  "artifacts": {
+    "gambit_markets-1.1.0.tar.gz": "3fb17547c95e4d696b3e8b2199aaa6ab5a5dc50fa39c6f913991d263aa1a1e9a",
+    "gambit_markets-1.1.0-cp310-cp310-macosx_11_0_arm64.whl": "bb7ec24f018fddcf01ada04e28e933d4d9502e80ad47359a902497fa805846fc"
+  }
+}

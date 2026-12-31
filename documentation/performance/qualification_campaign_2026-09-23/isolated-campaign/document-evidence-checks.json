@@ -1,0 +1,10 @@
+{
+  "local_links": 146,
+  "whitespace": "pass",
+  "archived_successful_trials": 200,
+  "raw_checksums_verified": 832,
+  "containers_restored": 8,
+  "candidate_clean": true,
+  "document_contract_tests": "3 passed",
+  "source_tests": "2295 passed in exact-candidate validation; no later runtime changes"
+}

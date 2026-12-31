@@ -1,0 +1,20 @@
+{
+  "hypothesis": "Replace division-based monetary multiplication overflow guard with compiler checked multiplication, preserving negative operand rejection and portable fallback",
+  "variants_maximum": 3,
+  "affected_workload": "fifo-2m-dense-v1",
+  "screening": [
+    "30 paired 2m dense",
+    "30 paired 1m dense",
+    "30 paired sparse prefix",
+    "30 paired full sparse and chunk controls if eligible"
+  ],
+  "retention": "Dense execution >=10% paired median improvement with 95% interval excluding zero; no unexplained >5% control p95 or maximum RSS regression",
+  "correctness": [
+    "focused integer-boundary and failure tests",
+    "ASan/UBSan",
+    "six full-volume independent parity cases",
+    "make check"
+  ],
+  "qualification": false,
+  "baseline_sha256": "9bb6074a0149a302edd4a1f8ab3063f3ae830b15418342738dcacfde450ffb39"
+}

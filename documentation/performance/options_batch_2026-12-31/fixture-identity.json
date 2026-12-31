@@ -1,0 +1,12 @@
+{
+  "source": "examples/notebooks/data/spx_options.csv.gz",
+  "source_sha256": "c83f82ca773ef2250b98ed98e2f245676bd591bed2f02e868b08a9692ef1edc3",
+  "source_rows": 47931,
+  "accepted": 47812,
+  "excluded": {
+    "nonpositive_iv": 119,
+    "invalid_model_terms": 0
+  },
+  "fixture_sha256": "41d69065a9c5c65ed89d482fa87edf47fcced70b720081e0b0b5ac63b649bc4a",
+  "convention": "date-only expiry at midnight; naive timestamps; Actual/365; r=.03,q=.01; workload only"
+}

@@ -1,0 +1,19 @@
+{
+  "focused_tests": 30,
+  "full_tests": 2351,
+  "financial_mutations_killed": 10,
+  "financial_mutations_total": 10,
+  "lock": "passed",
+  "lint": "passed",
+  "typing": "58 files passed",
+  "coverage_policy": "passed",
+  "native_warnings": "passed",
+  "docs_and_clean_paths": "passed",
+  "notebook_cleanliness": "passed",
+  "build_and_release_artifact_verification": "passed after sandbox network retry",
+  "initial_make_check_exit": 2,
+  "retried_make_build_exit": 0,
+  "all_make_check_targets_passed": true,
+  "diagnostic_scripts_ruff": "passed",
+  "native_binary_unchanged": true
+}

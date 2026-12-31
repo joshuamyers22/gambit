@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "__init__.py": "14ed2e7482a47b0a842fe88af3baeef34473355c0339ebc0ec457ab40d5c5d91",
+    "family_randomization.py": "7c24ae14d918a78e2ac3e3a53e4110de77314fa1db4cdbe235f165b1abaa8faa",
+    "family_randomization_io.py": "2a3628223ef8002cb9133640adf9ad7832b86112efb790c6b9b7fbe1cd9536e3",
+    "randomization.py": "750f110b09126387d82b161db54c59b4981e7f9c14fb8b8e1d851f139d9f1b9e",
+    "randomization_io.py": "04df0726134c14106cafbd85512b659a84cc5d5c7e4e7e802de393f8d5ff28ec",
+    "research_workers.py": "4d3485040596b14cef3973ad7cc1cf91647c1a172d249a9c91811a7a47776711"
+  },
+  "artifacts": {
+    "gambit_markets-1.1.0.tar.gz": "2a0850c4de505fb117d101c90bad3696b455bfa70f2ea069c94b8eb6a90664b3",
+    "gambit_markets-1.1.0-cp310-cp310-macosx_11_0_arm64.whl": "0224bca2ad96a1f2e7f941214696e1ae6195a582d3f009267c916a48b061db00"
+  }
+}

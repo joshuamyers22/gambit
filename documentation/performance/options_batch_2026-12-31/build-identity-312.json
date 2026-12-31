@@ -1,0 +1,43 @@
+{
+  "command": [
+    "c++",
+    "-std=c++11",
+    "-O3",
+    "-shared",
+    "-fPIC",
+    "-undefined",
+    "dynamic_lookup",
+    "-isystem",
+    "/Users/jkm0607/.local/share/uv/python/cpython-3.12.11-macos-aarch64-none/include/python3.12",
+    "-isystem",
+    "/Users/jkm0607/Projects/gambit-evidence/sp06-point-in-time-2026-12-30/clean-ci-venv/lib/python3.12/site-packages/pybind11/include",
+    "/Users/jkm0607/Projects/gambit-evidence/sp09-options-batch-2026-12-31/final-312/cpp/options/options.cpp",
+    "/Users/jkm0607/Projects/gambit-evidence/sp09-options-batch-2026-12-31/final-312/cpp/options/pybind.cpp",
+    "/Users/jkm0607/Projects/gambit-evidence/sp09-options-batch-2026-12-31/final-312/cpp/options/pybind_options.cpp",
+    "/Users/jkm0607/Projects/gambit-evidence/sp09-options-batch-2026-12-31/final-312/cpp/lets_be_rational/erf_cody.cpp",
+    "/Users/jkm0607/Projects/gambit-evidence/sp09-options-batch-2026-12-31/final-312/cpp/lets_be_rational/lets_be_rational.cpp",
+    "/Users/jkm0607/Projects/gambit-evidence/sp09-options-batch-2026-12-31/final-312/cpp/lets_be_rational/normaldistribution.cpp",
+    "/Users/jkm0607/Projects/gambit-evidence/sp09-options-batch-2026-12-31/final-312/cpp/lets_be_rational/rationalcubic.cpp",
+    "-o",
+    "/Users/jkm0607/Projects/gambit-evidence/sp09-options-batch-2026-12-31/final-312/_options.cpython-312-darwin.so"
+  ],
+  "python": "3.12.11 (main, Sep  2 2025, 14:12:30) [Clang 20.1.4 ]",
+  "numpy": "2.5.2",
+  "pybind11": "3.1.0",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "sources": {
+    "lets_be_rational/erf_cody.cpp": "6d8ff6c06a644ac739107638d06618eabc0f32e47e7cc7180acab381aebb7a1e",
+    "lets_be_rational/importexport.h": "5e65426377eb3d4a4983ab08bcf9b62d7ddab573cec171d6ead2aaf8757b56a8",
+    "lets_be_rational/lets_be_rational.cpp": "0c899a5b02ecf94ad280c8a6388129b7069f04c5bac901c8c09133a82190285d",
+    "lets_be_rational/normaldistribution.cpp": "753e96f2adb8d20551d894a88915483544123c0fbbe1de300c4d9a5b67c85c71",
+    "lets_be_rational/normaldistribution.h": "28335b3e2459031acc38780811764d04f85b7794a12903be78db84c398bd044d",
+    "lets_be_rational/rationalcubic.cpp": "858920bb9b548e9d855025ea8aa3c9f0b653d9c3d704f0fb87031124041f74f6",
+    "lets_be_rational/rationalcubic.h": "8eee193bcc8bdd5a3d21a2586c783cceca5f775a3e672e76d5229f208e3dc4c3",
+    "options/options.cpp": "0e35b5098db6651e3d5402b91b3c78a948a289a1e377880315c259422bb06352",
+    "options/options.hpp": "4dc5979b13e194a24edcd4af843724733976b411d677deae344b4996c8fddc63",
+    "options/pybind.cpp": "e6ac1e9d16d7c189fb3d7c081027813e6a697465fe8bd219ff00a17fcaf6cfce",
+    "options/pybind_options.cpp": "f954e62e1294267ec8b2cab816d732234bb47bbedd0b68db1b1aed88580978da"
+  },
+  "extension_sha256": "e9de94cd525acf16aa51a72f916569f42252aab355539e6cef714d2e79767989"
+}

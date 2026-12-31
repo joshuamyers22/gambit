@@ -15,14 +15,22 @@ import polars as pl
 from numpy.typing import NDArray
 from sortedcontainers import SortedDict
 
-from gambit.boundaries import timestamp_index, validate_date_range, validate_timestamp_grid
-from gambit.contract_pnl import ContractPNL, ContractPNLState, find_index_before
+from gambit.account_rollback import SortedDictJournal, discard_from
+from gambit.boundaries import (
+    checked_finite_float,
+    checked_fsum,
+    timestamp_index,
+    validate_date_range,
+    validate_timestamp_grid,
+)
+from gambit.contract_pnl import ContractPNL, ContractPNLState, _ContractPNLTradeJournal, find_index_before
 from gambit.execution_snapshots import snapshot_trade
 from gambit.pq_types import (
     Contract,
     ContractGroup,
     RoundTripTrade,
     Trade,
+    _validate_execution_diagnostic,
     _validate_trade_references,
     _validated_trade_numbers,
 )
@@ -79,6 +87,16 @@ class _AccountTradeState:
     trades: list[Trade]
     trades_for_date: dict[tuple[str, np.datetime64], list[Trade]]
     pnl: SortedDict
+
+
+@dataclass(frozen=True)
+class _AccountTradeJournal:
+    contract_states: dict[str, tuple[ContractPNL, _ContractPNLTradeJournal]]
+    new_symbols: tuple[str, ...]
+    group_lengths: dict[str, int | None]
+    trade_count: int
+    date_lengths: dict[tuple[str, np.datetime64], int | None]
+    pnl: SortedDictJournal
 
 
 def _validate_contract_groups(contract_groups: object) -> tuple[ContractGroup, ...]:
@@ -144,6 +162,7 @@ class Account:
         self.symbol_pnls_by_contract_group: dict[str, list[ContractPNL]] = defaultdict(list)
 
         self.symbol_pnls: dict[str, ContractPNL] = {}
+        self._trade_journal: _AccountTradeJournal | None = None
 
     def symbols(self) -> list[str]:
         return list(self.contracts.keys())
@@ -202,11 +221,25 @@ class Account:
         self._pnl = state.pnl
 
     def add_trades(self, trades: Sequence[Trade]) -> None:
+        """Admit a fill batch atomically, retaining earlier successful batches.
+
+        Errors and interruptions restore owned histories, registrations, FIFO
+        lots, costs, valuation caches and expiry state. Valuation reads through
+        this account participate in rollback. Nested admission on the same
+        account raises RuntimeError; an uncaught error rolls back the outer
+        batch. Callback-owned external effects and direct mutation of accounting
+        internals are outside this guarantee.
+        """
+        if self._trade_journal is not None:
+            raise RuntimeError("account trade admission is already active")
+        if not len(trades):
+            return
         for trade in trades:
             if not isinstance(trade, Trade):
                 raise TypeError(f"account trades must be Trade objects: {trade!r}")
             _validate_trade_references(trade.contract, trade.order, trade.timestamp)
-            _validated_trade_numbers(trade.qty, trade.price, trade.fee, trade.commission)
+            _, price, _, _ = _validated_trade_numbers(trade.qty, trade.price, trade.fee, trade.commission)
+            _validate_execution_diagnostic(trade.execution_diagnostic, price)
             timestamp_index(self.timestamps, trade.timestamp, owner="account")
             contract = trade.contract
             if not any(contract.contract_group is group for group in self.contract_groups):
@@ -226,9 +259,12 @@ class Account:
             if symbol in self.symbol_pnls:
                 self.symbol_pnls[symbol]._validate_trade_chronology(contract_trades)
 
-        state = self._snapshot_trade_state(list(trades_by_contract))
+        journal = self._prepare_trade_journal(trades_by_contract)
 
         try:
+            self._trade_journal = journal
+            for ledger, state in journal.contract_states.values():
+                ledger._trade_journal = state
             for trade in trades:
                 if trade.contract.symbol not in self.contracts:
                     self._add_contract(trade.contract, trade.timestamp)
@@ -237,17 +273,54 @@ class Account:
                 self.symbol_pnls[symbol]._add_trades(contract_trades)
 
             for trade in trades:
-                self._trades_for_date[(trade.contract.symbol, trade.timestamp.astype("M8[D]"))].append(trade)
+                key: tuple[str, np.datetime64] = trade.contract.symbol, trade.timestamp.astype("M8[D]")
+                if key not in journal.date_lengths:
+                    bucket = self._trades_for_date.get(key)
+                    journal.date_lengths[key] = None if bucket is None else len(bucket)
+                self._trades_for_date[key].append(trade)
 
             self._trades += trades
-            if trades:
-                first_timestamp = trades[0].timestamp
-                for timestamp in list(self._pnl.keys()):
-                    if timestamp >= first_timestamp:
-                        del self._pnl[timestamp]
+            discard_from(self._pnl, trades[0].timestamp, journal.pnl)
         except BaseException:  # account state must roll back on callback failure or interruption before reraising
-            self._restore_trade_state(state)
+            self._rollback_trades(journal)
             raise
+        finally:
+            for ledger, _state in journal.contract_states.values():
+                ledger._trade_journal = None
+            self._trade_journal = None
+
+    def _prepare_trade_journal(self, trades_by_contract: dict[str, list[Trade]]) -> _AccountTradeJournal:
+        contract_states = {
+            symbol: (self.symbol_pnls[symbol], self.symbol_pnls[symbol]._prepare_trade_journal())
+            for symbol in trades_by_contract if symbol in self.symbol_pnls
+        }
+        new_symbols = tuple(symbol for symbol in trades_by_contract if symbol not in self.symbol_pnls)
+        group_lengths: dict[str, int | None] = {}
+        for symbol in new_symbols:
+            name = trades_by_contract[symbol][0].contract.contract_group.name
+            group = self.symbol_pnls_by_contract_group.get(name)
+            group_lengths[name] = None if group is None else len(group)
+        return _AccountTradeJournal(contract_states, new_symbols, group_lengths,
+                                    len(self._trades), {}, SortedDictJournal(self._pnl))
+
+    def _rollback_trades(self, journal: _AccountTradeJournal) -> None:
+        for ledger, state in journal.contract_states.values():
+            ledger._rollback_trades(state)
+        for symbol in journal.new_symbols:
+            self.contracts.pop(symbol, None)
+            self.symbol_pnls.pop(symbol, None)
+        for name, length in journal.group_lengths.items():
+            if length is None:
+                self.symbol_pnls_by_contract_group.pop(name, None)
+            elif name in self.symbol_pnls_by_contract_group:
+                del self.symbol_pnls_by_contract_group[name][length:]
+        del self._trades[journal.trade_count:]
+        for key, length in journal.date_lengths.items():
+            if length is None:
+                self._trades_for_date.pop(key, None)
+            elif key in self._trades_for_date:
+                del self._trades_for_date[key][length:]
+        journal.pnl.rollback()
 
     def calc(self, timestamp: np.datetime64) -> None:
         """
@@ -276,10 +349,25 @@ class Account:
             intermediate_calc_timestamps = np.append(intermediate_calc_timestamps, timestamp)
 
         for ts in intermediate_calc_timestamps:
-            net_pnl = 0.0
+            symbol_net_pnls = []
             for symbol_pnl in self.symbol_pnls.values():
+                # A valuation callback may request account equity. Enlist any
+                # previously untouched existing ledger before that read caches
+                # values or freezes expiry state during the active transaction.
+                journal = self._trade_journal
+                symbol = symbol_pnl.contract.symbol
+                if journal is not None and symbol not in journal.contract_states and symbol not in journal.new_symbols:
+                    state = symbol_pnl._prepare_trade_journal()
+                    journal.contract_states[symbol] = (symbol_pnl, state)
+                    symbol_pnl._trade_journal = state
                 symbol_pnl.calc_net_pnl(ts)
-                net_pnl += symbol_pnl.net_pnl(ts)
+                symbol_net_pnls.append(symbol_pnl.net_pnl(ts))
+            net_pnl = checked_fsum(
+                symbol_net_pnls,
+                label=f"aggregate net P&L at {ts}",
+            )
+            if self._trade_journal is not None:
+                self._trade_journal.pnl.record(ts)
             self._pnl[ts] = net_pnl
 
     def position(self, contract_group: ContractGroup, timestamp: np.datetime64) -> float:
@@ -311,7 +399,10 @@ class Account:
         if pnl is None:
             self.calc(timestamp)
             pnl = self._pnl[timestamp]
-        return self.starting_equity + pnl
+        return checked_fsum(
+            (self.starting_equity, pnl),
+            label=f"account equity at {timestamp}",
+        )
 
     def get_trades_for_date(self, symbol: str, date: np.datetime64) -> list[Trade]:
         ret = self._trades_for_date.get((symbol, date))
@@ -432,22 +523,43 @@ class Account:
 
         for i in range(1, len(timestamps)):
             timestamp = cast(np.datetime64, timestamps[i])
+            rows = []
             for symbol_pnl in symbol_pnls:
-                _position, _price, _realized, _unrealized, _fee, _commission, _net_pnl = symbol_pnl.pnl(
-                    timestamp
+                rows.append(symbol_pnl.pnl(timestamp))
+            position[i] = checked_finite_float(
+                sum(row[0] for row in rows),
+                label=f"aggregate position at {timestamp}",
+            )
+            realized[i] = checked_fsum(
+                (row[2] for row in rows),
+                label=f"aggregate realized P&L at {timestamp}",
+            )
+            unrealized[i] = checked_fsum(
+                (row[3] for row in rows),
+                label=f"aggregate unrealized P&L at {timestamp}",
+            )
+            fee[i] = checked_fsum(
+                (row[4] for row in rows),
+                label=f"aggregate fee at {timestamp}",
+            )
+            commission[i] = checked_fsum(
+                (row[5] for row in rows),
+                label=f"aggregate commission at {timestamp}",
+            )
+            net_pnl[i] = checked_fsum(
+                (row[6] for row in rows),
+                label=f"aggregate net P&L at {timestamp}",
+            )
+
+        equity = np.asarray(
+            [
+                checked_fsum(
+                    (self.starting_equity, value),
+                    label=f"account equity at {timestamp}",
                 )
-                if math.isfinite(_position):
-                    position[i] += _position
-                if math.isfinite(_realized):
-                    realized[i] += _realized
-                if math.isfinite(_unrealized):
-                    unrealized[i] += _unrealized
-                if math.isfinite(_fee):
-                    fee[i] += _fee
-                if math.isfinite(_commission):
-                    commission[i] += _commission
-                if math.isfinite(_net_pnl):
-                    net_pnl[i] += _net_pnl
+                for timestamp, value in zip(timestamps, net_pnl, strict=True)
+            ]
+        )
 
         df = pl.DataFrame(
             {
@@ -458,9 +570,10 @@ class Account:
                 "commission": commission,
                 "fee": fee,
                 "net_pnl": net_pnl,
+                "equity": equity,
             }
         )
-        return df.with_columns((self.starting_equity + pl.col("net_pnl")).alias("equity")).select(
+        return df.select(
             "timestamp", "position", "unrealized", "realized", "commission", "fee", "net_pnl", "equity"
         )
 
@@ -479,6 +592,7 @@ class Account:
             end_date: Include trades with date less than or equal to this timestamp.
         """
         trades = self.trades(contract_group, start_date, end_date)
+        diagnostics = [trade.execution_diagnostic for trade in trades]
         df = pl.DataFrame(
             {
                 "symbol": [trade.contract.symbol for trade in trades],
@@ -487,6 +601,27 @@ class Account:
                 "price": np.asarray([trade.price for trade in trades], dtype=float),
                 "fee": np.asarray([trade.fee for trade in trades], dtype=float),
                 "commission": np.asarray([trade.commission for trade in trades], dtype=float),
+                "reference_price": [
+                    diagnostic.reference_price if diagnostic is not None else None
+                    for diagnostic in diagnostics
+                ],
+                "modeled_price_adjustment": [
+                    diagnostic.modeled_price_adjustment if diagnostic is not None else None
+                    for diagnostic in diagnostics
+                ],
+                "rounding_price_adjustment": [
+                    diagnostic.rounding_price_adjustment if diagnostic is not None else None
+                    for diagnostic in diagnostics
+                ],
+                "price_effect": [
+                    trade.qty * (diagnostic.execution_price - diagnostic.reference_price) * trade.contract.multiplier
+                    if diagnostic is not None
+                    else None
+                    for trade, diagnostic in zip(trades, diagnostics, strict=True)
+                ],
+                "price_effect_model": [
+                    diagnostic.model_name if diagnostic is not None else None for diagnostic in diagnostics
+                ],
                 "order_date": np.asarray([trade.order.timestamp for trade in trades], dtype="datetime64[ns]"),
                 "order_qty": np.asarray([trade.order.qty for trade in trades], dtype=float),
                 "reason_code": [trade.order.reason_code for trade in trades],
@@ -503,6 +638,11 @@ class Account:
                 "timestamp": pl.Datetime("ns"),
                 "order_date": pl.Datetime("ns"),
                 "reason_code": pl.String,
+                "reference_price": pl.Float64,
+                "modeled_price_adjustment": pl.Float64,
+                "rounding_price_adjustment": pl.Float64,
+                "price_effect": pl.Float64,
+                "price_effect_model": pl.String,
                 "order_props": pl.String,
                 "contract_props": pl.String,
             },

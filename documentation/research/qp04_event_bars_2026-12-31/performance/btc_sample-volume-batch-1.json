@@ -1,0 +1,23 @@
+{
+  "dataset": "btc_sample",
+  "mode": "volume",
+  "path": "batch",
+  "chunk_rows": 1024,
+  "rows": 200000,
+  "bars": 893,
+  "input_sha256": "c86f707dddabf4be3e81033225656376847ac2ce439def3d32435b6649e91c5f",
+  "configuration_sha256": "caea3fb62fffe0876d6e4097c005985f2f9aad16edda75c96d69401194e6cf68",
+  "bar_fingerprint": "9ae1ed6bad7be2b8f37252ca713e10f033021c0b7d3d2d434c1d48abd844142b",
+  "downstream_fingerprint": "36768164dc9fe5fc77459a921ae0a3de46ffa8fee1e0b3781d2551e99103aee9",
+  "wall_seconds": 0.35026787500828505,
+  "cpu_seconds": 0.350596,
+  "peak_rss_bytes": 193560576,
+  "starting_peak_rss_bytes": 70402048,
+  "metrics": {
+    "retained_input_rows": 200000,
+    "reference": "offline independent symbol partitions"
+  },
+  "python": "3.10.20",
+  "polars": "1.44.1",
+  "platform": "macOS-15.5-arm64-arm-64bit"
+}

@@ -1,0 +1,68 @@
+{
+  "candidate": "4e3282a2d34a878bed83a4b5c38e448f017ec971",
+  "requested_candidate": "bb069b8c93bccd7e83d867bae9e2a65a827dfc89",
+  "campaign_completed": true,
+  "trials": 200,
+  "sessions": [
+    50,
+    50,
+    50,
+    50
+  ],
+  "total_records": 189388800000,
+  "canonical_controls": "all matched",
+  "numerical_timing_gate": "pass",
+  "execution_misses": 0,
+  "harness_misses": 0,
+  "statistical_qualification": "inconclusive_due_to_harness_serial_dependence",
+  "execution_lag1": 0.007871227171548076,
+  "harness_lag1": 0.707398677380685,
+  "harness_lag10": 0.40693498069120876,
+  "harness_slopes_seconds_per_trial": [
+    0.01596604293512647,
+    0.009024208356926654,
+    0.00946595867212539,
+    0.009827524518895644
+  ],
+  "docker_checks": 422,
+  "containers_paused_and_restored": 8,
+  "restoration_verified": true,
+  "numerical_probe_target": "still inconclusive; diagnostic-separation fallback applied",
+  "independent_reviewer": "Joshua Myers",
+  "independent_review": "pending",
+  "promotion": "remain experimental",
+  "p99": "descriptive only",
+  "p99_9": "not qualified",
+  "next": "Review harness serial dependence and approve an independence design before another fixed qualification campaign; no additional trials appended.",
+  "metrics": {
+    "execution_seconds": {
+      "count": 200,
+      "p50": 3.95998565,
+      "p95": 3.996866595,
+      "p99": 4.004624932,
+      "maximum": 4.006699098,
+      "above_primary_ceiling": 0,
+      "above_maximum": 0,
+      "binomial_lower_tail_at_95pct_success": 3.50526662488287e-05
+    },
+    "harness_seconds": {
+      "count": 200,
+      "p50": 54.196403708,
+      "p95": 54.484634916,
+      "p99": 54.521962209,
+      "maximum": 54.669773708,
+      "above_primary_ceiling": 0,
+      "above_maximum": 0,
+      "binomial_lower_tail_at_95pct_success": 3.50526662488287e-05
+    },
+    "peak_rss_bytes": {
+      "count": 200,
+      "p50": 191873024,
+      "p95": 197214208,
+      "p99": 203194368,
+      "maximum": 208175104,
+      "above_primary_ceiling": 0,
+      "above_maximum": 0
+    }
+  }
+}

@@ -1,0 +1,49 @@
+--- a/src/gambit/market_data.py
++++ b/src/gambit/market_data.py
+@@ -387,21 +387,26 @@
+         self,
+         symbol: str,
+         field_name: str,
+-        start: np.datetime64,
++        start: np.datetime64 | None,
+         end: np.datetime64,
+         as_of: np.datetime64,
+     ) -> pl.DataFrame:
++        predicate = (
++            (pl.col("symbol") == symbol)
++            & (pl.col("field") == field_name)
++            & (pl.col("observation_time") <= end)
++            & (pl.col("available_time") <= as_of)
++        )
++        if start is not None:
++            predicate &= pl.col("observation_time") >= start
+         return (
+-            self._frame.filter(
+-                (pl.col("symbol") == symbol)
+-                & (pl.col("field") == field_name)
+-                & (pl.col("observation_time") >= start)
+-                & (pl.col("observation_time") <= end)
+-                & (pl.col("available_time") <= as_of)
+-            )
++            self._frame.lazy()
++            .filter(predicate)
+             .sort(["observation_time", "available_time", "revision"])
++            # Last revisions retain their sorted observation order, so no
++            # second sort is needed after ordered duplicate removal.
+             .unique(subset=["observation_time"], keep="last", maintain_order=True)
+-            .sort("observation_time")
++            .collect()
+         )
+ 
+     def read(
+@@ -433,9 +438,7 @@
+         if requested > heartbeat:
+             raise ValueError("observation_time cannot be after the as_of heartbeat")
+         maximum_age = _maximum_age_ns(max_age)
+-        start = requested
+-        if allow_previous and self._frame.height:
+-            start = cast(np.datetime64, self._frame["observation_time"].min())
++        start = None if allow_previous else requested
+         eligible = self._eligible(symbol, field_name, start, requested, heartbeat)
+         if eligible.is_empty():
+             _unavailable_observation(

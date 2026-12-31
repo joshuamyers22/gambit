@@ -39,6 +39,7 @@ than hidden framework behavior.
    api_reference
    platform_support
    testing
+   quote_replay
 
 Project documentation
 ---------------------

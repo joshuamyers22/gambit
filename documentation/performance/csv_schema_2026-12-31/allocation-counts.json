@@ -1,0 +1,48 @@
+[
+  {
+    "variant": "before",
+    "command": [
+      "c++",
+      "-std=c++11",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I",
+      "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/before",
+      "-I",
+      "/opt/homebrew/opt/libzip/include",
+      "/Users/jkm0607/Projects/gambit/documentation/performance/csv_schema_2026-12-31/allocation_counts.cpp",
+      "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/before/csv_reader.cpp",
+      "-L",
+      "/opt/homebrew/opt/libzip/lib",
+      "-lzip",
+      "-o",
+      "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/allocations-before"
+    ],
+    "stdout": "C++ new calls=48108 requested_bytes=21210237 rows=47931 output_bytes=5512065\n"
+  },
+  {
+    "variant": "combined",
+    "command": [
+      "c++",
+      "-std=c++11",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I",
+      "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/combined",
+      "-I",
+      "/opt/homebrew/opt/libzip/include",
+      "/Users/jkm0607/Projects/gambit/documentation/performance/csv_schema_2026-12-31/allocation_counts.cpp",
+      "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/combined/csv_reader.cpp",
+      "-L",
+      "/opt/homebrew/opt/libzip/lib",
+      "-lzip",
+      "-o",
+      "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/allocations-combined"
+    ],
+    "stdout": "C++ new calls=175 requested_bytes=15074053 rows=47931 output_bytes=5512065\n"
+  }
+]

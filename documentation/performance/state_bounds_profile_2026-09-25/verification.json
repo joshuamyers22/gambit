@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "source_and_binary_unchanged": true,
+  "all_replay_controls_matched": true,
+  "instruction_analysis_recomputed": true,
+  "merged_capture_rejected": true,
+  "performance_qualification": false
+}

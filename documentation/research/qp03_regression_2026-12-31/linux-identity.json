@@ -1,0 +1,17 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-7.0.12-linuxkit-x86_64-with-glibc2.43",
+  "numpy": "2.5.2",
+  "polars": "1.44.1",
+  "statsmodels": "0.15.0",
+  "input_sha256": "aee41ae726f9ba9ae5d83b3cbb2b52e91102475a2f5c61ef97802f409151c595",
+  "fit_sha256": "52c1ba6c616e4aa6c323cd41060d4b50e0c6c9264ea4dcf7d44ef58b2425d725",
+  "results_sha256": "6e57e642e18a309ae8a439d090491dac31912de9f5f9cea04f31b0474383a87f",
+  "mac_artifact_loaded": "877c54fa541df5356b5a053e9063108ce8497c94b44dd6e41c7530d5e40f678c",
+  "cross_platform_numerical_parity": "coefficients/covariance within 1e-10 absolute, 1e-9 relative; identical decisions",
+  "source_sha256": {
+    "regression_diagnostics.py": "339cee88361d9bff33da417d528c9e51879b642c2189e2c7cf4daac36cd4e325",
+    "_regression_fit.py": "8cf76a859032cee7320fc2c7339bec7d06d1df432dc29350bbefa8d4d0912fcf",
+    "regression_diagnostics_io.py": "2e6a9ccfbb1e8ff5afa97e6a2d50b170a0e39aa419a28a764b8344513032159d"
+  }
+}

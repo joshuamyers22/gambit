@@ -1,0 +1,31 @@
+{
+  "status": "unchanged across strict Sphinx rebuild",
+  "source_sha256": {
+    "documentation/source/accounting_assumptions.rst": "6f2f3896f8e57f25b3a5737c0902a42cce1bfb4b1e7f227bb9689f402d23c3cb",
+    "documentation/source/api_reference.rst": "af4e91bca27f9c1ce7fa522ed824e3dcb38cbf59d9875bc036497bf6cc27263d",
+    "documentation/source/architecture.rst": "af39290eb0b3c9caaa003c0ba876cd2a24cf7cf6f7f8f80ab6c17741291c7b5e",
+    "documentation/source/conf.py": "fd922e8b5d05009c30976642d0302d8b396dc2e1dc43ee565f97ad26ccfe65a7",
+    "documentation/source/contract_universes.rst": "00a9a8af1d8147f2c4b30deb3a07e7a6bce8652491fb6aaab1579d93dfccb164",
+    "documentation/source/core_concepts.rst": "2115452e8e00d553a4f3895c2c318d98cee6f17f25cfb137e5bc7268eb6296c5",
+    "documentation/source/data_lifecycle.rst": "b0d19f52de395911e2f372041d932e049e9bed7d3fa833e6281df9f741b27b91",
+    "documentation/source/examples.rst": "89d5f1c37ff4ae0ec9b5942f137b85f1d4d15da645485dfd75989f381c8482b7",
+    "documentation/source/factor_research.rst": "fb20d1265d2d86ea6a0ad6d6a1946bf0aef9612d94954cb1dc8dda82bca4db39",
+    "documentation/source/gambit.rst": "80d1823c83b250edd18d46d52d584ba7d0bf90378091022d0a79fb2a76db2a87",
+    "documentation/source/getting_started.rst": "ccc95749e5acc2b1f068bd24ed35a16ac73309a5a21eec587f9ba48dbe6ba1e6",
+    "documentation/source/index.rst": "47470a91522355ad9e82b9e7cf9a1610582ddbadc68fc151cb41236c7b6551b2",
+    "documentation/source/installation.rst": "23cce2150f6950a23c8478dd8e0762da8a38317c58949238d5bdf814c3dd6d71",
+    "documentation/source/market_data_guide.rst": "a3afde9add9a88c83664eb33b0fa4827b676585496b438baddeec1da9d4de947",
+    "documentation/source/modules.rst": "c09ef11151b3355b44317edb15797ee7a2261a8f7e156569a57d655a29031931",
+    "documentation/source/native_io.rst": "650de557c3d125984f670bc081d0546b9706526d491e8996b7fc9fd56ba5902a",
+    "documentation/source/options_pricing.rst": "f8574f121f8444bbfd905429f3c1c931d3b817355632ce57cd64bb771ef8eb11",
+    "documentation/source/pitfalls.rst": "b33c8e47aab7bcdbfec8e62f1b7ad44052afeaabda2bf6b7ae60f59aab6bcfcb",
+    "documentation/source/platform_support.rst": "85afe025fd8d427c99c283b88e187a5fc834148b022a94ecdfa149e7f7fd452f",
+    "documentation/source/risk_examples.rst": "e69150f9e58e03b3aefd1a256389349d3275e63c690cca66f621e7d6bfeeb605",
+    "documentation/source/risk_guide.rst": "41136687d002212969c415acda524e07f5521f9efe1bda906cfc0fab0b163690",
+    "documentation/source/strategy_guide.rst": "d3ac4ec41b05f0946218d13f8712698f3db53e22562ea741e268c0c88d3a0fa4",
+    "documentation/source/strategy_randomization.rst": "b137e87452ec4cddb04516d00299e42eec143393eab568cb20a4bc9200f4225e",
+    "documentation/source/testing.rst": "bbde33f7c02b858898c3f77c162fa8c743895545a2cb1d13b987fef2227092b1",
+    "documentation/source/user_guide.rst": "28d1e35b14284ae93e8b280c1b775b5b8235cb127499a683592984945ff5ec6e"
+  },
+  "working_tree_cleanliness": "check_clean_paths reports the three intentional uncommitted documentation changes; no generated source changes"
+}

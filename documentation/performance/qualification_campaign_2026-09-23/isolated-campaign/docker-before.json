@@ -1,0 +1,54 @@
+{
+  "at": "2026-09-24T00:21:31.604929+00:00",
+  "containers": [
+    {
+      "id": "729257c86af60129d6b6e9074b0c69b8e69c9f295609f40388d7ae5c25650370",
+      "name": "gambit-zip-fuzz-20260911",
+      "running": true,
+      "paused": false
+    },
+    {
+      "id": "f99e04a0c0af54373ea97f5dceee77166d5bbb9ba61fabb6cf85da10223146d7",
+      "name": "airflow-platform-scheduler-1",
+      "running": true,
+      "paused": false
+    },
+    {
+      "id": "bf401d6a3bf0fe6863fa2466aaaaadc84e53d8c7118a7a88a4275aafa9f4701f",
+      "name": "airflow-platform-dag-processor-1",
+      "running": true,
+      "paused": false
+    },
+    {
+      "id": "74f8daf942a286a044060ee0a680c2f9305984b2a023c86006ea2735c655b1f5",
+      "name": "airflow-platform-api-server-1",
+      "running": true,
+      "paused": false
+    },
+    {
+      "id": "7478195ede99c4fa74b6e4b6adcb96e03fbd3503987e2de3d8192d120fbad8fd",
+      "name": "airflow-platform-triggerer-1",
+      "running": true,
+      "paused": false
+    },
+    {
+      "id": "dce28fb364283fdf54afcde25f32db47dc42294d425f2375fdd4b99089bb7dce",
+      "name": "airflow-platform-metadata-db-1",
+      "running": true,
+      "paused": false
+    },
+    {
+      "id": "d2dadb0ca961314a800d956ef9d7e3a9fe786ed9be6aad658cbcd103609cead3",
+      "name": "heartbreakkid-postgres",
+      "running": true,
+      "paused": false
+    },
+    {
+      "id": "bcb419a796a491ca572fb3bcc392010bcca4eb77d3b8faeb563b68285bf78fbe",
+      "name": "faithdb-postgres",
+      "running": true,
+      "paused": false
+    }
+  ],
+  "authorization": "User: Pause Docker containers, then restore them (Recommended)"
+}
