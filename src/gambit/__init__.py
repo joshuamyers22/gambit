@@ -2,6 +2,22 @@
 
 from importlib.metadata import PackageNotFoundError, version
 
+from gambit.quote_replay import (
+    QuoteTradeBatch,
+    QuoteTradeClock,
+    QuoteTradeCorpus,
+    QuoteTradeInstrument,
+    QuoteTradeLatency,
+    QuoteTradeLimits,
+    QuoteTradeManifest,
+    QuoteTradeRecord,
+    QuoteTradeReplay,
+    QuoteTradeReplayError,
+    QuoteTradeSource,
+    run_quote_trade_replay,
+)
+from gambit.quote_replay_io import write_quote_trade_corpus
+
 try:
     __version__ = version("gambit-markets")
 except PackageNotFoundError:  # pragma: no cover - source trees are normally installed
@@ -300,6 +316,19 @@ from gambit.var_risk import (
 from gambit.walk_forward_io import WalkForwardResultError
 
 __all__ = [
+    "QuoteTradeBatch",
+    "QuoteTradeClock",
+    "QuoteTradeCorpus",
+    "QuoteTradeInstrument",
+    "QuoteTradeLatency",
+    "QuoteTradeLimits",
+    "QuoteTradeManifest",
+    "QuoteTradeRecord",
+    "QuoteTradeReplay",
+    "QuoteTradeReplayError",
+    "QuoteTradeSource",
+    "run_quote_trade_replay",
+    "write_quote_trade_corpus",
     "EventBar",
     "EventBarBatchError",
     "EventBarCapacityError",

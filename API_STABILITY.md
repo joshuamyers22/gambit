@@ -33,6 +33,12 @@ production-readiness plan's P0 gates are accepted.
 
 ## Experimental native APIs
 
+QP-05's ``QuoteTrade*`` APIs, ``write_quote_trade_corpus`` and
+``run_quote_trade_replay`` are experimental. Strict journal/manifest format 1
+rejects unsupported schemas and requires explicit clocks/units. Synthetic
+qualification does not approve an observed corpus, venue model or LAT-09.
+See the [offline replay contract](documentation/source/quote_replay.rst).
+
 `MappedFloat64Column`, `TickRing`, `TickFactorProcessor`, and the
 `gambit.factor_store` generation API remain development prototypes. Native types
 in the root namespace are convenient for discovery; this does not make their

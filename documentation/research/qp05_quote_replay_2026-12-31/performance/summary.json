@@ -1,0 +1,19 @@
+{
+  "compression": "unsupported",
+  "fanout": 1,
+  "measurements": {
+    "1024": {
+      "maximum_rss_bytes": 73023488,
+      "median_wall_seconds": 2.3121392499888316
+    },
+    "17": {
+      "maximum_rss_bytes": 71630848,
+      "median_wall_seconds": 2.3199302500579506
+    }
+  },
+  "pairs": 3,
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "python": "3.10.20",
+  "rows": 100000,
+  "synthetic_only": true
+}

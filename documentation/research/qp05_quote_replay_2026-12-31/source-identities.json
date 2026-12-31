@@ -1,0 +1,19 @@
+{
+  "base_commit": "a05a8eb3742f7fb36d6d05028b4d651146e174ed",
+  "native_extensions": {
+    "_factor_cache.cpython-310-darwin.so": "2fa1706d0402c7743c767effd07377f1f4e5dcc06354fd225169d913045cb689",
+    "_factor_cache.cpython-311-darwin.so": "01267399f974f097b3af3625ab6db587669e851f0a15db92e1edad4d216c6a23",
+    "_factor_cache.cpython-312-darwin.so": "91e7f37fb7ecbf1557d5926ff5036226d2bdfaf129bdc4628d0498fe9770113e"
+  },
+  "scope": "QP-05 synthetic first slice; local artifacts use preserved local build metadata; release approval remains separate",
+  "sources": {
+    "benchmarks/quote_replay.py": "1a9b4cff76f10037d218ee9674bde7d39b0a477965569c382c93f68c0a359c01",
+    "examples/research/quote_replay.py": "afb35407ef5475ba7ccfcd6262b868ead9c4695abfab5c4806b94ce2258da6a3",
+    "src/gambit/__init__.py": "dc3a49cf5e1036b001ba2b2d84786ba59dd9bf59b9f9ba2d206e633efee3b923",
+    "src/gambit/cpp/factor_cache/top_of_book_backtest.cpp": "f105edf624b52419ce35d1951f3554842b9f0168eb83cbb0c857812f1eeaca37",
+    "src/gambit/quote_replay.py": "3218396da848b245c01904fdbfc1ff183894020ffaa8c30a3127351b047e58c1",
+    "src/gambit/quote_replay_io.py": "25ea52a92222f355853903788f43ea9038aa2fbea8a421fd5082ace51696afcc",
+    "src/gambit/tick_backtest.py": "016afcd6d041f15854422f239e2cf0325e6e48b1248ae3cb70dde1110a2a2d5d",
+    "tests/test_quote_replay.py": "0ee3c33308ad60f130c1dd92cb2a118d160acfb0a2d8e9bd0674e5ab7f885376"
+  }
+}

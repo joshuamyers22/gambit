@@ -144,6 +144,16 @@ availability, bounded backpressure and factor-cache integration.
 
 .. autofunction:: gambit.build_event_bars
 
+Offline quote/trade replay (experimental)
+-----------------------------------------
+
+See :doc:`quote_replay` for journal, clock, continuity, completion and bounds.
+
+.. automodule:: gambit.quote_replay
+   :members:
+
+.. autofunction:: gambit.write_quote_trade_corpus
+
 .. autofunction:: gambit.event_bar_vwap_factor_node
 
 Configuration and stages

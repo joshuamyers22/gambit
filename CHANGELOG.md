@@ -7,6 +7,13 @@ have not yet been released are collected below.
 
 ### Added
 
+- Experimental QP-05 offline quote/trade journals bind source identities,
+  timestamp provenance, units, quality and rights metadata. Bounded deterministic
+  merge, explicit receive/exchange clocks and strict snapshot/delta continuity
+  adapt atomic trade/post-book records to existing BOOK/QUEUE interfaces.
+  Complete receipts, native execution oracle parity and labeled synthetic
+  fixtures qualify this first slice; observed-corpus and venue approval stay open.
+
 - Experimental QP-04 tick-count and whole-trade volume bars define fixed-point
   units, overshoot/no-split, zero quantity, terminal tails and strict source order.
   Streaming has bounded symbol/output state, explicit backpressure and publication

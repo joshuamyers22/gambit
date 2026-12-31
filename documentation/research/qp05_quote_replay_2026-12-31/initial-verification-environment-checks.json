@@ -1,0 +1,52 @@
+{
+  "ruff-final": {
+    "command": [
+      ".venv/bin/ruff",
+      "check",
+      "src",
+      "tests",
+      "tools",
+      "examples/research",
+      "benchmarks/quote_replay.py"
+    ],
+    "exit_code": 0
+  },
+  "mypy-focused-final": {
+    "command": [
+      ".venv/bin/mypy",
+      "src/gambit/quote_replay.py",
+      "src/gambit/quote_replay_io.py"
+    ],
+    "exit_code": 0
+  },
+  "coverage-policy-final": {
+    "command": [
+      "/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/bin/python3.10",
+      "tools/check_coverage_policy.py"
+    ],
+    "exit_code": 1
+  },
+  "notebooks-final": {
+    "command": [
+      "/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/bin/python3.10",
+      "tools/check_notebook_cleanliness.py"
+    ],
+    "exit_code": 1
+  },
+  "native-warnings-final": {
+    "command": [
+      "/Users/jkm0607/.local/share/uv/python/cpython-3.10.20-macos-aarch64-none/bin/python3.10",
+      "tools/check_native_warnings.py"
+    ],
+    "exit_code": 1
+  },
+  "lock-final": {
+    "command": [
+      "uv",
+      "lock",
+      "--check",
+      "--offline"
+    ],
+    "exit_code": 0
+  }
+}

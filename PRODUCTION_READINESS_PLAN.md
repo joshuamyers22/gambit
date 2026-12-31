@@ -769,8 +769,8 @@ Their current merge, approval, and experimental status remains authoritative.
 
 ### QuantPyLib backlog and delivery order
 
-QP-01–QP-04's declared first slices are **implemented and locally verified** as
-of 2026-12-31; QP-05–QP-09 remain **not started**. Proposed owners for remaining
+QP-01–QP-05's declared first slices are **implemented and locally verified** as
+of 2026-12-31; QP-06–QP-09 remain **not started**. Proposed owners for remaining
 work are roles to assign before implementation; triggers are not calendar commitments. P1 applies
 to the named capability, not automatically to the core package release.
 
@@ -780,7 +780,7 @@ to the named capability, not automatically to the core package release.
 | QP-02 / P1 | Multiple-testing correction: declared strategy family, synchronized null trials, independently reviewed adjusted p-values | QP-01; P1.6 trial inventory | Quant/statistics owner (domain review); implementing agent under owner task authority | Before reporting significance after a multi-strategy search | Research implementation complete locally 2026-12-31; Holm correction independently verified against tiny closed-testing references, complete shared-path inventory and held-out/evidence boundaries; actual-family/null and production approval remain separate |
 | QP-03 / P1 | Regression/feature diagnostics: explicit feature/label table, pooled fit, conditioning and influence report | P1.5/P1.6; optional research dependency | Quant/research owner (domain review); implementing agent under owner task authority | Feature-validation and factor-attribution workflow | Research implementation complete locally 2026-12-31; Statsmodels-only pooled OLS, causal publication/purge boundary, training-only preprocessing/bins, explicit uncertainty and retained influence evidence; actual-corpus/statistical and production approvals remain separate |
 | QP-04 / P1 | Streaming event bars: tick-count and volume reference builders with causal availability and bounded state | Existing resampling/factor interfaces; P1.5 availability contract | Data/native owner (domain review); implementing agent under owner task authority | Event-based sampling workflow; LAT-07 input extension | First slice implemented locally 2026-12-31; exact tick/whole-trade volume policies, bounded streaming, independent batch parity and source/config/availability-backed mapped VWAP reuse; measured lower RSS with higher wall time; advanced modes/observed feed latency/production approval remain separate |
-| QP-05 / P1 | Quote-bearing replay inputs and deterministic event clock: offline corpus manifest, explicit source ordering, observed exchange/receive times | P1.2/LAT-01–02 contracts; P0.3 input limits | Data + native/performance owner | Before representative native replay/queue qualification | Not started |
+| QP-05 / P1 | Quote-bearing replay inputs and deterministic event clock: offline corpus manifest, explicit source ordering, observed exchange/receive times | P1.2/LAT-01–02 contracts; P0.3 input limits | Data + native/performance owner; implementing agent under owner task authority | Before representative native replay/queue qualification | First slice implemented 2026-12-31 with labeled synthetic fixtures: typed journals, bounded deterministic merge/clocks/continuity and BOOK/QUEUE adapters; observed-corpus/venue qualification and LAT-09 remain open |
 | QP-06 / P2, conditional | Queue/impact sensitivity: independent reference comparison of two named cancellation/impact assumptions | QP-05 approved quote corpus; P2.4 sensitivity runner | Quant/execution owner | Named workload needs queue-model sensitivity | Not started |
 | QP-07 / P1 for financing-dependent strategies | Financing cash-flow ledger: one signed timestamped funding/borrow/holding-charge event type | P0.2/P0.8–P0.9; P1.5; accounting/schema contract | Quant/accounting + data owner | Before claiming financing-dependent strategy economics | Not started |
 | QP-08 / P2 | Constant-correlation covariance shrinkage behind the existing covariance interface | Existing covariance model; P1.6 fit boundary | Quant/risk owner | Representative out-of-sample comparison justifies another estimator | Not started |
@@ -792,10 +792,10 @@ QP-07 first when the selected strategy depends materially on financing costs.
 QP-06/08/09 require a named workload before implementation. Preserve current
 defaults until evidence supports an explicit adoption decision.
 
-QP-01–QP-04's initial implementations are complete. QP-05's quote/trade corpus
-manifest and deterministic replay clock are next on the data/native track;
-QP-04's sampling implementation does not supply missing quotes or observed
-receive latency. Prioritize QP-07 for a named
+QP-01–QP-05's initial implementations are complete. QP-05's synthetic first
+slice does not supply an approved observed quote/receive-time corpus for QP-06
+or LAT-09. Actual corpus and venue qualification remain on the data/native
+track. Prioritize QP-07 for a named
 financing-dependent strategy; QP-06/08/09 retain their workload triggers.
 QP-01 alone does not supply family/selection-adjusted p-values or
 close the deferred CI stabilization and production gates.
@@ -1022,11 +1022,11 @@ ordering, timers, and separate order/cancel/response/private-event latency paths
 Gambit's Binance trade-only benchmark cannot supply missing quotes or observed
 receive latency for FIFO qualification.
 
-- [ ] Define an offline quote/trade corpus manifest with observed timestamps,
+- [x] Define an offline quote/trade corpus manifest with observed timestamps,
   source IDs/physical ordinals, scales, quality flags, and rights/retention
   metadata. Implement a reference merge/clock and snapshot/delta continuity
   checks. Missing fields must fail or remain explicitly unsupported.
-- [ ] Adapt matching semantics to existing `BOOK_DTYPE`/`QUEUE_DTYPE` interfaces;
+- [x] Adapt matching semantics to existing `BOOK_DTYPE`/`QUEUE_DTYPE` interfaces;
   separate modeled latency paths where required. Keep any importer independent
   of live exchange wrappers. Choose existing Arrow storage or a typed journal
   from requirements, not by adopting upstream formats automatically.
@@ -1038,6 +1038,24 @@ decompression, all buffering, and shutdown; cancel/fill races when modeled;
 complete loader/replay measurements. Late drops must invalidate qualification
 unless an explicit contract permits them. Bound projection/fanout retention as
 well as reorder queues. LAT-09 remains experimental until its own gates pass.
+
+Implemented 2026-12-31 under the owner task authority, using **labeled synthetic
+fixtures** at the owner's explicit direction. Typed strict UTF-8 JSONL journals
+and canonical versioned/checksummed manifests require explicit integer exchange
+and receive nanoseconds, source priorities/physical ordinals, scales, quality
+and rights metadata. No missing timestamp fallback or fabricated observed-corpus
+claim is made. Deterministic receive-time merge and prefix clocks enforce strict
+per-instrument snapshot/delta sequence continuity; atomic trade/post-book records
+project one-to-one into the existing native ABI. All sources are verified on
+retained descriptors before output and checked again at EOF. Early close, source
+mutation or validation failure cannot publish successful qualification. Reader,
+depth, output, file and native-audit budgets are explicit. The private-engine
+runner returns native results only after complete validation. Nonzero
+cancel/response/private-event latency, unpaired trades, compression, FX conversion
+and sequence reset repair are explicitly unsupported. Independent references,
+real native oracles and bounded whole-pipeline evidence are retained in
+[QP-05 implementation and evidence](documentation/research/qp05_quote_replay_2026-12-31.md).
+**Observed-corpus/clock validation and venue/LAT-09 approval remain open.**
 
 ### QP-06 — Queue and impact assumption sensitivity
 
