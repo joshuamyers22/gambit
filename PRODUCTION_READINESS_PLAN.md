@@ -769,13 +769,14 @@ Their current merge, approval, and experimental status remains authoritative.
 
 ### QuantPyLib backlog and delivery order
 
-All nine rows are **not started** as of 2026-12-30. Proposed owners are roles to
-assign before implementation; triggers are not calendar commitments. P1 applies
+QP-01's declared first research slice is **implemented and locally verified** as
+of 2026-12-31; QP-02–QP-09 remain **not started**. Proposed owners for remaining
+work are roles to assign before implementation; triggers are not calendar commitments. P1 applies
 to the named capability, not automatically to the core package release.
 
 | ID / priority | Improvement and first slice | Depends on | Proposed owner | Due/trigger | Status |
 |---|---|---|---|---|---|
-| QP-01 / P1 | Reproducible strategy randomization tests: one declared null/statistic, deterministic trial seeds, bounded execution, complete result inventory | P1.5/P1.6 interfaces and existing optimizer/provenance contracts | Quant/research + core owner | Before offering strategy significance claims | Not started |
+| QP-01 / P1 | Reproducible strategy randomization tests: one declared null/statistic, deterministic trial seeds, bounded execution, complete result inventory | P1.5/P1.6 interfaces and existing optimizer/provenance contracts | Quant/research + core owner (review); implementing agent under owner task authority | Before offering strategy significance claims | Initial research slice implemented locally 2026-12-31; owned lagged-sign return rule/cost reruns, synchronized block permutations, exact/Monte Carlo inference, bounded workers and complete versioned evidence; real-strategy null/domain review and hosted/release gates remain separate |
 | QP-02 / P1 | Multiple-testing correction: declared strategy family, synchronized null trials, independently reviewed adjusted p-values | QP-01; P1.6 trial inventory | Quant/statistics owner | Before reporting significance after a multi-strategy search | Not started |
 | QP-03 / P1 | Regression/feature diagnostics: explicit feature/label table, pooled fit, conditioning and influence report | P1.5/P1.6; optional research dependency | Quant/research owner | Feature-validation and factor-attribution workflow | Not started |
 | QP-04 / P1 | Streaming event bars: tick-count and volume reference builders with causal availability and bounded state | Existing resampling/factor interfaces; P1.5 availability contract | Data/native owner | Event-based sampling workflow; LAT-07 input extension | Not started |
@@ -791,6 +792,10 @@ QP-07 first when the selected strategy depends materially on financing costs.
 QP-06/08/09 require a named workload before implementation. Preserve current
 defaults until evidence supports an explicit adoption decision.
 
+QP-01's initial implementation is complete; QP-02 is the next default research
+item. QP-01's completion does not supply family/selection-adjusted p-values or
+close the deferred CI stabilization and production gates.
+
 ### QP-01 — Reproducible strategy randomization tests
 
 Source observations: `BaseAlpha.hypothesis_tests` in
@@ -801,20 +806,51 @@ separate timing, asset-selection, decision, and market-data randomization.
 Gambit's performance metrics and bootstrap confidence helper do not supply a
 declared strategy null test.
 
-- [ ] Add a research-only API over explicit timestamped inputs or an owned
+- [x] Add a research-only API over explicit timestamped inputs or an owned
   backtest factory; begin with one reviewed null and statistic. Distinguish
   fixed-position diagnostics from full strategy refits/reruns, including costs.
   Declare eligibility, cross-asset dependence, and block/session assumptions.
-- [ ] Derive deterministic trial seeds from a caller-owned generator/master seed
+- [x] Derive deterministic trial seeds from a caller-owned generator/master seed
   and stable trial IDs. Bound trials, workers, memory, and cancellation time;
   reuse existing worker infrastructure. Persist input/model/strategy identities,
   null/statistic definitions, planned/completed trials, failures, and uncertainty.
+
+Implemented 2026-12-31 under the owner's explicit QP-01 request. The owned
+`LaggedSignReturnStrategy` recomputes one-bar-lag sign positions, equal-asset
+weights, entry/flip costs and terminal liquidation on each synthetic return
+history. One-sided mean net period return is tested against synchronized uniform
+return-row permutations within predeclared contiguous blocks. Block eligibility
+is constant, block/eligibility publication precedes decisions, and original
+returns must be available at their declared closes. This is an explicit
+return-rule rerun, not a fixed-position shortcut or general order-engine/refit API.
+
+`RandomizationData`, `RandomizationConfig`, `StrategyRandomizationRunner` and
+`RandomizationResult` retain owned snapshots and a complete stable-ID/seed trial
+inventory. Exact enumeration is capped before construction; Monte Carlo uses
+PCG64 per trial without global reseeding. Ties and the observed identity enter
+the finite-sample p-value; any failed/cancelled/unstarted job suppresses inference.
+The shared bounded POSIX worker path is also opt-in for finite non-adaptive
+Optimizer runs. It enforces startup/trial/total deadlines, bounded in-flight
+work and sampled owned-worker RSS, with bounded termination and retained errors.
+Default optimizer scheduling is unchanged.
+
+Version-1 atomic exclusive bundles contain canonical/checksummed JSON and bounded
+numeric NPY snapshots, all configuration/environment/strategy/input identities,
+outcomes and reconciled summaries. No pickle/model execution or archive extraction
+is used. Tiny exact counts/costs, deterministic process/prefix equality,
+availability/eligibility/mutation rejection, real crash/hang/RSS/cancellation
+faults and malformed/partial persistence are verified. The owned two-asset
+synthetic example retains all 99 null trials plus observed; its result is a
+method demonstration, not a claim about a traded strategy.
+See [QP-01 implementation and evidence](documentation/research/qp01_randomization_2026-12-31.md).
 
 Acceptance: tiny enumerable cases match exact counts; finite Monte Carlo
 correction includes the observed case; sequential/process results agree for the
 same trial IDs; failures cannot be dropped silently; input mutation, future
 leakage, and eligibility violations fail tests. Quant/domain review must accept
-the null interpretation. Do not inherit upstream global-random reseeding.
+the null interpretation for any real owned strategy. Engineering completion does
+not make arbitrary serially dependent rows exchangeable or correct strategy-family
+selection; QP-02 remains separate. Do not inherit upstream global-random reseeding.
 
 ### QP-02 — Correction for testing a strategy family
 
@@ -1704,12 +1740,17 @@ release merely because another library offers them.
 
 ### Milestone 7 — QuantPyLib survey improvements
 
-- [ ] Assign accountable owners and select the first owned strategy/corpus;
+- [x] Assign QP-01 implementation under owner task authority and select its
+  owned two-asset return-rule/corpus and null/statistic; retain predeclared
+  objective, invariants, references, limits and stopping rules in the QP-01 evidence.
+- [ ] Assign accountable owners and select owned strategies/corpora for remaining items;
   predeclare objective, invariants, independent reference, resource limits, and
   stopping rules. Preserve current feature labels and P0 release gates.
-- [ ] Deliver QP-01's single-null/statistic slice with deterministic bounded
-  trial execution and a versioned complete evidence record; then QP-02's
-  reviewed family correction. Preserve an untouched held-out evaluation.
+- [x] Deliver QP-01's single-null/statistic slice with deterministic bounded
+  trial execution and a versioned complete evidence record:
+  [QP-01 report](documentation/research/qp01_randomization_2026-12-31.md).
+- [ ] Deliver QP-02's reviewed family correction. Preserve an untouched
+  held-out evaluation; QP-01 does not approve selection-adjusted inference.
 - [ ] Deliver QP-03's explicit feature/label diagnostic report using training-only
   preprocessing and an offline known-coefficient/influence example.
 - [ ] Where native qualification is selected, deliver QP-04 reference bars and

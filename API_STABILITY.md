@@ -74,6 +74,27 @@ The versioned experiment manifest persists their caller-supplied identities,
 not executable models. These APIs remain experimental until the remaining P1.6
 acceptance work and quant/research-owner approval are complete.
 
+## Experimental strategy-randomization APIs
+
+`RandomizationData`, `LaggedSignReturnStrategy`, `RandomizationConfig`,
+`StrategyRandomizationRunner`, `RandomizationTrial`, `RandomizationResult`,
+`RandomizationResultError` and `ResearchExecutionLimits` are the QP-01 research
+boundary. One declared return rule and turnover cost model are recomputed on
+synchronized within-block return-row permutations, with a mean-net-period-return
+statistic and greater alternative. Explicit availability, constant block
+eligibility and block exchangeability are required. Semantic exogeneity and null
+interpretation need caller/domain review; this is not a generic refit or general
+Strategy order-engine test, or a strategy-family/multiple-testing correction.
+
+Trial IDs/seeds, input/model/configuration/environment identities and all outcomes
+are retained. Any failed/cancelled/unstarted trial suppresses the p-value. The
+versioned bounded evidence file contains only canonical JSON and numeric NPY
+snapshots, with atomic exclusive publication and strict load reconciliation.
+Sampled worker RSS/deadline supervision is also opt-in for finite non-adaptive
+`Optimizer.run(limits=...)`; default optimization is unchanged. See the
+[research contract](documentation/source/strategy_randomization.rst) for sampling,
+deadline and replay limits. These APIs remain experimental.
+
 ## Experimental forecast APIs
 
 `ForecastScaleCap`, `ForecastScalarEstimator`, `FittedForecastScalars`,

@@ -1,0 +1,198 @@
+{
+  "format": "gambit.qp01.implementation-evidence",
+  "version": 1,
+  "baseline_commit": "9f0ca9724bca55b8e7a8e68df34211d623353eff",
+  "scope": "QP-01 first experimental research slice; stabilization deferred; no production/null-domain approval",
+  "implementation_sha256": {
+    "src/gambit/__init__.py": "7316fa3c30918f204e9418dd7f4bb75132a7e9f9eaa1b439e554ed60f30d21af",
+    "src/gambit/optimize.py": "b2fe9f817b64626b17f936c46aea6a74dee06bc831a378201423a41eb2e777cd",
+    "src/gambit/randomization.py": "750f110b09126387d82b161db54c59b4981e7f9c14fb8b8e1d851f139d9f1b9e",
+    "src/gambit/randomization_io.py": "04df0726134c14106cafbd85512b659a84cc5d5c7e4e7e802de393f8d5ff28ec",
+    "src/gambit/research_workers.py": "4d3485040596b14cef3973ad7cc1cf91647c1a172d249a9c91811a7a47776711",
+    "tests/test_randomization.py": "c7ef38daedca64f9610e538b9e96fc912a5876b85648d455a82efea176b94c6e",
+    "tests/test_randomization_io.py": "4ac0b9d8f94d1e95795ef6c80e0250a90facb934aeed09802868bf8ecbee4d82",
+    "tests/test_research_workers.py": "0d227818ebf35db7cd60090b44b96bd1a4a3cadd2ab3a65f53627b428030c919",
+    "examples/research/strategy_randomization.py": "a3af3f15718da767e9944cc5c5bb8a5dec7bb8a1b6954daaf63020a89ee48d5b",
+    "documentation/source/strategy_randomization.rst": "b137e87452ec4cddb04516d00299e42eec143393eab568cb20a4bc9200f4225e",
+    "documentation/source/api_reference.rst": "af4e91bca27f9c1ce7fa522ed824e3dcb38cbf59d9875bc036497bf6cc27263d",
+    "documentation/source/user_guide.rst": "28d1e35b14284ae93e8b280c1b775b5b8235cb127499a683592984945ff5ec6e",
+    "API_STABILITY.md": "ff023aecdcebe3faef70de964fd0d1cb9aedf0fff383592c3616fbef4480b163",
+    "CHANGELOG.md": "29501732e49e32b0e299e7e59de4e4d911e093da6556d57fcdc1e9f58f2447c5",
+    "PRODUCTION_READINESS_PLAN.md": "1718a83d9435a2a23b2cf289f118c0a22b795233c77c4eda51f15b2fda59336b",
+    "documentation/research/qp01_randomization_2026-12-31.md": "9a058fa2fe85e6eba8ed7df835e8689b2ccb8fd00e5f08f3faa80aa9e46f3f3d"
+  },
+  "retained_files": {
+    "artifact-source-identity.json": {
+      "bytes": 449,
+      "sha256": "8f78e17be066444f15f17658bd1d0f5ef68dfdecb3d2995822f297879986609b"
+    },
+    "artifact-verification-final.log.gz": {
+      "bytes": 72,
+      "sha256": "f5fb70618fb9eb94a054fe521ad9a5a1a33f66c325d3637f7b024423d99b22ed"
+    },
+    "compat-initial-linux-build.log.gz": {
+      "bytes": 175,
+      "sha256": "a3f8a83d72b492d55066b4a9cd41cbc138eae11f1c40245fe574e780cc4eb879"
+    },
+    "compat-initial-linux-focused.log.gz": {
+      "bytes": 655,
+      "sha256": "34a98cb8c9d019e1d966c732732bd797769bccaf420f97e354040d233fbc518e"
+    },
+    "coverage-policy-final.log.gz": {
+      "bytes": 170,
+      "sha256": "b2b13d8023dbb82f47a3a99131527a6a6123ed838f9115887e70eb984788f0fb"
+    },
+    "docs-clean-final.log.gz": {
+      "bytes": 124,
+      "sha256": "354727fee5c389da70333c6e2a78044921945ddf71a1510f71edd94623bda2dc"
+    },
+    "docs-final.log.gz": {
+      "bytes": 1554,
+      "sha256": "085f5beba4efef35e5f18678703246217670d7bccde367eb6202396a0beb8dc4"
+    },
+    "docs-source-preservation.json": {
+      "bytes": 3055,
+      "sha256": "13146c77007b8b3b8fb2ca85d0b032f9617085b50acba2dc83cdd537f653765d"
+    },
+    "example.log.gz": {
+      "bytes": 395,
+      "sha256": "dbd461e0d77076677ddc93ee3685da669195496a04e4965d13470dfccded62f5"
+    },
+    "example.qp01": {
+      "bytes": 35752,
+      "sha256": "de40392fc47751a18796150c8cacf038f77398c4daa3f34a681a71b0290de3cd"
+    },
+    "feature-status-qp01-row.txt": {
+      "bytes": 415,
+      "sha256": "a3db304689467d2b01d8e5122dc4f64cb91b9285427b8b321437f74e196b454a"
+    },
+    "final-artifact-build.log.gz": {
+      "bytes": 3588,
+      "sha256": "e8f08609f25d7059a98b3ccb0598f617a12a4064ba81639594c942bdf6887d2b"
+    },
+    "final-artifact-sha256.json": {
+      "bytes": 232,
+      "sha256": "c03b61a994d325ccfb81a3597a351c22752368ea9fa28e7d579f8d8939879e0b"
+    },
+    "focused-310.log.gz": {
+      "bytes": 73,
+      "sha256": "8e8ce1d847144ece3374e3ebc5a2efba50fb4bbaa06c7fefb08d933374017b5f"
+    },
+    "focused-311-final.log.gz": {
+      "bytes": 52,
+      "sha256": "16c20a42c962b221d0b73112f7f614a8a6575ad4dbbd4d9cad2dcae113a47397"
+    },
+    "focused-312-final.log.gz": {
+      "bytes": 52,
+      "sha256": "6dae44f02923436ad0a5b3de5c66b41088bbfece063c01718e8aebd374cc2b55"
+    },
+    "focused-initial.log.gz": {
+      "bytes": 2166,
+      "sha256": "70758d507808ba8ad7faaa8c66165b0c9e801de5f305ee0343f8e09114c9bacb"
+    },
+    "full-tests-310-final.log.gz": {
+      "bytes": 5458,
+      "sha256": "1afba187c0e20f45b4368191cfe58821c5cfc24e84ed2eee1c8588d9c31a85ef"
+    },
+    "initial-linux-build.log.gz": {
+      "bytes": 175,
+      "sha256": "5a7b86f785c71501b5a1c0acd881aefa93501bf237300b4dba51593b3c531308"
+    },
+    "initial-linux-focused.log.gz": {
+      "bytes": 40,
+      "sha256": "6188bc518c1360be7a97863d9e0615c7689e3655a6b312af8b031769107ade51"
+    },
+    "initial-linux-python-packages.log.gz": {
+      "bytes": 305,
+      "sha256": "e78506de62332deee85635acab17c66f993e4899118213a2089ec2f68a281698"
+    },
+    "linux-build.log.gz": {
+      "bytes": 174,
+      "sha256": "732c73ba84fc2f74b372886579cb642b9ec4cefb097f30969a95f4033988aa2f"
+    },
+    "linux-checks.sh": {
+      "bytes": 2026,
+      "sha256": "25bd0b1b2f63f19929c16ebb6e694e58ce1b429829928cac8fbf3fefd8b8303f"
+    },
+    "linux-example.log.gz": {
+      "bytes": 354,
+      "sha256": "f4f715563bf87f8d199d4c328278ba5ac296244644a247c820dbe21f76eb62c2"
+    },
+    "linux-example.qp01": {
+      "bytes": 35769,
+      "sha256": "6bbdf5ed8bef35d60f90fd08e89c755be6b679849b5dc2e8711931bdf302f9a3"
+    },
+    "linux-focused.log.gz": {
+      "bytes": 53,
+      "sha256": "30a1676c39db5947772085410b8f909d00d681358177bdc49e08c2ec65950873"
+    },
+    "linux-identity.json": {
+      "bytes": 611,
+      "sha256": "1f8757c7b44976e1286dd63ba418602b64e9257d03ddfb825e6edf997eceba29"
+    },
+    "linux-packages.log.gz": {
+      "bytes": 421,
+      "sha256": "653fa804981467802baa632e1f116e166a882dcba35e021365ae7dfacfc1b4a7"
+    },
+    "linux-python-packages.log.gz": {
+      "bytes": 327,
+      "sha256": "39d6c6a1bff52c9651557d04698a80a1316ebdceb33a2eeb42075704bee7604f"
+    },
+    "lock-check.log.gz": {
+      "bytes": 50,
+      "sha256": "8755b8159e60cc32e6d9b2dbe22c9de72a43edcb297871be00ad5cf432cd1798"
+    },
+    "mutations.log.gz": {
+      "bytes": 320,
+      "sha256": "4194fc91d0bac6abea19c09f59ab01296e945edf82e59e0a216ad4fe96f56b34"
+    },
+    "mypy-focused-final.log.gz": {
+      "bytes": 63,
+      "sha256": "872f0c5ae299217fcd9ee560d6773e5624aa62ade6dd80937bc8fb7a78883caf"
+    },
+    "mypy-full-final.log.gz": {
+      "bytes": 64,
+      "sha256": "8c1b4ed1d2db4f4ffaebeaa34d446cd694271e8eb382ae3b7d6a45bb73c6835b"
+    },
+    "mypy-initial.log.gz": {
+      "bytes": 334,
+      "sha256": "4e38717b976d22b040ae419323c00aca8cc612e9c60ce3e224cb9a3248802ada"
+    },
+    "native-warnings.log.gz": {
+      "bytes": 20,
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+    },
+    "notebook-clean-final.log.gz": {
+      "bytes": 20,
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+    },
+    "preservation.json": {
+      "bytes": 3822,
+      "sha256": "22817b646f21ad0d6d0390669883d954963e9cc63aa2c7754fbf2b829e1b09ab"
+    },
+    "ruff-final.log.gz": {
+      "bytes": 39,
+      "sha256": "f3af4d142827f5aad2eb0c72d556d325488a57fb6219aac10afeb51085667d53"
+    },
+    "twine-final.log.gz": {
+      "bytes": 166,
+      "sha256": "160748c0f0691cc3ca0e4d71ca0b55314a54f5d3065ac1e28e91066dae7a6483"
+    },
+    "verification.md": {
+      "bytes": 4148,
+      "sha256": "795bfa50d2be552c454e0f7b8caf8599eac27c4904b6bc90f2bee000c0af64b5"
+    },
+    "wheel-example.log.gz": {
+      "bytes": 400,
+      "sha256": "030369cfdec8aa66d36cbffa6741077f242f65fe363ae6549f0be7aa684f9c53"
+    },
+    "wheel-identity.json": {
+      "bytes": 1014,
+      "sha256": "c759d419e5b91637559b6432087137431f43564c3d6b5cb2a018b5ae172ffb2b"
+    },
+    "wheel-tests-final.log.gz": {
+      "bytes": 52,
+      "sha256": "4b8d6f598952e283ea3e42d2591c19420a941e0c71b3e10a20f23d2e75e4cef2"
+    }
+  }
+}

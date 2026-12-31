@@ -19,4 +19,5 @@ The user guide explains the model behind the API. Begin with
    factor_research
    native_io
    options_pricing
+   strategy_randomization
    pitfalls

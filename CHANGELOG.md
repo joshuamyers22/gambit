@@ -7,6 +7,15 @@ have not yet been released are collected below.
 
 ### Added
 
+- Experimental QP-01 strategy randomization reruns one declared lagged-sign
+  return strategy and turnover costs on synchronized within-block permutations.
+  It includes deterministic trial seeds, exact/Monte Carlo inference, explicit
+  causal availability/eligibility, bounded workers and complete failure inventory.
+  Versioned atomic evidence retains input snapshots and configuration/source/
+  model identities; incomplete experiments never publish a p-value. The shared
+  bounded worker path is opt-in for finite non-adaptive Optimizer runs; existing
+  default optimizer behavior is unchanged. Real-strategy null interpretation
+  and QP-02 family correction remain separate.
 - Experimental `black_scholes_greeks` calculates European price, delta, gamma,
   theta, vega and rho together with NumPy broadcasting, detached input snapshots,
   NumPy-owned outputs and GIL-released numerical work. It preserves existing

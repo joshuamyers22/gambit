@@ -1,0 +1,29 @@
+{
+  "import_path": "/Users/jkm0607/Projects/gambit-evidence/qp01-randomization-2026-12-31/final-wheel/gambit/__init__.py",
+  "summary": {
+    "status": "complete",
+    "null_trials_planned": 99,
+    "completed": 100,
+    "p_value": 0.02,
+    "exceedances": 1,
+    "tail_probability_bound_95": [
+      0.0,
+      0.14659534812902777
+    ]
+  },
+  "input_sha256": "fdec4db66612fd89087d7910ec40ec410b0bfdb6ac7fd123adbbd3b333433c66",
+  "design_sha256": "1e9adb3e28b8af4825ab913ae9fae991b0ce2ba489fe2997038f6042c1ed0b98",
+  "results_sha256": "3ab4ac56383fd70bcb8421e1dc6650f57f0b46576938ea909ea10d958d1b51d7",
+  "environment": {
+    "numpy": "2.2.6",
+    "package": "1.1.0",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "python": "3.10.20",
+    "rng": "PCG64",
+    "source_sha256": {
+      "randomization.py": "750f110b09126387d82b161db54c59b4981e7f9c14fb8b8e1d851f139d9f1b9e",
+      "research_workers.py": "4d3485040596b14cef3973ad7cc1cf91647c1a172d249a9c91811a7a47776711"
+    },
+    "start_method": "spawn"
+  }
+}

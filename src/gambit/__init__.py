@@ -176,6 +176,16 @@ from gambit.pq_utils import (
     np_find_closest,
     set_defaults,
 )
+from gambit.randomization import (
+    LaggedSignReturnStrategy,
+    RandomizationConfig,
+    RandomizationData,
+    RandomizationResult,
+    RandomizationTrial,
+    StrategyRandomizationRunner,
+)
+from gambit.randomization_io import RandomizationResultError
+from gambit.research_workers import ResearchExecutionLimits
 from gambit.risk import (
     DecisionStatus,
     InstrumentTradabilityPolicy,
@@ -261,6 +271,14 @@ from gambit.var_risk import (
 from gambit.walk_forward_io import WalkForwardResultError
 
 __all__ = [
+    "LaggedSignReturnStrategy",
+    "RandomizationConfig",
+    "RandomizationData",
+    "RandomizationResult",
+    "RandomizationResultError",
+    "RandomizationTrial",
+    "ResearchExecutionLimits",
+    "StrategyRandomizationRunner",
     "__version__",
     "Account",
     "AccountingStage",

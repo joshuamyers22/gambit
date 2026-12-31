@@ -97,6 +97,20 @@ Results, evaluation, and optimization
 .. automodule:: gambit.optimize
    :members:
 
+Experimental strategy randomization
+------------------------------------
+
+See :doc:`strategy_randomization` for the declared strategy/null, assumptions,
+execution limits and evidence format.
+
+.. automodule:: gambit.randomization
+   :members: RandomizationData, LaggedSignReturnStrategy, RandomizationConfig, RandomizationTrial, RandomizationResult, StrategyRandomizationRunner
+
+.. autoclass:: gambit.ResearchExecutionLimits
+   :members:
+
+.. autoclass:: gambit.RandomizationResultError
+
 Configuration and stages
 ------------------------
 

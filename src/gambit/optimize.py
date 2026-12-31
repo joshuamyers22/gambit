@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import concurrent.futures
+import copy
 import hashlib
 import itertools
 import json
@@ -28,6 +29,7 @@ from gambit.forecasting import (
     ForecastScalarEstimator,
 )
 from gambit.pq_utils import get_child_logger, has_display
+from gambit.research_workers import ResearchExecutionLimits, run_research_tasks
 from gambit.var_risk import FittedTailRiskModel, TailRiskModel
 
 _logger = get_child_logger(__name__)
@@ -936,6 +938,16 @@ class OptimizerFailure:
         object.__setattr__(self, "suggestion", MappingProxyType(dict(self.suggestion)))
 
 
+@dataclass(frozen=True)
+class _BoundedOptimizerCost:
+    function: Callable[[dict[str, Any]], tuple[float, dict[str, float]]]
+
+    def __call__(self, suggestion: dict[str, Any]) -> tuple[float, dict[str, float]]:
+        # Unpack inside the supervised worker, matching existing failure semantics.
+        cost, metrics = self.function(suggestion)
+        return cost, metrics
+
+
 class Optimizer:
     """Optimizer is used to optimize parameters for a strategy."""
 
@@ -1040,7 +1052,7 @@ class Optimizer:
                 executor.shutdown(wait=True, cancel_futures=True)
                 raise
 
-    def run(self, raise_on_error: bool = False) -> None:
+    def run(self, raise_on_error: bool = False, *, limits: ResearchExecutionLimits | None = None) -> None:
         """Run the optimizer.
 
         Args:
@@ -1048,8 +1060,35 @@ class Optimizer:
               Otherwise, sequential and multiprocess runs retain a detached
               ``OptimizerFailure`` and continue to the next suggestion. Failed
               adaptive suggestions receive no cost feedback.
+            limits: Optional bounded POSIX research supervision for a finite,
+              non-adaptive suggestion source. Even one worker then runs in a
+              child; startup/serialization must be picklable. All planned failures
+              and unstarted jobs are retained. Default scheduling is unchanged.
         """
-        if self.max_processes == 1:
+        if limits is not None:
+            failures_before = len(self.failures)
+            suggestions: list[dict[str, Any]] = []
+            for suggestion in self.generator:
+                if suggestion is not None:
+                    if len(suggestions) >= limits.max_tasks:
+                        raise ValueError("bounded optimizer exceeds max_tasks")
+                    suggestions.append(copy.deepcopy(suggestion))
+            outcomes = run_research_tasks(
+                _BoundedOptimizerCost(self.cost_func), suggestions, limits=limits, workers=self.max_processes or (os.cpu_count() or 1),
+                max_pending_tasks=self.max_pending_tasks, process_start_method=self.process_start_method,
+                fail_fast=raise_on_error,
+            )
+            for outcome in outcomes:
+                suggestion = suggestions[outcome.index]
+                if outcome.status == "completed":
+                    cost, metrics = outcome.value
+                    self.experiments.append(Experiment(suggestion, cost, metrics))
+                else:
+                    self.failures.append(OptimizerFailure(suggestion, outcome.error_type or outcome.status,
+                                                          outcome.message or outcome.status))
+            if raise_on_error and len(self.failures) > failures_before:
+                raise OptimizerWorkerError("bounded optimizer did not complete every planned suggestion")
+        elif self.max_processes == 1:
             self._run_single_process(raise_on_error)
         else:
             self._run_multi_process(raise_on_error)
