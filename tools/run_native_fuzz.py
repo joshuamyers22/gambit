@@ -31,6 +31,8 @@ SEEDS = (
     b"abc,1.5\r\ndef,-2.5",
     b"\x00,\xff\n",
     b"true\nfalse\n1e300\n-1e-300\n",
+    b"1,skip,1.25,skip,skip,alpha\n-2,skip,invalid,skip,skip,b\n",
+    b"1,skip,2.5,skip,skip,\x00ignored,tail\r\n3,short\n",
 )
 
 

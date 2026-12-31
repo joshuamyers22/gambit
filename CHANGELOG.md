@@ -136,6 +136,12 @@ have not yet been released are collected below.
 
 ### Changed
 
+- Native CSV/ZIP parsing reuses selected-field scratch and known row lengths,
+  and resolves conversion callbacks once per schema. Bundled mixed-column
+  complete reads improve about 10% for CSV and 8% for ZIP, with unchanged
+  numeric behavior, limits, failure cleanup and NumPy-owned arrays. SP-08 retains
+  independent variants, exact output comparisons, allocation-failure tests and
+  bounded sanitizer/fuzz evidence; hosted CI stabilization remains separate.
 - Stream portfolio heartbeats with a stable heap merge and a direct loop for
   aligned grids, removing dense cross-grid indexes and inactive-strategy scans.
   Preserve callback/tie order, pending fills, date bounds and final accounting.

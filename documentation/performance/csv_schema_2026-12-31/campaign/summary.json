@@ -1,0 +1,114 @@
+{
+  "full-csv": {
+    "before": {
+      "wall_ms": 10.416457999999999,
+      "cpu_ms": 10.417,
+      "rss_mib": 38.046875,
+      "sampled_rss_mib": 36.4140625
+    },
+    "combined": {
+      "wall_ms": 9.25225,
+      "cpu_ms": 9.2515,
+      "rss_mib": 38.0625,
+      "sampled_rss_mib": 38.0703125
+    }
+  },
+  "full-zip": {
+    "before": {
+      "wall_ms": 13.8776875,
+      "cpu_ms": 13.878,
+      "rss_mib": 38.15625,
+      "sampled_rss_mib": 34.6953125
+    },
+    "combined": {
+      "wall_ms": 12.765021,
+      "cpu_ms": 12.7645,
+      "rss_mib": 38.171875,
+      "sampled_rss_mib": 35.015625
+    }
+  },
+  "sparse-csv": {
+    "before": {
+      "wall_ms": 5.8094585,
+      "cpu_ms": 5.809,
+      "rss_mib": 33.25,
+      "sampled_rss_mib": 33.28125
+    },
+    "combined": {
+      "wall_ms": 4.9708334999999995,
+      "cpu_ms": 4.970000000000001,
+      "rss_mib": 33.265625,
+      "sampled_rss_mib": 33.296875
+    }
+  },
+  "sparse-zip": {
+    "before": {
+      "wall_ms": 9.3243335,
+      "cpu_ms": 9.324,
+      "rss_mib": 33.359375,
+      "sampled_rss_mib": 33.375
+    },
+    "combined": {
+      "wall_ms": 8.530688000000001,
+      "cpu_ms": 8.5305,
+      "rss_mib": 33.375,
+      "sampled_rss_mib": 33.390625
+    }
+  },
+  "one-csv": {
+    "before": {
+      "wall_ms": 3.489896,
+      "cpu_ms": 3.489,
+      "rss_mib": 31.5625,
+      "sampled_rss_mib": 27.7421875
+    },
+    "combined": {
+      "wall_ms": 2.762021,
+      "cpu_ms": 2.7619999999999996,
+      "rss_mib": 31.578125,
+      "sampled_rss_mib": 27.71875
+    }
+  },
+  "small-csv": {
+    "before": {
+      "wall_ms": 0.0393955,
+      "cpu_ms": 0.039,
+      "rss_mib": 28.359375,
+      "sampled_rss_mib": 27.59375
+    },
+    "combined": {
+      "wall_ms": 0.038333,
+      "cpu_ms": 0.038,
+      "rss_mib": 28.359375,
+      "sampled_rss_mib": 27.578125
+    }
+  },
+  "small-zip": {
+    "before": {
+      "wall_ms": 0.13889600000000002,
+      "cpu_ms": 0.138,
+      "rss_mib": 28.375,
+      "sampled_rss_mib": 27.546875
+    },
+    "combined": {
+      "wall_ms": 0.14129150000000001,
+      "cpu_ms": 0.1405,
+      "rss_mib": 28.390625,
+      "sampled_rss_mib": 27.484375
+    }
+  },
+  "tail-csv": {
+    "before": {
+      "wall_ms": 10.812062000000001,
+      "cpu_ms": 10.812,
+      "rss_mib": 28.390625,
+      "sampled_rss_mib": 28.34375
+    },
+    "combined": {
+      "wall_ms": 10.234396,
+      "cpu_ms": 10.2355,
+      "rss_mib": 28.40625,
+      "sampled_rss_mib": 28.421875
+    }
+  }
+}

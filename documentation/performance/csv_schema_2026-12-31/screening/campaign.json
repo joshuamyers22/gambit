@@ -1,0 +1,214 @@
+{
+  "seconds": 6.960243541980162,
+  "pairs": 5,
+  "workers": 100,
+  "variants": {
+    "before": {
+      "command": [
+        "c++",
+        "-std=c++11",
+        "-O3",
+        "-shared",
+        "-fPIC",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-undefined",
+        "dynamic_lookup",
+        "-isystem",
+        "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/include/python3.10",
+        "-isystem",
+        "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/include",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/before/read_file.cpp",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/before/csv_reader.cpp",
+        "-lzip",
+        "-I",
+        "/opt/homebrew/opt/libzip/include",
+        "-L",
+        "/opt/homebrew/opt/libzip/lib",
+        "-o",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/before/_io.cpython-310-darwin.so"
+      ],
+      "python": "3.10.20 (main, Aug  7 2026, 02:15:13) [Clang 22.1.3 ]",
+      "numpy": "2.2.6",
+      "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+      "files": {
+        "_io.cpython-310-darwin.so": "1d86ae74cb988361748356d9a25bade91754fda920c57f43785acb0b33afdf7b",
+        "csv_reader.hpp": "87b8fe50f9ee6ee9c555cc44e58a3b18acb9a696c9e2b337f2e4bfc2b7b48a8e",
+        "csv_reader.cpp": "945ad4ef5ecb85170a6b498bb254c753617633a037e65f7fbbf7cb2bc1ebb0ae",
+        "read_file.cpp": "97a705a4c3b2b29c6c069b31e9c0806f5d501eb31f71d32ba50aa0d8384ad7f0",
+        "utils.hpp": "2148e446604f9a0ad57adaf9daa056f8097f9b7ebaab49688bc016472324cde8"
+      }
+    },
+    "scratch": {
+      "command": [
+        "c++",
+        "-std=c++11",
+        "-O3",
+        "-shared",
+        "-fPIC",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-undefined",
+        "dynamic_lookup",
+        "-isystem",
+        "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/include/python3.10",
+        "-isystem",
+        "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/include",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/scratch/read_file.cpp",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/scratch/csv_reader.cpp",
+        "-lzip",
+        "-I",
+        "/opt/homebrew/opt/libzip/include",
+        "-L",
+        "/opt/homebrew/opt/libzip/lib",
+        "-o",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/scratch/_io.cpython-310-darwin.so"
+      ],
+      "python": "3.10.20 (main, Aug  7 2026, 02:15:13) [Clang 22.1.3 ]",
+      "numpy": "2.2.6",
+      "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+      "files": {
+        "_io.cpython-310-darwin.so": "d43b2ca7c3341efed64ebe1a5e8dfe165e097fc9516a5ee78e0f82b45ee115f6",
+        "csv_reader.hpp": "87b8fe50f9ee6ee9c555cc44e58a3b18acb9a696c9e2b337f2e4bfc2b7b48a8e",
+        "csv_reader.cpp": "2cccff5431c0170035daf34e8aa1e93926b6e90ae29e2d550768613e32d80d6b",
+        "read_file.cpp": "97a705a4c3b2b29c6c069b31e9c0806f5d501eb31f71d32ba50aa0d8384ad7f0",
+        "utils.hpp": "2148e446604f9a0ad57adaf9daa056f8097f9b7ebaab49688bc016472324cde8"
+      }
+    },
+    "length": {
+      "command": [
+        "c++",
+        "-std=c++11",
+        "-O3",
+        "-shared",
+        "-fPIC",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-undefined",
+        "dynamic_lookup",
+        "-isystem",
+        "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/include/python3.10",
+        "-isystem",
+        "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/include",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/length/read_file.cpp",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/length/csv_reader.cpp",
+        "-lzip",
+        "-I",
+        "/opt/homebrew/opt/libzip/include",
+        "-L",
+        "/opt/homebrew/opt/libzip/lib",
+        "-o",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/length/_io.cpython-310-darwin.so"
+      ],
+      "python": "3.10.20 (main, Aug  7 2026, 02:15:13) [Clang 22.1.3 ]",
+      "numpy": "2.2.6",
+      "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+      "files": {
+        "_io.cpython-310-darwin.so": "ebb7aba1ee5773b0a0a549bd3dbca7248574157ba02cce049cd02f38d084ffe9",
+        "csv_reader.hpp": "87b8fe50f9ee6ee9c555cc44e58a3b18acb9a696c9e2b337f2e4bfc2b7b48a8e",
+        "csv_reader.cpp": "41880e36622818e40d3202d2683373801a8c1b1b86b6182361abaaebf10170bc",
+        "read_file.cpp": "97a705a4c3b2b29c6c069b31e9c0806f5d501eb31f71d32ba50aa0d8384ad7f0",
+        "utils.hpp": "2148e446604f9a0ad57adaf9daa056f8097f9b7ebaab49688bc016472324cde8"
+      }
+    },
+    "schema": {
+      "command": [
+        "c++",
+        "-std=c++11",
+        "-O3",
+        "-shared",
+        "-fPIC",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-undefined",
+        "dynamic_lookup",
+        "-isystem",
+        "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/include/python3.10",
+        "-isystem",
+        "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/include",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/schema/read_file.cpp",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/schema/csv_reader.cpp",
+        "-lzip",
+        "-I",
+        "/opt/homebrew/opt/libzip/include",
+        "-L",
+        "/opt/homebrew/opt/libzip/lib",
+        "-o",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/schema/_io.cpython-310-darwin.so"
+      ],
+      "python": "3.10.20 (main, Aug  7 2026, 02:15:13) [Clang 22.1.3 ]",
+      "numpy": "2.2.6",
+      "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+      "files": {
+        "_io.cpython-310-darwin.so": "3cdfd7255692495f5e1690061baab8b20c9379da1b047a6dba7b580108380298",
+        "csv_reader.hpp": "87b8fe50f9ee6ee9c555cc44e58a3b18acb9a696c9e2b337f2e4bfc2b7b48a8e",
+        "csv_reader.cpp": "374b0b549e28f51e89c5bed1ad54d92bdfc1e0955bdb4a0c9bce3c02064506b8",
+        "read_file.cpp": "97a705a4c3b2b29c6c069b31e9c0806f5d501eb31f71d32ba50aa0d8384ad7f0",
+        "utils.hpp": "2148e446604f9a0ad57adaf9daa056f8097f9b7ebaab49688bc016472324cde8"
+      }
+    },
+    "combined": {
+      "command": [
+        "c++",
+        "-std=c++11",
+        "-O3",
+        "-shared",
+        "-fPIC",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-undefined",
+        "dynamic_lookup",
+        "-isystem",
+        "/Users/jkm0607/.local/share/uv/python/cpython-3.10-macos-aarch64-none/include/python3.10",
+        "-isystem",
+        "/Users/jkm0607/Projects/gambit/.venv/lib/python3.10/site-packages/numpy/_core/include",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/combined/read_file.cpp",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/combined/csv_reader.cpp",
+        "-lzip",
+        "-I",
+        "/opt/homebrew/opt/libzip/include",
+        "-L",
+        "/opt/homebrew/opt/libzip/lib",
+        "-o",
+        "/Users/jkm0607/Projects/gambit-evidence/sp08-csv-schema-2026-12-31/combined/_io.cpython-310-darwin.so"
+      ],
+      "python": "3.10.20 (main, Aug  7 2026, 02:15:13) [Clang 22.1.3 ]",
+      "numpy": "2.2.6",
+      "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+      "files": {
+        "_io.cpython-310-darwin.so": "673a5c636d342a89112e18649929fa13f197d64313ac8274dda0b8dcc2e962d9",
+        "csv_reader.hpp": "87b8fe50f9ee6ee9c555cc44e58a3b18acb9a696c9e2b337f2e4bfc2b7b48a8e",
+        "csv_reader.cpp": "ffe5018479a53a27bf3db8625227a663e9ac918c8cfff14275381954bcfcd432",
+        "read_file.cpp": "97a705a4c3b2b29c6c069b31e9c0806f5d501eb31f71d32ba50aa0d8384ad7f0",
+        "utils.hpp": "2148e446604f9a0ad57adaf9daa056f8097f9b7ebaab49688bc016472324cde8"
+      }
+    }
+  },
+  "fixtures": {
+    "small.zip": {
+      "bytes": 919,
+      "sha256": "ff34fda56c5653b8b7a61e338a805e85a87dda98acb567b3ebc2fa3712bc0344"
+    },
+    "small.csv": {
+      "bytes": 3147,
+      "sha256": "4393ff50593e1da21cbe343cd29244e5c34509e850628c926ac8785acc31d41c"
+    },
+    "options.zip": {
+      "bytes": 977248,
+      "sha256": "b8b0038d884d53de267c15a9f9103dfcbf76b8ba0aabb3d7ed3e7118c0b241af"
+    },
+    "tail.csv": {
+      "bytes": 33598398,
+      "sha256": "844e9489b265c3c705ce1c82496595b3477aae591afcc1a52d4f0c5dcf355f05"
+    },
+    "options.csv": {
+      "bytes": 4418065,
+      "sha256": "44e80f8208b12b6caac6ffd0959331924cfea86bb4c34bd9a44efe70ee25f8f8"
+    }
+  }
+}

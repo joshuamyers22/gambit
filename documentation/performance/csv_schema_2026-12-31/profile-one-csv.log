@@ -1,0 +1,6 @@
+phase 0: 909993 ns, 47931 calls
+phase 1: 885774 ns, 47931 calls
+phase 2: 1567313 ns, 47933 calls
+phase 3: 5540042 ns, 1 calls
+materialize: 62166 ns
+{"case": "one-csv", "wall_ms": 5.631875, "cpu_ms": 5.632, "rss_mib": 31.546875, "fingerprints": ["9ef126ef2fa99ab36aaab9e50243df8703b1238a0bb036070893029fad5f85cd"], "shapes": [[47931]], "dtypes": ["|S19"], "extension_sha256": "f38f11614c9c93f7c46b4874c40a5392ee949e8494b508ba9405db2ffed2d8fd"}

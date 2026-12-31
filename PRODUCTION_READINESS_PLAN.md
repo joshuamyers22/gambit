@@ -976,8 +976,8 @@ covered accounting, example setup, and point-in-time reads. Separate Cython and
 C++ prototypes were built outside the checkout; production source and the active
 extensions were unchanged. Native microbenchmarks are not end-to-end speedups.
 
-SP-01–SP-07 are **implemented and locally verified** as of 2026-12-31; all other
-implementation rows below remain **not started**. The survey/prototype stage is
+SP-01–SP-08 are **implemented and locally verified** as of 2026-12-31; SP-09
+remains **not started** and conditional. The survey/prototype stage is
 complete where stated; retained earlier optimizations are not new tasks. Proposed
 owners for remaining work must be assigned before implementation. P1 applies to the affected
 scaling/capacity boundary; these rows do not create universal release blockers.
@@ -993,11 +993,12 @@ scaling/capacity boundary; these rows do not create universal release blockers.
 | SP-05 / P1 for factor throughput | Reuse the existing tick instrument-map iterator | Actual 8-ID extension: complete pipeline time −3.55% direct / −5.41% original ring; exact snapshots, ASan/UBSan and SPSC TSan pass; one-ID control investigated | Native/performance owner (review); implementing agent under owner task authority | Improve a measured direct/ring factor-processing budget | Implemented locally; supported-platform CI and independent review remain separate |
 | SP-06 / P1 for repeated causal reads | Fuse point-in-time lookups | 50 prior reads: 250 → 50 native collections; time −33.33% / −36.22% at 1k/10k rows; complete traded strategy −9.90% / −12.76%; exact/window/oracle/provenance and RSS controls pass | Data/core owner (review); implementing agent under owner task authority | Point-in-time callbacks become a repeated-read bottleneck | Implemented locally; supported-platform CI and independent financial/release review remain separate |
 | SP-07 / P2 | Stream portfolio grids without dense cross-grid indexes | Complete disjoint portfolio time −79.39% at 32×512 / −89.49% at 64×1,024; large RSS −20.25%; overlap/aligned/single/bounded controls improve; exact tables/provenance/heartbeat traces pass | Portfolio/core owner (review); implementing agent under owner task authority | Owned many-strategy/sparse-grid workload shows index cost | Implemented locally; supported-platform CI and independent financial/release review remain separate |
-| SP-08 / P2 | Reuse CSV scratch and resolve parser dispatch once per schema | Source-level allocation/dispatch/copy hypothesis; no timing experiment | Native/data owner | Real CSV/ZIP profiling identifies material parse/prepare cost | Not started |
+| SP-08 / P2 | Reuse CSV scratch and resolve parser dispatch once per schema | Bundled 47,931-row actual-extension full CSV wall −11.18% primary / −9.99% confirmation, ZIP about −8%; C++ allocations 48,108 → 175; exact outputs, limits and cleanup verified | Native/data owner (review); implementing agent under owner task authority | Owned bundled CSV/ZIP parse/prepare profile completed | Implemented locally; hosted CI stabilization explicitly deferred, independent security/release review remains separate |
 | SP-09 / P2, conditional | Fuse option price/Greek batch calculations | Source-level repeated math/pass hypothesis; no timing experiment | Native/quant-pricing owner | P1.4 numerical qualification and an owned options workload | Not started |
 
-SP-01–SP-07 are implemented locally. Next select SP-08/09 from an owned profile,
-starting with representative CSV/ZIP parse/prepare costs for SP-08. Retain
+SP-01–SP-08 are implemented locally. SP-09 remains conditional on P1.4 numerical
+qualification and an owned options profile. Existing CI stabilization is deferred
+at the owner's request for the SP-08 slice; its blockers remain open. Retain
 SP-04’s negative control and distinguish its native gain from negligible accounting
 improvement. SP-06 query fusion meets its rubric; defer an index/cache until a
 larger owned workload establishes a remaining bottleneck.
@@ -1303,13 +1304,35 @@ silent supported-Python change is authorized by this local speed adoption.
 
 ### SP-08 — CSV schema and scratch reuse
 
-Evidence: `tokenize_line` allocates selected-field scratch per row; `add_line`
-dispatches dtype strings and grows buffers per cell; materialization copies
-column bytes into NumPy. These remain untimed hypotheses.
+**Implemented and locally verified 2026-12-31** under the owner's explicit SP-08
+request, with the implementing agent assigned the native/data implementation.
 
-- [ ] Profile an owned CSV/ZIP workload, then independently compare reusable
-  scratch, known line lengths, and schema-resolved parser operations. Attempt
-  output ownership-transfer/direct buffers only if copying is material.
+- [x] Profile the owned bundled options CSV/ZIP workload, then independently
+  compare reusable scratch, known line lengths and schema-resolved conversion.
+  Retain their measured combination; materialization is about 2% of instrumented
+  full calls, so output ownership-transfer/direct buffers are not attempted.
+
+The actual extension reuses one schema-sized selected-field pointer vector,
+uses the line reader's byte length while preserving first-NUL termination, and
+resolves unchanged numeric/string conversions once per read. NumPy owns returned
+arrays as before. Independent variants, original source, identities and complete
+campaigns are retained in the [SP-08 report](documentation/performance/csv_schema_2026-12-31.md).
+
+Ten alternating fresh-process pairs per eight cases (160 workers) reduce full
+CSV wall time 10.4165 → 9.2523 ms (11.18%), full ZIP by 8.02%, sparse CSV by
+14.44% and one-column CSV by 20.86%, with effectively flat process RSS and exact
+dtype/shape/byte parity. A corrected-loader confirmation repeats every case;
+full CSV improves 9.99% and ZIP 7.94%. The primary meets the 10% adoption target,
+but confirmation is strictly below it; do not claim a guaranteed minimum 10%
+gain. Complete native C++ allocation calls fall 48,108 → 175.
+
+Twenty new oracles plus existing budgets/cleanup tests pass: 96 focused tests
+per Python 3.10/3.11/3.12 on macOS, ASan/UBSan replay and wide-schema failure
+injection, existing 425 NumPy allocation failures, and Linux ASan/UBSan/LSan
+10,000-execution CSV and ZIP campaigns. Full local suite passes 2,472 tests
+with 26 optional skips and 86% coverage. Quality/component checks, wheel/sdist,
+wheel oracles and independent all-row CSV comparison pass. Hosted CI
+stabilization and same-commit platform checks are explicitly deferred, not cleared.
 
 Acceptance: input/output limits, integer extrema, malformed fields, decimal/
 thousands semantics, string padding, allocation-failure cleanup, sanitizer/fuzz
@@ -1692,8 +1715,11 @@ and existing approval gates remain separate.
   time/CPU/RSS verification: [SP-06 evidence](documentation/performance/point_in_time_2026-12-31.md).
 - [x] Retain SP-07 after full-portfolio speed/RSS gains, independent heartbeat/
   financial/provenance parity and adverse controls: [SP-07 evidence](documentation/performance/portfolio_merge_2026-12-31.md).
-- [ ] Select SP-08/09 only when an owned workload identifies a material cost;
-  preserve optional/experimental feature boundaries.
+- [x] Retain SP-08 after owned bundled CSV/ZIP profiling, independent source
+  variants, complete extension time/CPU/RSS and exact output controls, allocation
+  failures and sanitizer/fuzz checks: [SP-08 evidence](documentation/performance/csv_schema_2026-12-31.md).
+- [ ] Select SP-09 only after P1.4 numerical qualification and an owned options
+  workload identify a material cost; preserve experimental feature boundaries.
 - [ ] If selected, compare DQ-01 inside the existing wait bounds; gate DQ-02/03
   on measured copy/fanout requirements. Retain the original ring and earlier
   LAT-06 rejection unless a new experiment passes its complete-workload gates.

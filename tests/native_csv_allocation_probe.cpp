@@ -25,28 +25,48 @@ void* operator new[](size_t size) { return ::operator new(size); }
 void operator delete[](void* value) noexcept { ::operator delete(value); }
 
 int main(int argc, char** argv) {
-    if (argc != 2) return 2;
+    if (argc != 2 && argc != 3) return 2;
     const std::string source(argv[1]);
-    const std::vector<int> indices{0, 1};
-    const std::vector<std::string> dtypes{"S3", "i8"};
+    const bool wide = argc == 3 && std::string(argv[2]) == "wide";
+    std::vector<int> indices{0, 1};
+    std::vector<std::string> dtypes{"S3", "i8"};
+    if (wide) {
+        indices.clear();
+        dtypes.clear();
+        const std::vector<std::string> types{"i1", "i4", "i8", "f4", "f8", "M8[ns]", "S3"};
+        for (int i = 0; i < 24; ++i) {
+            indices.push_back(i * 2);
+            dtypes.push_back(types[static_cast<size_t>(i) % types.size()]);
+        }
+    }
     const size_t baseline = live_allocations;
     bool succeeded = false;
     size_t failures = 0;
     for (size_t fail_after = 0; fail_after < 1000 && !succeeded; ++fail_after) {
-        remaining = fail_after;
-        failing = true;
-        try {
+        {
             std::vector<CsvColumn> output;
-            read_csv(source, indices, dtypes, ',', 0, 0, output);
-            failing = false;
-            if (output.size() != 2 || output[0].values.size() != 9 || output[1].values.size() != 24) return 3;
-            succeeded = true;
-        } catch (const std::bad_alloc&) {
-            failing = false;
-            ++failures;
-        } catch (...) {
-            failing = false;
-            return 4;
+            output.emplace_back("S1", 1);
+            output[0].values.push_back(42);
+            remaining = fail_after;
+            failing = true;
+            try {
+                read_csv(source, indices, dtypes, ',', 0, 0, output);
+                failing = false;
+                if (output.size() != dtypes.size()) return 3;
+                for (size_t i = 0; i < output.size(); ++i) {
+                    if (output[i].dtype != dtypes[i] ||
+                        output[i].values.size() != csv_itemsize(dtypes[i]) * (wide ? 129 : 3)) return 3;
+                }
+                succeeded = true;
+            } catch (const std::bad_alloc&) {
+                failing = false;
+                ++failures;
+                if (output.size() != 1 || output[0].dtype != "S1" || output[0].itemsize != 1 ||
+                    output[0].values.size() != 1 || output[0].values[0] != 42) return 10;
+            } catch (...) {
+                failing = false;
+                return 4;
+            }
         }
         if (live_allocations != baseline) {
             std::fprintf(stderr, "C++ allocation leak after failure point %zu: %zu vs %zu\n",

@@ -45,27 +45,25 @@ string get_error(int err_num) {
     return string(errmsg);
 }
 
-vector<char*> tokenize_line(char *s, char delim, const vector<int>& col_indices) {
-    vector<char*> ret;
-    ret.reserve(16);
+void tokenize_line(char *s, size_t size, char delim, const vector<int>& col_indices, vector<char*>& ret) {
+    ret.clear();
     size_t col_idx = 0;
     char* begin = s;
     size_t curr_col_idx = 0;
-    size_t size = ::strlen(s);
-    s[size] = delim;  // replace last \0 with delim so we can tokenize last column
     for (size_t i = 0; i < size + 1; ++i) {
-        if (s[i] == delim) {
+        const bool last = i == size || s[i] == '\0';
+        if (s[i] == delim || last) {
             s[i] = '\0';
             if (col_indices[col_idx] == static_cast<int>(curr_col_idx)) {
                 ret.push_back(begin);
                 col_idx += 1;
                 if (col_idx == col_indices.size()) break;
             }
+            if (last) break;
             begin = s + i + 1;
             curr_col_idx += 1;
         }
     }
-    return ret;
 }
 
 float str_to_float(const char* str, char decimal_point, char thousands_separator) {
@@ -254,12 +252,31 @@ size_t csv_itemsize(const string& dtype) {
     error("invalid type: " << dtype << " expected i1, i4, i8, f4, f8, M8[*] or S[n]");
 }
 
-template<typename T> void store_value(const char* text, unsigned char* destination) {
+template<typename T> void store_value(const char* text, unsigned char* destination, size_t) {
     const T value = parse_string<T>(text);
     ::memcpy(destination, &value, sizeof(T));
 }
 
-void add_line(const vector<char*>& fields, vector<CsvColumn>& data, size_t maximum) {
+// Resolve conversion once per schema; callbacks only borrow the current row.
+using CsvParser = void (*)(const char*, unsigned char*, size_t);
+
+void store_string(const char* text, unsigned char* destination, size_t width) {
+    ::memset(destination, 0, width);
+    ::memcpy(destination, text, std::min(width, ::strlen(text)));
+}
+
+CsvParser column_parser(const string& dtype) {
+    // csv_itemsize has already validated this dtype, including datetime widths.
+    if (dtype[0] == 'S') return store_string;
+    if (dtype == "f4") return store_value<float>;
+    if (dtype == "f8") return store_value<double>;
+    if (dtype == "i1") return store_value<int8_t>;
+    if (dtype == "i4") return store_value<int32_t>;
+    return store_value<int64_t>;
+}
+
+void add_line(const vector<char*>& fields, vector<CsvColumn>& data,
+              const vector<CsvParser>& parsers, size_t maximum) {
     for (size_t i = 0; i < data.size(); ++i) {
         CsvColumn& column = data[i];
         const size_t old_size = column.values.size();
@@ -272,15 +289,7 @@ void add_line(const vector<char*>& fields, vector<CsvColumn>& data, size_t maxim
         }
         column.values.resize(needed);
         unsigned char* destination = column.values.data() + old_size;
-        const string& dtype = column.dtype;
-        if (dtype[0] == 'S') {
-            ::memset(destination, 0, column.itemsize);
-            ::memcpy(destination, fields[i], std::min(column.itemsize, ::strlen(fields[i])));
-        } else if (dtype == "f4") store_value<float>(fields[i], destination);
-        else if (dtype == "f8") store_value<double>(fields[i], destination);
-        else if (dtype == "i1") store_value<int8_t>(fields[i], destination);
-        else if (dtype == "i4") store_value<int32_t>(fields[i], destination);
-        else store_value<int64_t>(fields[i], destination);
+        parsers[i](fields[i], destination, column.itemsize);
     }
 }
 
@@ -495,13 +504,19 @@ bool read_csv_file(Reader* reader,
     size_t row_num = 0;
     size_t data_row_count = 0;
     size_t row_width = 0;
+    vector<CsvParser> parsers;
+    parsers.reserve(dtypes.size());
+    output.reserve(dtypes.size());
     for (size_t i = 0; i < dtypes.size(); ++i) {
         const size_t width = csv_itemsize(dtypes[i]);
         if (width > limits.max_output_bytes - row_width) error("CSV output byte limit exceeded by schema");
         row_width += width;
         output.emplace_back(dtypes[i], width);
+        parsers.push_back(column_parser(dtypes[i]));
     }
 
+    vector<char*> fields;
+    fields.reserve(dtypes.size());
     bool more_to_read = true;
     for (;;) {
         if (max_rows != 0 && data_row_count >= static_cast<size_t>(max_rows)) break;
@@ -516,7 +531,7 @@ bool read_csv_file(Reader* reader,
         row_num++;
 
         if (row_num <= static_cast<size_t>(skip_rows)) continue;
-        auto fields = tokenize_line(line, separator, col_indices);
+        tokenize_line(line, static_cast<size_t>(line_size), separator, col_indices, fields);
         if (!fields.size()) continue; // empty line
         if (fields.size() != dtypes.size()) {
             //replace nulls we added with separator so we can print out the line
@@ -526,7 +541,7 @@ bool read_csv_file(Reader* reader,
                   << " line: " << _line << " but dtypes arg length was " << dtypes.size() << endl)
         }
         if (data_row_count >= limits.max_output_bytes / row_width) error("CSV output byte limit exceeded");
-        add_line(fields, output, limits.max_output_bytes);
+        add_line(fields, output, parsers, limits.max_output_bytes);
         data_row_count++;
     }
     return more_to_read;

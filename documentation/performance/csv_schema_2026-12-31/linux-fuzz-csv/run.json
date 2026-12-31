@@ -1,0 +1,42 @@
+{
+  "format": "csv",
+  "seed": 20260911,
+  "runs": 10000,
+  "seconds": 25,
+  "replay_only": false,
+  "source_commit": null,
+  "platform": "linux",
+  "compiler_command": [
+    "clang++",
+    "-std=c++11",
+    "-O1",
+    "-g",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fsanitize=fuzzer,address,undefined",
+    "-fno-sanitize-recover=all",
+    "-fno-omit-frame-pointer",
+    "-I",
+    "/source/src/gambit/cpp/io",
+    "/source/tests/native_csv_fuzz.cpp",
+    "/source/src/gambit/cpp/io/csv_reader.cpp",
+    "-lzip",
+    "-o",
+    "/evidence/linux-fuzz-csv/native-csv-fuzz"
+  ],
+  "run_command": [
+    "/evidence/linux-fuzz-csv/native-csv-fuzz",
+    "/evidence/linux-fuzz-csv/corpus",
+    "-runs=10000",
+    "-seed=20260911",
+    "-max_total_time=25",
+    "-max_len=65536",
+    "-timeout=5",
+    "-rss_limit_mb=512",
+    "-artifact_prefix=/evidence/linux-fuzz-csv/",
+    "-print_final_stats=1"
+  ],
+  "asan_options": "detect_leaks=1:halt_on_error=1",
+  "ubsan_options": "halt_on_error=1:print_stacktrace=1"
+}
